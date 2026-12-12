@@ -12,7 +12,7 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 | 2 | Hiring a new carpenter. **2A story** (title page, vacancy sign, handshake outside the office, $500 paid up front): built, out/scene02a.mp4. **2B books** (new accounts, journal entry, income statement, profit for the year in equity, balance sheet): built, out/scene02b.mp4 | **APPROVED** |
 | 3 | Sending him to training ($150 + GST 15, expense). **3A story** (Stool Academy, Universal Stool Maker, stool comes out, he sits and smiles, $150 paid with ka-ching): out/scene03a.mp4. **3B books** (invoice, new accounts 6020 and 1300, journal, income statement loss 710, equity 99,290, balance sheet 99,350): out/scene03b.mp4 | **APPROVED** (user will supply the clip) |
 | 4 | Buying the machine with an $11,000 bank loan. **4A story** out/scene04a.mp4, **4B books** out/scene04b.mp4 | **APPROVED, locked** (2026-12-12) |
-| 5 | The first wood delivery ($100 + GST 10; 9 deliveries to come = note) | to guide |
+| 5 | The first wood delivery from Tom's Timber ($100 + GST 10; 900 kg still to come = commitment note). **5A story** out/s05a.mp4, **5B books** out/s05b.mp4 | **BUILT, awaiting review** |
 | 6 | Rent ($200) and electricity ($40), plus GST | to guide |
 | 7 | Workshop supplies at DIY King ($10 + GST 1) | to guide |
 | 8 | Making the first stools (50 stools, 10 kg wasted, 40 kg left) | to guide |
@@ -42,6 +42,11 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 - Carpenter has a big moustache and beard like a dwarf blacksmith (outfit `carpenter` in toon/engine/people.js).
 - Handshake outside the office; June pays $500 up front. Keep it simple: $500 per month.
 - Books (2B): new accounts (6000 Wages, 6010 Super expense, 2200 Super payable, 3100 Profit for the year), journal entry (Dr wages 500 / Cr bank 500; Dr super expense 60 / Cr super payable 60), income statement (loss 560), flow into equity as profit for the year (100,000 - 560 = 99,440), balance sheet (39,500 + 60,000 = 99,500 = 60 + 99,440).
+
+## Scene 5 - The first wood delivery (BUILT, awaiting review)
+User steer (2026-12-12): title first; June needs raw materials (timber); she calls her uncle Tom at **Tom's Timber** (June's uncle, white beard, teal cap) and signs an agreement for 1 tonne over 10 months, 100 kg a month at $100 + GST; then the delivery; a **commitment note** in the financial statements. The carpenter is named **George**.
+**5A story (toon), about 45 s**: title "We need timber" -> split screen phone call (June in the office, Tom in his yard by a 10-layer stack, "1,000 kg over 10 months", "100 kg a month, $100 + GST") -> June signs the AGREEMENT, "$1,000?" -> "Not yet": Tom's Timber truck at Amazing Stools, George unloads 100 kg, June pays $110 (card $39,335 -> $39,225, ka-ching) -> back at Tom's Timber, 9 layers left and one dashed, "900 kg to come, 9 more deliveries", "not delivered / not paid / not owed... yet".
+**5B books (sketchnote), about 82 s**: new account 1400 Raw materials (asset); journal Dr Raw materials 100, Dr GST receivable 10 / Cr Transaction 110; income statement unchanged (710), "Wood 100" struck out as "an expense when it is USED"; balance sheet 110,350 both sides (transaction 39,225, deposit 60,000, machinery 10,000, raw materials 100, GST receivable 1,025 / loan 11,000, super payable 60, equity 99,290), "cash became wood"; NOTES: "Note 1: Commitments, 900 kg, 9 deliveries, $900 + GST, a commitment, NOT a liability, owed only when the wood arrives".
 
 ## Scene 4 - Buying the machine (APPROVED, locked)
 User steer: the machine costs a lot, so borrow from the bank instead of spending our own money. Borrow the full $11,000 (GST included). Voiced with Kokoro af_heart (0.88), the new narrator from this scene on (user's choice); bm_george and ElevenLabs versions were tried first. The machine has its conveyor belts (wood in on the left, stools out on the right) in the showroom and the workshop. Script shaped with the story-craft-studio skill: a question hook ("without spending a dollar?") paid off at "Not a dollar leaves June's account", and an ending beat that opens loops for scenes 9 and 10.

@@ -18,7 +18,7 @@ A series of short animated videos teaching accounting (later audit) to software 
 | Day 2 scenes 5 to 15 | Not started. The user steers each scene |
 | Music, opening/closing join, credits, deliverables | Not started (done once the episode is finalised) |
 
-Scenes 1 to 3 were re-voiced with af_heart on 2026-12-12 (clips in `day-two/out/s01.mp4` .. `s03b.mp4`, awaiting a listen). Next step: **scene 5, the first wood delivery**; a bullet script was proposed (hook "June signs for a tonne of wood. So does she owe a thousand dollars?", new account 1400 Raw materials, balance sheet stays 110,350, 900 kg commitment as a note), awaiting the user's steer (sawmill name, show the contract signing or not). Open: confirm loan interest $27.50 a month shown as $28. Remaining scenes are listed in `day-two/SCRIPT.md`.
+Scenes 1 to 3 were re-voiced with af_heart on 2026-12-12 (clips in `day-two/out/s01.mp4` .. `s03b.mp4`, awaiting a listen). Scene 5 (first wood delivery from Tom's Timber, June's uncle; carpenter named George; commitment note) built 2026-12-12, awaiting review. Next step: the user's steer for **scene 6, rent and electricity**. Open: confirm loan interest $27.50 a month shown as $28. Remaining scenes are listed in `day-two/SCRIPT.md`.
 
 ## IMPORTANT: videos are not in git
 `*.mp4` is git-ignored. The repo has the sources, voice wavs, timelines and stills, but **not** the rendered clips (`day-one.mp4`, `day-two/out/scene0*.mp4`, the Bright Rovers opening and closing mp4s). Copy those by hand to the new machine, or re-render:

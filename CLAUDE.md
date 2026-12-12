@@ -11,14 +11,14 @@ Keep user and project details out of any outside request. Confirm before anythin
 | `SERIES.md` | Series bible: company, episode map, revised arc. Update it when a decision is made. |
 | `debit-credit/` | Episode 0, Debit and Credit (done). |
 | `day-one/` | Episode 1, Day one (done, `day-one.mp4`, about 230 s). The reference build for everything below. |
-| `day-two/` | Episode 2, The first stool. `NUMBERS.md` (all figures), `SCRIPT.md` (scene list and status). Built scene by scene: scenes 1 and 2 (2A story, 2B books) approved, clips in `day-two/out/`. The dwarf carpenter (cap, ginger beard, apron, hammer) is the `carpenter` outfit in `day-two/toon/engine/people.js`. |
+| `day-two/` | Episode 2, The first stool. `NUMBERS.md` (all figures), `SCRIPT.md` (scene list and status). Built scene by scene: scenes 1 and 2 (2A story, 2B books) approved, clips in `day-two/out/`. The dwarf carpenter **George** (cap, ginger beard, apron, hammer) is the `carpenter` outfit in `day-two/toon/engine/people.js`; the wood supplier is **Tom's Timber**, run by June's uncle Tom (`TOM` in `day-two/toon/film.js`). |
 | `bright-rovers-opening/`, `bright-rovers-closing/` | The channel's **opening** and **closing** scenes (see "Final assembly"). Do not edit or re-render them; only use the finished `.mp4`. `logo.webp`, `opening-scene-mockup.html` and the loose `bright-rovers-opening*.mp4` copies are working files for those scenes. |
 
 Film library: `C:\Users\andreas.ong\lemo-opuscar` (`$LIB`), used through the `lemo-opuscar` skill. Read `$LIB/AGENTS.md` and `$LIB/DIRECTOR.md` (section 11 lists the deliverables) before building.
 
 ## The story and cast (fixed)
 
-- Company: **Amazing Stools Limited**. Founder: **June** (girl). Auditor: a man with glasses and a suit. Bank: **Bank of Promises**. Everyone and everything is fictional.
+- Company: **Amazing Stools Limited**. Founder: **June** (girl). Auditor: a man with glasses and a suit. Bank: **Bank of Promises**. Carpenter: **George**. Wood supplier: **Tom's Timber** (June's uncle Tom). Everyone and everything is fictional.
 - Day 1 facts: $100,000 raised; $40,000 in a transaction account (account 1010) and $60,000 in a **3-month deposit** (1020); share capital 3000.
 - Price of a stool: **$20 plus GST** ($22 on the shelf).
 

@@ -547,8 +547,140 @@ function scene04a(ctx, t) {
   blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3); blockCut(ctx, t, cut4);
 }
 
+// ================================================================ SCENE 5A: the first wood delivery from Tom's Timber
+const TOM = { x: 1450, y: FY + 4, s: 0.9, dir: -1, view: 'q', outfit: { ...OUTFITS.carpenter, top: PAL.coral, topD: PAL.coralD, legs: '#44587E', beard: '#D8D2C6', hairC: '#D8D2C6', cap: PAL.teal, capD: PAL.tealD, apron: undefined, apronD: undefined, sx: 1.15 } };
+const GEORGE = CARP;
+function timberStack(ctx, x, y, layers, ghost = 0, t = 0) {   // ten layers of planks, 100 kg each; ghost layers are dashed outlines
+  const w = 520, h = 34;
+  for (let i = 0; i < layers; i++) {
+    const yy = y - (i + 1) * h, gone = i >= layers - ghost;
+    if (gone) { shape(ctx, rect(x - w / 2, yy, w, h), { fill: PAL.white, line: 0, off: [0, 0], grain: 0, alpha: 0.45 }); const pts = [[x - w / 2, yy], [x + w / 2, yy], [x + w / 2, yy + h], [x - w / 2, yy + h], [x - w / 2, yy]]; dashed(ctx, pts, 5, 18, 12, 0, PAL.ink); continue; }
+    shape(ctx, rrect(x - w / 2 + (i % 2) * 8, yy, w - 8, h, 6), { fill: i % 2 ? PAL.kraftL : PAL.kraft, line: 3.6, seed: 1000 + i, grain: 0.4, breaks: 0.1 });
+    for (let k = 0; k < 3; k++) ink(ctx, [[x - w / 2 + 40 + k * 170, yy + h / 2], [x - w / 2 + 130 + k * 170, yy + h / 2]], 2, { seed: 1020 + i * 3 + k, color: PAL.kraftD, taper: false });
+  }
+}
+function yardSign(ctx, x, y) {
+  [[-150, 0], [150, 0]].forEach(([dx], i) => ink(ctx, [[x + dx, y + 40], [x + dx, y + 200]], 18, { seed: 1040 + i, taper: false, color: PAL.brown }));
+  shape(ctx, rrect(x - 260, y - 80, 520, 140, 18), { fill: PAL.avocado, line: 5, seed: 1042, grain: 0.35 });
+  text(ctx, "TOM'S TIMBER", x, y + 14, { font: '64px Slab', fill: PAL.white, plate: PAL.avocadoD, off: [4, 4], align: 'center', maxW: 470 });
+}
+function timberYard(ctx, t) {
+  plane(ctx, rect(-80, -80, W + 160, FY + 80), SKY, { grain: 0.25 });
+  rays(ctx, 1700, 160, 22, 700, PAL.white, { rot: twos(t) * 0.03, alpha: 0.18 });
+  plane(ctx, rect(-80, FY, W + 160, H - FY + 120), PAL.kraft, { grain: 0.35 });
+  ink(ctx, [[-60, FY], [W + 60, FY]], 5, { seed: 9, breaks: 0.35, color: PAL.kraftD });
+  [[180, 0.9], [1820, 1.0]].forEach(([tx, s], i) => { ink(ctx, [[tx, FY], [tx, FY - 220 * s]], 14, { seed: 1050 + i, taper: false, color: PAL.brown }); shape(ctx, ellipse(tx, FY - 280 * s, 90 * s, 100 * s, 30), { fill: PAL.avocado, line: 4, seed: 1052 + i, grain: 0.4 }); });
+}
+function tag(ctx, x, y, k, l1, l2, o = {}) {   // a swing tag with one or two lines
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(o.rot ?? -0.05); ctx.scale(k, k);
+  const w = o.w ?? 300, h = l2 ? 120 : 84;
+  shape(ctx, rrect(-w / 2, -h / 2, w, h, 16), { fill: o.fill ?? PAL.white, line: 4.5, seed: o.seed ?? 1060, grain: 0.2 });
+  text(ctx, l1, 0, l2 ? -6 : 16, { font: `${o.size ?? 46}px Slab`, fill: PAL.ink, align: 'center', maxW: w - 30 });
+  if (l2) text(ctx, l2, 0, 38, { font: '600 28px Jost', fill: PAL.coralD, align: 'center', maxW: w - 30 });
+  ctx.restore();
+}
+function agreement(ctx, x, y, k, sign, rot = -0.03) {   // the supply agreement
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(k, k);
+  shape(ctx, rect(-230, -290, 460, 580), { fill: PAL.white, line: 5, seed: 1070, grain: 0.2, breaks: 0.1 });
+  shape(ctx, rect(-230, -290, 460, 84), { fill: PAL.avocado, line: 0, seed: 1071, grain: 0.3 });
+  text(ctx, 'AGREEMENT', 0, -230, { font: '54px Slab', fill: PAL.white, plate: PAL.avocadoD, off: [3, 3], align: 'center', maxW: 420 });
+  text(ctx, "Tom's Timber  >  Amazing Stools", 0, -170, { font: '600 24px Jost', fill: PAL.inkSoft, align: 'center', maxW: 420 });
+  text(ctx, '1,000 kg timber', 0, -100, { font: '52px Slab', fill: PAL.ink, align: 'center', maxW: 420 });
+  text(ctx, '100 kg a month, 10 months', 0, -48, { font: '600 30px Jost', fill: PAL.ink, align: 'center', maxW: 420 });
+  text(ctx, '$100 + GST each delivery', 0, 0, { font: '600 30px Jost', fill: PAL.coralD, align: 'center', maxW: 420 });
+  for (let i = 0; i < 3; i++) ink(ctx, [[-180, 56 + i * 30], [180 - (i % 2) * 70, 56 + i * 30]], 3, { seed: 1072 + i, taper: false, color: PAL.blueL });
+  ink(ctx, [[-180, 230], [180, 230]], 3, { seed: 1076, taper: false });
+  text(ctx, 'signed', -180, 260, { font: '500 22px Jost', fill: PAL.inkSoft });
+  if (sign > 0) ink(ctx, subpath([[-160, 216], [-130, 180], [-112, 224], [-86, 186], [-64, 222], [-30, 190], [6, 214], [60, 196], [140, 208]], clamp(sign)), 5, { seed: 1077, color: PAL.blueD });
+  ctx.restore();
+}
+function truck(ctx, x, y, t, moving, load) {   // a flatbed truck facing left; x = cab front
+  const r = moving ? t * 9 : 0;
+  shape(ctx, rrect(x + 250, y - 150, 560, 40, 8), { fill: PAL.brown, line: 4.5, seed: 1080, grain: 0.35 });
+  if (load) for (let i = 0; i < 3; i++) shape(ctx, rrect(x + 300 + (i % 2) * 10, y - 186 - i * 34, 440, 34, 6), { fill: i % 2 ? PAL.kraftL : PAL.kraft, line: 3.4, seed: 1081 + i, grain: 0.4 });
+  shape(ctx, rrect(x, y - 300, 260, 200, 26), { fill: PAL.coral, line: 5, seed: 1085, grain: 0.35, shade: [{ pts: [[x + 170, y - 300], [x + 260, y - 300], [x + 260, y - 100], [x + 170, y - 100]], color: PAL.coralD, alpha: 0.5 }] });
+  shape(ctx, rrect(x + 26, y - 276, 120, 90, 12), { fill: SKY, line: 4, seed: 1086, grain: 0.2 });
+  shape(ctx, rrect(x + 250, y - 110, 580, 24, 6), { fill: PAL.ink, line: 0, off: [0, 0], grain: 0 });
+  shape(ctx, rrect(x + 380, y - 96, 330, 60, 10), { fill: PAL.white, line: 3.4, seed: 1087, grain: 0.2 });
+  text(ctx, "TOM'S TIMBER", x + 545, y - 54, { font: '34px Slab', fill: PAL.avocadoD, align: 'center', maxW: 300 });
+  [x + 80, x + 360, x + 720].forEach((wx, i) => { shape(ctx, ellipse(wx, y - 30, 40, 40, 20), { fill: PAL.ink, line: 0, off: [0, 0], grain: 0 }); shape(ctx, ellipse(wx, y - 30, 16, 16, 12), { fill: PAL.chrome, line: 0, off: [0, 0], grain: 0 }); ink(ctx, [[wx, y - 30], [wx + Math.cos(r) * 28, y - 30 + Math.sin(r) * 28]], 4, { seed: 1088 + i, color: PAL.white, taper: false }); });
+}
+function phoneSplit(ctx, t, tTon, tHun) {   // June in the office (left), Tom in his yard (right), both on the phone
+  const ear = (p, side) => ik(p, 'F', p.x + side * 50 * p.s, p.y - 420 * p.s, 1);
+  ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W / 2, H); ctx.clip();
+  ctx.save(); ctx.translate(-300, 0); room(ctx, t, { stool: false }); ctx.restore();
+  const j = { ...JUNE, x: 560, dir: 1 };
+  person(ctx, j, t, { face: 'happy', armF: ear(j, 1), handF: 'grip', prop: { kind: 'phone', hand: 'F', dx: -4, dy: -26, rot: 0.25 }, look: [4, 0] });
+  ctx.restore();
+  ctx.save(); ctx.beginPath(); ctx.rect(W / 2, 0, W / 2, H); ctx.clip();
+  timberYard(ctx, t); yardSign(ctx, 1440, 210);
+  timberStack(ctx, 1600, FY, 10);
+  const tm = { ...TOM, x: 1180, dir: 1 };
+  person(ctx, tm, t, { face: 'happy', armF: ear(tm, 1), handF: 'grip', prop: { kind: 'phone', hand: 'F', dx: -4, dy: -26, rot: 0.25, screen: PAL.mustardL }, look: [-4, 0] });
+  tag(ctx, 1600, FY - 390, back(seg(t, tTon - 0.2, tTon + 0.4), 1.6), '1,000 kg', 'over 10 months', { seed: 1061, rot: 0.04 });
+  ctx.restore();
+  ink(ctx, [[W / 2, -20], [W / 2, H + 20]], 10, { seed: 1062, taper: false });
+  badge(ctx, W / 2, 470, back(seg(t, tHun - 0.2, tHun + 0.5), 1.6), '100 kg', { r: 150, size: 52, dy: 0, sub: 'a month, $100 + GST', seed: 1063 });
+}
+function scene05a(ctx, t) {
+  const tC = ls('c1'), tS = wt('c1', 'June') - 0.4, tD = ls('d1'), tW = ls('w1'), tEnd = TL.end;
+  const cut1 = tC - 0.9, cut2 = tS, cut3 = tD - 0.8, cut4 = tW - 0.8;
+  if (t < cut1 + 0.45) titleCard(ctx, t, 'We need timber', 'RAW MATERIALS FOR THE STOOLS', 'DAY 2');
+  else if (t < cut2 + 0.45) phoneSplit(ctx, t, wt('c1', 'tonne'), wt('c1', 'hundred'));
+  else if (t < cut3 + 0.45) {
+    // June signs the agreement; then the question
+    const tSg = wt('c1', 'signs'), tOwe = wt('c1', 'owe');
+    ctx.save(); camT(ctx, { x: lerp(960, 1000, seg(t, cut2, cut3)), y: 540, z: lerp(1.0, 1.05, seg(t, cut2, cut3)) });
+    room(ctx, t, { stool: false });
+    const j = { ...JUNE, x: 560, dir: 1 }, sg = seg(t, tSg - 0.1, tSg + 1.2);
+    const pen = [lerp(850, 1050, sg), 790 - Math.abs(Math.sin(sg * 18)) * 16];
+    person(ctx, j, t, { face: t > tOwe - 0.3 ? 'focus' : 'happy', armF: t > tSg - 0.6 ? ik(j, 'F', pen[0], pen[1]) : REST_F, handF: 'grip', look: [4, 3] });
+    table(ctx, 620, 1380, 760);
+    agreement(ctx, 960, 560, back(seg(t, cut2 + 0.2, cut2 + 0.8), 1.4) * 0.82, sg, 0.02);
+    if (t > tSg - 0.6) { ctx.save(); ctx.translate(pen[0], pen[1]); ctx.rotate(0.5); shape(ctx, rrect(-6, -70, 12, 74, 5), { fill: PAL.coral, line: 3, seed: 1090, grain: 0 }); ctx.restore(); }
+    badge(ctx, 1560, 380, back(seg(t, tOwe - 0.1, tOwe + 0.5), 1.6), '$1,000?', { r: 150, size: 54, dy: 16, seed: 1091, rot: 0.06 });
+    ctx.restore();
+  } else if (t < cut4 + 0.45) {
+    // the first delivery at Amazing Stools: 100 kg, paid $110
+    const tTr = wt('d1', 'truck'), tPay = wt('d1', 'pays'), park = eio(seg(t, cut3 + 0.2, tTr + 1.0));
+    const tx = lerp(2100, 1300, park), unl = seg(t, wt('d1', 'George') - 0.1, wt('d1', 'George') + 1.3);
+    ctx.save(); camT(ctx, { x: lerp(980, 1000, seg(t, cut3, cut4)), y: 540, z: 1.0 });
+    building(ctx, t, { sign: 1 });
+    truck(ctx, tx, FY + 4, t, park > 0 && park < 1, unl < 0.5);
+    const g = { ...GEORGE, x: 1150, dir: -1 }, carry = unl > 0 && unl < 1;
+    // the pallet: three layers lifted off the truck onto the ground by George
+    if (unl >= 0.5) { const k = clamp((unl - 0.5) * 2); for (let i = 0; i < 3; i++) shape(ctx, rrect(900 - 150 + (i % 2) * 10, FY - 34 * (i + 1) - (1 - eo(k)) * 120, 300, 34, 6), { fill: i % 2 ? PAL.kraftL : PAL.kraft, line: 3.4, seed: 1081 + i, grain: 0.4 }); }
+    person(ctx, { ...g, x: 1150 + (carry ? Math.sin(unl * Math.PI) * 50 : 0) }, t, { face: 'happy', armF: carry ? ik({ ...g, x: 1150 }, 'F', 1040, 780) : REST_F, armB: { a1: 2.25, a2: -1.45 }, handB: 'grip', prop: { kind: 'hammer', hand: 'B', rot: -0.4 }, look: [-4, 0] });
+    tag(ctx, 980, FY - 170, back(seg(t, wt('d1', 'George') + 1.3, wt('d1', 'George') + 1.9), 1.6), '100 kg', null, { w: 220, seed: 1064, rot: -0.06 });
+    const j = { ...JUNE, x: 520, dir: 1 }, paying = t > tPay - 0.6;
+    person(ctx, j, t, { face: 'happy', armF: paying ? ik(j, 'F', 650, 690) : REST_F, handF: 'grip', look: [4, 0] });
+    bankCard(ctx, 690, 670, back(seg(t, tPay - 0.6, tPay), 1.4), -0.08, t > tPay + 0.3 ? '$39,225' : '$39,335');
+    badge(ctx, 940, 520, back(seg(t, tPay + 0.2, tPay + 0.8), 1.6), '$110', { r: 120, size: 56, dy: 4, sub: '$100 + $10 GST', seed: 1092 });
+    ctx.restore();
+  } else {
+    // back at Tom's Timber: 900 kg still waiting
+    const tN = wt('w1', 'Not'), tPd = wt('w1', 'paid'), tOw = wt('w1', 'owed'), tY = wt('w1', 'Yet');
+    ctx.save(); camT(ctx, { x: lerp(960, 1000, seg(t, cut4, tEnd)), y: 540, z: lerp(1.0, 1.06, seg(t, cut4, tEnd)) });
+    timberYard(ctx, t); yardSign(ctx, 620, 210);
+    timberStack(ctx, 760, FY, 10, 1);
+    person(ctx, { ...TOM, x: 1180, dir: -1 }, t, { face: 'happy', look: [-4, 0], armF: ik({ ...TOM, x: 1180, dir: -1 }, 'F', 1040, 640), handF: 'flat' });
+    tag(ctx, 760, FY - 420, back(seg(t, ls('w1') + 0.6, ls('w1') + 1.2), 1.6), '900 kg to come', '9 more deliveries', { w: 400, seed: 1065, rot: 0.03 });
+    [['not delivered', tN], ['not paid', tPd], ['not owed... yet', tOw]].forEach(([s, t0], i) => {
+      const k = back(seg(t, t0 - 0.1, t0 + 0.4), 1.6); if (k <= 0) return;
+      ctx.save(); ctx.translate(1560, 400 + i * 120); ctx.rotate(-0.03 + i * 0.02); ctx.scale(k, k);
+      shape(ctx, rrect(-200, -44, 400, 88, 20), { fill: i === 2 ? PAL.mustard : PAL.white, line: 4.5, seed: 1093 + i, grain: 0.2 });
+      text(ctx, s, 0, 14, { font: '600 40px Jost', fill: PAL.ink, align: 'center', maxW: 360 });
+      ctx.restore();
+    });
+    if (t > tY) sparkles(ctx, t, 1560, 640, tY, 6, 150);
+    ctx.restore();
+    cover(ctx, t, tEnd - 1.6);
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3); blockCut(ctx, t, cut4);
+}
+
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);
