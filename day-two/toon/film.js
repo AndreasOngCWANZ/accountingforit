@@ -688,7 +688,7 @@ function bill(ctx, x, y, k, o) {   // a small bill or receipt: o = { head, color
   text(ctx, o.head, 0, -126, { font: '38px Slab', fill: PAL.white, align: 'center', maxW: 270 });
   o.lines.forEach(([a, b], i) => { text(ctx, a, -126, -50 + i * 46, { font: '600 28px Jost', fill: PAL.ink, maxW: 150 }); text(ctx, b, 126, -50 + i * 46, { font: '600 28px Jost', fill: PAL.ink, align: 'right' }); });
   ink(ctx, [[-126, 52], [126, 52]], 3, { seed: (o.seed ?? 1100) + 2, taper: false });
-  text(ctx, 'Total', -126, 100, { font: '34px Slab', fill: PAL.ink }); text(ctx, o.total, 126, 100, { font: '34px Slab', fill: PAL.coralD, align: 'right' });
+  text(ctx, o.totalLabel ?? 'Total', -126, 100, { font: '34px Slab', fill: PAL.ink }); text(ctx, o.total, 126, 100, { font: '34px Slab', fill: o.totalCol ?? PAL.coralD, align: 'right' });
   if (o.stamp > 0) { const ks = back(clamp(o.stamp), 2.2); ctx.save(); ctx.translate(0, 10); ctx.rotate(-0.22); ctx.scale(ks, ks); shape(ctx, rrect(-130, -40, 260, 80, 12), { line: 6, seed: (o.seed ?? 1100) + 3, grain: 0, lineColor: PAL.coral }); text(ctx, 'USED UP', 0, 18, { font: '50px Slab', fill: PAL.coral, align: 'center' }); ctx.restore(); }
   ctx.restore();
 }
@@ -888,8 +888,80 @@ function scene08a(ctx, t) {
   blockCut(ctx, t, cut1);
 }
 
+// ================================================================ SCENE 9A: interest in and out
+function jar(ctx, x, y, fill, label) {   // the deposit jar; fill 0..1 of coins
+  shape(ctx, rrect(x - 120, y - 260, 240, 260, 40), { fill: '#E4F1EE', line: 5, seed: 1400, grain: 0.15 });
+  shape(ctx, rrect(x - 90, y - 292, 180, 40, 10), { fill: PAL.teal, line: 4.5, seed: 1401, grain: 0.3 });
+  const n = Math.round(10 + fill * 8);
+  for (let i = 0; i < n; i++) { const r = Math.floor(i / 6), c = i % 6; shape(ctx, ellipse(x - 80 + c * 32 + (r % 2) * 14, y - 26 - r * 22, 26, 12, 18), { fill: PAL.mustard, line: 3, seed: 1410 + i, grain: 0.2 }); }
+  shape(ctx, rrect(x - 96, y - 200, 192, 60, 10), { fill: PAL.white, line: 3.5, seed: 1402, grain: 0.1 });
+  text(ctx, 'DEPOSIT', x, y - 158, { font: '34px Slab', fill: PAL.tealDD, align: 'center', maxW: 170 });
+  if (label) text(ctx, label, x, y - 320, { font: '600 50px Jost', fill: PAL.ink, align: 'center', maxW: 300 });
+}
+function coin(ctx, x, y) { shape(ctx, ellipse(x, y, 26, 26, 20), { fill: PAL.mustard, line: 3.5, seed: 1420, grain: 0.2 }); text(ctx, '$', x, y + 10, { font: '30px Slab', fill: PAL.mustardD, align: 'center' }); }
+function scales(ctx, x, y, tilt, kIn, kOut) {   // a balance: green pan (left) heavier
+  shape(ctx, rect(x - 12, y, 24, 330), { fill: PAL.brown, line: 4, seed: 1430, grain: 0.3 });
+  shape(ctx, rrect(x - 110, y + 320, 220, 30, 10), { fill: PAL.brown, line: 4, seed: 1431, grain: 0.3 });
+  const L = 250, ax = x - Math.cos(tilt) * L, ay = y + Math.sin(tilt) * L, bx = x + Math.cos(tilt) * L, by = y - Math.sin(tilt) * L;
+  ink(ctx, [[ax, ay], [bx, by]], 12, { seed: 1432, taper: false, color: PAL.ink });
+  shape(ctx, ellipse(x, y, 20, 20, 16), { fill: PAL.mustard, line: 3.5, seed: 1433 });
+  [[ax, ay, GREEN, '$200', 'IN', kIn, 1440], [bx, by, PAL.coral, '$28', 'OUT', kOut, 1450]].forEach(([px, py, col, a, b, k, sd]) => {
+    ink(ctx, [[px, py], [px - 90, py + 150]], 3, { seed: sd, taper: false }); ink(ctx, [[px, py], [px + 90, py + 150]], 3, { seed: sd + 1, taper: false });
+    shape(ctx, [[px - 120, py + 150], [px + 120, py + 150], [px + 80, py + 190], [px - 80, py + 190]], { fill: col, line: 4.5, seed: sd + 2, grain: 0.3 });
+    if (k > 0) { ctx.save(); ctx.translate(px, py + 100); ctx.scale(k, k); text(ctx, a, 0, 0, { font: '64px Slab', fill: PAL.ink, align: 'center' }); text(ctx, b, 0, 40, { font: '600 30px Jost', fill: col === GREEN ? GREEND : PAL.coralD, align: 'center', track: 4 }); ctx.restore(); }
+  });
+}
+function scene09a(ctx, t) {
+  const tG = ls('g1'), tR = ls('r1'), tW = ls('w1'), tEnd = TL.end, cut1 = tG - 0.9;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, 'Money that makes money', 'INTEREST IN AND OUT', 'DAY 2'); blockCut(ctx, t, cut1); return; }
+  const tGood = wt('g1', 'Good'), tFour = wt('g1', 'four'), tTwo = wt('g1', 'two'), tAdds = wt('g1', 'adds');
+  const tPay = wt('r1', 'pays'), tTw = wt('r1', 'twenty'), tIt = wt('r1', 'itself'), tIO = wt('r1', 'interest', 1);
+  const tGst = wt('w1', 'GST');
+  ctx.save(); camT(ctx, { x: lerp(960, 980, seg(t, cut1, tEnd)), y: 540, z: lerp(1.0, 1.03, seg(t, cut1, tEnd)) });
+  room(ctx, t, { stool: false });
+  table(ctx, 720, 1300, 700);
+  const j = { ...JUNE, x: 470, dir: 1 };
+  // the two envelopes drop onto the table, then open one by one
+  const e1 = eo(seg(t, cut1 + 0.5, cut1 + 1.0)), e2 = eo(seg(t, cut1 + 0.8, cut1 + 1.3));
+  const scaleIn = seg(t, tW - 0.3, tW + 0.6);
+  const openG = seg(t, tGood - 0.2, tGood + 0.4), openR = seg(t, tR - 0.2, tR + 0.4);
+  if (openG < 1) envelope(ctx, 880, lerp(-200, 664, e1), 0.75, -0.06, { fill: '#CDEBD1' });
+  if (openR < 1) envelope(ctx, 1150, lerp(-200, 664, e2), 0.75, 0.05, { fill: '#F6CFC4' });
+  if (scaleIn <= 0) {
+    // the green letter: interest earned
+    const gx = lerp(lerp(880, 960, openG), 1240, eio(seg(t, tR - 0.4, tR + 0.4))), gy = lerp(lerp(664, 450, openG), 360, eio(seg(t, tR - 0.4, tR + 0.4))), gk = lerp(lerp(0.3, 0.85, eo(openG)), 0.55, eio(seg(t, tR - 0.4, tR + 0.4)));
+    if (openG > 0) bill(ctx, gx, gy, gk, { head: 'INTEREST EARNED', color: GREEN, lines: [['Deposit', '$60,000'], ['Rate', t > tFour - 0.2 ? '4% a year' : '']], total: t > tTwo - 0.2 ? '$200' : '', totalLabel: 'Interest', totalCol: GREEND, seed: 1460, rot: -0.04 });
+    // the red letter: loan interest
+    if (openR > 0) bill(ctx, lerp(1150, 960, openR), lerp(664, 450, openR), lerp(0.3, 0.85, eo(openR)), { head: 'LOAN INTEREST', color: PAL.coral, lines: [['Loan', '$11,000'], ['Rate', '3% a year']], total: t > tTw - 0.2 ? '$28' : '', totalLabel: 'Interest', seed: 1470, rot: 0.04 });
+  }
+  // the deposit jar on the right: coins drop in on "adds"
+  const dep = t > tAdds + 0.3 ? '$60,200' : '$60,000';
+  jar(ctx, 1600, FY - 4, seg(t, tAdds - 0.4, tAdds + 0.5), dep);
+  if (scaleIn <= 0) for (let i = 0; i < 5; i++) { const u = seg(t, tTwo + 0.2 + i * 0.18, tTwo + 0.9 + i * 0.18); if (u > 0 && u < 1) coin(ctx, lerp(1080, 1590 + (i - 2) * 30, u), lerp(470, 700, u) - Math.sin(u * Math.PI) * 180); }
+  badge(ctx, 1600, 330, back(seg(t, tAdds + 0.2, tAdds + 0.8), 1.6) * (scaleIn > 0 ? 0 : 1), '+$200', { r: 100, size: 54, dy: 18, seed: 1480, fill: '#CDEBD1' });
+  // June pays the loan interest by card
+  const paying = t > tPay - 0.6 && t < tW;
+  person(ctx, j, t, { face: t > tR && t < tPay ? 'neutral' : 'happy', look: [4, 0], armF: paying ? ik(j, 'F', 580, 640) : REST_F, handF: 'grip' });
+  if (scaleIn <= 0) {
+    bankCard(ctx, 600, 620, back(seg(t, tPay - 0.6, tPay), 1.4), -0.06, t > tTw + 0.4 ? '$38,922' : '$38,950');
+    badge(ctx, 720, 250, back(seg(t, tTw - 0.1, tTw + 0.5), 1.6), '$28', { r: 118, size: 54, dy: 6, sub: '$27.50 rounded', seed: 1482, fill: '#F6CFC4' });
+    tag(ctx, 1240, 620, back(seg(t, tIt - 0.1, tIt + 0.5), 1.6), 'Loan stays', '$11,000', { w: 260, seed: 1484, rot: 0.05 });
+    tag(ctx, 1240, 760, back(seg(t, tIO - 0.1, tIO + 0.5), 1.6), 'interest only', null, { w: 260, size: 34, seed: 1486, rot: -0.04 });
+  }
+  // the balance: two hundred in, twenty eight out
+  if (scaleIn > 0) {
+    ctx.save(); ctx.translate(1080, 360); ctx.scale(back(scaleIn, 1.4), back(scaleIn, 1.4)); ctx.translate(-1080, -360);
+    scales(ctx, 1080, 360, -0.16 * eio(seg(t, tW + 0.6, tW + 1.6)), back(seg(t, tW + 0.2, tW + 0.7), 1.6), back(seg(t, wt('w1', 'twenty') - 0.1, wt('w1', 'twenty') + 0.4), 1.6));
+    ctx.restore();
+    tag(ctx, 1080, 160, back(seg(t, tGst - 0.2, tGst + 0.4), 1.6), 'no GST on interest', null, { w: 420, size: 40, seed: 1490, rot: -0.03 });
+  }
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+  blockCut(ctx, t, cut1);
+}
+
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);

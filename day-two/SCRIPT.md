@@ -71,3 +71,7 @@ User steer: the machine costs a lot, so borrow from the bank instead of spending
 **4B books (sketchnote), 78.5 s** out/scene04b.mp4: new accounts 1600 Machinery (asset), 2300 Bank loan (liability); journal Dr Machinery 10,000, Dr GST receivable 1,000 / Cr Bank loan 11,000 ("no cash moves"); income statement unchanged at (710), "Machine 10,000" struck out as "an ASSET, used for years"; balance sheet 110,350 both sides (transaction 39,335, deposit 60,000, machinery 10,000, GST receivable 1,015 / loan 11,000, super payable 60, equity 99,290); closing note: machine wears out, loan charges interest (later).
 
 Voice build: `python tools/build_scene.py s04a 0.88` (word timing estimated). Timelines saved as voice/timeline_s04a.json and timeline_s04b.json.
+
+## Scene 9: Interest in and out (BUILT, awaiting review)
+- 9A (toon): title "Money that makes money". Two Bank of Promises letters. Green: deposit interest, 60,000 x 4% / 12 = $200, coins into the deposit jar (60,000 -> 60,200). Red: loan interest $28 ($27.50 rounded), June pays by card (38,950 -> 38,922). The loan stays at $11,000: interest only for now (Andreas, 2026-12-12). A balance: $200 in, $28 out; no GST on interest.
+- 9B (page): new accounts 4100 Interest income and 6070 Interest expense. Dr Deposit 200 / Cr Interest income 200 (no cash moves); Dr Interest expense 28 / Cr Transaction 28. Income statement gets an Income section; expenses 998; loss (798), was (970). Balance sheet 110,262 both sides; equity 99,202. Ends on "next: the machine wears down".

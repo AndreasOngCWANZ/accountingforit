@@ -1,6 +1,6 @@
 # Day 2 - The first stool: numbers (month 1, trial run)
 
-**Changed 2026-12-12 (scene 4): the bank loan is $11,000 and covers the GST too, so no cash leaves for the machine. Interest is $27.50 a month, rounded to $28 (user to confirm). Figures below are updated.**
+**Changed 2026-12-12 (scene 4): the bank loan is $11,000 and covers the GST too, so no cash leaves for the machine. Interest is $27.50 a month, shown as $28 (plan approved with scene 9, 2026-12-12). The loan is interest-only for now: no principal repaid on Day 2. Figures below are updated.**
 
 Assumptions: GST 10% on purchases (not wages, not interest). Deposit earns 4% a year, capitalised monthly. Wood $1/kg. Month 1 = 50 stools at 1 kg each. All payments from the transaction account.
 
