@@ -1,0 +1,1305 @@
+{
+ "lines": [
+  {
+   "id": "c1",
+   "t0": 1.2,
+   "t1": 15.422,
+   "pieces": [
+    {
+     "text": "To record this, we need new accounts.",
+     "disp": "To record this, we need new accounts.",
+     "t0": 1.2,
+     "t1": 3.4
+    },
+    {
+     "text": "Wages, for his pay.",
+     "disp": "Wages, for his pay.",
+     "t0": 4.0,
+     "t1": 5.442
+    },
+    {
+     "text": "Superannuation expense, for the extra sixty dollars.",
+     "disp": "Superannuation expense, for the extra $60.",
+     "t0": 5.942,
+     "t1": 9.519
+    },
+    {
+     "text": "Superannuation payable, for what we still owe.",
+     "disp": "Superannuation payable, for what we still owe.",
+     "t0": 10.019,
+     "t1": 12.859
+    },
+    {
+     "text": "And profit for the year, in equity.",
+     "disp": "And profit for the year, in equity.",
+     "t0": 13.359,
+     "t1": 15.422
+    }
+   ],
+   "words": [
+    [
+     "To",
+     1.2,
+     1.381
+    ],
+    [
+     "record",
+     1.381,
+     1.744
+    ],
+    [
+     "this,",
+     1.744,
+     2.042
+    ],
+    [
+     "we",
+     2.107,
+     2.289
+    ],
+    [
+     "need",
+     2.289,
+     2.561
+    ],
+    [
+     "new",
+     2.561,
+     2.788
+    ],
+    [
+     "accounts.",
+     2.788,
+     3.29
+    ],
+    [
+     "Wages,",
+     4.0,
+     4.387
+    ],
+    [
+     "for",
+     4.472,
+     4.734
+    ],
+    [
+     "his",
+     4.734,
+     4.997
+    ],
+    [
+     "pay.",
+     4.997,
+     5.362
+    ],
+    [
+     "Superannuation",
+     5.942,
+     6.844
+    ],
+    [
+     "expense,",
+     6.844,
+     7.352
+    ],
+    [
+     "for",
+     7.463,
+     7.745
+    ],
+    [
+     "the",
+     7.745,
+     8.026
+    ],
+    [
+     "extra",
+     8.026,
+     8.421
+    ],
+    [
+     "sixty",
+     8.421,
+     8.815
+    ],
+    [
+     "dollars.",
+     8.815,
+     9.392
+    ],
+    [
+     "Superannuation",
+     10.019,
+     10.809
+    ],
+    [
+     "payable,",
+     10.809,
+     11.255
+    ],
+    [
+     "for",
+     11.353,
+     11.599
+    ],
+    [
+     "what",
+     11.599,
+     11.896
+    ],
+    [
+     "we",
+     11.896,
+     12.093
+    ],
+    [
+     "still",
+     12.093,
+     12.439
+    ],
+    [
+     "owe.",
+     12.439,
+     12.783
+    ],
+    [
+     "And",
+     13.359,
+     13.581
+    ],
+    [
+     "profit",
+     13.581,
+     13.936
+    ],
+    [
+     "for",
+     13.936,
+     14.157
+    ],
+    [
+     "the",
+     14.157,
+     14.379
+    ],
+    [
+     "year,",
+     14.379,
+     14.67
+    ],
+    [
+     "in",
+     14.734,
+     14.912
+    ],
+    [
+     "equity.",
+     14.912,
+     15.33
+    ]
+   ]
+  },
+  {
+   "id": "j1",
+   "t0": 17.122,
+   "t1": 26.665,
+   "pieces": [
+    {
+     "text": "Now we record it, as a journal entry.",
+     "disp": "Now we record it, as a journal entry.",
+     "t0": 17.122,
+     "t1": 19.59
+    },
+    {
+     "text": "Wages go up five hundred, on the left.",
+     "disp": "Wages go up $500, on the left.",
+     "t0": 20.19,
+     "t1": 22.775
+    },
+    {
+     "text": "The transaction account goes down five hundred, on the right.",
+     "disp": "The transaction account goes down $500, on the right.",
+     "t0": 23.175,
+     "t1": 26.665
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     17.122,
+     17.371
+    ],
+    [
+     "we",
+     17.371,
+     17.571
+    ],
+    [
+     "record",
+     17.571,
+     17.969
+    ],
+    [
+     "it,",
+     17.969,
+     18.215
+    ],
+    [
+     "as",
+     18.269,
+     18.468
+    ],
+    [
+     "a",
+     18.468,
+     18.618
+    ],
+    [
+     "journal",
+     18.618,
+     19.066
+    ],
+    [
+     "entry.",
+     19.066,
+     19.496
+    ],
+    [
+     "Wages",
+     20.19,
+     20.548
+    ],
+    [
+     "go",
+     20.548,
+     20.753
+    ],
+    [
+     "up",
+     20.753,
+     20.958
+    ],
+    [
+     "five",
+     20.958,
+     21.265
+    ],
+    [
+     "hundred,",
+     21.265,
+     21.727
+    ],
+    [
+     "on",
+     21.828,
+     22.033
+    ],
+    [
+     "the",
+     22.033,
+     22.289
+    ],
+    [
+     "left.",
+     22.289,
+     22.688
+    ],
+    [
+     "The",
+     23.175,
+     23.407
+    ],
+    [
+     "transaction",
+     23.407,
+     24.007
+    ],
+    [
+     "account",
+     24.007,
+     24.423
+    ],
+    [
+     "goes",
+     24.423,
+     24.701
+    ],
+    [
+     "down",
+     24.701,
+     24.978
+    ],
+    [
+     "five",
+     24.978,
+     25.255
+    ],
+    [
+     "hundred,",
+     25.255,
+     25.672
+    ],
+    [
+     "on",
+     25.764,
+     25.949
+    ],
+    [
+     "the",
+     25.949,
+     26.18
+    ],
+    [
+     "right.",
+     26.18,
+     26.578
+    ]
+   ]
+  },
+  {
+   "id": "j2",
+   "t0": 27.965,
+   "t1": 36.458,
+   "pieces": [
+    {
+     "text": "The superannuation is not paid yet.",
+     "disp": "The superannuation is not paid yet.",
+     "t0": 27.965,
+     "t1": 30.611
+    },
+    {
+     "text": "So the expense goes up sixty, on the left,",
+     "disp": "So the expense goes up $60, on the left,",
+     "t0": 31.111,
+     "t1": 33.765
+    },
+    {
+     "text": "and what we owe goes up sixty, on the right.",
+     "disp": "and what we owe goes up $60, on the right.",
+     "t0": 34.065,
+     "t1": 36.458
+    }
+   ],
+   "words": [
+    [
+     "The",
+     27.965,
+     28.262
+    ],
+    [
+     "superannuation",
+     28.262,
+     29.214
+    ],
+    [
+     "is",
+     29.214,
+     29.451
+    ],
+    [
+     "not",
+     29.451,
+     29.749
+    ],
+    [
+     "paid",
+     29.749,
+     30.106
+    ],
+    [
+     "yet.",
+     30.106,
+     30.52
+    ],
+    [
+     "So",
+     31.111,
+     31.308
+    ],
+    [
+     "the",
+     31.308,
+     31.553
+    ],
+    [
+     "expense",
+     31.553,
+     31.996
+    ],
+    [
+     "goes",
+     31.996,
+     32.291
+    ],
+    [
+     "up",
+     32.291,
+     32.487
+    ],
+    [
+     "sixty,",
+     32.487,
+     32.85
+    ],
+    [
+     "on",
+     32.93,
+     33.126
+    ],
+    [
+     "the",
+     33.126,
+     33.372
+    ],
+    [
+     "left,",
+     33.372,
+     33.695
+    ],
+    [
+     "and",
+     34.065,
+     34.27
+    ],
+    [
+     "what",
+     34.27,
+     34.515
+    ],
+    [
+     "we",
+     34.515,
+     34.679
+    ],
+    [
+     "owe",
+     34.679,
+     34.883
+    ],
+    [
+     "goes",
+     34.883,
+     35.129
+    ],
+    [
+     "up",
+     35.129,
+     35.292
+    ],
+    [
+     "sixty,",
+     35.292,
+     35.594
+    ],
+    [
+     "on",
+     35.66,
+     35.824
+    ],
+    [
+     "the",
+     35.824,
+     36.029
+    ],
+    [
+     "right.",
+     36.029,
+     36.381
+    ]
+   ]
+  },
+  {
+   "id": "j3",
+   "t0": 37.758,
+   "t1": 44.107,
+   "pieces": [
+    {
+     "text": "Debits, five hundred and sixty.",
+     "disp": "Debits, $560.",
+     "t0": 37.758,
+     "t1": 39.807
+    },
+    {
+     "text": "Credits, five hundred and sixty.",
+     "disp": "Credits, $560.",
+     "t0": 40.107,
+     "t1": 42.088
+    },
+    {
+     "text": "The entry balances.",
+     "disp": "The entry balances.",
+     "t0": 42.688,
+     "t1": 44.107
+    }
+   ],
+   "words": [
+    [
+     "Debits,",
+     37.758,
+     38.173
+    ],
+    [
+     "five",
+     38.264,
+     38.568
+    ],
+    [
+     "hundred",
+     38.568,
+     39.023
+    ],
+    [
+     "and",
+     39.023,
+     39.276
+    ],
+    [
+     "sixty.",
+     39.276,
+     39.712
+    ],
+    [
+     "Credits,",
+     40.107,
+     40.538
+    ],
+    [
+     "five",
+     40.632,
+     40.919
+    ],
+    [
+     "hundred",
+     40.919,
+     41.348
+    ],
+    [
+     "and",
+     41.348,
+     41.587
+    ],
+    [
+     "sixty.",
+     41.587,
+     41.998
+    ],
+    [
+     "The",
+     42.688,
+     42.966
+    ],
+    [
+     "entry",
+     42.966,
+     43.356
+    ],
+    [
+     "balances.",
+     43.356,
+     43.972
+    ]
+   ]
+  },
+  {
+   "id": "i1",
+   "t0": 46.007,
+   "t1": 61.163,
+   "pieces": [
+    {
+     "text": "Now the income statement.",
+     "disp": "Now the income statement.",
+     "t0": 46.007,
+     "t1": 47.513
+    },
+    {
+     "text": "Wages and superannuation are expenses.",
+     "disp": "Wages and superannuation are expenses.",
+     "t0": 48.013,
+     "t1": 50.905
+    },
+    {
+     "text": "Five hundred, plus sixty.",
+     "disp": "$500, plus $60.",
+     "t0": 51.505,
+     "t1": 53.184
+    },
+    {
+     "text": "Total expenses, five hundred and sixty.",
+     "disp": "Total expenses, $560.",
+     "t0": 53.584,
+     "t1": 56.237
+    },
+    {
+     "text": "No sales yet, so the result is a loss of five hundred and sixty.",
+     "disp": "No sales yet, so the result is a loss of $560.",
+     "t0": 56.837,
+     "t1": 61.163
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     46.007,
+     46.239
+    ],
+    [
+     "the",
+     46.239,
+     46.471
+    ],
+    [
+     "income",
+     46.471,
+     46.841
+    ],
+    [
+     "statement.",
+     46.841,
+     47.392
+    ],
+    [
+     "Wages",
+     48.013,
+     48.448
+    ],
+    [
+     "and",
+     48.448,
+     48.759
+    ],
+    [
+     "superannuation",
+     48.759,
+     49.754
+    ],
+    [
+     "are",
+     49.754,
+     50.065
+    ],
+    [
+     "expenses.",
+     50.065,
+     50.754
+    ],
+    [
+     "Five",
+     51.505,
+     51.805
+    ],
+    [
+     "hundred,",
+     51.805,
+     52.258
+    ],
+    [
+     "plus",
+     52.357,
+     52.658
+    ],
+    [
+     "sixty.",
+     52.658,
+     53.089
+    ],
+    [
+     "Total",
+     53.584,
+     53.959
+    ],
+    [
+     "expenses,",
+     53.959,
+     54.487
+    ],
+    [
+     "five",
+     54.602,
+     54.924
+    ],
+    [
+     "hundred",
+     54.924,
+     55.406
+    ],
+    [
+     "and",
+     55.406,
+     55.674
+    ],
+    [
+     "sixty.",
+     55.674,
+     56.135
+    ],
+    [
+     "No",
+     56.837,
+     57.046
+    ],
+    [
+     "sales",
+     57.046,
+     57.413
+    ],
+    [
+     "yet,",
+     57.413,
+     57.714
+    ],
+    [
+     "so",
+     57.781,
+     57.99
+    ],
+    [
+     "the",
+     57.99,
+     58.252
+    ],
+    [
+     "result",
+     58.252,
+     58.672
+    ],
+    [
+     "is",
+     58.672,
+     58.882
+    ],
+    [
+     "a",
+     58.882,
+     59.039
+    ],
+    [
+     "loss",
+     59.039,
+     59.354
+    ],
+    [
+     "of",
+     59.354,
+     59.563
+    ],
+    [
+     "five",
+     59.563,
+     59.878
+    ],
+    [
+     "hundred",
+     59.878,
+     60.35
+    ],
+    [
+     "and",
+     60.35,
+     60.612
+    ],
+    [
+     "sixty.",
+     60.612,
+     61.064
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "t0": 63.063,
+   "t1": 75.04,
+   "pieces": [
+    {
+     "text": "That loss flows into equity, as profit for the year.",
+     "disp": "That loss flows into equity, as profit for the year.",
+     "t0": 63.063,
+     "t1": 66.341
+    },
+    {
+     "text": "A hundred thousand of share capital,",
+     "disp": "$100,000 of share capital,",
+     "t0": 66.941,
+     "t1": 68.997
+    },
+    {
+     "text": "less the loss of five hundred and sixty,",
+     "disp": "less the loss of $560,",
+     "t0": 69.297,
+     "t1": 71.564
+    },
+    {
+     "text": "leaves ninety nine thousand, four hundred and forty.",
+     "disp": "leaves $99,440.",
+     "t0": 71.864,
+     "t1": 75.04
+    }
+   ],
+   "words": [
+    [
+     "That",
+     63.063,
+     63.359
+    ],
+    [
+     "loss",
+     63.359,
+     63.654
+    ],
+    [
+     "flows",
+     63.654,
+     64.0
+    ],
+    [
+     "into",
+     64.0,
+     64.295
+    ],
+    [
+     "equity,",
+     64.295,
+     64.7
+    ],
+    [
+     "as",
+     64.788,
+     64.986
+    ],
+    [
+     "profit",
+     64.986,
+     65.38
+    ],
+    [
+     "for",
+     65.38,
+     65.626
+    ],
+    [
+     "the",
+     65.626,
+     65.873
+    ],
+    [
+     "year.",
+     65.873,
+     66.257
+    ],
+    [
+     "A",
+     66.941,
+     67.081
+    ],
+    [
+     "hundred",
+     67.081,
+     67.502
+    ],
+    [
+     "thousand",
+     67.502,
+     67.969
+    ],
+    [
+     "of",
+     67.969,
+     68.156
+    ],
+    [
+     "share",
+     68.156,
+     68.483
+    ],
+    [
+     "capital,",
+     68.483,
+     68.905
+    ],
+    [
+     "less",
+     69.297,
+     69.569
+    ],
+    [
+     "the",
+     69.569,
+     69.796
+    ],
+    [
+     "loss",
+     69.796,
+     70.068
+    ],
+    [
+     "of",
+     70.068,
+     70.249
+    ],
+    [
+     "five",
+     70.249,
+     70.521
+    ],
+    [
+     "hundred",
+     70.521,
+     70.929
+    ],
+    [
+     "and",
+     70.929,
+     71.156
+    ],
+    [
+     "sixty,",
+     71.156,
+     71.491
+    ],
+    [
+     "leaves",
+     71.864,
+     72.258
+    ],
+    [
+     "ninety",
+     72.258,
+     72.652
+    ],
+    [
+     "nine",
+     72.652,
+     72.947
+    ],
+    [
+     "thousand,",
+     72.947,
+     73.432
+    ],
+    [
+     "four",
+     73.538,
+     73.834
+    ],
+    [
+     "hundred",
+     73.834,
+     74.277
+    ],
+    [
+     "and",
+     74.277,
+     74.523
+    ],
+    [
+     "forty.",
+     74.523,
+     74.947
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "t0": 76.94,
+   "t1": 99.65,
+   "pieces": [
+    {
+     "text": "Now the balance sheet.",
+     "disp": "Now the balance sheet.",
+     "t0": 76.94,
+     "t1": 78.19
+    },
+    {
+     "text": "Cash is down to ninety nine thousand, five hundred:",
+     "disp": "Cash is down to $99,500:",
+     "t0": 78.69,
+     "t1": 81.936
+    },
+    {
+     "text": "thirty nine thousand five hundred in the transaction account,",
+     "disp": "$39,500 in the transaction account,",
+     "t0": 82.336,
+     "t1": 85.903
+    },
+    {
+     "text": "and sixty thousand in the deposit.",
+     "disp": "and $60,000 in the deposit.",
+     "t0": 86.203,
+     "t1": 88.414
+    },
+    {
+     "text": "We owe sixty dollars, superannuation.",
+     "disp": "We owe $60, superannuation.",
+     "t0": 89.014,
+     "t1": 91.757
+    },
+    {
+     "text": "Equity is ninety nine thousand, four hundred and forty.",
+     "disp": "Equity is $99,440.",
+     "t0": 92.257,
+     "t1": 95.657
+    },
+    {
+     "text": "Both sides agree: ninety nine thousand, five hundred.",
+     "disp": "Both sides agree: $99,500.",
+     "t0": 96.157,
+     "t1": 99.65
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     76.94,
+     77.152
+    ],
+    [
+     "the",
+     77.152,
+     77.364
+    ],
+    [
+     "balance",
+     77.364,
+     77.745
+    ],
+    [
+     "sheet.",
+     77.745,
+     78.11
+    ],
+    [
+     "Cash",
+     78.69,
+     78.992
+    ],
+    [
+     "is",
+     78.992,
+     79.193
+    ],
+    [
+     "down",
+     79.193,
+     79.495
+    ],
+    [
+     "to",
+     79.495,
+     79.696
+    ],
+    [
+     "ninety",
+     79.696,
+     80.099
+    ],
+    [
+     "nine",
+     80.099,
+     80.401
+    ],
+    [
+     "thousand,",
+     80.401,
+     80.896
+    ],
+    [
+     "five",
+     81.005,
+     81.307
+    ],
+    [
+     "hundred:",
+     81.307,
+     81.822
+    ],
+    [
+     "thirty",
+     82.336,
+     82.732
+    ],
+    [
+     "nine",
+     82.732,
+     83.029
+    ],
+    [
+     "thousand",
+     83.029,
+     83.525
+    ],
+    [
+     "five",
+     83.525,
+     83.822
+    ],
+    [
+     "hundred",
+     83.822,
+     84.268
+    ],
+    [
+     "in",
+     84.268,
+     84.466
+    ],
+    [
+     "the",
+     84.466,
+     84.714
+    ],
+    [
+     "transaction",
+     84.714,
+     85.358
+    ],
+    [
+     "account,",
+     85.358,
+     85.805
+    ],
+    [
+     "and",
+     86.203,
+     86.457
+    ],
+    [
+     "sixty",
+     86.457,
+     86.813
+    ],
+    [
+     "thousand",
+     86.813,
+     87.321
+    ],
+    [
+     "in",
+     87.321,
+     87.524
+    ],
+    [
+     "the",
+     87.524,
+     87.779
+    ],
+    [
+     "deposit.",
+     87.779,
+     88.3
+    ],
+    [
+     "We",
+     89.014,
+     89.25
+    ],
+    [
+     "owe",
+     89.25,
+     89.545
+    ],
+    [
+     "sixty",
+     89.545,
+     89.958
+    ],
+    [
+     "dollars,",
+     89.958,
+     90.49
+    ],
+    [
+     "superannuation.",
+     90.607,
+     91.55
+    ],
+    [
+     "Equity",
+     92.257,
+     92.654
+    ],
+    [
+     "is",
+     92.654,
+     92.853
+    ],
+    [
+     "ninety",
+     92.853,
+     93.25
+    ],
+    [
+     "nine",
+     93.25,
+     93.548
+    ],
+    [
+     "thousand,",
+     93.548,
+     94.036
+    ],
+    [
+     "four",
+     94.143,
+     94.441
+    ],
+    [
+     "hundred",
+     94.441,
+     94.888
+    ],
+    [
+     "and",
+     94.888,
+     95.136
+    ],
+    [
+     "forty.",
+     95.136,
+     95.563
+    ],
+    [
+     "Both",
+     96.157,
+     96.465
+    ],
+    [
+     "sides",
+     96.465,
+     96.825
+    ],
+    [
+     "agree:",
+     96.825,
+     97.267
+    ],
+    [
+     "ninety",
+     97.364,
+     97.775
+    ],
+    [
+     "nine",
+     97.775,
+     98.083
+    ],
+    [
+     "thousand,",
+     98.083,
+     98.589
+    ],
+    [
+     "five",
+     98.7,
+     99.008
+    ],
+    [
+     "hundred.",
+     99.008,
+     99.534
+    ]
+   ]
+  }
+ ],
+ "end": 102.25,
+ "speed": 0.88,
+ "scene": "s02b"
+}

@@ -1,7 +1,7 @@
 # Day 2 - The first stool (scene by scene)
 
 Theme: **money out.** Each dollar that leaves becomes an expense, an asset, or a claim.
-Rules: slow voice (bm_george, 0.88); **2 second gap between scenes** (no narration, held picture). The user guides each scene; status below.
+Rules: slow voice (af_heart, 0.88; scenes 1 to 3 re-voiced 2026-12-12); **2 second gap between scenes** (no narration, held picture). The user guides each scene; status below.
 Styles: Mid-century Cartoon for story beats, Sketchnote for ledgers and statements.
 Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the books). Undecided.
 

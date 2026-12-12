@@ -1,0 +1,310 @@
+{
+ "lines": [
+  {
+   "id": "a1",
+   "t0": 1.0,
+   "t1": 6.099,
+   "pieces": [
+    {
+     "text": "Next, June sends him to training.",
+     "disp": "Next, June sends him to training.",
+     "t0": 1.0,
+     "t1": 3.102
+    },
+    {
+     "text": "Today's lesson: operating the machine.",
+     "disp": "Today's lesson: operating the machine.",
+     "t0": 3.702,
+     "t1": 6.099
+    }
+   ],
+   "words": [
+    [
+     "Next,",
+     1.0,
+     1.317
+    ],
+    [
+     "June",
+     1.387,
+     1.677
+    ],
+    [
+     "sends",
+     1.677,
+     2.015
+    ],
+    [
+     "him",
+     2.015,
+     2.256
+    ],
+    [
+     "to",
+     2.256,
+     2.45
+    ],
+    [
+     "training.",
+     2.45,
+     2.985
+    ],
+    [
+     "Today's",
+     3.702,
+     4.102
+    ],
+    [
+     "lesson:",
+     4.102,
+     4.573
+    ],
+    [
+     "operating",
+     4.676,
+     5.225
+    ],
+    [
+     "the",
+     5.225,
+     5.475
+    ],
+    [
+     "machine.",
+     5.475,
+     5.987
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 7.799,
+   "t1": 13.962,
+   "pieces": [
+    {
+     "text": "He loads the wood on one side.",
+     "disp": "He loads the wood on one side.",
+     "t0": 7.799,
+     "t1": 9.55
+    },
+    {
+     "text": "Presses a few buttons.",
+     "disp": "Presses a few buttons.",
+     "t0": 10.35,
+     "t1": 11.746
+    },
+    {
+     "text": "And out comes a stool.",
+     "disp": "And out comes a stool.",
+     "t0": 12.646,
+     "t1": 13.962
+    }
+   ],
+   "words": [
+    [
+     "He",
+     7.799,
+     7.972
+    ],
+    [
+     "loads",
+     7.972,
+     8.275
+    ],
+    [
+     "the",
+     8.275,
+     8.491
+    ],
+    [
+     "wood",
+     8.491,
+     8.75
+    ],
+    [
+     "on",
+     8.75,
+     8.923
+    ],
+    [
+     "one",
+     8.923,
+     9.14
+    ],
+    [
+     "side.",
+     9.14,
+     9.476
+    ],
+    [
+     "Presses",
+     10.35,
+     10.776
+    ],
+    [
+     "a",
+     10.776,
+     10.918
+    ],
+    [
+     "few",
+     10.918,
+     11.155
+    ],
+    [
+     "buttons.",
+     11.155,
+     11.639
+    ],
+    [
+     "And",
+     12.646,
+     12.862
+    ],
+    [
+     "out",
+     12.862,
+     13.078
+    ],
+    [
+     "comes",
+     13.078,
+     13.38
+    ],
+    [
+     "a",
+     13.38,
+     13.509
+    ],
+    [
+     "stool.",
+     13.509,
+     13.881
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 16.162,
+   "t1": 18.635,
+   "pieces": [
+    {
+     "text": "He picks it up, sits down, and smiles.",
+     "disp": "He picks it up, sits down, and smiles.",
+     "t0": 16.162,
+     "t1": 18.635
+    }
+   ],
+   "words": [
+    [
+     "He",
+     16.162,
+     16.354
+    ],
+    [
+     "picks",
+     16.354,
+     16.69
+    ],
+    [
+     "it",
+     16.69,
+     16.882
+    ],
+    [
+     "up,",
+     16.882,
+     17.119
+    ],
+    [
+     "sits",
+     17.17,
+     17.459
+    ],
+    [
+     "down,",
+     17.459,
+     17.773
+    ],
+    [
+     "and",
+     17.843,
+     18.083
+    ],
+    [
+     "smiles.",
+     18.083,
+     18.535
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 20.635,
+   "t1": 23.719,
+   "pieces": [
+    {
+     "text": "June pays one hundred and fifty dollars for the training.",
+     "disp": "June pays $150 for the training.",
+     "t0": 20.635,
+     "t1": 23.719
+    }
+   ],
+   "words": [
+    [
+     "June",
+     20.635,
+     20.897
+    ],
+    [
+     "pays",
+     20.897,
+     21.16
+    ],
+    [
+     "one",
+     21.16,
+     21.378
+    ],
+    [
+     "hundred",
+     21.378,
+     21.772
+    ],
+    [
+     "and",
+     21.772,
+     21.991
+    ],
+    [
+     "fifty",
+     21.991,
+     22.297
+    ],
+    [
+     "dollars",
+     22.297,
+     22.691
+    ],
+    [
+     "for",
+     22.691,
+     22.91
+    ],
+    [
+     "the",
+     22.91,
+     23.128
+    ],
+    [
+     "training.",
+     23.128,
+     23.613
+    ]
+   ]
+  }
+ ],
+ "end": 25.919,
+ "speed": 0.88,
+ "scene": "s03a"
+}
