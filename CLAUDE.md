@@ -33,12 +33,12 @@ Day 2 money out (journal, general ledger, trial balance, income statement, state
 - GST 10% on purchases, except wages and interest. GST paid is an asset ("GST receivable").
 - Super 12% of wages, accrued as a liability (super payable). No PAYG withholding (simplified).
 - Wages $500 a month, training $150 one-off (expense, not an asset), rent $200, electricity $40, workshop supplies $10 (DIY King), all plus GST where it applies.
-- Machine "Amazing Stool Making Machine": $10,000 plus $1,000 GST, funded by a $10,000 loan at 3% (interest $25 a month). Capitalised, depreciated straight line over 5 years ($167 a month, from the month it is used).
+- Machine "Universal Stool Maker": $10,000 plus $1,000 GST, all funded by an $11,000 bank loan at 3% paid straight to the seller (no cash leaves; interest $27.50 a month, shown as $28 unless the user says otherwise). Capitalised, depreciated straight line over 5 years ($167 a month, from the month it is used).
 - Deposit earns 4% a year, **capitalised monthly** into the deposit account (interest income, no GST).
 - Wood: 1 tonne contract, $1 a kg, delivered 100 kg a month, paid $100 plus $10 GST per delivery. The undelivered balance is a **commitment (a note), not a liability**.
 - Inventory has two accounts: **Raw materials** and **Finished goods**. Production is Debit Finished goods, Credit Raw materials. Only wood moves into stool cost (labour and overheads stay as expenses; flagged as a simplification). Wasted wood is an expense.
 - Month 1 (Day 2): 50 stools, 1 kg each; 10 kg wasted, 50 used, 40 left. Month 2: 80 stools; wood stock builds (fine, for the holiday boost).
-- The deposit counts as cash because it is 3 months. Net loss on Day 2 is (962); balance sheet totals 109,098. Full figures in `day-two/NUMBERS.md`.
+- The deposit counts as cash because it is 3 months. Net loss on Day 2 is (965); balance sheet totals 110,095. Full figures in `day-two/NUMBERS.md`.
 - Statements must reconcile and be shown reconciling: loss -> equity, closing cash = balance sheet cash, loss -> operating cash, trial balance debits = credits.
 - Open wording checks: "true and fair view" is UK/AU; bank confirmation is stronger evidence than a client-supplied statement; "GST" and "super" are Australian terms.
 
@@ -68,13 +68,19 @@ Day 2 money out (journal, general ledger, trial balance, income statement, state
 
 ## Voice over
 
+**From Day 2 scene 4 on (user's choice, 2026-12-12): ElevenLabs voice "Johnny - Authentic, Casual and Warm" (id S3jSeCD6zxApO2SHREet, model eleven_v4), American.** Generate one take per narration line, download the mp3s into `voice/el_<scene>/` with their word times in `words.json`, then `python tools/build_scene_el.py <scene>`. Word times come from ElevenLabs, so they are measured. Scenes 1 to 3 and Day 1 still use Kokoro and may be re-voiced later. The ElevenLabs account ran out of credits on 2026-12-12 (40,000 quota). The Kokoro notes below describe the earlier episodes.
+
 - **Engine:** Kokoro TTS via `core/tts/tts.py`, voice **`bm_george`**, language **`en-gb`** (British male), built with `python tools/build_voice.py 0.88` (speed **0.88**: the user wants the pace slow, "not too fast"). Use the library's `.venv` Python.
 - The script lives in `tools/spec.py` as lines (a1.. for act 1, p1.. for the page, b1.. for act 3) with a lead-in pause before each; `build_voice.py` writes `voice/voice.wav` and `timeline.json` with line starts and estimated word times. Pictures key off those words.
 - Lead-in pauses are tuned by hand (for example a long lead so a poster title can finish drawing before a wipe).
 - Subtitles come from the same timeline (`make_srt.py` -> `subtitles_en.srt`) and are also burned in as washi-slip captions on the page.
 - **Not verified by speech-to-text** (Whisper cannot be downloaded here), so word timing is an estimate. Always say so, and do a listening check when possible.
 - Mix: voice 0 dB, music -8, foley -11, final -14 LUFS. Sound is synthesised (`core/audio/sfx.py`, `sampler.py`, `tools/mix.py`), with silence before key moments such as the green tick stamp. No third-party recordings.
-- Narration style: short plain sentences for engineers, one idea per line, numbers spelled the way they are heard, same British voice every episode.
+- Narration style: short plain sentences for engineers, one idea per line, numbers spelled the way they are heard, one narrator voice throughout (ElevenLabs Johnny from Day 2 scene 4).
+
+## Story and script craft
+
+Use the **story-craft-studio** skill whenever we write or revise a script, a scene's story or narration (user's request). It is installed per machine in `.claude/skills/story-craft-studio/` and kept out of git, because it holds licensed Pip Decks text for personal use and this repo is public. Andreas keeps the `.skill` package.
 
 ## Final assembly (once an episode is finalised)
 

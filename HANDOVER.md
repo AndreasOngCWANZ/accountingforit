@@ -13,11 +13,12 @@ A series of short animated videos teaching accounting (later audit) to software 
 | Episode 2 `day-two/` | In progress, scene by scene |
 | Day 2 scene 1 (where will the money go) | Approved |
 | Day 2 scene 2 (hire a carpenter: 2A story, 2B books) | Approved |
-| Day 2 scene 3 (training: 3A story, 3B books) | Built, awaiting review. The user said the flow is good |
-| Day 2 scenes 4 to 15 | Not started. The user steers each scene |
+| Day 2 scene 3 (training: 3A story, 3B books) | Approved (user will supply the clip) |
+| Day 2 scene 4 (machine on an $11,000 loan: 4A story, 4B books) | Built 2026-12-12 in a cloud session with the new ElevenLabs voice, awaiting review |
+| Day 2 scenes 5 to 15 | Not started. The user steers each scene |
 | Music, opening/closing join, credits, deliverables | Not started (done once the episode is finalised) |
 
-Next step: ask the user for any scene 3 changes and their steer for **scene 4, buying the machine** ($10,000 plus $1,000 GST, 3% loan). Remaining scenes are listed in `day-two/SCRIPT.md`.
+Next step: the user reviews scene 4, then steers **scene 5, the first wood delivery**. Open: confirm loan interest $27.50 a month shown as $28. Remaining scenes are listed in `day-two/SCRIPT.md`.
 
 ## IMPORTANT: videos are not in git
 `*.mp4` is git-ignored. The repo has the sources, voice wavs, timelines and stills, but **not** the rendered clips (`day-one.mp4`, `day-two/out/scene0*.mp4`, the Bright Rovers opening and closing mp4s). Copy those by hand to the new machine, or re-render:
@@ -57,7 +58,7 @@ Per scene, from `day-two/`:
 - Scene 3B: the "The entry balances" caption sits over the journal's total row, and the balance sheet ribbon overlaps the edge of the box above. Accepted for now; a re-render fixes it.
 - Scene 3A: the seated carpenter's lap looks slightly odd; accepted.
 - 2A and 2B each include their own 2 s end gap, so the join inside scene 2 may need trimming at assembly.
-- Day 2 totals to check at the end: net loss (962), balance sheet 109,098, trial balance 110,427 each side. Scene 3 running numbers: loss (710), equity 99,290, balance sheet 99,350.
+- Day 2 totals to check at the end: net loss (965), balance sheet 110,095, trial balance 111,427 each side (after the $11,000 loan). Scene 3 running numbers: loss (710), equity 99,290, balance sheet 99,350.
 
 ## Final assembly (when Day 2 is finalised)
 Opening (17 s), main video with 1 s fade in and out, closing (16 s, convert audio to 48 kHz stereo), credits card (3 s, from `CREDITS.txt`), output `day-two-final.mp4` at -14 LUFS. Details in CLAUDE.md. Deliverables list: film, `poster.jpg`, `youtube-cover.jpg` (1280x720), `subtitles_en.srt`, `CREDITS.txt`, `youtube.txt`, `TREATMENT.md`, `build.sh`.

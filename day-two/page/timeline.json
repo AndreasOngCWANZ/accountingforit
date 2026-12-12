@@ -1,1338 +1,1056 @@
 {
  "lines": [
   {
-   "id": "i1",
-   "t0": 1.4,
-   "t1": 20.568,
-   "pieces": [
-    {
-     "text": "The training company sends an invoice.",
-     "disp": "The training company sends an invoice.",
-     "t0": 1.4,
-     "t1": 4.321
-    },
-    {
-     "text": "One hundred and fifty dollars for training,",
-     "disp": "$150 for training,",
-     "t0": 4.921,
-     "t1": 8.265
-    },
-    {
-     "text": "plus fifteen dollars GST,",
-     "disp": "plus $15 GST,",
-     "t0": 8.565,
-     "t1": 11.213
-    },
-    {
-     "text": "one hundred and sixty five dollars in total.",
-     "disp": "$165 in total.",
-     "t0": 11.513,
-     "t1": 15.128
-    },
-    {
-     "text": "GST is a ten percent tax that the government gives back.",
-     "disp": "GST is a ten percent tax that the government gives back.",
-     "t0": 15.828,
-     "t1": 20.568
-    }
-   ],
-   "words": [
-    [
-     "The",
-     1.4,
-     1.708
-    ],
-    [
-     "training",
-     1.708,
-     2.323
-    ],
-    [
-     "company",
-     2.323,
-     2.876
-    ],
-    [
-     "sends",
-     2.876,
-     3.307
-    ],
-    [
-     "an",
-     3.307,
-     3.553
-    ],
-    [
-     "invoice.",
-     3.553,
-     4.183
-    ],
-    [
-     "One",
-     4.921,
-     5.243
-    ],
-    [
-     "hundred",
-     5.243,
-     5.822
-    ],
-    [
-     "and",
-     5.822,
-     6.143
-    ],
-    [
-     "fifty",
-     6.143,
-     6.593
-    ],
-    [
-     "dollars",
-     6.593,
-     7.172
-    ],
-    [
-     "for",
-     7.172,
-     7.493
-    ],
-    [
-     "training,",
-     7.493,
-     8.126
-    ],
-    [
-     "plus",
-     8.565,
-     9.078
-    ],
-    [
-     "fifteen",
-     9.078,
-     9.846
-    ],
-    [
-     "dollars",
-     9.846,
-     10.615
-    ],
-    [
-     "GST,",
-     10.615,
-     11.106
-    ],
-    [
-     "one",
-     11.513,
-     11.839
-    ],
-    [
-     "hundred",
-     11.839,
-     12.425
-    ],
-    [
-     "and",
-     12.425,
-     12.751
-    ],
-    [
-     "sixty",
-     12.751,
-     13.207
-    ],
-    [
-     "five",
-     13.207,
-     13.597
-    ],
-    [
-     "dollars",
-     13.597,
-     14.184
-    ],
-    [
-     "in",
-     14.184,
-     14.444
-    ],
-    [
-     "total.",
-     14.444,
-     15.005
-    ],
-    [
-     "GST",
-     15.828,
-     16.164
-    ],
-    [
-     "is",
-     16.164,
-     16.433
-    ],
-    [
-     "a",
-     16.433,
-     16.635
-    ],
-    [
-     "ten",
-     16.635,
-     16.971
-    ],
-    [
-     "percent",
-     16.971,
-     17.576
-    ],
-    [
-     "tax",
-     17.576,
-     17.912
-    ],
-    [
-     "that",
-     17.912,
-     18.316
-    ],
-    [
-     "the",
-     18.316,
-     18.652
-    ],
-    [
-     "government",
-     18.652,
-     19.459
-    ],
-    [
-     "gives",
-     19.459,
-     19.929
-    ],
-    [
-     "back.",
-     19.929,
-     20.453
-    ]
-   ]
-  },
-  {
    "id": "c1",
-   "t0": 22.268,
-   "t1": 33.317,
+   "t0": 1.4,
+   "t1": 11.44,
    "pieces": [
     {
      "text": "To record it, we need two new accounts.",
      "disp": "To record it, we need two new accounts.",
-     "t0": 22.268,
-     "t1": 25.093
+     "t0": 1.4,
+     "t1": 4.16
     },
     {
-     "text": "Training expense, for the cost of the course.",
-     "disp": "Training expense, for the cost of the course.",
-     "t0": 25.693,
-     "t1": 28.682
+     "text": "Machinery, for the machine we now own.",
+     "disp": "Machinery, for the machine we now own.",
+     "t0": 5.0,
+     "t1": 7.4
     },
     {
-     "text": "And GST receivable, for the tax we can claim back.",
-     "disp": "And GST receivable, for the tax we can claim back.",
-     "t0": 29.182,
-     "t1": 33.317
+     "text": "And a bank loan, for the money we now owe.",
+     "disp": "And a bank loan, for the money we now owe.",
+     "t0": 8.24,
+     "t1": 11.44
     }
    ],
    "words": [
     [
      "To",
-     22.268,
-     22.488
+     1.4,
+     1.56
     ],
     [
      "record",
-     22.488,
-     22.926
+     1.76,
+     1.96
     ],
     [
      "it,",
-     22.926,
-     23.196
+     2.08,
+     2.36
     ],
     [
      "we",
-     23.255,
-     23.475
+     2.44,
+     2.52
     ],
     [
      "need",
-     23.475,
-     23.804
+     2.64,
+     2.76
     ],
     [
      "two",
-     23.804,
-     24.078
+     2.84,
+     3.08
     ],
     [
      "new",
-     24.078,
-     24.352
+     3.16,
+     3.32
     ],
     [
      "accounts.",
-     24.352,
-     24.96
+     3.6,
+     4.16
     ],
     [
-     "Training",
-     25.693,
-     26.213
-    ],
-    [
-     "expense,",
-     26.213,
-     26.682
+     "Machinery,",
+     5.0,
+     5.88
     ],
     [
      "for",
-     26.784,
-     27.044
+     5.96,
+     6.04
     ],
     [
      "the",
-     27.044,
-     27.304
+     6.08,
+     6.12
     ],
     [
-     "cost",
-     27.304,
-     27.616
-    ],
-    [
-     "of",
-     27.616,
-     27.824
-    ],
-    [
-     "the",
-     27.824,
-     28.084
-    ],
-    [
-     "course.",
-     28.084,
-     28.574
-    ],
-    [
-     "And",
-     29.182,
-     29.502
-    ],
-    [
-     "GST",
-     29.502,
-     29.823
-    ],
-    [
-     "receivable,",
-     29.823,
-     30.559
-    ],
-    [
-     "for",
-     30.72,
-     31.041
-    ],
-    [
-     "the",
-     31.041,
-     31.362
-    ],
-    [
-     "tax",
-     31.362,
-     31.682
+     "machine",
+     6.2,
+     6.52
     ],
     [
      "we",
-     31.682,
-     31.939
+     6.6,
+     6.68
     ],
     [
-     "can",
-     31.939,
-     32.259
+     "now",
+     6.8,
+     6.92
     ],
     [
-     "claim",
-     32.259,
-     32.708
+     "own.",
+     7.0,
+     7.4
     ],
     [
-     "back.",
-     32.708,
-     33.207
+     "And",
+     8.24,
+     8.48
+    ],
+    [
+     "a",
+     8.64,
+     8.72
+    ],
+    [
+     "bank",
+     8.8,
+     9.04
+    ],
+    [
+     "loan,",
+     9.12,
+     9.6
+    ],
+    [
+     "for",
+     9.68,
+     9.76
+    ],
+    [
+     "the",
+     9.8,
+     9.84
+    ],
+    [
+     "money",
+     9.92,
+     10.16
+    ],
+    [
+     "we",
+     10.24,
+     10.4
+    ],
+    [
+     "now",
+     10.52,
+     10.64
+    ],
+    [
+     "owe.",
+     10.8,
+     11.44
     ]
    ]
   },
   {
    "id": "j1",
-   "t0": 35.017,
-   "t1": 59.86,
+   "t0": 13.06,
+   "t1": 34.08,
    "pieces": [
     {
      "text": "Now the journal entry.",
      "disp": "Now the journal entry.",
-     "t0": 35.017,
-     "t1": 36.984
+     "t0": 13.06,
+     "t1": 14.26
     },
     {
-     "text": "Training goes up one hundred and fifty, on the left.",
-     "disp": "Training goes up $150, on the left.",
-     "t0": 37.484,
-     "t1": 41.165
+     "text": "Machinery goes up ten thousand, on the left.",
+     "disp": "Machinery goes up $10,000, on the left.",
+     "t0": 15.18,
+     "t1": 18.3
     },
     {
-     "text": "GST receivable goes up fifteen, on the left too.",
-     "disp": "GST receivable goes up $15, on the left too.",
-     "t0": 41.565,
-     "t1": 45.577
+     "text": "GST receivable goes up one thousand, on the left too.",
+     "disp": "GST receivable goes up $1,000, on the left too.",
+     "t0": 18.96,
+     "t1": 22.72
     },
     {
-     "text": "The transaction account goes down one hundred and sixty five, on the right.",
-     "disp": "The transaction account goes down $165, on the right.",
-     "t0": 45.977,
-     "t1": 51.256
+     "text": "The bank loan goes up eleven thousand, on the right.",
+     "disp": "The bank loan goes up $11,000, on the right.",
+     "t0": 23.5,
+     "t1": 26.86
     },
     {
-     "text": "Debits, one hundred and sixty five. Credits, one hundred and sixty five.",
-     "disp": "Debits, $165. Credits, $165.",
-     "t0": 51.856,
-     "t1": 57.586
+     "text": "Debits, eleven thousand. Credits, eleven thousand.",
+     "disp": "Debits, $11,000. Credits, $11,000.",
+     "t0": 27.76,
+     "t1": 32.16
     },
     {
      "text": "The entry balances.",
      "disp": "The entry balances.",
-     "t0": 57.986,
-     "t1": 59.86
+     "t0": 32.64,
+     "t1": 34.08
     }
    ],
    "words": [
     [
      "Now",
-     35.017,
-     35.351
+     13.06,
+     13.3
     ],
     [
      "the",
-     35.351,
-     35.684
+     13.38,
+     13.46
     ],
     [
      "journal",
-     35.684,
-     36.284
+     13.54,
+     13.78
     ],
     [
      "entry.",
-     36.284,
-     36.858
+     13.86,
+     14.26
     ],
     [
-     "Training",
-     37.484,
-     38.038
+     "Machinery",
+     15.18,
+     15.74
     ],
     [
      "goes",
-     38.038,
-     38.37
+     15.82,
+     15.98
     ],
     [
      "up",
-     38.37,
-     38.591
+     16.06,
+     16.22
     ],
     [
-     "one",
-     38.591,
-     38.868
+     "ten",
+     16.3,
+     16.46
     ],
     [
-     "hundred",
-     38.868,
-     39.366
-    ],
-    [
-     "and",
-     39.366,
-     39.643
-    ],
-    [
-     "fifty,",
-     39.643,
-     40.051
+     "thousand,",
+     16.62,
+     17.34
     ],
     [
      "on",
-     40.141,
-     40.362
+     17.42,
+     17.5
     ],
     [
      "the",
-     40.362,
-     40.639
+     17.54,
+     17.58
     ],
     [
      "left.",
-     40.639,
-     41.07
+     17.66,
+     18.3
     ],
     [
      "GST",
-     41.565,
-     41.891
+     18.96,
+     19.52
     ],
     [
      "receivable",
-     41.891,
-     42.674
+     19.68,
+     20.24
     ],
     [
      "goes",
-     42.674,
-     43.065
+     20.4,
+     20.56
     ],
     [
      "up",
-     43.065,
-     43.326
+     20.64,
+     20.8
     ],
     [
-     "fifteen,",
-     43.326,
-     43.915
+     "one",
+     20.96,
+     21.04
+    ],
+    [
+     "thousand,",
+     21.2,
+     21.92
     ],
     [
      "on",
-     44.044,
-     44.305
+     21.96,
+     22.0
     ],
     [
      "the",
-     44.305,
-     44.631
+     22.08,
+     22.12
     ],
     [
      "left",
-     44.631,
-     45.022
+     22.16,
+     22.32
     ],
     [
      "too.",
-     45.022,
-     45.477
+     22.4,
+     22.72
     ],
     [
      "The",
-     45.977,
-     46.262
+     23.5,
+     23.54
     ],
     [
-     "transaction",
-     46.262,
-     47.004
+     "bank",
+     23.58,
+     23.82
     ],
     [
-     "account",
-     47.004,
-     47.518
+     "loan",
+     23.9,
+     24.06
     ],
     [
      "goes",
-     47.518,
-     47.86
+     24.14,
+     24.3
     ],
     [
-     "down",
-     47.86,
-     48.203
+     "up",
+     24.38,
+     24.54
     ],
     [
-     "one",
-     48.203,
-     48.488
+     "eleven",
+     24.7,
+     25.02
     ],
     [
-     "hundred",
-     48.488,
-     49.002
-    ],
-    [
-     "and",
-     49.002,
-     49.287
-    ],
-    [
-     "sixty",
-     49.287,
-     49.687
-    ],
-    [
-     "five,",
-     49.687,
-     50.061
+     "thousand,",
+     25.18,
+     25.9
     ],
     [
      "on",
-     50.143,
-     50.372
+     25.94,
+     25.98
     ],
     [
      "the",
-     50.372,
-     50.657
+     26.02,
+     26.06
     ],
     [
      "right.",
-     50.657,
-     51.149
+     26.14,
+     26.86
     ],
     [
      "Debits,",
-     51.856,
-     52.367
+     27.76,
+     28.52
     ],
     [
-     "one",
-     52.479,
-     52.791
+     "eleven",
+     28.64,
+     28.88
     ],
     [
-     "hundred",
-     52.791,
-     53.351
-    ],
-    [
-     "and",
-     53.351,
-     53.662
-    ],
-    [
-     "sixty",
-     53.662,
-     54.098
-    ],
-    [
-     "five.",
-     54.098,
-     54.584
+     "thousand.",
+     28.96,
+     29.92
     ],
     [
      "Credits,",
-     54.69,
-     55.252
+     30.4,
+     30.72
     ],
     [
-     "one",
-     55.375,
-     55.686
+     "eleven",
+     30.88,
+     31.12
     ],
     [
-     "hundred",
-     55.686,
-     56.247
-    ],
-    [
-     "and",
-     56.247,
-     56.558
-    ],
-    [
-     "sixty",
-     56.558,
-     56.994
-    ],
-    [
-     "five.",
-     56.994,
-     57.479
+     "thousand.",
+     31.2,
+     32.16
     ],
     [
      "The",
-     57.986,
-     58.353
+     32.64,
+     32.72
     ],
     [
      "entry",
-     58.353,
-     58.868
+     33.04,
+     33.12
     ],
     [
      "balances.",
-     58.868,
-     59.681
+     33.76,
+     34.08
     ]
    ]
   },
   {
    "id": "s1",
-   "t0": 61.76,
-   "t1": 78.632,
+   "t0": 35.9,
+   "t1": 49.36,
    "pieces": [
     {
-     "text": "On the income statement, training is a new expense.",
-     "disp": "On the income statement, training is a new expense.",
-     "t0": 61.76,
-     "t1": 65.326
+     "text": "What about the income statement?",
+     "disp": "What about the income statement?",
+     "t0": 35.9,
+     "t1": 37.62
     },
     {
-     "text": "Wages five hundred, super sixty, training one hundred and fifty.",
-     "disp": "Wages $500, super $60, training $150.",
-     "t0": 65.926,
-     "t1": 70.907
+     "text": "Nothing changes.",
+     "disp": "Nothing changes.",
+     "t0": 38.46,
+     "t1": 39.58
     },
     {
-     "text": "Total expenses, seven hundred and ten.",
-     "disp": "Total expenses, $710.",
-     "t0": 71.407,
-     "t1": 74.733
+     "text": "A machine is not an expense. It is an asset, something we will use for years.",
+     "disp": "A machine is not an expense. It is an asset, something we will use for years.",
+     "t0": 40.3,
+     "t1": 45.98
     },
     {
-     "text": "So the loss grows to seven hundred and ten.",
-     "disp": "So the loss grows to $710.",
-     "t0": 75.233,
-     "t1": 78.632
+     "text": "So the loss stays at seven hundred and ten.",
+     "disp": "So the loss stays at $710.",
+     "t0": 46.64,
+     "t1": 49.36
     }
    ],
    "words": [
     [
-     "On",
-     61.76,
-     61.981
+     "What",
+     35.9,
+     36.06
+    ],
+    [
+     "about",
+     36.18,
+     36.3
     ],
     [
      "the",
-     61.981,
-     62.257
+     36.34,
+     36.38
     ],
     [
      "income",
-     62.257,
-     62.7
+     36.54,
+     36.78
     ],
     [
-     "statement,",
-     62.7,
-     63.289
+     "statement?",
+     36.86,
+     37.62
     ],
     [
-     "training",
-     63.419,
-     63.972
+     "Nothing",
+     38.46,
+     38.78
     ],
     [
-     "is",
-     63.972,
-     64.193
-    ],
-    [
-     "a",
-     64.193,
-     64.359
-    ],
-    [
-     "new",
-     64.359,
-     64.635
-    ],
-    [
-     "expense.",
-     64.635,
-     65.202
-    ],
-    [
-     "Wages",
-     65.926,
-     66.365
-    ],
-    [
-     "five",
-     66.365,
-     66.741
-    ],
-    [
-     "hundred,",
-     66.741,
-     67.306
-    ],
-    [
-     "super",
-     67.43,
-     67.868
-    ],
-    [
-     "sixty,",
-     67.868,
-     68.331
-    ],
-    [
-     "training",
-     68.432,
-     69.059
-    ],
-    [
-     "one",
-     69.059,
-     69.372
-    ],
-    [
-     "hundred",
-     69.372,
-     69.936
-    ],
-    [
-     "and",
-     69.936,
-     70.249
-    ],
-    [
-     "fifty.",
-     70.249,
-     70.788
-    ],
-    [
-     "Total",
-     71.407,
-     71.887
-    ],
-    [
-     "expenses,",
-     71.887,
-     72.562
-    ],
-    [
-     "seven",
-     72.71,
-     73.19
-    ],
-    [
-     "hundred",
-     73.19,
-     73.807
-    ],
-    [
-     "and",
-     73.807,
-     74.15
-    ],
-    [
-     "ten.",
-     74.15,
-     74.628
-    ],
-    [
-     "So",
-     75.233,
-     75.478
-    ],
-    [
-     "the",
-     75.478,
-     75.784
-    ],
-    [
-     "loss",
-     75.784,
-     76.152
-    ],
-    [
-     "grows",
-     76.152,
-     76.581
-    ],
-    [
-     "to",
-     76.581,
-     76.826
-    ],
-    [
-     "seven",
-     76.826,
-     77.254
-    ],
-    [
-     "hundred",
-     77.254,
-     77.805
-    ],
-    [
-     "and",
-     77.805,
-     78.112
-    ],
-    [
-     "ten.",
-     78.112,
-     78.539
-    ]
-   ]
-  },
-  {
-   "id": "e1",
-   "t0": 80.532,
-   "t1": 91.392,
-   "pieces": [
-    {
-     "text": "That loss reduces equity again.",
-     "disp": "That loss reduces equity again.",
-     "t0": 80.532,
-     "t1": 83.503
-    },
-    {
-     "text": "A hundred thousand, less seven hundred and ten,",
-     "disp": "$100,000, less $710,",
-     "t0": 84.103,
-     "t1": 87.384
-    },
-    {
-     "text": "leaves ninety nine thousand, two hundred and ninety.",
-     "disp": "leaves $99,290.",
-     "t0": 87.684,
-     "t1": 91.392
-    }
-   ],
-   "words": [
-    [
-     "That",
-     80.532,
-     80.984
-    ],
-    [
-     "loss",
-     80.984,
-     81.435
-    ],
-    [
-     "reduces",
-     81.435,
-     82.112
-    ],
-    [
-     "equity",
-     82.112,
-     82.714
-    ],
-    [
-     "again.",
-     82.714,
-     83.361
+     "changes.",
+     38.86,
+     39.58
     ],
     [
      "A",
-     84.103,
-     84.273
+     40.3,
+     40.38
     ],
     [
-     "hundred",
-     84.273,
-     84.782
+     "machine",
+     40.62,
+     40.86
     ],
     [
-     "thousand,",
-     84.782,
-     85.339
+     "is",
+     40.98,
+     41.1
     ],
     [
-     "less",
-     85.461,
-     85.8
+     "not",
+     41.22,
+     41.34
+    ],
+    [
+     "an",
+     41.42,
+     41.5
+    ],
+    [
+     "expense.",
+     41.82,
+     42.46
+    ],
+    [
+     "It",
+     42.5,
+     42.54
+    ],
+    [
+     "is",
+     42.62,
+     42.7
+    ],
+    [
+     "an",
+     42.78,
+     42.86
+    ],
+    [
+     "asset,",
+     42.94,
+     43.74
+    ],
+    [
+     "something",
+     43.9,
+     44.06
+    ],
+    [
+     "we",
+     44.14,
+     44.22
+    ],
+    [
+     "will",
+     44.3,
+     44.38
+    ],
+    [
+     "use",
+     44.46,
+     44.62
+    ],
+    [
+     "for",
+     44.7,
+     44.86
+    ],
+    [
+     "years.",
+     45.02,
+     45.98
+    ],
+    [
+     "So",
+     46.64,
+     46.8
+    ],
+    [
+     "the",
+     46.96,
+     47.04
+    ],
+    [
+     "loss",
+     47.12,
+     47.36
+    ],
+    [
+     "stays",
+     47.44,
+     47.76
+    ],
+    [
+     "at",
+     47.84,
+     48.0
     ],
     [
      "seven",
-     85.8,
-     86.196
+     48.12,
+     48.24
     ],
     [
      "hundred",
-     86.196,
-     86.705
+     48.32,
+     48.56
     ],
     [
      "and",
-     86.705,
-     86.988
+     48.64,
+     48.72
     ],
     [
-     "ten,",
-     86.988,
-     87.313
-    ],
-    [
-     "leaves",
-     87.684,
-     88.144
-    ],
-    [
-     "ninety",
-     88.144,
-     88.604
-    ],
-    [
-     "nine",
-     88.604,
-     88.949
-    ],
-    [
-     "thousand,",
-     88.949,
-     89.515
-    ],
-    [
-     "two",
-     89.639,
-     89.926
-    ],
-    [
-     "hundred",
-     89.926,
-     90.444
-    ],
-    [
-     "and",
-     90.444,
-     90.731
-    ],
-    [
-     "ninety.",
-     90.731,
-     91.273
+     "ten.",
+     48.88,
+     49.36
     ]
    ]
   },
   {
    "id": "b1",
-   "t0": 93.292,
-   "t1": 119.597,
+   "t0": 51.18,
+   "t1": 74.22,
    "pieces": [
     {
      "text": "Now the balance sheet.",
      "disp": "Now the balance sheet.",
-     "t0": 93.292,
-     "t1": 95.061
+     "t0": 51.18,
+     "t1": 52.38
     },
     {
-     "text": "The transaction account falls to thirty nine thousand, three hundred and thirty five.",
-     "disp": "The transaction account falls to $39,335.",
-     "t0": 95.561,
-     "t1": 101.399
+     "text": "Two new lines.",
+     "disp": "Two new lines.",
+     "t0": 53.26,
+     "t1": 54.14
     },
     {
-     "text": "There is a new asset: fifteen dollars of GST to claim back.",
-     "disp": "There is a new asset: $15 of GST to claim back.",
-     "t0": 101.799,
-     "t1": 106.616
+     "text": "A machine worth ten thousand, and a GST claim that grows to one thousand and fifteen.",
+     "disp": "A machine worth $10,000, and a GST claim that grows to $1,015.",
+     "t0": 54.88,
+     "t1": 61.12
     },
     {
-     "text": "We still owe sixty dollars of super.",
-     "disp": "We still owe $60 of super.",
-     "t0": 107.116,
-     "t1": 109.898
+     "text": "On the other side, we owe the bank eleven thousand.",
+     "disp": "On the other side, we owe the bank $11,000.",
+     "t0": 61.7,
+     "t1": 65.14
     },
     {
-     "text": "Equity is ninety nine thousand, two hundred and ninety.",
-     "disp": "Equity is $99,290.",
-     "t0": 110.398,
-     "t1": 114.464
+     "text": "Equity is still ninety nine thousand, two hundred and ninety.",
+     "disp": "Equity is still $99,290.",
+     "t0": 65.72,
+     "t1": 69.4
     },
     {
-     "text": "Both sides agree: ninety nine thousand, three hundred and fifty.",
-     "disp": "Both sides agree: $99,350.",
-     "t0": 114.964,
-     "t1": 119.597
+     "text": "Both sides agree: one hundred and ten thousand, three hundred and fifty.",
+     "disp": "Both sides agree: $110,350.",
+     "t0": 69.98,
+     "t1": 74.22
     }
    ],
    "words": [
     [
      "Now",
-     93.292,
-     93.592
+     51.18,
+     51.42
     ],
     [
      "the",
-     93.592,
-     93.892
+     51.5,
+     51.58
     ],
     [
      "balance",
-     93.892,
-     94.432
+     51.66,
+     51.98
     ],
     [
      "sheet.",
-     94.432,
-     94.948
+     52.06,
+     52.38
     ],
     [
-     "The",
-     95.561,
-     95.846
-    ],
-    [
-     "transaction",
-     95.846,
-     96.587
-    ],
-    [
-     "account",
-     96.587,
-     97.099
-    ],
-    [
-     "falls",
-     97.099,
-     97.498
-    ],
-    [
-     "to",
-     97.498,
-     97.726
-    ],
-    [
-     "thirty",
-     97.726,
-     98.181
-    ],
-    [
-     "nine",
-     98.181,
-     98.523
-    ],
-    [
-     "thousand,",
-     98.523,
-     99.083
-    ],
-    [
-     "three",
-     99.206,
-     99.605
-    ],
-    [
-     "hundred",
-     99.605,
-     100.118
-    ],
-    [
-     "and",
-     100.118,
-     100.402
-    ],
-    [
-     "thirty",
-     100.402,
-     100.858
-    ],
-    [
-     "five.",
-     100.858,
-     101.302
-    ],
-    [
-     "There",
-     101.799,
-     102.237
-    ],
-    [
-     "is",
-     102.237,
-     102.487
-    ],
-    [
-     "a",
-     102.487,
-     102.675
+     "Two",
+     53.26,
+     53.42
     ],
     [
      "new",
-     102.675,
-     102.988
+     53.5,
+     53.58
     ],
     [
-     "asset:",
-     102.988,
-     103.526
+     "lines.",
+     53.66,
+     54.14
     ],
     [
-     "fifteen",
-     103.645,
-     104.208
+     "A",
+     54.88,
+     54.96
     ],
     [
-     "dollars",
-     104.208,
-     104.771
+     "machine",
+     55.16,
+     55.36
     ],
     [
-     "of",
-     104.771,
-     105.021
+     "worth",
+     55.44,
+     55.68
+    ],
+    [
+     "ten",
+     55.84,
+     55.92
+    ],
+    [
+     "thousand,",
+     56.08,
+     56.88
+    ],
+    [
+     "and",
+     57.0,
+     57.12
+    ],
+    [
+     "a",
+     57.28,
+     57.36
     ],
     [
      "GST",
-     105.021,
-     105.334
-    ],
-    [
-     "to",
-     105.334,
-     105.584
+     57.44,
+     57.92
     ],
     [
      "claim",
-     105.584,
-     106.022
+     58.0,
+     58.32
     ],
     [
-     "back.",
-     106.022,
-     106.509
+     "that",
+     58.4,
+     58.56
     ],
     [
-     "We",
-     107.116,
-     107.356
+     "grows",
+     58.64,
+     58.88
     ],
     [
-     "still",
-     107.356,
-     107.774
+     "to",
+     58.96,
+     59.04
+    ],
+    [
+     "one",
+     59.12,
+     59.2
+    ],
+    [
+     "thousand",
+     59.36,
+     59.68
+    ],
+    [
+     "and",
+     59.76,
+     59.92
+    ],
+    [
+     "fifteen.",
+     59.96,
+     61.12
+    ],
+    [
+     "On",
+     61.7,
+     61.78
+    ],
+    [
+     "the",
+     61.82,
+     61.86
+    ],
+    [
+     "other",
+     61.94,
+     62.02
+    ],
+    [
+     "side,",
+     62.1,
+     62.66
+    ],
+    [
+     "we",
+     62.78,
+     62.9
     ],
     [
      "owe",
-     107.774,
-     108.073
+     62.98,
+     63.06
     ],
     [
-     "sixty",
-     108.073,
-     108.492
+     "the",
+     63.1,
+     63.14
     ],
     [
-     "dollars",
-     108.492,
-     109.03
+     "bank",
+     63.22,
+     63.54
     ],
     [
-     "of",
-     109.03,
-     109.27
+     "eleven",
+     63.62,
+     63.94
     ],
     [
-     "super.",
-     109.27,
-     109.785
+     "thousand.",
+     64.1,
+     65.14
     ],
     [
      "Equity",
-     110.398,
-     110.872
+     65.72,
+     66.2
     ],
     [
      "is",
-     110.872,
-     111.11
+     66.28,
+     66.36
+    ],
+    [
+     "still",
+     66.52,
+     66.68
     ],
     [
      "ninety",
-     111.11,
-     111.585
+     66.76,
+     67.0
     ],
     [
      "nine",
-     111.585,
-     111.941
+     67.08,
+     67.16
     ],
     [
      "thousand,",
-     111.941,
-     112.525
+     67.32,
+     67.8
     ],
     [
      "two",
-     112.653,
-     112.95
+     67.88,
+     67.96
     ],
     [
      "hundred",
-     112.95,
-     113.484
+     68.04,
+     68.28
     ],
     [
      "and",
-     113.484,
-     113.781
+     68.36,
+     68.52
     ],
     [
      "ninety.",
-     113.781,
-     114.341
+     68.56,
+     69.4
     ],
     [
      "Both",
-     114.964,
-     115.307
+     69.98,
+     70.14
     ],
     [
      "sides",
-     115.307,
-     115.707
+     70.22,
+     70.38
     ],
     [
      "agree:",
-     115.707,
-     116.2
+     70.46,
+     71.34
     ],
     [
-     "ninety",
-     116.308,
-     116.765
-    ],
-    [
-     "nine",
-     116.765,
-     117.109
-    ],
-    [
-     "thousand,",
-     117.109,
-     117.671
-    ],
-    [
-     "three",
-     117.795,
-     118.195
+     "one",
+     71.42,
+     71.5
     ],
     [
      "hundred",
-     118.195,
-     118.71
+     71.58,
+     71.82
     ],
     [
      "and",
-     118.71,
-     118.996
+     71.9,
+     71.98
+    ],
+    [
+     "ten",
+     72.06,
+     72.14
+    ],
+    [
+     "thousand,",
+     72.3,
+     72.94
+    ],
+    [
+     "three",
+     73.02,
+     73.1
+    ],
+    [
+     "hundred",
+     73.18,
+     73.42
+    ],
+    [
+     "and",
+     73.5,
+     73.58
     ],
     [
      "fifty.",
-     118.996,
-     119.489
+     73.62,
+     74.22
+    ]
+   ]
+  },
+  {
+   "id": "n1",
+   "t0": 76.04,
+   "t1": 84.38,
+   "pieces": [
+    {
+     "text": "One thing to remember.",
+     "disp": "One thing to remember.",
+     "t0": 76.04,
+     "t1": 77.32
+    },
+    {
+     "text": "The machine will wear out, and the loan will charge interest.",
+     "disp": "The machine will wear out, and the loan will charge interest.",
+     "t0": 78.2,
+     "t1": 82.36
+    },
+    {
+     "text": "We will come back to both.",
+     "disp": "We will come back to both.",
+     "t0": 82.94,
+     "t1": 84.38
+    }
+   ],
+   "words": [
+    [
+     "One",
+     76.04,
+     76.28
+    ],
+    [
+     "thing",
+     76.36,
+     76.6
+    ],
+    [
+     "to",
+     76.64,
+     76.68
+    ],
+    [
+     "remember.",
+     76.76,
+     77.32
+    ],
+    [
+     "The",
+     78.2,
+     78.28
+    ],
+    [
+     "machine",
+     78.52,
+     78.76
+    ],
+    [
+     "will",
+     78.84,
+     79.0
+    ],
+    [
+     "wear",
+     79.08,
+     79.32
+    ],
+    [
+     "out,",
+     79.48,
+     79.96
+    ],
+    [
+     "and",
+     80.04,
+     80.12
+    ],
+    [
+     "the",
+     80.16,
+     80.2
+    ],
+    [
+     "loan",
+     80.28,
+     80.6
+    ],
+    [
+     "will",
+     80.76,
+     80.92
+    ],
+    [
+     "charge",
+     81.0,
+     81.24
+    ],
+    [
+     "interest.",
+     81.32,
+     82.36
+    ],
+    [
+     "We",
+     82.94,
+     83.02
+    ],
+    [
+     "will",
+     83.1,
+     83.18
+    ],
+    [
+     "come",
+     83.26,
+     83.34
+    ],
+    [
+     "back",
+     83.42,
+     83.58
+    ],
+    [
+     "to",
+     83.66,
+     83.74
+    ],
+    [
+     "both.",
+     83.94,
+     84.38
     ]
    ]
   }
  ],
- "end": 122.197,
- "speed": 0.88,
- "scene": "s03b"
+ "end": 86.98,
+ "speed": 1.0,
+ "scene": "s04b",
+ "voice": "elevenlabs",
+ "word_times": "measured"
 }

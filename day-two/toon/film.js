@@ -411,8 +411,133 @@ function scene03a(ctx, t) {
   cover(ctx, t, tEnd - 1.6);
 }
 
+// ================================================================ SCENE 4A: buying the machine with a bank loan
+const BANKER = { x: 1380, y: FY + 4, s: 0.98, dir: -1, view: 'q', outfit: { ...OUTFITS.auditor, top: PAL.teal, topD: PAL.tealD, legs: PAL.tealDD, legsD: '#1F3F44', tie: PAL.mustard, glasses: false, hairC: '#6B4A2E' } };
+function badge(ctx, x, y, k, label, o = {}) {   // a star burst with a price on it
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(o.rot ?? 0); ctx.scale(k, k);
+  star(ctx, 0, 0, o.r ?? 120, { n: 14, inner: 0.82, fill: o.fill ?? PAL.mustard, line: 5, seed: o.seed ?? 900 });
+  text(ctx, label, 0, (o.dy ?? 20), { font: `${o.size ?? 64}px Slab`, fill: PAL.ink, align: 'center', maxW: (o.r ?? 120) * 1.6 });
+  if (o.sub) text(ctx, o.sub, 0, (o.dy ?? 20) + 44, { font: '600 28px Jost', fill: PAL.coralD, align: 'center', maxW: (o.r ?? 120) * 1.5 });
+  ctx.restore();
+}
+function bankCard(ctx, x, y, k, rot = -0.06, bal) {
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(k, k);
+  shape(ctx, rrect(-130, -80, 260, 160, 16), { fill: PAL.teal, line: 4.5, seed: 910, grain: 0.3 });
+  shape(ctx, rect(-130, -44, 260, 28), { fill: PAL.tealDD, line: 0, off: [0, 0], grain: 0 });
+  shape(ctx, rrect(-104, 6, 56, 40, 6), { fill: PAL.mustard, line: 3, seed: 911, grain: 0.2 });
+  text(ctx, 'BANK OF PROMISES', 0, -54, { font: '600 19px Jost', fill: PAL.white, align: 'center', track: 2, maxW: 230 });
+  if (bal) text(ctx, bal, 56, 44, { font: '600 30px Jost', fill: PAL.white, align: 'center', maxW: 150 });
+  ctx.restore();
+}
+function loanPaper(ctx, x, y, k, sign, rot = -0.04) {   // the loan agreement lying on the counter
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(k, k);
+  shape(ctx, rect(-170, -210, 340, 420), { fill: PAL.white, line: 5, seed: 920, grain: 0.2, breaks: 0.1 });
+  shape(ctx, rect(-170, -210, 340, 70), { fill: PAL.teal, line: 0, seed: 921, grain: 0.3 });
+  text(ctx, 'LOAN', 0, -160, { font: '50px Slab', fill: PAL.white, plate: PAL.tealDD, off: [3, 3], align: 'center' });
+  text(ctx, '$11,000', 0, -76, { font: '64px Slab', fill: PAL.ink, align: 'center' });
+  text(ctx, '3% a year', 0, -22, { font: '600 34px Jost', fill: PAL.coralD, align: 'center' });
+  for (let i = 0; i < 3; i++) ink(ctx, [[-130, 26 + i * 30], [130 - (i % 2) * 60, 26 + i * 30]], 3, { seed: 922 + i, taper: false, color: PAL.blueL });
+  ink(ctx, [[-130, 164], [130, 164]], 3, { seed: 926, taper: false });
+  text(ctx, 'signed', -130, 192, { font: '500 20px Jost', fill: PAL.inkSoft });
+  if (sign > 0) ink(ctx, subpath([[-110, 150], [-86, 118], [-70, 158], [-48, 122], [-30, 156], [-6, 128], [20, 150], [60, 132], [110, 144]], clamp(sign)), 4.5, { seed: 927, color: PAL.blueD });
+  ctx.restore();
+}
+function trolley(ctx, x, y, t, moving) {   // a low cart under the machine
+  shape(ctx, rrect(x - 240, y - 46, 480, 34, 10), { fill: PAL.coral, line: 4.5, seed: 930, grain: 0.3 });
+  [-170, 170].forEach((dx, i) => { const r = moving ? t * 9 : 0; shape(ctx, ellipse(x + dx, y - 8, 26, 26, 18), { fill: PAL.ink, line: 0, off: [0, 0], grain: 0 }); ink(ctx, [[x + dx, y - 8], [x + dx + Math.cos(r) * 18, y - 8 + Math.sin(r) * 18]], 4, { seed: 931 + i, color: PAL.white, taper: false }); });
+}
+function shopFront(ctx, x, y, t) {   // the machine seller, a small shop on the right
+  shape(ctx, rect(x - 230, y - 470, 460, 470), { fill: PAL.plum, line: 5, seed: 940, grain: 0.35, shade: [{ pts: [[x + 110, y - 470], [x + 230, y - 470], [x + 230, y], [x + 110, y]], color: '#4E2C48', alpha: 0.5 }] });
+  for (let i = 0; i < 6; i++) shape(ctx, [[x - 250 + i * 83, y - 470], [x - 250 + (i + 1) * 83, y - 470], [x - 240 + (i + 1) * 80, y - 420], [x - 240 + i * 80, y - 420]], { fill: i % 2 ? PAL.white : PAL.mustard, line: 3, seed: 941 + i, grain: 0.3 });
+  shape(ctx, rrect(x - 200, y - 560, 400, 80, 14), { fill: PAL.white, line: 4.5, seed: 948, grain: 0.2 });
+  text(ctx, 'MACHINE SHOP', x, y - 506, { font: '46px Slab', fill: PAL.ink, align: 'center', maxW: 360 });
+  shape(ctx, rrect(x - 160, y - 380, 320, 220, 12), { fill: SKY, line: 4.5, seed: 949, grain: 0.25 });
+  shape(ctx, rrect(x - 50, y - 330, 100, 170, 10), { fill: PAL.blueL, line: 3.4, seed: 950, grain: 0.3 });
+  shape(ctx, ellipse(x, y - 270, 28, 28, 20), { fill: '#1F2540', line: 3, seed: 951, grain: 0.2 });
+  shape(ctx, rect(x - 70, y - 130, 140, 130), { fill: PAL.brown, line: 4.5, seed: 952, grain: 0.35 });
+}
+function scene04a(ctx, t) {
+  const tP = ls('p1'), tL = ls('l1'), tB = ls('b1'), tD = ls('d1'), tEnd = TL.end;
+  const cut1 = tP - 0.9, cut2 = tL - 0.8, cut3 = tB - 0.8, cut4 = tD - 0.8;
+  if (t < cut1 + 0.45) titleCard(ctx, t, 'Time to buy the machine', 'BORROWING FROM THE BANK', 'DAY 2');
+  else if (t < cut2 + 0.45) {
+    // the showroom: the machine with its price, June does the sum
+    const tTen = wt('p1', 'ten'), tPlus = wt('p1', 'plus'), tLot = wt('p1', 'bite');
+    ctx.save(); camT(ctx, { x: lerp(960, 1010, seg(t, cut1, cut2)), y: 540, z: 1.04 });
+    plane(ctx, rect(-80, -80, W + 160, FY + 80), PAL.mustardL, { grain: 0.25 });
+    rays(ctx, 960, 470, 26, 1100, PAL.mustard, { rot: twos(t) * 0.03, alpha: 0.3 });
+    plane(ctx, rect(-80, FY, W + 160, H - FY + 120), PAL.kraft, { grain: 0.35 });
+    ink(ctx, [[-60, FY], [W + 60, FY]], 5, { seed: 9, breaks: 0.35, color: PAL.kraftD });
+    shape(ctx, rrect(660, FY - 16, 600, 30, 10), { fill: PAL.coral, line: 4.5, seed: 960, grain: 0.3 });   // the display plinth
+    ctx.save(); ctx.translate(-0, -16); machine(ctx, t, false, {}); ctx.restore();
+    badge(ctx, 470, 380, back(seg(t, tTen - 0.2, tTen + 0.5), 1.6), '$10,000', { r: 150, size: 60, seed: 961, rot: -0.08 });
+    badge(ctx, 470, 620, back(seg(t, tPlus, tPlus + 0.6), 1.6), '+ $1,000', { r: 110, size: 44, dy: 4, sub: 'GST', fill: PAL.white, seed: 962, rot: 0.06 });
+    const j = { ...JUNE, x: 1500, dir: -1 }, worried = t > tLot - 0.2;
+    const aF = ik(j, 'F', 1380, 640 + (worried ? 10 : 0));
+    person(ctx, j, t, { face: worried ? 'focus' : 'neutral', armF: aF, handF: 'grip', look: [-4, worried ? 4 : 0] });
+    bankCard(ctx, 1360, 610, back(seg(t, tP + 0.4, tP + 1.0), 1.4), 0.08, '$39,335');
+    if (worried) { const kq = back(seg(t, tLot - 0.2, tLot + 0.4), 2.2); ctx.save(); ctx.translate(1650, 380 + Math.sin(t * 3) * 6); ctx.rotate(0.12); ctx.scale(kq, kq); text(ctx, '!?', 0, 50, { font: '700 150px Oleo', fill: PAL.coral, plate: PAL.ink, off: [5, 5], align: 'center' }); ctx.restore(); }
+    ctx.restore();
+  } else if (t < cut3 + 0.45) {
+    // the Bank of Promises: a loan, signed at the counter
+    const tEl = wt('l1', 'Eleven'), tSg = wt('l1', 'signs');
+    ctx.save(); camT(ctx, { x: lerp(960, 930, seg(t, cut2, cut3)), y: lerp(540, 560, seg(t, cut2, cut3)), z: lerp(1.0, 1.08, seg(t, cut2, cut3)) });
+    plane(ctx, rect(-80, -80, W + 160, FY + 80), PAL.tealL, { grain: 0.3 });
+    plane(ctx, rect(-80, FY, W + 160, H - FY + 120), PAL.teal, { grain: 0.35 });
+    [260, 1660].forEach((cx, i) => { shape(ctx, rect(cx - 40, 120, 80, FY - 120), { fill: PAL.white, line: 4.5, seed: 970 + i, grain: 0.25 }); shape(ctx, rect(cx - 60, 100, 120, 30), { fill: PAL.paperDD, line: 4, seed: 972 + i }); });
+    shape(ctx, rrect(560, 110, 800, 110, 18), { fill: PAL.white, line: 5, seed: 974, grain: 0.2 });
+    text(ctx, 'BANK OF PROMISES', 960, 188, { font: '72px Slab', fill: PAL.teal, plate: PAL.tealDD, off: [4, 4], align: 'center', maxW: 740 });
+    const b = { ...BANKER }, j = { ...JUNE, x: 600, dir: 1 };
+    const sg = seg(t, tSg - 0.1, tSg + 1.1), pen = [lerp(880, 1060, sg), 742 - Math.abs(Math.sin(sg * 18)) * 14];
+    person(ctx, b, t, { face: 'happy', armF: t > tEl - 0.6 ? ik(b, 'F', 1180, 720) : REST_F, handF: 'flat', look: [-4, 2] });
+    person(ctx, j, t, { face: t > tSg ? 'happy' : 'neutral', armF: t > tSg - 0.6 ? ik(j, 'F', pen[0], pen[1]) : REST_F, handF: 'grip', look: [4, 3] });
+    // the counter, in front of them both
+    shape(ctx, rrect(480, 740, 960, 46, 12), { fill: PAL.kraftL, line: 4.5, seed: 975, grain: 0.35 });
+    shape(ctx, rect(520, 786, 880, FY - 786 + 10), { fill: PAL.kraft, line: 4.5, seed: 976, grain: 0.4, shade: [{ pts: [[1180, 786], [1400, 786], [1400, FY + 10], [1180, FY + 10]], color: PAL.kraftD, alpha: 0.5 }] });
+    loanPaper(ctx, 990, 600, back(seg(t, tEl - 0.4, tEl + 0.3), 1.4) * 0.62, sg, 0.03);
+    if (t > tSg - 0.6) { ctx.save(); ctx.translate(pen[0], pen[1]); ctx.rotate(0.5); shape(ctx, rrect(-6, -70, 12, 74, 5), { fill: PAL.coral, line: 3, seed: 977, grain: 0 }); ctx.restore(); }
+    if (t > tSg + 1.1) sparkles(ctx, t, 990, 560, tSg + 1.1, 6, 150);
+    ctx.restore();
+  } else if (t < cut4 + 0.45) {
+    // the bank pays the seller; June's account does not move
+    const tPay = wt('b1', 'pays'), tNot = wt('b1', 'Not');
+    ctx.save(); camT(ctx, { x: 960, y: 540, z: 1.0 });
+    plane(ctx, rect(-80, -80, W + 160, FY + 80), SKY, { grain: 0.25 });
+    plane(ctx, rect(-80, FY, W + 160, H - FY + 120), PAL.avocado, { grain: 0.35 });
+    ink(ctx, [[-60, FY], [W + 60, FY]], 5, { seed: 9, breaks: 0.35, color: PAL.avocadoD });
+    bankIcon(ctx, 330, FY - 80, 1.5);
+    shopFront(ctx, 1600, FY, t);
+    // the money flies from the bank to the shop, over June's head
+    const fly = seg(t, tPay, tPay + 2.0);
+    const arc = u => [lerp(470, 1440, u), 480 - Math.sin(u * Math.PI) * 300];
+    if (fly > 0) { ink(ctx, subpath(Array.from({ length: 30 }, (_, i) => arc(i / 29)), eo(fly)), 6, { seed: 980, color: PAL.ink }); }
+    if (fly > 0 && fly < 1) { const [nx, ny] = arc(eio(fly)); notes(ctx, nx, ny, -0.1 + fly * 0.2, 1.2); }
+    badge(ctx, 960, 190, back(seg(t, wt('b1', 'eleven') - 0.1, wt('b1', 'eleven') + 0.5), 1.6), '$11,000', { r: 140, size: 58, seed: 981 });
+    const j = { ...JUNE, x: 960, dir: 1 };
+    person(ctx, j, t, { face: t > tNot ? 'happy' : 'wow', look: [0, -6], armF: t > tNot - 0.3 ? ik(j, 'F', 1080, 560) : REST_F, handF: 'grip' });
+    bankCard(ctx, 1110, 520, back(seg(t, tNot - 0.4, tNot + 0.2), 1.4), -0.08, '$39,335');
+    const kz = back(seg(t, tNot + 0.6, tNot + 1.2), 1.8);
+    if (kz > 0) { ctx.save(); ctx.translate(1200, 680); ctx.rotate(0.08); ctx.scale(kz, kz); shape(ctx, rrect(-110, -40, 220, 80, 20), { fill: PAL.white, line: 4.5, seed: 982, grain: 0.2 }); text(ctx, '$0 out', 0, 16, { font: '44px Slab', fill: GREEND, align: 'center' }); ctx.restore(); }
+    ctx.restore();
+  } else {
+    // the workshop: the machine rolls in, the carpenter pats it
+    const tA = wt('d1', 'hers') - 0.6, tLn = wt('d1', 'loan'), roll = eio(seg(t, cut4 + 0.3, tA + 1.0)), mx = lerp(1300, 0, roll);
+    ctx.save(); camT(ctx, { x: lerp(960, 900, seg(t, cut4, tEnd)), y: 540, z: lerp(1.0, 1.06, seg(t, cut4, tEnd)) });
+    room(ctx, t, { stool: false });
+    ctx.save(); ctx.translate(mx, -48); machine(ctx, t, false, {}); ctx.restore();
+    trolley(ctx, 960 + mx, FY + 4, t, roll > 0 && roll < 1);
+    const c = { ...CARP, x: 1500, dir: -1 }, pat = t > tA + 1.0, ph = Math.abs(Math.sin((t - tA) * 5));
+    person(ctx, c, t, { face: 'happy', armF: pat ? ik(c, 'F', 1166, 560 + ph * 26) : REST_F, handF: 'flat', armB: { a1: 2.25, a2: -1.45 }, handB: 'grip', prop: { kind: 'hammer', hand: 'B', rot: -0.4 }, look: [-4, 0] });
+    if (pat) sparkles(ctx, t, 1160, 480, tA + 1.2, 6, 120);
+    loanPaper(ctx, 370, 430, back(seg(t, tLn - 0.3, tLn + 0.4), 1.5) * 0.55, 1, 0.1);   // ...and so is the loan
+    ctx.restore();
+    cover(ctx, t, tEnd - 1.6);
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3); blockCut(ctx, t, cut4);
+}
+
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);
