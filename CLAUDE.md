@@ -36,8 +36,8 @@ Day 2 money out (journal, general ledger, trial balance, income statement, state
 - Machine "Universal Stool Maker": $10,000 plus $1,000 GST, all funded by an $11,000 bank loan at 3% paid straight to the seller (no cash leaves; interest $27.50 a month, shown as $28 unless the user says otherwise). Capitalised, depreciated straight line over 5 years ($167 a month, from the month it is used).
 - Deposit earns 4% a year, **capitalised monthly** into the deposit account (interest income, no GST).
 - Wood: 1 tonne contract, $1 a kg, delivered 100 kg a month, paid $100 plus $10 GST per delivery. The undelivered balance is a **commitment (a note), not a liability**.
-- Inventory has two accounts: **Raw materials** and **Finished goods**. Production is Debit Finished goods, Credit Raw materials. Only wood moves into stool cost (labour and overheads stay as expenses; flagged as a simplification). Wasted wood is an expense.
-- Month 1 (Day 2): 50 stools, 1 kg each; 10 kg wasted, 50 used, 40 left. Month 2: 80 stools; wood stock builds (fine, for the holiday boost).
+- Inventory has two accounts: **Raw materials** and **Finished goods**. Production is Debit Finished goods, Credit Raw materials. Only wood moves into stool cost (labour and overheads stay as expenses; flagged as a simplification). Wood used in test stools is an expense, **R&D expenses** (6060; user's name, Day 2 scene 8): research is always expensed.
+- Month 1 (Day 2): 50 stools, 1 kg each; 10 kg in R&D test stools, 50 used, 40 left. Month 2: 80 stools; wood stock builds (fine, for the holiday boost).
 - The deposit counts as cash because it is 3 months. Net loss on Day 2 is (965); balance sheet totals 110,095. Full figures in `day-two/NUMBERS.md`.
 - Statements must reconcile and be shown reconciling: loss -> equity, closing cash = balance sheet cash, loss -> operating cash, trial balance debits = credits.
 - Open wording checks: "true and fair view" is UK/AU; bank confirmation is stronger evidence than a client-supplied statement; "GST" and "super" are Australian terms.

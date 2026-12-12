@@ -15,7 +15,7 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 | 5 | The first wood delivery from Tom's Timber ($100 + GST 10; 900 kg still to come = commitment note). **5A story** out/s05a.mp4, **5B books** out/s05b.mp4 | **BUILT, awaiting review** |
 | 6 | Rent ($200 + 20 GST, paid to Mrs Lee the landlord) and electricity ($40 + 4 GST, Sparky Power). **6A story** out/s06a.mp4, **6B books** out/s06b.mp4 | **BUILT, awaiting review** |
 | 7 | Workshop supplies at DIY King ($10 + GST 1), plus the sausage sizzle (personal, not in the books). **7A story** out/s07a.mp4, **7B books** out/s07b.mp4 | **BUILT, awaiting review** |
-| 8 | Making the first stools (50 stools, 10 kg wasted, 40 kg left) | to guide |
+| 8 | Making the first stools: George experiments (10 kg of test stools = R&D expenses), then 50 stools, 40 kg left. **8A story** out/s08a.mp4, **8B books** out/s08b.mp4 | **BUILT, awaiting review** |
 | 9 | Interest in and out ($28 loan interest (27.50 rounded, to confirm), $200 deposit interest added to deposit) | to guide |
 | 10 | The machine starts to wear (depreciation $167) | to guide |
 | 11 | From journal to general ledger (13 entries, 20 accounts) | to guide. **Money tracker appears here**, showing the running total as entries post |
@@ -42,6 +42,11 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 - Carpenter has a big moustache and beard like a dwarf blacksmith (outfit `carpenter` in toon/engine/people.js).
 - Handshake outside the office; June pays $500 up front. Keep it simple: $500 per month.
 - Books (2B): new accounts (6000 Wages, 6010 Super expense, 2200 Super payable, 3100 Profit for the year), journal entry (Dr wages 500 / Cr bank 500; Dr super expense 60 / Cr super payable 60), income statement (loss 560), flow into equity as profit for the year (100,000 - 560 = 99,440), balance sheet (39,500 + 60,000 = 99,500 = 60 + 99,440).
+
+## Scene 8 - The first stools (BUILT, awaiting review)
+User steer (2026-12-12): the 10 kg comes from George experimenting to find the best stool; the account is **R&D expenses** (6060).
+**8A story (toon), about 35 s**: title "The first stools / FINDING THE BEST STOOL" -> George loads wood; test stools come out too wobbly, too tall, too tiny, each crossed out and dropped in the R&D bin ("10 kg research") -> the good one gets a green tick -> the run: a counter ticks to 50 as a grid of stools fills -> June walks in; "40 kg left" on the pallet.
+**8B books (sketchnote), about 75 s**: new accounts 1410 Finished goods (asset), 6060 R&D expenses (expense); Dr Finished goods 50 / Cr Raw materials 50 ("wood now in the stools: still an asset"); Dr R&D expenses 10 / Cr Raw materials 10 ("test stools in the bin: nothing left to own"); inventory panel raw materials 100 -> 40, finished goods 0 -> 50, $1 of wood per stool (simplified: labour and power stay as expenses); income statement R&D 10, expenses 970, loss (970), "the 50 stools: not an expense until sold (Day 3)", one-line note that research is always an expense and some development can be an asset; balance sheet 110,090 both sides (raw materials 40, finished goods 50, equity 99,030).
 
 ## Scene 7 - Workshop supplies at DIY King (BUILT, awaiting review)
 User steer (2026-12-12): open with "Apparently, you need more than wood to make a stool. Let's go shopping."; June and George shop together at **DIY King**; after shopping, "don't forget the snags!" at **King's Sizzling Sausage** (a nod to the hardware-store sausage sizzle; no real brand on screen). In the books the sausages are a **personal expense, not recorded** (June paid with her own money).

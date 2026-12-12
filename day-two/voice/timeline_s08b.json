@@ -1,0 +1,1041 @@
+{
+ "lines": [
+  {
+   "id": "c1",
+   "t0": 1.4,
+   "t1": 10.575,
+   "pieces": [
+    {
+     "text": "To record it, we need two new accounts.",
+     "disp": "To record it, we need two new accounts.",
+     "t0": 1.4,
+     "t1": 3.683
+    },
+    {
+     "text": "Finished goods, an asset, for stools ready to sell.",
+     "disp": "Finished goods, an asset, for stools ready to sell.",
+     "t0": 4.183,
+     "t1": 7.202
+    },
+    {
+     "text": "And R and D expenses, for the experiments.",
+     "disp": "And R&D expenses, for the experiments.",
+     "t0": 7.702,
+     "t1": 10.575
+    }
+   ],
+   "words": [
+    [
+     "To",
+     1.4,
+     1.577
+    ],
+    [
+     "record",
+     1.577,
+     1.932
+    ],
+    [
+     "it,",
+     1.932,
+     2.15
+    ],
+    [
+     "we",
+     2.198,
+     2.375
+    ],
+    [
+     "need",
+     2.375,
+     2.641
+    ],
+    [
+     "two",
+     2.641,
+     2.863
+    ],
+    [
+     "new",
+     2.863,
+     3.084
+    ],
+    [
+     "accounts.",
+     3.084,
+     3.575
+    ],
+    [
+     "Finished",
+     4.183,
+     4.644
+    ],
+    [
+     "goods,",
+     4.644,
+     4.984
+    ],
+    [
+     "an",
+     5.059,
+     5.243
+    ],
+    [
+     "asset,",
+     5.243,
+     5.583
+    ],
+    [
+     "for",
+     5.658,
+     5.888
+    ],
+    [
+     "stools",
+     5.888,
+     6.257
+    ],
+    [
+     "ready",
+     6.257,
+     6.58
+    ],
+    [
+     "to",
+     6.58,
+     6.764
+    ],
+    [
+     "sell.",
+     6.764,
+     7.123
+    ],
+    [
+     "And",
+     7.702,
+     7.966
+    ],
+    [
+     "R",
+     7.966,
+     8.124
+    ],
+    [
+     "and",
+     8.124,
+     8.387
+    ],
+    [
+     "D",
+     8.387,
+     8.545
+    ],
+    [
+     "expenses,",
+     8.545,
+     9.064
+    ],
+    [
+     "for",
+     9.178,
+     9.442
+    ],
+    [
+     "the",
+     9.442,
+     9.705
+    ],
+    [
+     "experiments.",
+     9.705,
+     10.418
+    ]
+   ]
+  },
+  {
+   "id": "j1",
+   "t0": 12.275,
+   "t1": 22.813,
+   "pieces": [
+    {
+     "text": "First, the stools.",
+     "disp": "First, the stools.",
+     "t0": 12.275,
+     "t1": 13.431
+    },
+    {
+     "text": "Finished goods go up fifty, on the left.",
+     "disp": "Finished goods go up $50, on the left.",
+     "t0": 13.931,
+     "t1": 16.173
+    },
+    {
+     "text": "Raw materials go down fifty, on the right.",
+     "disp": "Raw materials go down $50, on the right.",
+     "t0": 16.573,
+     "t1": 19.219
+    },
+    {
+     "text": "The wood is now in the stools. It is still an asset.",
+     "disp": "The wood is now in the stools. It is still an asset.",
+     "t0": 19.719,
+     "t1": 22.813
+    }
+   ],
+   "words": [
+    [
+     "First,",
+     12.275,
+     12.61
+    ],
+    [
+     "the",
+     12.683,
+     12.91
+    ],
+    [
+     "stools.",
+     12.91,
+     13.337
+    ],
+    [
+     "Finished",
+     13.931,
+     14.358
+    ],
+    [
+     "goods",
+     14.358,
+     14.657
+    ],
+    [
+     "go",
+     14.657,
+     14.828
+    ],
+    [
+     "up",
+     14.828,
+     14.999
+    ],
+    [
+     "fifty,",
+     14.999,
+     15.314
+    ],
+    [
+     "on",
+     15.383,
+     15.554
+    ],
+    [
+     "the",
+     15.554,
+     15.768
+    ],
+    [
+     "left.",
+     15.768,
+     16.1
+    ],
+    [
+     "Raw",
+     16.573,
+     16.816
+    ],
+    [
+     "materials",
+     16.816,
+     17.35
+    ],
+    [
+     "go",
+     17.35,
+     17.544
+    ],
+    [
+     "down",
+     17.544,
+     17.835
+    ],
+    [
+     "fifty,",
+     17.835,
+     18.194
+    ],
+    [
+     "on",
+     18.272,
+     18.466
+    ],
+    [
+     "the",
+     18.466,
+     18.709
+    ],
+    [
+     "right.",
+     18.709,
+     19.127
+    ],
+    [
+     "The",
+     19.719,
+     19.94
+    ],
+    [
+     "wood",
+     19.94,
+     20.205
+    ],
+    [
+     "is",
+     20.205,
+     20.382
+    ],
+    [
+     "now",
+     20.382,
+     20.603
+    ],
+    [
+     "in",
+     20.603,
+     20.779
+    ],
+    [
+     "the",
+     20.779,
+     21.0
+    ],
+    [
+     "stools.",
+     21.0,
+     21.417
+    ],
+    [
+     "It",
+     21.509,
+     21.686
+    ],
+    [
+     "is",
+     21.686,
+     21.862
+    ],
+    [
+     "still",
+     21.862,
+     22.172
+    ],
+    [
+     "an",
+     22.172,
+     22.349
+    ],
+    [
+     "asset.",
+     22.349,
+     22.729
+    ]
+   ]
+  },
+  {
+   "id": "j2",
+   "t0": 24.513,
+   "t1": 36.352,
+   "pieces": [
+    {
+     "text": "Then the research.",
+     "disp": "Then the research.",
+     "t0": 24.513,
+     "t1": 25.636
+    },
+    {
+     "text": "The test stools went in the bin, so there is nothing left to own.",
+     "disp": "The test stools went in the bin, so there is nothing left to own.",
+     "t0": 26.136,
+     "t1": 29.594
+    },
+    {
+     "text": "That wood becomes an R and D expense: ten on the left, and raw materials down ten on the right.",
+     "disp": "That wood becomes an R&D expense: $10 on the left, and raw materials down $10 on the right.",
+     "t0": 30.094,
+     "t1": 36.352
+    }
+   ],
+   "words": [
+    [
+     "Then",
+     24.513,
+     24.788
+    ],
+    [
+     "the",
+     24.788,
+     25.017
+    ],
+    [
+     "research.",
+     25.017,
+     25.525
+    ],
+    [
+     "The",
+     26.136,
+     26.343
+    ],
+    [
+     "test",
+     26.343,
+     26.592
+    ],
+    [
+     "stools",
+     26.592,
+     26.923
+    ],
+    [
+     "went",
+     26.923,
+     27.171
+    ],
+    [
+     "in",
+     27.171,
+     27.337
+    ],
+    [
+     "the",
+     27.337,
+     27.544
+    ],
+    [
+     "bin,",
+     27.544,
+     27.782
+    ],
+    [
+     "so",
+     27.834,
+     28.0
+    ],
+    [
+     "there",
+     28.0,
+     28.29
+    ],
+    [
+     "is",
+     28.29,
+     28.455
+    ],
+    [
+     "nothing",
+     28.455,
+     28.828
+    ],
+    [
+     "left",
+     28.828,
+     29.076
+    ],
+    [
+     "to",
+     29.076,
+     29.242
+    ],
+    [
+     "own.",
+     29.242,
+     29.531
+    ],
+    [
+     "That",
+     30.094,
+     30.402
+    ],
+    [
+     "wood",
+     30.402,
+     30.709
+    ],
+    [
+     "becomes",
+     30.709,
+     31.171
+    ],
+    [
+     "an",
+     31.171,
+     31.376
+    ],
+    [
+     "R",
+     31.376,
+     31.53
+    ],
+    [
+     "and",
+     31.53,
+     31.787
+    ],
+    [
+     "D",
+     31.787,
+     31.941
+    ],
+    [
+     "expense:",
+     31.941,
+     32.466
+    ],
+    [
+     "ten",
+     32.582,
+     32.838
+    ],
+    [
+     "on",
+     32.838,
+     33.044
+    ],
+    [
+     "the",
+     33.044,
+     33.3
+    ],
+    [
+     "left,",
+     33.3,
+     33.637
+    ],
+    [
+     "and",
+     33.71,
+     33.967
+    ],
+    [
+     "raw",
+     33.967,
+     34.223
+    ],
+    [
+     "materials",
+     34.223,
+     34.788
+    ],
+    [
+     "down",
+     34.788,
+     35.096
+    ],
+    [
+     "ten",
+     35.096,
+     35.352
+    ],
+    [
+     "on",
+     35.352,
+     35.557
+    ],
+    [
+     "the",
+     35.557,
+     35.814
+    ],
+    [
+     "right.",
+     35.814,
+     36.255
+    ]
+   ]
+  },
+  {
+   "id": "i1",
+   "t0": 38.152,
+   "t1": 45.388,
+   "pieces": [
+    {
+     "text": "So raw materials fall from one hundred to forty.",
+     "disp": "So raw materials fall from $100 to $40.",
+     "t0": 38.152,
+     "t1": 40.986
+    },
+    {
+     "text": "And finished goods rise to fifty, at one dollar of wood per stool.",
+     "disp": "And finished goods rise to $50, at $1 of wood per stool.",
+     "t0": 41.486,
+     "t1": 45.388
+    }
+   ],
+   "words": [
+    [
+     "So",
+     38.152,
+     38.34
+    ],
+    [
+     "raw",
+     38.34,
+     38.574
+    ],
+    [
+     "materials",
+     38.574,
+     39.089
+    ],
+    [
+     "fall",
+     39.089,
+     39.37
+    ],
+    [
+     "from",
+     39.37,
+     39.651
+    ],
+    [
+     "one",
+     39.651,
+     39.886
+    ],
+    [
+     "hundred",
+     39.886,
+     40.307
+    ],
+    [
+     "to",
+     40.307,
+     40.495
+    ],
+    [
+     "forty.",
+     40.495,
+     40.898
+    ],
+    [
+     "And",
+     41.486,
+     41.72
+    ],
+    [
+     "finished",
+     41.72,
+     42.187
+    ],
+    [
+     "goods",
+     42.187,
+     42.514
+    ],
+    [
+     "rise",
+     42.514,
+     42.795
+    ],
+    [
+     "to",
+     42.795,
+     42.982
+    ],
+    [
+     "fifty,",
+     42.982,
+     43.326
+    ],
+    [
+     "at",
+     43.402,
+     43.589
+    ],
+    [
+     "one",
+     43.589,
+     43.823
+    ],
+    [
+     "dollar",
+     43.823,
+     44.197
+    ],
+    [
+     "of",
+     44.197,
+     44.383
+    ],
+    [
+     "wood",
+     44.383,
+     44.664
+    ],
+    [
+     "per",
+     44.664,
+     44.897
+    ],
+    [
+     "stool.",
+     44.897,
+     45.3
+    ]
+   ]
+  },
+  {
+   "id": "s1",
+   "t0": 47.288,
+   "t1": 58.32,
+   "pieces": [
+    {
+     "text": "Now the income statement.",
+     "disp": "Now the income statement.",
+     "t0": 47.288,
+     "t1": 48.794
+    },
+    {
+     "text": "Only the research is added: ten.",
+     "disp": "Only the research is added: $10.",
+     "t0": 49.294,
+     "t1": 51.508
+    },
+    {
+     "text": "The loss grows to nine hundred and seventy.",
+     "disp": "The loss grows to $970.",
+     "t0": 52.008,
+     "t1": 54.438
+    },
+    {
+     "text": "The fifty stools are not an expense until they are sold.",
+     "disp": "The 50 stools are not an expense until they are sold.",
+     "t0": 54.938,
+     "t1": 58.32
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     47.288,
+     47.52
+    ],
+    [
+     "the",
+     47.52,
+     47.751
+    ],
+    [
+     "income",
+     47.751,
+     48.122
+    ],
+    [
+     "statement.",
+     48.122,
+     48.673
+    ],
+    [
+     "Only",
+     49.294,
+     49.596
+    ],
+    [
+     "the",
+     49.596,
+     49.847
+    ],
+    [
+     "research",
+     49.847,
+     50.351
+    ],
+    [
+     "is",
+     50.351,
+     50.552
+    ],
+    [
+     "added:",
+     50.552,
+     50.985
+    ],
+    [
+     "ten.",
+     51.081,
+     51.431
+    ],
+    [
+     "The",
+     52.008,
+     52.231
+    ],
+    [
+     "loss",
+     52.231,
+     52.499
+    ],
+    [
+     "grows",
+     52.499,
+     52.811
+    ],
+    [
+     "to",
+     52.811,
+     52.989
+    ],
+    [
+     "nine",
+     52.989,
+     53.257
+    ],
+    [
+     "hundred",
+     53.257,
+     53.658
+    ],
+    [
+     "and",
+     53.658,
+     53.881
+    ],
+    [
+     "seventy.",
+     53.881,
+     54.338
+    ],
+    [
+     "The",
+     54.938,
+     55.178
+    ],
+    [
+     "fifty",
+     55.178,
+     55.514
+    ],
+    [
+     "stools",
+     55.514,
+     55.897
+    ],
+    [
+     "are",
+     55.897,
+     56.137
+    ],
+    [
+     "not",
+     56.137,
+     56.377
+    ],
+    [
+     "an",
+     56.377,
+     56.569
+    ],
+    [
+     "expense",
+     56.569,
+     57.001
+    ],
+    [
+     "until",
+     57.001,
+     57.337
+    ],
+    [
+     "they",
+     57.337,
+     57.625
+    ],
+    [
+     "are",
+     57.625,
+     57.864
+    ],
+    [
+     "sold.",
+     57.864,
+     58.238
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "t0": 60.22,
+   "t1": 72.327,
+   "pieces": [
+    {
+     "text": "Now the balance sheet.",
+     "disp": "Now the balance sheet.",
+     "t0": 60.22,
+     "t1": 61.47
+    },
+    {
+     "text": "Raw materials, forty. Finished goods, fifty.",
+     "disp": "Raw materials, $40. Finished goods, $50.",
+     "t0": 61.97,
+     "t1": 64.906
+    },
+    {
+     "text": "Equity falls to ninety nine thousand and thirty.",
+     "disp": "Equity falls to $99,030.",
+     "t0": 65.406,
+     "t1": 68.123
+    },
+    {
+     "text": "Both sides agree: one hundred and ten thousand and ninety.",
+     "disp": "Both sides agree: $110,090.",
+     "t0": 68.623,
+     "t1": 72.327
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     60.22,
+     60.432
+    ],
+    [
+     "the",
+     60.432,
+     60.644
+    ],
+    [
+     "balance",
+     60.644,
+     61.025
+    ],
+    [
+     "sheet.",
+     61.025,
+     61.39
+    ],
+    [
+     "Raw",
+     61.97,
+     62.223
+    ],
+    [
+     "materials,",
+     62.223,
+     62.763
+    ],
+    [
+     "forty.",
+     62.881,
+     63.317
+    ],
+    [
+     "Finished",
+     63.413,
+     63.919
+    ],
+    [
+     "goods,",
+     63.919,
+     64.293
+    ],
+    [
+     "fifty.",
+     64.375,
+     64.811
+    ],
+    [
+     "Equity",
+     65.406,
+     65.772
+    ],
+    [
+     "falls",
+     65.772,
+     66.091
+    ],
+    [
+     "to",
+     66.091,
+     66.274
+    ],
+    [
+     "ninety",
+     66.274,
+     66.639
+    ],
+    [
+     "nine",
+     66.639,
+     66.913
+    ],
+    [
+     "thousand",
+     66.913,
+     67.37
+    ],
+    [
+     "and",
+     67.37,
+     67.598
+    ],
+    [
+     "thirty.",
+     67.598,
+     68.029
+    ],
+    [
+     "Both",
+     68.623,
+     68.924
+    ],
+    [
+     "sides",
+     68.924,
+     69.274
+    ],
+    [
+     "agree:",
+     69.274,
+     69.705
+    ],
+    [
+     "one",
+     69.799,
+     70.05
+    ],
+    [
+     "hundred",
+     70.05,
+     70.5
+    ],
+    [
+     "and",
+     70.5,
+     70.75
+    ],
+    [
+     "ten",
+     70.75,
+     71.001
+    ],
+    [
+     "thousand",
+     71.001,
+     71.501
+    ],
+    [
+     "and",
+     71.501,
+     71.751
+    ],
+    [
+     "ninety.",
+     71.751,
+     72.223
+    ]
+   ]
+  }
+ ],
+ "end": 74.927,
+ "speed": 0.88,
+ "scene": "s08b"
+}

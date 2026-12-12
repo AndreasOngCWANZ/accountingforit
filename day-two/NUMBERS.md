@@ -18,15 +18,15 @@ Assumptions: GST 10% on purchases (not wages, not interest). Deposit earns 4% a 
 | 9 | Workshop supplies, DIY King, 10 + GST 1 | Supplies 10; GST receivable 1 | Transaction 11 |
 | 10 | Loan interest (11,000 x 3% / 12 = 27.50, rounded) | Interest expense 28 | Transaction 28 |
 | 11 | Deposit interest (60,000 x 4% / 12), capitalised | Deposit 200 | Interest income 200 |
-| 12 | Production: 50 kg into 50 stools, 10 kg wasted, 40 kg left | Finished goods 50; Wastage expense 10 | Raw materials 60 |
+| 12 | Production: 50 kg into 50 stools, 10 kg used in George's test stools (R&D), 40 kg left | Finished goods 50; R&D expenses 10 | Raw materials 60 |
 | 13 | Depreciation (10,000 / 5 yrs / 12) | Depreciation expense 167 | Accumulated depreciation 167 |
 
 ## Trial balance (each side 111,427)
-Debits: Transaction 38,922; Deposit 60,200; GST receivable 1,050; Raw materials 40; Finished goods 50; Machinery 10,000; Wages 500; Super 60; Training 150; Electricity 40; Rent 200; Supplies 10; Depreciation 167; Loan interest 28; Wastage 10.
+Debits: Transaction 38,922; Deposit 60,200; GST receivable 1,050; Raw materials 40; Finished goods 50; Machinery 10,000; Wages 500; Super 60; Training 150; Electricity 40; Rent 200; Supplies 10; Depreciation 167; Loan interest 28; R&D expenses 10.
 Credits: Loan 11,000; Super payable 60; Share capital 100,000; Interest income 200; Accumulated depreciation 167.
 
 ## Income statement
-Interest income 200; expenses 1,165 (wages 500, super 60, training 150, electricity 40, rent 200, depreciation 167, supplies 10, wastage 10, loan interest 28). **Net loss (965).**
+Interest income 200; expenses 1,165 (wages 500, super 60, training 150, electricity 40, rent 200, depreciation 167, supplies 10, R&D 10, loan interest 28). **Net loss (965).**
 
 ## Statement of changes in equity
 Share capital 0 -> +100,000 = 100,000. Retained earnings 0 -> (965) = (965). Total 99,035.
@@ -36,7 +36,7 @@ Assets 110,095: Transaction 38,922; Deposit 60,200; GST receivable 1,050; Raw ma
 Liabilities 11,060: Loan 11,000; Super payable 60. Equity 99,035.
 
 ## Money out of the transaction account: 1,078 (+200 interest into deposit)
-Became expenses 938 (cash expenses 928 + wood wasted 10), inventory 90, GST claim 50. The other 1,000 of GST claim was paid by the loan. Non-cash expenses: super 60, depreciation 167.
+Became expenses 938 (cash expenses 928 + wood used in R&D test stools 10), inventory 90, GST claim 50. The other 1,000 of GST claim was paid by the loan. Non-cash expenses: super 60, depreciation 167.
 
 ## Cash flow statement (held for Day 4)
 To re-derive on Day 4: the bank paid the seller directly, so the machine and loan are a non-cash transaction (a note, not investing or financing cash flows), unless we choose to show it gross for teaching. Closing cash 99,122 (38,922 + 60,200).

@@ -834,8 +834,62 @@ function scene07a(ctx, t) {
   blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
 }
 
+// ================================================================ SCENE 8A: George experiments, then makes 50 stools
+function crossMark(ctx, x, y, k) { if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ink(ctx, [[-40, -40], [40, 40]], 12, { seed: 1300, color: PAL.coral, taper: false }); ink(ctx, [[40, -40], [-40, 40]], 12, { seed: 1301, color: PAL.coral, taper: false }); ctx.restore(); }
+function binBox(ctx, x, y, fill) {
+  shape(ctx, [[x - 100, y - 150], [x + 100, y - 150], [x + 84, y], [x - 84, y]], { fill: PAL.blueD, line: 4.5, seed: 1310, grain: 0.35 });
+  if (fill > 0) for (let i = 0; i < Math.round(fill * 7); i++) ink(ctx, [[x - 70 + (i * 37) % 130, y - 150 - 6 - (i % 3) * 8], [x - 30 + (i * 53) % 110, y - 150 - 16 - (i % 2) * 10]], 9, { seed: 1311 + i, color: i % 2 ? PAL.kraft : PAL.kraftL, taper: false });
+  text(ctx, 'R&D', x, y - 60, { font: '40px Slab', fill: PAL.white, align: 'center' });
+}
+function scene08a(ctx, t) {
+  const tX = ls('x1'), tEnd = TL.end, cut1 = tX - 0.9;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, 'The first stools', 'FINDING THE BEST STOOL', 'DAY 2'); blockCut(ctx, t, cut1); return; }
+  const tWb = wt('x1', 'wobbly'), tTl = wt('x1', 'tall'), tTn = wt('x1', 'tiny'), tTen = wt('x1', 'Ten'), tF = wt('r1', 'finds'), tOne = wt('r1', 'One'), tFif = wt('r1', 'Fifty'), tW = ls('w1');
+  const run = t > tX + 0.6 && t < tW - 0.2;
+  ctx.save(); camT(ctx, { x: lerp(960, 980, seg(t, cut1, tEnd)), y: lerp(540, 520, seg(t, tW - 0.6, tW + 1)), z: lerp(1.0, 0.96, eio(seg(t, tW - 0.6, tW + 1))) });
+  room(ctx, t, { stool: false });
+  belt(ctx, t, 100, 760, 826, run, 710); belt(ctx, t, 1160, 1840, 826, run, 730);
+  // the pallet: 100 kg, down to 40 kg at the end
+  const layers = t > tFif + 1.5 ? 2 : 3;
+  for (let i = 0; i < layers; i++) shape(ctx, rrect(150 + (i % 2) * 10, FY - 34 * (i + 1), 260, 34, 6), { fill: i % 2 ? PAL.kraftL : PAL.kraft, line: 3.4, seed: 1081 + i, grain: 0.4 });
+  if (run) for (let i = 0; i < 3; i++) { const x = 440 + ((t - tX) * 150 + i * 110) % 320; plank(ctx, x, 824, 750 + i * 4); }
+  machine(ctx, t, run, { press: false });
+  // the bin of test stools
+  const nb = (t > tWb + 1.2) + (t > tTl + 1.2) + (t > tTn + 1.2);
+  binBox(ctx, 1300, FY + 4, nb / 3);
+  tag(ctx, 1300, 650, back(seg(t, tTen - 0.1, tTen + 0.5), 1.6), '10 kg', 'research', { w: 200, seed: 1320, rot: -0.05 });
+  // three test stools, each crossed out and dropped in the bin
+  [[tWb, 'w'], [tTl, 't'], [tTn, 's']].forEach(([t0, kind], i) => {
+    const u = seg(t, t0 - 0.6, t0), drop = seg(t, t0 + 0.6, t0 + 1.2); if (u <= 0 || drop >= 1) return;
+    const x = lerp(1180, 1460, eo(u)) - drop * 160, y = 822 + Math.sin(drop * Math.PI) * -80 + drop * 60;
+    ctx.save(); ctx.translate(x, y);
+    if (kind === 'w') ctx.rotate(Math.sin(t * 14) * 0.2);
+    const sx = kind === 's' ? 0.38 : 0.6, sy = kind === 't' ? 1.25 : kind === 's' ? 0.38 : 0.6;
+    ctx.scale(sx, sy); stool(ctx, 0, 0, 1, t, false); ctx.restore();
+    crossMark(ctx, 1460, 640, back(seg(t, t0, t0 + 0.3), 2) * (drop > 0 ? 1 - drop : 1));
+  });
+  // the good one: a green tick
+  const kg = seg(t, tF - 0.4, tF + 0.3);
+  if (kg > 0 && t < tOne + 0.4) { stool(ctx, lerp(1180, 1460, eo(kg)), 822, 0.7, t, false); tick(ctx, 1600, 560, 1.2, seg(t, tF, tF + 0.5)); }
+  // the run: stools ride out, a grid of finished stools fills up, a counter ticks to 50
+  const n = t < tFif - 0.6 ? (t > tOne ? 1 : 0) : Math.min(50, 1 + Math.floor(49 * eio(seg(t, tFif - 0.6, tW - 0.4))));
+  if (run && t > tOne) for (let i = 0; i < 3; i++) { const u = ((t - tOne) * 0.5 + i / 3) % 1; stool(ctx, lerp(1180, 1820, u), 822, 0.42, t, false); }
+  for (let k = 0; k < n; k++) { const c = k % 10, r = Math.floor(k / 10); stool(ctx, 1460 + c * 42 + (r % 2) * 10, 760 - r * 64, 0.3, t, false); }
+  if (n > 0) badge(ctx, 1770, 300, 1, String(n), { r: 110, size: 72, dy: 24, seed: 1321 });
+  if (n === 50 && t < tW + 1) sparkles(ctx, t, 1770, 300, tW - 0.4, 8, 160);
+  // George at the machine; June comes in at the end
+  const g = { ...GEORGE, x: 520, dir: 1 }, k = Math.sin(t * 5);
+  person(ctx, g, t, { face: t > tWb - 0.2 && t < tF - 0.3 ? 'focus' : 'happy', look: [4, 0], armF: run ? ik(g, 'F', 600 + 30 * (k > 0), 790) : REST_F, armB: { a1: 2.25, a2: -1.45 }, handB: 'grip', prop: { kind: 'hammer', hand: 'B', rot: -0.4 } });
+  const jw = eio(seg(t, tW - 0.4, tW + 1.4));
+  if (jw > 0) person(ctx, { ...JUNE, x: lerp(-120, 670, jw), dir: 1 }, t, { face: 'happy', look: [4, -2] });
+  tag(ctx, 280, 760, back(seg(t, wt('w1', 'forty') - 0.1, wt('w1', 'forty') + 0.5), 1.6), '40 kg left', null, { w: 260, size: 40, seed: 1322, rot: 0.04 });
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+  blockCut(ctx, t, cut1);
+}
+
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);
