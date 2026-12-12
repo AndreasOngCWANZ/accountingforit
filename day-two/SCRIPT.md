@@ -10,8 +10,8 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 |---|---|---|
 | 1 | Where will the money go? | **APPROVED** (out/scene01.mp4) |
 | 2 | Hiring a new carpenter. **2A story** (title page, vacancy sign, handshake outside the office, $500 paid up front): built, out/scene02a.mp4. **2B books** (new accounts, journal entry, income statement, profit for the year in equity, balance sheet): built, out/scene02b.mp4 | **APPROVED** |
-| 3 | Sending him to training ($150 + GST 15, expense). **3A story** (Stool Academy, Universal Stool Maker, stool comes out, he sits and smiles, $150 paid with ka-ching): out/scene03a.mp4. **3B books** (invoice, new accounts 6020 and 1300, journal, income statement loss 710, equity 99,290, balance sheet 99,350): out/scene03b.mp4 | **BUILT, awaiting review** (user liked the flow) |
-| 4 | Buying the machine ($10,000 loan 3%, GST $1,000) | to guide |
+| 3 | Sending him to training ($150 + GST 15, expense). **3A story** (Stool Academy, Universal Stool Maker, stool comes out, he sits and smiles, $150 paid with ka-ching): out/scene03a.mp4. **3B books** (invoice, new accounts 6020 and 1300, journal, income statement loss 710, equity 99,290, balance sheet 99,350): out/scene03b.mp4 | **APPROVED** (user will supply the clip) |
+| 4 | Buying the machine with a bank loan. **4A story**, **4B books** (see below) | **PROPOSED**, awaiting the user's steer |
 | 5 | The first wood delivery ($100 + GST 10; 9 deliveries to come = note) | to guide |
 | 6 | Rent ($200) and electricity ($40), plus GST | to guide |
 | 7 | Workshop supplies at DIY King ($10 + GST 1) | to guide |
@@ -42,3 +42,22 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 - Carpenter has a big moustache and beard like a dwarf blacksmith (outfit `carpenter` in toon/engine/people.js).
 - Handshake outside the office; June pays $500 up front. Keep it simple: $500 per month.
 - Books (2B): new accounts (6000 Wages, 6010 Super expense, 2200 Super payable, 3100 Profit for the year), journal entry (Dr wages 500 / Cr bank 500; Dr super expense 60 / Cr super payable 60), income statement (loss 560), flow into equity as profit for the year (100,000 - 560 = 99,440), balance sheet (39,500 + 60,000 = 99,500 = 60 + 99,440).
+
+## Scene 4 - Buying the machine (PROPOSED, not approved)
+User steer: the machine costs a lot, so borrow from the bank instead of spending our own money for now.
+
+**4A story (toon), about 30 s**
+1. Title page "Time to buy the machine".
+2. The Universal Stool Maker (scene 3 design) with a price tag: $10,000 + $1,000 GST. June checks her bank card and frowns.
+3. Bank of Promises counter: a banker slides over a loan paper "Loan $10,000, 3% a year". June signs.
+4. The bank pays the seller $10,000 (arrow from the bank, not from June). June pays the $1,000 GST herself (ka-ching).
+5. The machine is wheeled into the workshop; the carpenter pats it.
+
+Narration: "Time to buy the machine." / "The Universal Stool Maker costs ten thousand dollars, plus one thousand dollars GST. That is a lot to spend at once." / "So June borrows from the Bank of Promises. Ten thousand dollars, at three percent a year. She signs the loan." / "The bank pays the ten thousand. June pays the one thousand dollars GST herself." / "The machine arrives at the workshop."
+
+**4B books (sketchnote), about 60 s**
+- New accounts: 1600 Machinery (asset), 2300 Bank loan (liability).
+- Journal: Dr Machinery 10,000; Dr GST receivable 1,000; Cr Bank loan 10,000; Cr Transaction account 1,000. Debits 11,000 = credits 11,000.
+- Income statement unchanged, loss stays (710): the machine is an asset, not an expense. It wears out later (depreciation, scene 10); interest ($25 a month) comes in scene 9.
+- Equity unchanged 99,290.
+- Balance sheet: transaction 38,335 + deposit 60,000 + GST receivable 1,015 + machinery 10,000 = 109,350; loan 10,000 + super payable 60 + equity 99,290 = 109,350.
