@@ -14,7 +14,7 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 | 4 | Buying the machine with an $11,000 bank loan. **4A story** out/scene04a.mp4, **4B books** out/scene04b.mp4 | **APPROVED, locked** (2026-12-12) |
 | 5 | The first wood delivery from Tom's Timber ($100 + GST 10; 900 kg still to come = commitment note). **5A story** out/s05a.mp4, **5B books** out/s05b.mp4 | **BUILT, awaiting review** |
 | 6 | Rent ($200 + 20 GST, paid to Mrs Lee the landlord) and electricity ($40 + 4 GST, Sparky Power). **6A story** out/s06a.mp4, **6B books** out/s06b.mp4 | **BUILT, awaiting review** |
-| 7 | Workshop supplies at DIY King ($10 + GST 1) | to guide |
+| 7 | Workshop supplies at DIY King ($10 + GST 1), plus the sausage sizzle (personal, not in the books). **7A story** out/s07a.mp4, **7B books** out/s07b.mp4 | **BUILT, awaiting review** |
 | 8 | Making the first stools (50 stools, 10 kg wasted, 40 kg left) | to guide |
 | 9 | Interest in and out ($28 loan interest (27.50 rounded, to confirm), $200 deposit interest added to deposit) | to guide |
 | 10 | The machine starts to wear (depreciation $167) | to guide |
@@ -42,6 +42,11 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 - Carpenter has a big moustache and beard like a dwarf blacksmith (outfit `carpenter` in toon/engine/people.js).
 - Handshake outside the office; June pays $500 up front. Keep it simple: $500 per month.
 - Books (2B): new accounts (6000 Wages, 6010 Super expense, 2200 Super payable, 3100 Profit for the year), journal entry (Dr wages 500 / Cr bank 500; Dr super expense 60 / Cr super payable 60), income statement (loss 560), flow into equity as profit for the year (100,000 - 560 = 99,440), balance sheet (39,500 + 60,000 = 99,500 = 60 + 99,440).
+
+## Scene 7 - Workshop supplies at DIY King (BUILT, awaiting review)
+User steer (2026-12-12): open with "Apparently, you need more than wood to make a stool. Let's go shopping."; June and George shop together at **DIY King**; after shopping, "don't forget the snags!" at **King's Sizzling Sausage** (a nod to the hardware-store sausage sizzle; no real brand on screen). In the books the sausages are a **personal expense, not recorded** (June paid with her own money).
+**7A story (toon), about 33 s**: title "Let's go shopping" -> DIY King shopfront (crown sign), glue, sandpaper and screws pop up, receipt $10 + $1 GST = $11, card $38,961 -> $38,950 -> King's Sizzling Sausage stall, "SNAGS!", June pays with her own money (tag "June's own money, not the company card"), both hold a sausage -> workshop: supplies on a shelf by the machine and wood, George rubs his hands.
+**7B books (sketchnote), about 71 s**: new account 6050 Workshop supplies (expense); Dr Workshop supplies 10, Dr GST receivable 1 / Cr Transaction 11; NOT IN THE BOOKS card (2 sausages, June's own money, a PERSONAL expense, the company is not June); income statement expenses 960 (was 950), loss (960); balance sheet 110,100 both sides (transaction 38,950, GST receivable 1,050, equity 99,040); teaser "next: George makes the first stools".
 
 ## Scene 6 - Rent and electricity (BUILT, awaiting review)
 User steer (2026-12-12): rent and power before making the stools (order does not change the numbers: only wood goes into stool cost); landlord **Mrs Lee**, power company **Sparky Power** (both fictional).

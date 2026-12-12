@@ -741,8 +741,101 @@ function scene06a(ctx, t) {
   blockCut(ctx, t, cut1); blockCut(ctx, t, cut2);
 }
 
+// ================================================================ SCENE 7A: DIY King, and the sausage sizzle
+function crown(ctx, x, y, s) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  shape(ctx, [[-70, 30], [-80, -40], [-40, -5], [0, -60], [40, -5], [80, -40], [70, 30]], { fill: PAL.mustard, line: 4.5, seed: 1200, grain: 0.3 });
+  [[-80, -40], [0, -60], [80, -40]].forEach(([a, b], i) => shape(ctx, ellipse(a, b, 10, 10, 12), { fill: PAL.coral, line: 3, seed: 1201 + i, grain: 0 }));
+  ctx.restore();
+}
+function diyKing(ctx, x, y, t) {   // the hardware store front
+  shape(ctx, rect(x - 520, y - 520, 1040, 520), { fill: PAL.coral, line: 5, seed: 1210, grain: 0.35, shade: [{ pts: [[x + 300, y - 520], [x + 520, y - 520], [x + 520, y], [x + 300, y]], color: PAL.coralD, alpha: 0.5 }] });
+  shape(ctx, rrect(x - 360, y - 660, 720, 120, 18), { fill: PAL.white, line: 5, seed: 1211, grain: 0.2 });
+  text(ctx, 'DIY KING', x + 40, y - 574, { font: '84px Slab', fill: PAL.coral, plate: PAL.coralD, off: [4, 4], align: 'center', maxW: 520 });
+  crown(ctx, x - 270, y - 610, 0.7);
+  shape(ctx, rect(x - 110, y - 300, 220, 300), { fill: SKY, line: 4.5, seed: 1212, grain: 0.25 });
+  ink(ctx, [[x, y - 300], [x, y]], 4, { seed: 1213 });
+  [[-380, -330], [250, -330]].forEach(([dx, dy], i) => { shape(ctx, rrect(x + dx, y + dy, 150, 150, 12), { fill: PAL.mustardL, line: 4, seed: 1214 + i, grain: 0.25 }); });
+}
+function supplies(ctx, x, y, k) {   // glue, sandpaper, a box of screws
+  if (k[0] > 0) { ctx.save(); ctx.translate(x - 70, y); ctx.scale(k[0], k[0]); shape(ctx, rrect(-22, -80, 44, 80, 10), { fill: PAL.white, line: 3.6, seed: 1220, grain: 0.2 }); shape(ctx, [[-8, -80], [8, -80], [0, -104]], { fill: PAL.coral, line: 3, seed: 1221 }); text(ctx, 'GLUE', 0, -34, { font: '600 16px Jost', fill: PAL.ink, align: 'center' }); ctx.restore(); }
+  if (k[1] > 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(-0.1); ctx.scale(k[1], k[1]); shape(ctx, rect(-36, -60, 72, 60), { fill: PAL.mustardD, line: 3.6, seed: 1222, grain: 0.7 }); ctx.restore(); }
+  if (k[2] > 0) { ctx.save(); ctx.translate(x + 80, y); ctx.scale(k[2], k[2]); shape(ctx, rect(-34, -44, 68, 44), { fill: PAL.blueL, line: 3.6, seed: 1223, grain: 0.2 }); for (let i = 0; i < 3; i++) ink(ctx, [[-20 + i * 18, -34], [-20 + i * 18, -10]], 3, { seed: 1224 + i, taper: false }); ctx.restore(); }
+}
+function sausage(ctx, x, y, s = 1) {   // a sausage in a slice of bread
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.rotate(-0.2);
+  shape(ctx, rrect(-50, -14, 100, 30, 12), { fill: PAL.paperD, line: 3.4, seed: 1230, grain: 0.3 });
+  shape(ctx, rrect(-56, -26, 112, 22, 11), { fill: PAL.brownL, line: 3.4, seed: 1231, grain: 0.2 });
+  ink(ctx, [[-40, -16], [40, -18]], 3, { seed: 1232, color: PAL.coral, taper: false });
+  ctx.restore();
+}
+function sizzleStall(ctx, x, y, t) {
+  [[-260, 0], [260, 0]].forEach(([dx], i) => ink(ctx, [[x + dx, y - 360], [x + dx, y]], 12, { seed: 1240 + i, taper: false, color: PAL.brown }));
+  for (let i = 0; i < 6; i++) shape(ctx, [[x - 300 + i * 100, y - 420], [x - 200 + i * 100, y - 420], [x - 200 + i * 100, y - 360], [x - 300 + i * 100, y - 360]], { fill: i % 2 ? PAL.white : PAL.coral, line: 3.4, seed: 1242 + i, grain: 0.3 });
+  shape(ctx, rrect(x - 300, y - 520, 600, 96, 16), { fill: PAL.mustard, line: 4.5, seed: 1250, grain: 0.3 });
+  text(ctx, "KING'S SIZZLING SAUSAGE", x, y - 458, { font: '40px Slab', fill: PAL.ink, align: 'center', maxW: 560 });
+  shape(ctx, rect(x - 280, y - 200, 560, 200), { fill: PAL.blue, line: 4.5, seed: 1251, grain: 0.35 });
+  shape(ctx, rrect(x - 240, y - 236, 480, 40, 8), { fill: '#3C3F4A', line: 4, seed: 1252, grain: 0.2 });
+  for (let i = 0; i < 5; i++) shape(ctx, rrect(x - 200 + i * 84, y - 254, 64, 20, 10), { fill: PAL.brownL, line: 3, seed: 1253 + i, grain: 0.2 });
+  for (let i = 0; i < 4; i++) { const u = ((t * 0.6 + i / 4) % 1); shape(ctx, ellipse(x - 150 + i * 100 + Math.sin(u * 6 + i) * 14, y - 270 - u * 120, 16 + u * 24, 16 + u * 24, 16), { fill: PAL.white, line: 0, grain: 0.1, off: [0, 0], alpha: (1 - u) * 0.8 }); }
+}
+function scene07a(ctx, t) {
+  const tS = ls('s1'), tZ = ls('z1'), tD = ls('d1'), tEnd = TL.end;
+  const cut1 = tS - 0.9, cut2 = tZ - 0.8, cut3 = tD - 0.8;
+  if (t < cut1 + 0.45) titleCard(ctx, t, "Let's go shopping", 'WORKSHOP SUPPLIES', 'DAY 2');
+  else if (t < cut2 + 0.45) {
+    const tTen = wt('s1', 'Ten');
+    ctx.save(); camT(ctx, { x: lerp(960, 990, seg(t, cut1, cut2)), y: 540, z: 1.04 });
+    plane(ctx, rect(-80, -80, W + 160, FY + 80), SKY, { grain: 0.25 });
+    plane(ctx, rect(-80, FY, W + 160, H - FY + 120), PAL.paperDD, { grain: 0.35 });
+    ink(ctx, [[-60, FY], [W + 60, FY]], 5, { seed: 9, breaks: 0.35, color: PAL.kraftD });
+    diyKing(ctx, 700, FY, t);
+    const j = { ...JUNE, x: 1240, dir: -1 }, g = { ...GEORGE, x: 1560, dir: -1 };
+    const kG = back(seg(t, wt('s1', 'glue') - 0.1, wt('s1', 'glue') + 0.4), 1.6), kP = back(seg(t, wt('s1', 'sandpaper') - 0.1, wt('s1', 'sandpaper') + 0.4), 1.6), kS = back(seg(t, wt('s1', 'screws') - 0.1, wt('s1', 'screws') + 0.4), 1.6);
+    person(ctx, g, t, { face: 'happy', look: [-4, 0], armF: ik(g, 'F', 1440, 700), handF: 'flat', armB: { a1: 2.25, a2: -1.45 }, handB: 'grip', prop: { kind: 'hammer', hand: 'B', rot: -0.4 } });
+    supplies(ctx, 1440, 700, [kG, kP, kS]);
+    const paying = t > tTen - 0.6;
+    person(ctx, j, t, { face: 'happy', look: [-4, 0], armF: paying ? ik(j, 'F', 1100, 640) : REST_F, handF: 'grip' });
+    bankCard(ctx, 1080, 620, back(seg(t, tTen - 0.6, tTen), 1.4), 0.06, t > tTen + 0.4 ? '$38,950' : '$38,961');
+    bill(ctx, 1770, 250, back(seg(t, tTen - 0.2, tTen + 0.4), 1.4) * 0.8, { head: 'DIY KING', color: PAL.coral, lines: [['Supplies', '$10'], ['GST', '$1']], total: '$11', seed: 1260, rot: 0.05 });
+    ctx.restore();
+  } else if (t < cut3 + 0.45) {
+    const tSn = wt('z1', 'snags'), tBuy = wt('z1', 'buys'), tOwn = wt('z1', 'own');
+    ctx.save(); camT(ctx, { x: lerp(960, 1000, seg(t, cut2, cut3)), y: 540, z: 1.04 });
+    plane(ctx, rect(-80, -80, W + 160, FY + 80), SKY, { grain: 0.25 });
+    rays(ctx, 1700, 160, 22, 700, PAL.white, { rot: twos(t) * 0.03, alpha: 0.18 });
+    plane(ctx, rect(-80, FY, W + 160, H - FY + 120), PAL.paperDD, { grain: 0.35 });
+    ink(ctx, [[-60, FY], [W + 60, FY]], 5, { seed: 9, breaks: 0.35, color: PAL.kraftD });
+    sizzleStall(ctx, 760, FY, t);
+    const j = { ...JUNE, x: 1240, dir: -1 }, g = { ...GEORGE, x: 1560, dir: -1 }, got = t > tBuy + 0.8;
+    person(ctx, g, t, { face: t > tSn - 0.2 ? 'wow' : 'happy', look: [-4, 0], armF: got ? ik(g, 'F', 1470, 600) : REST_F, handF: 'grip', armB: { a1: 2.25, a2: -1.45 }, handB: 'grip', prop: { kind: 'hammer', hand: 'B', rot: -0.4 } });
+    if (got) sausage(ctx, 1470, 590, 0.9);
+    person(ctx, j, t, { face: 'happy', look: [-4, 0], armF: t > tBuy - 0.4 ? ik(j, 'F', 1130, 640) : REST_F, handF: 'grip' });
+    if (t > tBuy - 0.2 && !got) shape(ctx, ellipse(1120, 630, 18, 18, 16), { fill: PAL.mustard, line: 3.4, seed: 1262, grain: 0 });
+    if (got) sausage(ctx, 1130, 630, 0.9);
+    badge(ctx, 1680, 300, back(seg(t, tSn - 0.2, tSn + 0.4), 1.8), 'SNAGS!', { r: 130, size: 44, dy: 14, seed: 1263, rot: -0.08 });
+    tag(ctx, 1230, 210, back(seg(t, tBuy + 0.6, tBuy + 1.2), 1.6), "June's own money", 'not the company card', { w: 380, seed: 1264, rot: -0.04 });
+    ctx.restore();
+  } else {
+    const tGl = wt('d1', 'glue'), tEv = wt('d1', 'everything');
+    ctx.save(); camT(ctx, { x: lerp(960, 980, seg(t, cut3, tEnd)), y: 540, z: lerp(1.0, 1.04, seg(t, cut3, tEnd)) });
+    room(ctx, t, { stool: false });
+    belt(ctx, t, 100, 760, 826, false, 710); belt(ctx, t, 1160, 1840, 826, false, 730);
+    machine(ctx, t, false, {});
+    for (let i = 0; i < 3; i++) shape(ctx, rrect(150 + (i % 2) * 10, 790 - 34 * (i + 1) + 34, 300, 34, 6), { fill: i % 2 ? PAL.kraftL : PAL.kraft, line: 3.4, seed: 1081 + i, grain: 0.4 });
+    shape(ctx, rrect(1240, 640, 300, 26, 8), { fill: PAL.kraftL, line: 4, seed: 1270, grain: 0.3 });
+    supplies(ctx, 1390, 640, [1, 1, back(seg(t, tGl - 0.2, tGl + 0.3), 1.6)]);
+    const g = { ...GEORGE, x: 1640, dir: -1 }, rub = t > tEv - 0.4, ph = Math.sin(t * 16) * 14;
+    person(ctx, g, t, { face: 'happy', look: [-4, 0], armF: rub ? ik(g, 'F', 1590 + ph, 600) : REST_F, armB: rub ? ik(g, 'B', 1600 - ph, 610) : { a1: 2.25, a2: -1.45 }, handF: 'flat', handB: rub ? 'flat' : 'grip', prop: rub ? undefined : { kind: 'hammer', hand: 'B', rot: -0.4 } });
+    if (rub) sparkles(ctx, t, 1600, 560, tEv - 0.2, 6, 120);
+    ctx.restore();
+    cover(ctx, t, tEnd - 1.6);
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
+}
+
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);
