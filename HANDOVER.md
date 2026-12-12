@@ -14,7 +14,7 @@ A series of short animated videos teaching accounting (later audit) to software 
 | Day 2 scene 1 (where will the money go) | Approved |
 | Day 2 scene 2 (hire a carpenter: 2A story, 2B books) | Approved |
 | Day 2 scene 3 (training: 3A story, 3B books) | Approved (user will supply the clip) |
-| Day 2 scene 4 (machine on an $11,000 loan: 4A story, 4B books) | Built 2026-12-12 in a cloud session with the new ElevenLabs voice, awaiting review |
+| Day 2 scene 4 (machine on an $11,000 loan: 4A story, 4B books) | Built 2026-12-12 in a cloud session (Kokoro af_heart, the new narrator; conveyor belts added), awaiting review |
 | Day 2 scenes 5 to 15 | Not started. The user steers each scene |
 | Music, opening/closing join, credits, deliverables | Not started (done once the episode is finalised) |
 
@@ -45,7 +45,7 @@ Per scene, from `day-two/`:
 
 ## Decisions the user has made (beyond CLAUDE.md)
 - Styles stay Sketchnote (page) and Mid-century Cartoon (story); do not switch.
-- Voice `bm_george`, en-gb, speed 0.88, slow.
+- Voice: Kokoro `af_heart` (en-us, speed 0.88) from Day 2 scene 4 on; earlier scenes used `bm_george`, en-gb, speed 0.88.
 - The carpenter is a stocky dwarf (cap, ginger beard, apron, hammer). Approved.
 - Scene 3 machine: "Universal Stool Maker", conveyor belt in on the left, tall box with a Star Trek style panel, belt out on the right; he loads wood, a stool comes out, he sits on it and smiles, then the camera zooms in and cuts to the books.
 - The money tracker appears at scene 11 (journal to general ledger), not before.

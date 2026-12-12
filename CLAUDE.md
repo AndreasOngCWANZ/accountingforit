@@ -68,7 +68,7 @@ Day 2 money out (journal, general ledger, trial balance, income statement, state
 
 ## Voice over
 
-**From Day 2 scene 4 on (user's choice, 2026-12-12): ElevenLabs voice "Johnny - Authentic, Casual and Warm" (id S3jSeCD6zxApO2SHREet, model eleven_v4), American.** Generate one take per narration line, download the mp3s into `voice/el_<scene>/` with their word times in `words.json`, then `python tools/build_scene_el.py <scene>`. Word times come from ElevenLabs, so they are measured. Scenes 1 to 3 and Day 1 still use Kokoro and may be re-voiced later. The ElevenLabs account ran out of credits on 2026-12-12 (40,000 quota). The Kokoro notes below describe the earlier episodes.
+**Narrator voice decision (user, 2026-12-12): Kokoro `af_heart` (American female, `en-us`, speed 0.88) from Day 2 scene 4 onward**, chosen for a more conversational feel. `tools/build_scene.py` uses it by default (`VOICE=bm_george` gives the old voice). Day 1 and Day 2 scenes 1 to 3 were voiced with `bm_george` and may be re-voiced later for one narrator. ElevenLabs "Johnny" was tried and dropped when the credits ran out (takes kept in `day-two/voice/el_s04/`). `build_scene.py` finds the library and project by itself, so it runs on any machine with `setup.sh deps voice`. The `bm_george` notes below describe the earlier episodes.
 
 - **Engine:** Kokoro TTS via `core/tts/tts.py`, voice **`bm_george`**, language **`en-gb`** (British male), built with `python tools/build_voice.py 0.88` (speed **0.88**: the user wants the pace slow, "not too fast"). Use the library's `.venv` Python.
 - The script lives in `tools/spec.py` as lines (a1.. for act 1, p1.. for the page, b1.. for act 3) with a lead-in pause before each; `build_voice.py` writes `voice/voice.wav` and `timeline.json` with line starts and estimated word times. Pictures key off those words.
@@ -76,7 +76,7 @@ Day 2 money out (journal, general ledger, trial balance, income statement, state
 - Subtitles come from the same timeline (`make_srt.py` -> `subtitles_en.srt`) and are also burned in as washi-slip captions on the page.
 - **Not verified by speech-to-text** (Whisper cannot be downloaded here), so word timing is an estimate. Always say so, and do a listening check when possible.
 - Mix: voice 0 dB, music -8, foley -11, final -14 LUFS. Sound is synthesised (`core/audio/sfx.py`, `sampler.py`, `tools/mix.py`), with silence before key moments such as the green tick stamp. No third-party recordings.
-- Narration style: short plain sentences for engineers, one idea per line, numbers spelled the way they are heard, one narrator voice throughout (ElevenLabs Johnny from Day 2 scene 4).
+- Narration style: short plain sentences for engineers, one idea per line, numbers spelled the way they are heard, one narrator (af_heart) from Day 2 scene 4 on.
 
 ## Story and script craft
 

@@ -468,8 +468,9 @@ function scene04a(ctx, t) {
     rays(ctx, 960, 470, 26, 1100, PAL.mustard, { rot: twos(t) * 0.03, alpha: 0.3 });
     plane(ctx, rect(-80, FY, W + 160, H - FY + 120), PAL.kraft, { grain: 0.35 });
     ink(ctx, [[-60, FY], [W + 60, FY]], 5, { seed: 9, breaks: 0.35, color: PAL.kraftD });
-    shape(ctx, rrect(660, FY - 16, 600, 30, 10), { fill: PAL.coral, line: 4.5, seed: 960, grain: 0.3 });   // the display plinth
-    ctx.save(); ctx.translate(-0, -16); machine(ctx, t, false, {}); ctx.restore();
+    belt(ctx, t, 100, 760, 826, false, 710); belt(ctx, t, 1160, 1840, 826, false, 730);   // wood in on the left, stools out on the right
+    plank(ctx, 200, 824, 750); plank(ctx, 380, 824, 754);
+    machine(ctx, t, false, {});
     badge(ctx, 470, 380, back(seg(t, tTen - 0.2, tTen + 0.5), 1.6), '$10,000', { r: 150, size: 60, seed: 961, rot: -0.08 });
     badge(ctx, 470, 620, back(seg(t, tPlus, tPlus + 0.6), 1.6), '+ $1,000', { r: 110, size: 44, dy: 4, sub: 'GST', fill: PAL.white, seed: 962, rot: 0.06 });
     const j = { ...JUNE, x: 1500, dir: -1 }, worried = t > tLot - 0.2;
@@ -524,8 +525,18 @@ function scene04a(ctx, t) {
     const tA = wt('d1', 'hers') - 0.6, tLn = wt('d1', 'loan'), roll = eio(seg(t, cut4 + 0.3, tA + 1.0)), mx = lerp(1300, 0, roll);
     ctx.save(); camT(ctx, { x: lerp(960, 900, seg(t, cut4, tEnd)), y: 540, z: lerp(1.0, 1.06, seg(t, cut4, tEnd)) });
     room(ctx, t, { stool: false });
-    ctx.save(); ctx.translate(mx, -48); machine(ctx, t, false, {}); ctx.restore();
-    trolley(ctx, 960 + mx, FY + 4, t, roll > 0 && roll < 1);
+    const down = eio(seg(t, tA + 0.9, tA + 1.5)), on = t > tA + 1.9;   // set down off the trolley, then the belts are hooked up
+    const kb = eo(seg(t, tA + 1.4, tA + 2.2));
+    if (kb > 0) {
+      ctx.save(); ctx.translate(760, 0); ctx.scale(kb, 1); ctx.translate(-760, 0); belt(ctx, t, 100, 760, 826, on, 710); ctx.restore();
+      ctx.save(); ctx.translate(1160, 0); ctx.scale(kb, 1); ctx.translate(-1160, 0); belt(ctx, t, 1160, 1840, 826, on, 730); ctx.restore();
+    }
+    if (on) {   // wood rides in, stools ride out
+      for (let i = 0; i < 4; i++) { const x = 120 + ((t - tA - 1.9) * 150 + i * 170) % 640; plank(ctx, x, 824, 750 + i * 4); }
+      for (let i = 0; i < 2; i++) { const u = ((t - tA - 2.4) * 0.3 + i * 0.5) % 1; if (t > tA + 2.4 + i * 1.6) stool(ctx, lerp(1200, 1800, u), 822, 0.5, t, false); }
+    }
+    ctx.save(); ctx.translate(mx, -48 * (1 - down)); machine(ctx, t, on, {}); ctx.restore();
+    if (down < 1) trolley(ctx, 960 + mx + down * 900, FY + 4, t, roll > 0 && roll < 1 || down > 0);
     const c = { ...CARP, x: 1500, dir: -1 }, pat = t > tA + 1.0, ph = Math.abs(Math.sin((t - tA) * 5));
     person(ctx, c, t, { face: 'happy', armF: pat ? ik(c, 'F', 1166, 560 + ph * 26) : REST_F, handF: 'flat', armB: { a1: 2.25, a2: -1.45 }, handB: 'grip', prop: { kind: 'hammer', hand: 'B', rot: -0.4 }, look: [-4, 0] });
     if (pat) sparkles(ctx, t, 1160, 480, tA + 1.2, 6, 120);
