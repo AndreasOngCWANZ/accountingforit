@@ -14,11 +14,11 @@ A series of short animated videos teaching accounting (later audit) to software 
 | Day 2 scene 1 (where will the money go) | Approved |
 | Day 2 scene 2 (hire a carpenter: 2A story, 2B books) | Approved |
 | Day 2 scene 3 (training: 3A story, 3B books) | Approved (user will supply the clip) |
-| Day 2 scene 4 (machine on an $11,000 loan: 4A story, 4B books) | Built 2026-12-12 in a cloud session (Kokoro af_heart, the new narrator; conveyor belts added), awaiting review |
+| Day 2 scene 4 (machine on an $11,000 loan: 4A story, 4B books) | Built 2026-12-12 in a cloud session (Kokoro af_heart, the new narrator; conveyor belts added). **Approved and locked** 2026-12-12 |
 | Day 2 scenes 5 to 15 | Not started. The user steers each scene |
 | Music, opening/closing join, credits, deliverables | Not started (done once the episode is finalised) |
 
-Next step: the user reviews scene 4, then steers **scene 5, the first wood delivery**. Open: confirm loan interest $27.50 a month shown as $28. Remaining scenes are listed in `day-two/SCRIPT.md`.
+Next step: scenes 1 to 3 are being re-voiced with af_heart (one narrator for the episode; `day-two/tools/scene_any.sh` builds any scene on any machine), then the user steers **scene 5, the first wood delivery**. Open: confirm loan interest $27.50 a month shown as $28. Remaining scenes are listed in `day-two/SCRIPT.md`.
 
 ## IMPORTANT: videos are not in git
 `*.mp4` is git-ignored. The repo has the sources, voice wavs, timelines and stills, but **not** the rendered clips (`day-one.mp4`, `day-two/out/scene0*.mp4`, the Bright Rovers opening and closing mp4s). Copy those by hand to the new machine, or re-render:
