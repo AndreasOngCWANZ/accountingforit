@@ -13,7 +13,7 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 | 3 | Sending him to training ($150 + GST 15, expense). **3A story** (Stool Academy, Universal Stool Maker, stool comes out, he sits and smiles, $150 paid with ka-ching): out/scene03a.mp4. **3B books** (invoice, new accounts 6020 and 1300, journal, income statement loss 710, equity 99,290, balance sheet 99,350): out/scene03b.mp4 | **APPROVED** (user will supply the clip) |
 | 4 | Buying the machine with an $11,000 bank loan. **4A story** out/scene04a.mp4, **4B books** out/scene04b.mp4 | **APPROVED, locked** (2026-12-12) |
 | 5 | The first wood delivery from Tom's Timber ($100 + GST 10; 900 kg still to come = commitment note). **5A story** out/s05a.mp4, **5B books** out/s05b.mp4 | **BUILT, awaiting review** |
-| 6 | Rent ($200) and electricity ($40), plus GST | to guide |
+| 6 | Rent ($200 + 20 GST, paid to Mrs Lee the landlord) and electricity ($40 + 4 GST, Sparky Power). **6A story** out/s06a.mp4, **6B books** out/s06b.mp4 | **BUILT, awaiting review** |
 | 7 | Workshop supplies at DIY King ($10 + GST 1) | to guide |
 | 8 | Making the first stools (50 stools, 10 kg wasted, 40 kg left) | to guide |
 | 9 | Interest in and out ($28 loan interest (27.50 rounded, to confirm), $200 deposit interest added to deposit) | to guide |
@@ -42,6 +42,11 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 - Carpenter has a big moustache and beard like a dwarf blacksmith (outfit `carpenter` in toon/engine/people.js).
 - Handshake outside the office; June pays $500 up front. Keep it simple: $500 per month.
 - Books (2B): new accounts (6000 Wages, 6010 Super expense, 2200 Super payable, 3100 Profit for the year), journal entry (Dr wages 500 / Cr bank 500; Dr super expense 60 / Cr super payable 60), income statement (loss 560), flow into equity as profit for the year (100,000 - 560 = 99,440), balance sheet (39,500 + 60,000 = 99,500 = 60 + 99,440).
+
+## Scene 6 - Rent and electricity (BUILT, awaiting review)
+User steer (2026-12-12): rent and power before making the stools (order does not change the numbers: only wood goes into stool cost); landlord **Mrs Lee**, power company **Sparky Power** (both fictional).
+**6A story (toon), about 32 s**: title "Keeping the lights on" -> at the workshop door June pays Mrs Lee $220 ($200 + $20 GST), card $39,225 -> $39,005 -> inside, dark until June flips the switch, the machine hums, the Sparky Power bill slides in ($40 + $4 GST = $44), card -> $38,961 -> both bills stamped USED UP.
+**6B books (sketchnote), about 82 s**: new accounts 6030 Rent, 6040 Electricity (expenses); two entries (Dr Rent 200, GST 20 / Cr Transaction 220; Dr Electricity 40, GST 4 / Cr Transaction 44; 264 = 264); income statement moves this time: expenses 950 (was 710), loss (950); balance sheet 110,110 both sides (transaction 38,961, deposit 60,000, machinery 10,000, raw materials 100, GST receivable 1,049 / loan 11,000, super payable 60, equity 99,050); recap "three kinds of spending": machine ASSET (used for years), wood ASSET (until we use it), rent and power EXPENSE (used up at once).
 
 ## Scene 5 - The first wood delivery (BUILT, awaiting review)
 User steer (2026-12-12): title first; June needs raw materials (timber); she calls her uncle Tom at **Tom's Timber** (June's uncle, white beard, teal cap) and signs an agreement for 1 tonne over 10 months, 100 kg a month at $100 + GST; then the delivery; a **commitment note** in the financial statements. The carpenter is named **George**.

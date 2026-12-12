@@ -679,8 +679,70 @@ function scene05a(ctx, t) {
   blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3); blockCut(ctx, t, cut4);
 }
 
+// ================================================================ SCENE 6A: rent to Mrs Lee, and the Sparky Power bill
+const LEE = { x: 1180, y: FY + 4, s: 0.95, dir: -1, view: 'q', outfit: { ...OUTFITS.june, top: PAL.plum, topD: '#4E2C48', legs: '#565E6B', legsD: '#3E4551', belt: PAL.mustard, hairC: '#CFC8C0', hairStyle: 'bob', neck: 'turtle', glasses: true } };
+function bill(ctx, x, y, k, o) {   // a small bill or receipt: o = { head, color, lines: [[label, amount]], total, stamp }
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(o.rot ?? 0.04); ctx.scale(k, k);
+  shape(ctx, rect(-150, -170, 300, 340), { fill: PAL.white, line: 4.5, seed: o.seed ?? 1100, grain: 0.2, breaks: 0.1 });
+  shape(ctx, rect(-150, -170, 300, 64), { fill: o.color, line: 0, seed: (o.seed ?? 1100) + 1, grain: 0.3 });
+  text(ctx, o.head, 0, -126, { font: '38px Slab', fill: PAL.white, align: 'center', maxW: 270 });
+  o.lines.forEach(([a, b], i) => { text(ctx, a, -126, -50 + i * 46, { font: '600 28px Jost', fill: PAL.ink, maxW: 150 }); text(ctx, b, 126, -50 + i * 46, { font: '600 28px Jost', fill: PAL.ink, align: 'right' }); });
+  ink(ctx, [[-126, 52], [126, 52]], 3, { seed: (o.seed ?? 1100) + 2, taper: false });
+  text(ctx, 'Total', -126, 100, { font: '34px Slab', fill: PAL.ink }); text(ctx, o.total, 126, 100, { font: '34px Slab', fill: PAL.coralD, align: 'right' });
+  if (o.stamp > 0) { const ks = back(clamp(o.stamp), 2.2); ctx.save(); ctx.translate(0, 10); ctx.rotate(-0.22); ctx.scale(ks, ks); shape(ctx, rrect(-130, -40, 260, 80, 12), { line: 6, seed: (o.seed ?? 1100) + 3, grain: 0, lineColor: PAL.coral }); text(ctx, 'USED UP', 0, 18, { font: '50px Slab', fill: PAL.coral, align: 'center' }); ctx.restore(); }
+  ctx.restore();
+}
+function lightSwitch(ctx, x, y, on) {
+  shape(ctx, rrect(x - 30, y - 46, 60, 92, 10), { fill: PAL.white, line: 4, seed: 1110, grain: 0.2 });
+  shape(ctx, rrect(x - 10, y - (on ? 30 : 0), 20, 30, 6), { fill: on ? PAL.mustard : PAL.paperDD, line: 3, seed: 1111, grain: 0 });
+}
+function scene06a(ctx, t) {
+  const tR = ls('r1'), tE = ls('e1'), tEnd = TL.end;
+  const cut1 = tR - 0.9, cut2 = tE - 0.8;
+  if (t < cut1 + 0.45) titleCard(ctx, t, 'Keeping the lights on', 'RENT AND ELECTRICITY', 'DAY 2');
+  else if (t < cut2 + 0.45) {
+    // the workshop door: June pays Mrs Lee the rent
+    const tPay = wt('r1', 'pays'), tTwo = wt('r1', 'Two'), give = seg(t, tPay, tTwo + 0.4);
+    ctx.save(); camT(ctx, { x: lerp(980, 1020, seg(t, cut1, cut2)), y: 540, z: 1.08 });
+    building(ctx, t, { sign: 1 });
+    const j = { ...JUNE, x: 760, dir: 1 }, l = { ...LEE };
+    const hand = [lerp(860, 1040, eo(give)), 660];
+    person(ctx, l, t, { face: 'happy', look: [-4, 0], armF: give > 0.6 ? ik(l, 'F', 1060, 660) : REST_F, handF: 'grip', armB: ik(l, 'B', 1250, 640), handB: 'grip', prop: { kind: 'doc', hand: 'B' } });
+    person(ctx, j, t, { face: 'happy', look: [4, 0], armF: t > tPay - 0.4 ? ik(j, 'F', hand[0], hand[1]) : REST_F, handF: 'grip', armB: ik(j, 'B', 700, 700), handB: 'grip' });
+    if (t > tPay - 0.4 && give < 1) notes(ctx, hand[0] + 20, hand[1] - 16, -0.1, 0.8);
+    if (give >= 1) notes(ctx, 1080, 644, 0.1, 0.8);
+    badge(ctx, 960, 300, back(seg(t, tTwo - 0.1, tTwo + 0.5), 1.6), '$220', { r: 130, size: 60, dy: 4, sub: '$200 + $20 GST', seed: 1112 });
+    bankCard(ctx, 560, 620, back(seg(t, tR + 0.2, tR + 0.8), 1.4), -0.06, t > tTwo + 0.3 ? '$39,005' : '$39,225');
+    tag(ctx, 1460, 420, back(seg(t, wt('r1', 'landlord') - 0.1, wt('r1', 'landlord') + 0.5), 1.6), 'Mrs Lee', 'the landlord', { w: 260, seed: 1113, rot: 0.05 });
+    ctx.restore();
+  } else {
+    // inside: lights on, the machine hums, the Sparky Power bill; both bills are used up
+    const tSw = wt('e1', 'switches'), tHum = wt('e1', 'hums'), tBill = wt('e1', 'bill'), tF = wt('e1', 'Forty'), tUsed = wt('u1', 'used');
+    const on = t > tSw + 0.2, run = t > tHum - 0.2;
+    ctx.save(); camT(ctx, { x: lerp(960, 980, seg(t, cut2, tEnd)), y: 540, z: lerp(1.0, 1.04, seg(t, cut2, tEnd)) });
+    room(ctx, t, { stool: false });
+    belt(ctx, t, 100, 760, 826, run, 710); belt(ctx, t, 1160, 1840, 826, run, 730);
+    machine(ctx, t, run, {});
+    lightSwitch(ctx, 620, 560, on);
+    const j = { ...JUNE, x: 470, dir: 1 }, paying = t > tF - 0.6;
+    person(ctx, j, t, { face: on ? 'happy' : 'neutral', look: [4, 0], armF: t > tSw - 0.6 && t < tSw + 1.0 ? ik(j, 'F', 610, 556) : paying ? ik(j, 'F', 560, 640) : REST_F, handF: t < tSw + 1.0 ? 'point' : 'grip' });
+    if (!on) { ctx.fillStyle = 'rgba(20,24,44,0.45)'; ctx.fillRect(-100, -100, W + 200, H + 200); }
+    if (on && t < tSw + 0.6) sparkles(ctx, t, 620, 520, tSw + 0.2, 6, 120);
+    // the rent receipt is pinned up; the power bill slides in
+    const stamp = seg(t, tUsed - 0.1, tUsed + 0.4);
+    bill(ctx, 1380, 470, back(seg(t, cut2 + 0.6, cut2 + 1.2), 1.4) * 0.95, { head: 'RENT', color: PAL.plum, lines: [['Rent', '$200'], ['GST', '$20']], total: '$220', stamp, seed: 1120, rot: -0.05 });
+    const sl = eo(seg(t, tBill - 0.3, tBill + 0.6));
+    if (sl > 0) bill(ctx, lerp(2100, 1720, sl), lerp(700, 490, sl), 0.95, { head: 'SPARKY POWER', color: PAL.mustardD, lines: [['Power', '$40'], ['GST', '$4']], total: '$44', stamp: seg(t, tUsed + 0.1, tUsed + 0.6), seed: 1124, rot: 0.06 });
+    bankCard(ctx, 590, 620, back(seg(t, tF - 0.6, tF), 1.4), -0.06, t > tF + 0.4 ? '$38,961' : '$39,005');
+    badge(ctx, 1560, 770, back(seg(t, tF - 0.1, tF + 0.5), 1.6), '$44', { r: 100, size: 54, dy: 18, seed: 1128 });
+    ctx.restore();
+    cover(ctx, t, tEnd - 1.6);
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2);
+}
+
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);

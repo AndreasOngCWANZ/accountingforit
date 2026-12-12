@@ -1,0 +1,1040 @@
+{
+ "lines": [
+  {
+   "id": "c1",
+   "t0": 1.4,
+   "t1": 7.472,
+   "pieces": [
+    {
+     "text": "To record it, we need two new accounts.",
+     "disp": "To record it, we need two new accounts.",
+     "t0": 1.4,
+     "t1": 3.683
+    },
+    {
+     "text": "Rent, and electricity.",
+     "disp": "Rent, and electricity.",
+     "t0": 4.183,
+     "t1": 5.685
+    },
+    {
+     "text": "Both are expenses.",
+     "disp": "Both are expenses.",
+     "t0": 6.085,
+     "t1": 7.472
+    }
+   ],
+   "words": [
+    [
+     "To",
+     1.4,
+     1.577
+    ],
+    [
+     "record",
+     1.577,
+     1.932
+    ],
+    [
+     "it,",
+     1.932,
+     2.15
+    ],
+    [
+     "we",
+     2.198,
+     2.375
+    ],
+    [
+     "need",
+     2.375,
+     2.641
+    ],
+    [
+     "two",
+     2.641,
+     2.863
+    ],
+    [
+     "new",
+     2.863,
+     3.084
+    ],
+    [
+     "accounts.",
+     3.084,
+     3.575
+    ],
+    [
+     "Rent,",
+     4.183,
+     4.517
+    ],
+    [
+     "and",
+     4.59,
+     4.845
+    ],
+    [
+     "electricity.",
+     4.845,
+     5.534
+    ],
+    [
+     "Both",
+     6.085,
+     6.425
+    ],
+    [
+     "are",
+     6.425,
+     6.708
+    ],
+    [
+     "expenses.",
+     6.708,
+     7.335
+    ]
+   ]
+  },
+  {
+   "id": "j1",
+   "t0": 9.172,
+   "t1": 29.727,
+   "pieces": [
+    {
+     "text": "Now two journal entries.",
+     "disp": "Now two journal entries.",
+     "t0": 9.172,
+     "t1": 10.752
+    },
+    {
+     "text": "Rent goes up two hundred, and GST receivable twenty, on the left.",
+     "disp": "Rent goes up $200, and GST receivable $20, on the left.",
+     "t0": 11.252,
+     "t1": 15.854
+    },
+    {
+     "text": "The transaction account goes down two hundred and twenty, on the right.",
+     "disp": "The transaction account goes down $220, on the right.",
+     "t0": 16.254,
+     "t1": 20.332
+    },
+    {
+     "text": "Electricity goes up forty, and GST receivable four.",
+     "disp": "Electricity goes up $40, and GST receivable $4.",
+     "t0": 20.932,
+     "t1": 24.728
+    },
+    {
+     "text": "The transaction account goes down forty four.",
+     "disp": "The transaction account goes down $44.",
+     "t0": 25.128,
+     "t1": 27.828
+    },
+    {
+     "text": "Both entries balance.",
+     "disp": "Both entries balance.",
+     "t0": 28.328,
+     "t1": 29.727
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     9.172,
+     9.423
+    ],
+    [
+     "two",
+     9.423,
+     9.674
+    ],
+    [
+     "journal",
+     9.674,
+     10.125
+    ],
+    [
+     "entries.",
+     10.125,
+     10.639
+    ],
+    [
+     "Rent",
+     11.252,
+     11.587
+    ],
+    [
+     "goes",
+     11.587,
+     11.922
+    ],
+    [
+     "up",
+     11.922,
+     12.145
+    ],
+    [
+     "two",
+     12.145,
+     12.424
+    ],
+    [
+     "hundred,",
+     12.424,
+     12.927
+    ],
+    [
+     "and",
+     13.037,
+     13.316
+    ],
+    [
+     "GST",
+     13.316,
+     13.595
+    ],
+    [
+     "receivable",
+     13.595,
+     14.265
+    ],
+    [
+     "twenty,",
+     14.265,
+     14.722
+    ],
+    [
+     "on",
+     14.822,
+     15.046
+    ],
+    [
+     "the",
+     15.046,
+     15.325
+    ],
+    [
+     "left.",
+     15.325,
+     15.759
+    ],
+    [
+     "The",
+     16.254,
+     16.487
+    ],
+    [
+     "transaction",
+     16.487,
+     17.093
+    ],
+    [
+     "account",
+     17.093,
+     17.513
+    ],
+    [
+     "goes",
+     17.513,
+     17.792
+    ],
+    [
+     "down",
+     17.792,
+     18.072
+    ],
+    [
+     "two",
+     18.072,
+     18.305
+    ],
+    [
+     "hundred",
+     18.305,
+     18.724
+    ],
+    [
+     "and",
+     18.724,
+     18.957
+    ],
+    [
+     "twenty,",
+     18.957,
+     19.339
+    ],
+    [
+     "on",
+     19.423,
+     19.61
+    ],
+    [
+     "the",
+     19.61,
+     19.843
+    ],
+    [
+     "right.",
+     19.843,
+     20.244
+    ],
+    [
+     "Electricity",
+     20.932,
+     21.709
+    ],
+    [
+     "goes",
+     21.709,
+     22.068
+    ],
+    [
+     "up",
+     22.068,
+     22.307
+    ],
+    [
+     "forty,",
+     22.307,
+     22.748
+    ],
+    [
+     "and",
+     22.845,
+     23.144
+    ],
+    [
+     "GST",
+     23.144,
+     23.443
+    ],
+    [
+     "receivable",
+     23.443,
+     24.16
+    ],
+    [
+     "four.",
+     24.16,
+     24.625
+    ],
+    [
+     "The",
+     25.128,
+     25.371
+    ],
+    [
+     "transaction",
+     25.371,
+     26.003
+    ],
+    [
+     "account",
+     26.003,
+     26.441
+    ],
+    [
+     "goes",
+     26.441,
+     26.733
+    ],
+    [
+     "down",
+     26.733,
+     27.025
+    ],
+    [
+     "forty",
+     27.025,
+     27.365
+    ],
+    [
+     "four.",
+     27.365,
+     27.744
+    ],
+    [
+     "Both",
+     28.328,
+     28.633
+    ],
+    [
+     "entries",
+     28.633,
+     29.091
+    ],
+    [
+     "balance.",
+     29.091,
+     29.612
+    ]
+   ]
+  },
+  {
+   "id": "s1",
+   "t0": 31.627,
+   "t1": 44.924,
+   "pieces": [
+    {
+     "text": "Now the income statement.",
+     "disp": "Now the income statement.",
+     "t0": 31.627,
+     "t1": 33.132
+    },
+    {
+     "text": "This time, it changes.",
+     "disp": "This time, it changes.",
+     "t0": 33.632,
+     "t1": 35.144
+    },
+    {
+     "text": "Rent, two hundred. Electricity, forty.",
+     "disp": "Rent, $200. Electricity, $40.",
+     "t0": 35.744,
+     "t1": 38.384
+    },
+    {
+     "text": "Total expenses grow to nine hundred and fifty.",
+     "disp": "Total expenses grow to $950.",
+     "t0": 38.884,
+     "t1": 41.986
+    },
+    {
+     "text": "So the loss grows to nine hundred and fifty.",
+     "disp": "So the loss grows to $950.",
+     "t0": 42.486,
+     "t1": 44.924
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     31.627,
+     31.858
+    ],
+    [
+     "the",
+     31.858,
+     32.09
+    ],
+    [
+     "income",
+     32.09,
+     32.46
+    ],
+    [
+     "statement.",
+     32.46,
+     33.011
+    ],
+    [
+     "This",
+     33.632,
+     33.93
+    ],
+    [
+     "time,",
+     33.93,
+     34.255
+    ],
+    [
+     "it",
+     34.326,
+     34.524
+    ],
+    [
+     "changes.",
+     34.524,
+     35.032
+    ],
+    [
+     "Rent,",
+     35.744,
+     36.083
+    ],
+    [
+     "two",
+     36.158,
+     36.417
+    ],
+    [
+     "hundred.",
+     36.417,
+     36.948
+    ],
+    [
+     "Electricity,",
+     37.064,
+     37.701
+    ],
+    [
+     "forty.",
+     37.841,
+     38.287
+    ],
+    [
+     "Total",
+     38.884,
+     39.262
+    ],
+    [
+     "expenses",
+     39.262,
+     39.801
+    ],
+    [
+     "grow",
+     39.801,
+     40.125
+    ],
+    [
+     "to",
+     40.125,
+     40.341
+    ],
+    [
+     "nine",
+     40.341,
+     40.664
+    ],
+    [
+     "hundred",
+     40.664,
+     41.15
+    ],
+    [
+     "and",
+     41.15,
+     41.419
+    ],
+    [
+     "fifty.",
+     41.419,
+     41.884
+    ],
+    [
+     "So",
+     42.486,
+     42.658
+    ],
+    [
+     "the",
+     42.658,
+     42.874
+    ],
+    [
+     "loss",
+     42.874,
+     43.133
+    ],
+    [
+     "grows",
+     43.133,
+     43.435
+    ],
+    [
+     "to",
+     43.435,
+     43.608
+    ],
+    [
+     "nine",
+     43.608,
+     43.867
+    ],
+    [
+     "hundred",
+     43.867,
+     44.255
+    ],
+    [
+     "and",
+     44.255,
+     44.471
+    ],
+    [
+     "fifty.",
+     44.471,
+     44.842
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "t0": 46.824,
+   "t1": 65.673,
+   "pieces": [
+    {
+     "text": "Now the balance sheet.",
+     "disp": "Now the balance sheet.",
+     "t0": 46.824,
+     "t1": 48.073
+    },
+    {
+     "text": "The transaction account falls to thirty eight thousand, nine hundred and sixty one.",
+     "disp": "The transaction account falls to $38,961.",
+     "t0": 48.573,
+     "t1": 53.598
+    },
+    {
+     "text": "The GST claim grows to one thousand and forty nine.",
+     "disp": "The GST claim grows to $1,049.",
+     "t0": 54.098,
+     "t1": 57.587
+    },
+    {
+     "text": "Equity falls to ninety nine thousand and fifty.",
+     "disp": "Equity falls to $99,050.",
+     "t0": 58.087,
+     "t1": 60.803
+    },
+    {
+     "text": "Both sides agree: one hundred and ten thousand, one hundred and ten.",
+     "disp": "Both sides agree: $110,110.",
+     "t0": 61.303,
+     "t1": 65.673
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     46.824,
+     47.036
+    ],
+    [
+     "the",
+     47.036,
+     47.247
+    ],
+    [
+     "balance",
+     47.247,
+     47.629
+    ],
+    [
+     "sheet.",
+     47.629,
+     47.993
+    ],
+    [
+     "The",
+     48.573,
+     48.823
+    ],
+    [
+     "transaction",
+     48.823,
+     49.473
+    ],
+    [
+     "account",
+     49.473,
+     49.923
+    ],
+    [
+     "falls",
+     49.923,
+     50.273
+    ],
+    [
+     "to",
+     50.273,
+     50.473
+    ],
+    [
+     "thirty",
+     50.473,
+     50.873
+    ],
+    [
+     "eight",
+     50.873,
+     51.223
+    ],
+    [
+     "thousand,",
+     51.223,
+     51.715
+    ],
+    [
+     "nine",
+     51.823,
+     52.123
+    ],
+    [
+     "hundred",
+     52.123,
+     52.573
+    ],
+    [
+     "and",
+     52.573,
+     52.823
+    ],
+    [
+     "sixty",
+     52.823,
+     53.173
+    ],
+    [
+     "one.",
+     53.173,
+     53.522
+    ],
+    [
+     "The",
+     54.098,
+     54.369
+    ],
+    [
+     "GST",
+     54.369,
+     54.639
+    ],
+    [
+     "claim",
+     54.639,
+     55.018
+    ],
+    [
+     "grows",
+     55.018,
+     55.396
+    ],
+    [
+     "to",
+     55.396,
+     55.613
+    ],
+    [
+     "one",
+     55.613,
+     55.883
+    ],
+    [
+     "thousand",
+     55.883,
+     56.424
+    ],
+    [
+     "and",
+     56.424,
+     56.694
+    ],
+    [
+     "forty",
+     56.694,
+     57.073
+    ],
+    [
+     "nine.",
+     57.073,
+     57.494
+    ],
+    [
+     "Equity",
+     58.087,
+     58.458
+    ],
+    [
+     "falls",
+     58.458,
+     58.783
+    ],
+    [
+     "to",
+     58.783,
+     58.969
+    ],
+    [
+     "ninety",
+     58.969,
+     59.34
+    ],
+    [
+     "nine",
+     59.34,
+     59.619
+    ],
+    [
+     "thousand",
+     59.619,
+     60.083
+    ],
+    [
+     "and",
+     60.083,
+     60.315
+    ],
+    [
+     "fifty.",
+     60.315,
+     60.715
+    ],
+    [
+     "Both",
+     61.303,
+     61.604
+    ],
+    [
+     "sides",
+     61.604,
+     61.956
+    ],
+    [
+     "agree:",
+     61.956,
+     62.388
+    ],
+    [
+     "one",
+     62.483,
+     62.735
+    ],
+    [
+     "hundred",
+     62.735,
+     63.187
+    ],
+    [
+     "and",
+     63.187,
+     63.438
+    ],
+    [
+     "ten",
+     63.438,
+     63.689
+    ],
+    [
+     "thousand,",
+     63.689,
+     64.183
+    ],
+    [
+     "one",
+     64.292,
+     64.543
+    ],
+    [
+     "hundred",
+     64.543,
+     64.995
+    ],
+    [
+     "and",
+     64.995,
+     65.246
+    ],
+    [
+     "ten.",
+     65.246,
+     65.596
+    ]
+   ]
+  },
+  {
+   "id": "n1",
+   "t0": 67.573,
+   "t1": 78.904,
+   "pieces": [
+    {
+     "text": "So, three scenes, three kinds of spending.",
+     "disp": "So, three scenes, three kinds of spending.",
+     "t0": 67.573,
+     "t1": 70.125
+    },
+    {
+     "text": "The machine is an asset.",
+     "disp": "The machine is an asset.",
+     "t0": 70.625,
+     "t1": 72.055
+    },
+    {
+     "text": "The wood is an asset, until we use it.",
+     "disp": "The wood is an asset, until we use it.",
+     "t0": 72.455,
+     "t1": 74.909
+    },
+    {
+     "text": "Rent and power are used up at once, so they are expenses.",
+     "disp": "Rent and power are used up at once, so they are expenses.",
+     "t0": 75.309,
+     "t1": 78.904
+    }
+   ],
+   "words": [
+    [
+     "So,",
+     67.573,
+     67.804
+    ],
+    [
+     "three",
+     67.854,
+     68.182
+    ],
+    [
+     "scenes,",
+     68.182,
+     68.566
+    ],
+    [
+     "three",
+     68.65,
+     68.978
+    ],
+    [
+     "kinds",
+     68.978,
+     69.305
+    ],
+    [
+     "of",
+     69.305,
+     69.493
+    ],
+    [
+     "spending.",
+     69.493,
+     70.011
+    ],
+    [
+     "The",
+     70.625,
+     70.845
+    ],
+    [
+     "machine",
+     70.845,
+     71.241
+    ],
+    [
+     "is",
+     71.241,
+     71.417
+    ],
+    [
+     "an",
+     71.417,
+     71.593
+    ],
+    [
+     "asset.",
+     71.593,
+     71.972
+    ],
+    [
+     "The",
+     72.455,
+     72.693
+    ],
+    [
+     "wood",
+     72.693,
+     72.979
+    ],
+    [
+     "is",
+     72.979,
+     73.17
+    ],
+    [
+     "an",
+     73.17,
+     73.36
+    ],
+    [
+     "asset,",
+     73.36,
+     73.712
+    ],
+    [
+     "until",
+     73.789,
+     74.123
+    ],
+    [
+     "we",
+     74.123,
+     74.313
+    ],
+    [
+     "use",
+     74.313,
+     74.551
+    ],
+    [
+     "it.",
+     74.551,
+     74.845
+    ],
+    [
+     "Rent",
+     75.309,
+     75.602
+    ],
+    [
+     "and",
+     75.602,
+     75.847
+    ],
+    [
+     "power",
+     75.847,
+     76.189
+    ],
+    [
+     "are",
+     76.189,
+     76.434
+    ],
+    [
+     "used",
+     76.434,
+     76.727
+    ],
+    [
+     "up",
+     76.727,
+     76.923
+    ],
+    [
+     "at",
+     76.923,
+     77.119
+    ],
+    [
+     "once,",
+     77.119,
+     77.439
+    ],
+    [
+     "so",
+     77.51,
+     77.706
+    ],
+    [
+     "they",
+     77.706,
+     77.999
+    ],
+    [
+     "are",
+     77.999,
+     78.244
+    ],
+    [
+     "expenses.",
+     78.244,
+     78.785
+    ]
+   ]
+  }
+ ],
+ "end": 81.504,
+ "speed": 0.88,
+ "scene": "s06b"
+}
