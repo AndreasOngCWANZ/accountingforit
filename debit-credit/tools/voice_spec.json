@@ -1,0 +1,16 @@
+{
+ "v01": [["Debit and credit. Two words every accountant lives by, and every engineer misreads.", 0]],
+ "v02": [["Start with the problem.", 0.4], ["Medieval Italian merchants traded goods on credit,", 0.15], ["but kept one list of money in, and money out.", 0]],
+ "v03": [["They could not see what they owned, what they owed, or what was left in stock.", 0.5], ["A mistake could hide in plain sight.", 0]],
+ "v04": [["So they wrote every event twice:", 0.8], ["where the value went,", 0.5], ["and where it came from.", 0]],
+ "v05": [["If the two sides disagree, something is wrong.", 0.9], ["Double entry is a checksum for money.", 0]],
+ "v06": [["That is all the words mean.", 0.5], ["Debit is the left column.", 0.6], ["Credit is the right.", 0]],
+ "v07": [["Not good, not bad.", 0.5], ["Just left, and right.", 0]],
+ "v08": [["Pay a hundred dollars for hosting.", 1.1], ["The expense goes up,", 0.4], ["on the left.", 0]],
+ "v09": [["Cash goes down, on the right.", 0.7], ["Debits equal credits.", 0]],
+ "v10": [["Why left and right?", 0.5], ["The books follow one equation:", 0.25], ["assets equal liabilities plus equity.", 0]],
+ "v11": [["Move everything to one side,", 0.6], ["and it sums to zero.", 0]],
+ "v12": [["So software stores debits as positive,", 0.7], ["and credits as negative.", 0]],
+ "v13": [["Every entry nets to zero,", 0.8], ["and so does the whole ledger.", 0]],
+ "v14": [["It is a convention,", 0.4], ["like endianness.", 0.9], ["Pick a side,", 0.4], ["agree on it,", 0.4], ["and the sums check themselves.", 0]]
+}

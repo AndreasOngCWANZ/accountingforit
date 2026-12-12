@@ -1,0 +1,100 @@
+[
+ {
+  "id": "v01",
+  "text": "Debit and credit. Two words every accountant lives by, and every engineer misreads.",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v02",
+  "text": "Start with the problem. Medieval Italian merchants traded goods on credit, but kept one list of money in, and money out.",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v03",
+  "text": "They could not see what they owned, what they owed, or what was left in stock. A mistake could hide in plain sight.",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v04",
+  "text": "So they wrote every event twice: where the value went, and where it came from.",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v05",
+  "text": "If the two sides disagree, something is wrong. Double entry is a checksum for money.",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v06",
+  "text": "That is all the words mean. Debit is the left column. Credit is the right.",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v07",
+  "text": "Not good, not bad. Just left, and right.",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v08",
+  "text": "Pay a hundred dollars for hosting. The expense goes up, on the left.",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v09",
+  "text": "Cash goes down, on the right. Debits equal credits.",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v10",
+  "text": "Why left and right? The books follow one equation: assets equal liabilities plus equity.",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v11",
+  "text": "Move everything to one side, and it sums to zero.",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v12",
+  "text": "So software stores debits as positive, and credits as negative.",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v13",
+  "text": "Every entry nets to zero, and so does the whole ledger.",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "lang": "en-gb"
+ },
+ {
+  "id": "v14",
+  "text": "It is a convention, like endianness. Pick a side, agree on it, and the sums check themselves.",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "lang": "en-gb"
+ }
+]

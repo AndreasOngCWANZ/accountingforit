@@ -1,0 +1,255 @@
+1
+00:00:01,550 --> 00:00:03,732
+Let's start a company.
+
+2
+00:00:04,582 --> 00:00:07,347
+June is going to build stools.
+
+3
+00:00:07,347 --> 00:00:09,437
+Amazing stools.
+
+4
+00:00:09,437 --> 00:00:11,668
+So she calls her company,
+
+5
+00:00:11,668 --> 00:00:14,478
+Amazing Stools Limited.
+
+6
+00:00:15,628 --> 00:00:18,486
+Investors believe in her.
+
+7
+00:00:18,536 --> 00:00:22,173
+They put in $100,000.
+
+8
+00:00:23,623 --> 00:00:26,011
+Where does the money go?
+
+9
+00:00:26,161 --> 00:00:30,602
+June opens two accounts at the Bank of Promises.
+
+10
+00:00:31,052 --> 00:00:35,279
+$40,000 goes into a transaction account,
+
+11
+00:00:35,279 --> 00:00:37,485
+for everyday spending.
+
+12
+00:00:37,935 --> 00:00:41,812
+$60,000 goes into a 3-month deposit,
+
+13
+00:00:41,812 --> 00:00:44,291
+where it earns interest.
+
+14
+00:00:45,241 --> 00:00:49,608
+To keep books, every account gets a number and a name.
+
+15
+00:00:49,759 --> 00:00:53,179
+This list is the chart of accounts.
+
+16
+00:00:53,629 --> 00:00:58,039
+1010 is the transaction account.
+
+17
+00:00:58,189 --> 00:01:01,953
+1020 is the deposit.
+
+18
+00:01:02,103 --> 00:01:05,179
+3000 is share capital:
+
+19
+00:01:05,179 --> 00:01:08,169
+the money the investors put in.
+
+20
+00:01:09,219 --> 00:01:11,990
+This event is a transaction,
+
+21
+00:01:11,990 --> 00:01:15,480
+and we record it as a journal entry.
+
+22
+00:01:15,930 --> 00:01:18,279
+On the left, the debits:
+
+23
+00:01:18,279 --> 00:01:20,581
+both bank accounts go up,
+
+24
+00:01:20,581 --> 00:01:24,024
+$40,000, and $60,000.
+
+25
+00:01:24,674 --> 00:01:27,025
+On the right, the credit:
+
+26
+00:01:27,025 --> 00:01:31,180
+share capital goes up by $100,000.
+
+27
+00:01:31,630 --> 00:01:34,019
+Debits equal credits.
+
+28
+00:01:34,169 --> 00:01:36,592
+The entry balances.
+
+29
+00:01:37,842 --> 00:01:40,260
+What is share capital?
+
+30
+00:01:40,260 --> 00:01:42,345
+It is equity.
+
+31
+00:01:42,795 --> 00:01:46,052
+Equity is what belongs to the owners:
+
+32
+00:01:46,052 --> 00:01:48,457
+everything the company has,
+
+33
+00:01:48,457 --> 00:01:51,108
+minus everything it owes.
+
+34
+00:01:51,658 --> 00:01:55,064
+Amazing Stools has $100,000,
+
+35
+00:01:55,064 --> 00:01:57,480
+and owes nobody.
+
+36
+00:01:57,480 --> 00:02:01,057
+So equity is $100,000.
+
+37
+00:02:02,307 --> 00:02:04,626
+Now the balance sheet.
+
+38
+00:02:04,676 --> 00:02:08,703
+It is a photograph of the company, on one day.
+
+39
+00:02:09,153 --> 00:02:12,533
+On one side, what the company has.
+
+40
+00:02:12,583 --> 00:02:15,611
+On the other, who has a claim on it.
+
+41
+00:02:16,261 --> 00:02:18,821
+Cash, $100,000.
+
+42
+00:02:18,821 --> 00:02:21,540
+Liabilities, nothing.
+
+43
+00:02:21,540 --> 00:02:24,377
+Equity, $100,000.
+
+44
+00:02:24,527 --> 00:02:26,754
+Both sides match.
+
+45
+00:02:27,804 --> 00:02:30,428
+A note explains the cash:
+
+46
+00:02:30,428 --> 00:02:33,828
+$40,000 in the transaction account,
+
+47
+00:02:33,828 --> 00:02:37,844
+and $60,000 in the 3-month deposit.
+
+48
+00:02:43,794 --> 00:02:45,631
+A few months later,
+
+49
+00:02:45,631 --> 00:02:48,642
+an auditor visits the office.
+
+50
+00:02:48,792 --> 00:02:53,197
+His job is to check that these numbers are right.
+
+51
+00:02:54,047 --> 00:02:58,698
+Cash is easy to check, because the bank holds the evidence.
+
+52
+00:02:58,848 --> 00:03:03,745
+So June hands him her statement from the Bank of Promises.
+
+53
+00:03:04,795 --> 00:03:07,107
+He reads it carefully.
+
+54
+00:03:07,357 --> 00:03:11,118
+$40,000 in the transaction account.
+
+55
+00:03:11,168 --> 00:03:14,345
+$60,000 in the deposit.
+
+56
+00:03:14,395 --> 00:03:16,922
+Both agree with the books.
+
+57
+00:03:17,972 --> 00:03:19,913
+A green tick.
+
+58
+00:03:19,963 --> 00:03:22,661
+The cash is supported.
+
+59
+00:03:23,911 --> 00:03:26,894
+He will also ask the bank directly,
+
+60
+00:03:26,894 --> 00:03:30,360
+because evidence that comes straight from the bank,
+
+61
+00:03:30,360 --> 00:03:34,385
+is stronger than a copy held by the company.
+
+62
+00:03:35,835 --> 00:03:40,248
+When every check is done, the auditor writes his report.
+
+63
+00:03:40,398 --> 00:03:44,972
+In his opinion, the accounts give a true and fair view.
+
+64
+00:03:45,222 --> 00:03:47,714
+He hands it to June.

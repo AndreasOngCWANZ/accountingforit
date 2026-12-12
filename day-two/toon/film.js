@@ -1,0 +1,423 @@
+// Day One, the Mid-century Cartoon acts: Act 1 (June, the building, the investors) and Act 3 (the audit).
+// Film time is the master timeline (timeline.json). Rendered in two segments: A1 and A3.
+import { PAL, setClock, shape, plane, ink, rays, ellipse, rect, rrect, spline, move, star, sparkle, text, paperFinish, clamp, lerp, seg, ss, eo, eio, back, twos, TAU, dashed, subpath, pointAt } from './engine/toon.js';
+import { drawPerson, OUTFITS, armJoints, toScreen, drawHand } from './engine/people.js';
+
+const W = 1920, H = 1080, FY = 900, PAPER = '#fbfaf6', GREEN = '#4FA35A', GREEND = '#2F7A3C';
+let TL = null, CUES = [];
+export let SCENE = 's01';
+export async function setup(scene) {
+  SCENE = scene || SCENE;
+  TL = await (await fetch('timeline.json')).json();
+  const P = []; TL.lines.forEach(l => l.pieces.forEach(p => P.push(p)));
+  CUES = P.map((p, i) => { const nx = P[i + 1]; let c1 = Math.max(p.t1 + 0.5, p.t0 - 0.05 + 1.8); if (nx && nx.t0 - 0.05 < c1) c1 = Math.max(p.t1 + 0.1, nx.t0 - 0.05); return { c0: p.t0 - 0.05, c1, text: p.disp }; });
+}
+const norm = s => s.toLowerCase().replace(/[^a-z0-9$]/g, '');
+function wt(id, key, n = 0) {
+  const L = TL.lines.find(l => l.id === id); let k = 0;
+  for (const [w, a] of L.words) if (norm(w).startsWith(norm(key))) { if (k++ === n) return a; }
+  throw new Error('no word ' + key + ' in ' + id);
+}
+const ls = id => TL.lines.find(l => l.id === id).t0;
+const EVT = [];
+export function events() { return EVT.slice(); }
+
+// ---------------------------------------------------------------- helpers
+const mix = (a, b, u) => ({ a1: lerp(a.a1, b.a1, u), a2: lerp(a.a2, b.a2, u) });
+const UA = 100, FA = 92;
+// two-bone IK: arm angles that put the hand of `which` on a screen point
+function ik(pose, which, tx, ty, bend = 1) {
+  const sh = armJoints(pose, which).sh, s = pose.s ?? 1, d = pose.dir ?? 1;
+  const lx = (tx - pose.x) / (s * d * (pose.outfit?.sx ?? 1)), ly = (ty - pose.y) / s, dx = lx - sh[0], dy = ly - sh[1];
+  const dist = clamp(Math.hypot(dx, dy), 30, UA + FA - 3), th = Math.atan2(dy, dx);
+  const A = Math.acos(clamp((UA * UA + dist * dist - FA * FA) / (2 * UA * dist), -1, 1)), a1 = th + bend * A;
+  const ex = sh[0] + Math.cos(a1) * UA, ey = sh[1] + Math.sin(a1) * UA;
+  return { a1, a2: Math.atan2(ly - ey, lx - ex) };
+}
+const wig = t => (Math.floor(twos(t) * 6) % 2 ? 0.05 : -0.03);
+
+function caption(ctx, str, a, y0 = 944) {
+  ctx.save(); ctx.globalAlpha *= a; ctx.translate(0, (1 - a) * 12);
+  ctx.font = '500 40px Jost'; const w = ctx.measureText(str).width + 150, x0 = W / 2 - w / 2, h = 76;
+  shape(ctx, rrect(x0, y0, w, h, 22), { fill: PAL.white, line: 3, seed: 700, grain: 0.15, breaks: 0.1 });
+  star(ctx, x0 + 44, y0 + h / 2, 17, { n: 4, inner: 0.35, fill: PAL.coral, off: [0, 0], rot: twos(1) });
+  star(ctx, x0 + w - 44, y0 + h / 2, 17, { n: 4, inner: 0.35, fill: PAL.mustard, off: [0, 0] });
+  text(ctx, str, W / 2, y0 + 50, { font: '500 40px Jost', fill: PAL.ink, align: 'center' });
+  ctx.restore();
+}
+// colour-block wipes: blocks rise from the bottom (cover) or slide up and out (uncover)
+function cover(ctx, t, a) {
+  for (const [c, a0] of [[PAL.mustard, 0], [PAL.coral, 0.25], [PAPER, 0.5]]) { const k = eio(seg(t, a + a0, a + a0 + 1.1)); if (k > 0) { ctx.fillStyle = c; ctx.fillRect(0, H * (1 - k), W, H * k + 2); } }
+}
+function uncover(ctx, t, a) {
+  for (const [c, a0] of [[PAL.mustard, 0.5], [PAL.coral, 0.25], [PAPER, 0]]) { const k = eio(seg(t, a + a0, a + a0 + 1.1)); if (k < 1) { ctx.fillStyle = c; ctx.fillRect(0, -H * k - 2, W, H + 4); } }
+}
+// a side wipe that hides a cut at time tc: three bands sweep left to right
+function blockCut(ctx, t, tc) {
+  const u = (t - (tc - 0.5)) / 1.0; if (u <= 0 || u >= 1) return;
+  [PAL.mustard, PAL.coral, PAL.teal].forEach((c, i) => { const p = clamp(u * 1.3 - i * 0.14); const x = lerp(-W - 60, W + 60, eio(p)); ctx.fillStyle = c; ctx.fillRect(x - 40, 0, W + 80, H); });
+}
+function iris(ctx, cx, cy, r, color, drawInside) {
+  ctx.save(); ctx.fillStyle = color; ctx.fillRect(0, 0, W, H);
+  ctx.beginPath(); ctx.arc(cx, cy, Math.max(0.1, r), 0, TAU); ctx.clip(); drawInside(); ctx.restore();
+  if (r > 4) { ctx.save(); ctx.beginPath(); ctx.arc(cx, cy, r, 0, TAU); ctx.lineWidth = 8; ctx.strokeStyle = PAL.ink; ctx.stroke(); ctx.restore(); }
+}
+function camT(ctx, c) { ctx.translate(W / 2, H / 2); ctx.scale(c.z, c.z); ctx.translate(-c.x, -c.y); }
+
+// ---------------------------------------------------------------- set pieces
+function room(ctx, t, o = {}) {
+  plane(ctx, rect(-80, -80, W + 160, FY + 80), PAL.tealL, { grain: 0.3 });
+  plane(ctx, rect(-80, FY, W + 160, H - FY + 120), PAL.teal, { grain: 0.35 });
+  ink(ctx, [[-60, FY], [W + 60, FY]], 5, { seed: 9, breaks: 0.35, color: PAL.tealDD });
+  shape(ctx, rrect(210, 150, 330, 300, 22), { fill: PAL.mustardL, line: 4.5, seed: 21, grain: 0.3 });
+  rays(ctx, 375, 300, 18, 150, PAL.mustard, { rot: twos(t) * 0.04, alpha: 0.5 });
+  ink(ctx, [[375, 150], [375, 450]], 4, { seed: 22, breaks: 0.1 }); ink(ctx, [[210, 300], [540, 300]], 4, { seed: 23, breaks: 0.1 });
+  shape(ctx, ellipse(1540, 230, 84, 84, 40), { fill: PAL.white, line: 4.5, seed: 24, grain: 0.2 });
+  for (let i = 0; i < 12; i++) { const a = i / 12 * TAU; ink(ctx, [[1540 + Math.cos(a) * 66, 230 + Math.sin(a) * 66], [1540 + Math.cos(a) * 76, 230 + Math.sin(a) * 76]], 3, { seed: 30 + i, taper: false }); }
+  const ma = (t / 30) * TAU - 1.57; ink(ctx, [[1540, 230], [1540 + Math.cos(ma) * 54, 230 + Math.sin(ma) * 54]], 4.5, { seed: 40 }); ink(ctx, [[1540, 230], [1566, 244]], 6, { seed: 41 });
+  shape(ctx, rect(880, 130, 220, 170), { fill: PAL.white, line: 4, seed: 42, grain: 0.2 });
+  shape(ctx, rect(930, 180, 120, 20), { fill: PAL.kraft, line: 3, seed: 43 }); [[942, 200, 934, 262], [1038, 200, 1048, 262], [990, 200, 990, 250]].forEach(([a, b, c, d], i) => ink(ctx, [[a, b], [c, d]], 6, { seed: 44 + i, color: PAL.brown }));
+  if (o.stool) stool(ctx, 1620, FY + 6, 1, t);
+}
+function stool(ctx, x, y, s, t, wob = true) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ctx.rotate(wob ? Math.sin(twos(t) * 2.6) * 0.012 : 0);
+  [[-60, -150, -80, 0], [50, -150, 70, 0], [0, -150, -4, -22]].forEach(([a, b, c, d], i) => { ink(ctx, [[a, b], [c, d]], 20, { seed: 50 + i, taper: false, wob: 0.05 }); ink(ctx, [[a + 5, b + 3], [c + 5, d + 3]], 12, { seed: 55 + i, taper: false, color: PAL.kraft, wob: 0.04 }); });
+  shape(ctx, rrect(-110, -190, 220, 50, 20), { fill: PAL.mustard, line: 4.5, seed: 60, grain: 0.3, shade: [{ pts: [[30, -200], [120, -200], [120, -130], [30, -130]], color: PAL.mustardD, alpha: 0.6 }] });
+  ctx.restore();
+}
+function table(ctx, x0, x1, top = 700) {
+  shape(ctx, rrect(x0, top, x1 - x0, 36, 10), { fill: PAL.kraftL, line: 4.5, seed: 70, grain: 0.35, breaks: 0.15 });
+  shape(ctx, rect(x0 + 30, top + 36, x1 - x0 - 60, FY - top - 30), { fill: PAL.kraft, line: 4.5, seed: 71, grain: 0.4, breaks: 0.2, shade: [{ pts: [[x1 - 260, top], [x1, top], [x1, FY], [x1 - 260, FY]], color: PAL.kraftD, alpha: 0.5 }] });
+  ink(ctx, [[x0 + 60, top + 90], [x1 - 60, top + 90]], 2.6, { seed: 72, color: PAL.kraftD, breaks: 0.3 });
+}
+function building(ctx, t, o = {}) {
+  const x = 120, y = FY, bw = 820, bh = 560;
+  plane(ctx, rect(-80, -80, W + 160, FY + 80), PAL.mustardL, { grain: 0.25 });
+  rays(ctx, 1560, 200, 26, 700, PAL.mustard, { rot: twos(t) * 0.03, alpha: 0.28 });
+  star(ctx, 1560, 200, 110, { n: 14, inner: 0.82, fill: PAL.mustard, line: 0, off: [0, 0] });
+  plane(ctx, rect(-80, FY, W + 160, H - FY + 120), PAL.avocado, { grain: 0.35 });
+  ink(ctx, [[-60, FY], [W + 60, FY]], 5, { seed: 9, breaks: 0.35, color: PAL.avocadoD });
+  [[1100, 0.9], [1700, 1.1]].forEach(([tx, s], i) => { ink(ctx, [[tx, FY], [tx, FY - 220 * s]], 14, { seed: 80 + i, taper: false, color: PAL.brown }); shape(ctx, ellipse(tx, FY - 280 * s, 90 * s, 100 * s, 30), { fill: PAL.teal, line: 4, seed: 82 + i, grain: 0.4, shade: [{ pts: ellipse(tx + 40 * s, FY - 270 * s, 70 * s, 90 * s, 20), color: PAL.tealD, alpha: 0.6 }] }); });
+  shape(ctx, rect(x, y - bh, bw, bh), { fill: PAL.blue, line: 5, seed: 90, grain: 0.35, breaks: 0.2, shade: [{ pts: [[x + bw - 220, y - bh], [x + bw, y - bh], [x + bw, y], [x + bw - 220, y]], color: PAL.blueD, alpha: 0.55 }] });
+  shape(ctx, rect(x - 24, y - bh - 54, bw + 48, 64), { fill: PAL.plum, line: 5, seed: 91, grain: 0.3 });
+  for (let r = 0; r < 2; r++) for (let c = 0; c < 4; c++) { if (r === 1 && (c === 1 || c === 2)) continue; shape(ctx, rrect(x + 56 + c * 190, y - bh + 50 + r * 150, 110, 110, 12), { fill: ((r + c + Math.floor(t / 4)) % 3 === 0) ? PAL.mustardL : PAL.white, line: 4, seed: 92 + r * 4 + c, grain: 0.25 }); ink(ctx, [[x + 111 + c * 190, y - bh + 50 + r * 150], [x + 111 + c * 190, y - bh + 160 + r * 150]], 3, { seed: 110 + r * 4 + c }); }
+  const dx = x + 410;
+  shape(ctx, rect(dx - 70, y - 250, 140, 250), { fill: PAL.brown, line: 4.5, seed: 120, grain: 0.35, shade: [{ pts: [[dx + 10, y - 250], [dx + 70, y - 250], [dx + 70, y], [dx + 10, y]], color: '#5E3920', alpha: 0.6 }] });
+  shape(ctx, ellipse(dx + 40, y - 120, 8, 8, 10), { fill: PAL.mustard, line: 2, seed: 121, grain: 0 });
+  for (let i = 0; i < 6; i++) shape(ctx, [[dx - 110 + i * 37, y - 290], [dx - 110 + (i + 1) * 37, y - 290], [dx - 100 + (i + 1) * 36, y - 250], [dx - 100 + i * 36, y - 250]], { fill: i % 2 ? PAL.white : PAL.coral, line: 3, seed: 130 + i, grain: 0.3 });
+  shape(ctx, rect(dx - 100, y - 18, 200, 18), { fill: PAL.paperDD, line: 4, seed: 140, grain: 0.3 });
+  const k = o.sign ?? 1, sx = x + bw / 2, sy = y - bh - 130;
+  if (k > 0) {
+    ctx.save(); ctx.translate(sx, sy); ctx.scale(k, k);
+    shape(ctx, rrect(-370, -70, 740, 140, 20), { fill: PAL.white, line: 5, seed: 141, grain: 0.25 });
+    shape(ctx, rrect(-352, -54, 704, 108, 14), { fill: PAL.coral, line: 0, seed: 142, grain: 0.3 });
+    text(ctx, 'AMAZING STOOLS', 60, 12, { font: '70px Slab', fill: PAL.white, plate: PAL.coralD, off: [4, 4], align: 'center', maxW: 600 });
+    text(ctx, 'LIMITED', 60, 50, { font: '500 26px Jost', fill: PAL.white, align: 'center', track: 12 });
+    stool(ctx, -300, 42, 0.34, t, false);
+    ctx.restore();
+  }
+}
+
+// ---------------------------------------------------------------- the paper props
+function drawStatement(ctx, cx, cy, k, o = {}) {   // the bank statement (portrait), local size 560 x 740
+  const w = 560, h = 740, rot = o.rot ?? 0, detail = o.detail ?? 1;
+  ctx.save(); ctx.translate(cx, cy); ctx.rotate(rot); ctx.scale(k, k);
+  shape(ctx, rect(-w / 2, -h / 2, w, h), { fill: PAL.white, line: 5, seed: 200, grain: 0.2, breaks: 0.1 });
+  shape(ctx, rect(-w / 2, -h / 2, w, 120), { fill: PAL.teal, line: 0, seed: 201, grain: 0.3 });
+  text(ctx, 'BANK OF PROMISES', 0, -h / 2 + 62, { font: '48px Slab', fill: PAL.white, plate: PAL.tealDD, off: [3, 3], align: 'center' });
+  text(ctx, 'ACCOUNT STATEMENT', 0, -h / 2 + 100, { font: '500 24px Jost', fill: PAL.white, align: 'center', track: 6 });
+  if (detail > 0.5) {
+    text(ctx, 'Amazing Stools Limited', -w / 2 + 36, -h / 2 + 176, { font: '600 34px Jost', fill: PAL.ink });
+    text(ctx, 'Statement date: day 1', -w / 2 + 36, -h / 2 + 214, { font: '400 26px Jost', fill: PAL.inkSoft });
+    ink(ctx, [[-w / 2 + 30, -h / 2 + 244], [w / 2 - 30, -h / 2 + 244]], 3, { seed: 202, taper: false, breaks: 0.1 });
+    text(ctx, 'ACCOUNT', -w / 2 + 36, -h / 2 + 282, { font: '600 24px Jost', fill: PAL.tealD, track: 3 });
+    text(ctx, 'CLOSING BALANCE', w / 2 - 36, -h / 2 + 282, { font: '600 24px Jost', fill: PAL.tealD, track: 3, align: 'right' });
+    [['Transaction account', '$40,000.00'], ['3-month deposit', '$60,000.00']].forEach(([a, b], i) => { const y = -h / 2 + 352 + i * 96; text(ctx, a, -w / 2 + 36, y, { font: '500 32px Jost', fill: PAL.ink }); text(ctx, b, w / 2 - 36, y, { font: '600 36px Jost', fill: PAL.ink, align: 'right' }); ink(ctx, [[-w / 2 + 30, y + 26], [w / 2 - 30, y + 26]], 2, { seed: 210 + i, taper: false, color: PAL.paperDD }); });
+    for (let i = 0; i < 4; i++) ink(ctx, [[-w / 2 + 36, h / 2 - 190 + i * 30], [w / 2 - 36 - (i % 2) * 90, h / 2 - 190 + i * 30]], 3, { seed: 220 + i, taper: false, color: PAL.blueL });
+  } else for (let i = 0; i < 6; i++) ink(ctx, [[-w / 2 + 40, -h / 2 + 190 + i * 80], [w / 2 - 40 - (i % 3) * 70, -h / 2 + 190 + i * 80]], 9, { seed: 220 + i, taper: false, color: PAL.blueL });
+  ctx.restore();
+}
+function tick(ctx, x, y, s, u, col = GREEN) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s); ink(ctx, subpath([[-18, 2], [-5, 18], [22, -18]], clamp(u)), 13, { seed: 300, color: col, taper: false, wob: 0.05 }); ctx.restore();
+}
+function reportDoc(ctx, cx, cy, k, o = {}) {   // the auditor's report (portrait), local 480 x 640
+  const w = 480, h = 640; ctx.save(); ctx.translate(cx, cy); ctx.rotate(o.rot ?? 0); ctx.scale(k, k);
+  shape(ctx, rect(-w / 2, -h / 2, w, h), { fill: PAL.white, line: 5, seed: 230, grain: 0.2, breaks: 0.1 });
+  shape(ctx, rect(-w / 2 + 22, -h / 2 + 22, w - 44, 6), { fill: PAL.plum, line: 0, off: [0, 0], grain: 0 });
+  text(ctx, "AUDITOR'S", 0, -h / 2 + 110, { font: '60px Slab', fill: PAL.ink, plate: PAL.mustard, off: [4, 4], align: 'center' });
+  text(ctx, 'REPORT', 0, -h / 2 + 178, { font: '60px Slab', fill: PAL.ink, plate: PAL.mustard, off: [4, 4], align: 'center' });
+  for (let i = 0; i < 6; i++) ink(ctx, [[-w / 2 + 50, -h / 2 + 250 + i * 34], [w / 2 - 50 - (i % 3) * 50, -h / 2 + 250 + i * 34]], 3.2, { seed: 231 + i, taper: false, color: PAL.blueL });
+  const sk = clamp(o.seal ?? 1);
+  if (sk > 0) { ctx.save(); ctx.translate(120, 215); ctx.scale(sk, sk); star(ctx, 0, 0, 82, { n: 16, inner: 0.82, fill: GREEN, line: 3.5, seed: 240 }); shape(ctx, ellipse(0, 0, 58, 58, 30), { fill: GREEN, line: 3, seed: 241, grain: 0.15 }); ink(ctx, [[-26, 2], [-8, 22], [28, -22]], 12, { seed: 242, color: PAL.white, taper: false }); ctx.restore(); }
+  ctx.restore();
+}
+function bankIcon(ctx, x, y, s) {
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  shape(ctx, [[-130, -120], [0, -200], [130, -120]], { fill: PAL.teal, line: 5, seed: 250, grain: 0.3 });
+  shape(ctx, rect(-140, -120, 280, 22), { fill: PAL.tealL, line: 4.5, seed: 251 });
+  [-90, -30, 30, 90].forEach((cx, i) => shape(ctx, rect(cx - 16, -96, 32, 120), { fill: PAL.white, line: 4, seed: 252 + i, grain: 0.25 }));
+  shape(ctx, rect(-150, 24, 300, 26), { fill: PAL.tealL, line: 4.5, seed: 260 }); shape(ctx, rect(-170, 50, 340, 22), { fill: PAL.teal, line: 4.5, seed: 261 });
+  shape(ctx, ellipse(0, -135, 17, 17, 20), { fill: PAL.white, line: 3, seed: 262 });
+  ctx.restore();
+}
+function envelope(ctx, x, y, s, rot, o = {}) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  shape(ctx, rect(-110, -72, 220, 144), { fill: o.fill || PAL.white, line: 5, seed: 270, grain: 0.2, breaks: 0.1 });
+  ink(ctx, [[-110, -72], [0, 14], [110, -72]], 4, { seed: 271, taper: false });
+  if (o.seal) { star(ctx, 0, 14, 34, { n: 14, inner: 0.8, fill: GREEN, line: 3, seed: 272 }); ink(ctx, [[-12, 14], [-3, 25], [14, 2]], 6, { seed: 273, color: PAL.white, taper: false }); }
+  ctx.restore();
+}
+function sparkles(ctx, t, x, y, t0, n = 6, R = 140) {
+  for (let i = 0; i < n; i++) { const k = seg(t, t0 + i * 0.07, t0 + 0.7 + i * 0.07); if (k > 0 && k < 1) { const a = i / n * TAU + 0.4; sparkle(ctx, x + Math.cos(a) * R * eo(k), y + Math.sin(a) * R * eo(k), 24 * Math.sin(k * Math.PI), { fill: i % 2 ? PAL.mustard : PAL.white }); } }
+}
+
+// ---------------------------------------------------------------- people, posed
+const JUNE = { x: 760, y: FY + 4, s: 1.0, dir: 1, view: 'q', outfit: OUTFITS.june };
+const blink = t => ((t % 3.3) < 0.12 ? 1 : 0);
+const person = (ctx, p, t, extra = {}) => drawPerson(ctx, { ...p, blink: blink(t + (p.x % 7)), ...extra }, t);
+const REST_B = { a1: 1.86, a2: 1.7 }, REST_F = { a1: 1.3, a2: 1.52 };
+const SKY = '#8fc9d8';
+
+// ================================================================ SCENE 1: where will the money go?
+function scene01(ctx, t) {
+  const T1 = ls('s1'), tHund = wt('s1', 'hundred'), tWhere = wt('s1', 'where');
+  const END = TL.end, tt = t;
+  ctx.save(); camT(ctx, { x: W / 2 + 6 * (tt / END), y: H / 2, z: 1 + 0.035 * seg(tt, 0, END) });
+  room(ctx, t, { stool: false });
+  // window onto the street, with the company sign across the road (covers the picture frame)
+  shape(ctx, rrect(850, 100, 300, 250, 14), { fill: SKY, line: 5, seed: 500, grain: 0.3 });
+  shape(ctx, rect(868, 270, 264, 62), { fill: PAL.avocado, line: 0, grain: 0.3 });
+  ink(ctx, [[1000, 100], [1000, 350]], 4, { seed: 503, taper: false }); ink(ctx, [[850, 140], [1150, 140]], 4, { seed: 504, taper: false });
+  shape(ctx, rrect(895, 160, 210, 70, 12), { fill: PAL.white, line: 3.5, seed: 501, grain: 0.2 });
+  shape(ctx, rrect(903, 168, 194, 54, 8), { fill: PAL.coral, line: 0, seed: 502, grain: 0.25 });
+  text(ctx, 'AMAZING STOOLS', 1000, 205, { font: '26px Slab', fill: PAL.white, align: 'center', maxW: 180 });
+  // desk, plan and card
+  const j = { ...JUNE, x: 700, s: 1.02 };
+  const wr = Math.sin(twos(t, 10) * 9) * 10, wy = Math.cos(twos(t, 10) * 7) * 4;
+  const aF = ik(j, 'F', 790 + wr, 668 + wy);
+  const aB = ik(j, 'B', 740, 676);
+  person(ctx, j, t, { face: t < 0.8 ? 'neutral' : 'happy', armF: aF, armB: aB, handF: 'grip', handB: 'flat', look: [3, 5] });
+  table(ctx, 520, 1320, 690);
+  // the plan she is writing on
+  shape(ctx, [[640, 676], [940, 674], [962, 700], [620, 702]], { fill: PAL.blueL, line: 4, seed: 510, grain: 0.3, breaks: 0.1 });
+  const d = seg(t, 0.2, T1 + 3.5);
+  [[670, 690, 860], [670, 700, 820]].forEach(([x0, y0, x1], i) => ink(ctx, subpath([[x0, y0 - 6 + i * 0], [x1, y0 - 6 + i * 0 + (i ? 1 : 0)]], clamp(d * 2 - i * 0.6)), 3.2, { seed: 511 + i, color: PAL.blueD, taper: false }));
+  // bank card
+  const kc = back(seg(t, tHund - 0.5, tHund + 0.2), 1.3);
+  if (kc > 0) {
+    ctx.save(); ctx.translate(1250, 696); ctx.rotate(-0.06); ctx.scale(kc, kc);
+    shape(ctx, rrect(-110, -66, 220, 132, 14), { fill: PAL.teal, line: 4.5, seed: 520, grain: 0.3 });
+    shape(ctx, rect(-110, -34, 220, 26), { fill: PAL.tealDD, line: 0, off: [0, 0], grain: 0 });
+    shape(ctx, rrect(-90, 12, 52, 38, 6), { fill: PAL.mustard, line: 3, seed: 521, grain: 0.2 });
+    text(ctx, 'BANK OF PROMISES', 0, -44, { font: '600 17px Jost', fill: PAL.white, align: 'center', track: 2, maxW: 190 });
+    ctx.restore();
+  }
+  // the $100,000 badge floating above the card
+  const kb = back(seg(t, tHund - 0.2, tHund + 0.5), 1.8), fl = Math.sin(t * 2.2) * 9;
+  if (kb > 0) {
+    ctx.save(); ctx.translate(1250, 455 + fl); ctx.scale(kb, kb);
+    star(ctx, 0, 0, 150, { n: 14, inner: 0.82, fill: PAL.mustard, line: 5, seed: 530 });
+    text(ctx, '$100,000', 0, 18, { font: '64px Slab', fill: PAL.ink, align: 'center', maxW: 220 });
+    ctx.restore();
+    // the two bank accounts it sits in
+    const kp = back(seg(t, tHund + 0.9, tHund + 1.6), 1.4);
+    if (kp > 0) [[-175, '$40,000', 'transaction'], [175, '$60,000', 'deposit']].forEach(([dx, a, b], i) => {
+      ctx.save(); ctx.translate(1250 + dx, 575 + fl * 0.6); ctx.scale(kp, kp);
+      shape(ctx, rrect(-92, -34, 184, 68, 14), { fill: PAL.white, line: 4, seed: 540 + i, grain: 0.2 });
+      text(ctx, a, 0, -2, { font: '600 28px Jost', fill: PAL.ink, align: 'center' });
+      text(ctx, b, 0, 24, { font: '500 19px Jost', fill: PAL.blueD, align: 'center', track: 1 });
+      ctx.restore();
+    });
+  }
+  // the question mark
+  const kq = back(seg(t, tWhere - 0.1, tWhere + 0.55), 2.2);
+  if (kq > 0) { ctx.save(); ctx.translate(1580, 470 + Math.sin(t * 3) * 8); ctx.rotate(0.12 + Math.sin(t * 2) * 0.05); ctx.scale(kq, kq); text(ctx, '?', 0, 60, { font: '700 220px Oleo', fill: PAL.coral, plate: PAL.ink, off: [6, 6], align: 'center' }); ctx.restore(); }
+  ctx.restore();
+}
+
+// ================================================================ SCENE 2A: hiring a carpenter (story)
+const CARP = { x: 1500, y: FY + 4, s: 0.86, dir: -1, view: 'q', outfit: OUTFITS.carpenter };
+function titleCard(ctx, t, line1, line2, tag) {
+  plane(ctx, rect(-80, -80, W + 160, H + 160), PAL.mustardL, { grain: 0.25 });
+  rays(ctx, W / 2, H / 2, 28, 1300, PAL.mustard, { rot: twos(t) * 0.03, alpha: 0.35 });
+  const k = back(seg(t, 0.2, 0.9), 1.4);
+  ctx.save(); ctx.translate(W / 2, H / 2 + 20); ctx.scale(k, k); ctx.rotate(-0.02);
+  shape(ctx, rrect(-720, -190, 1440, 380, 40), { fill: PAL.white, line: 6, seed: 800, grain: 0.2 });
+  shape(ctx, rrect(-696, -166, 1392, 332, 28), { fill: PAL.coral, line: 0, seed: 801, grain: 0.3 });
+  text(ctx, line1, 0, 10, { font: '150px Slab', fill: PAL.white, plate: PAL.coralD, off: [7, 7], align: 'center', maxW: 1280 });
+  if (line2) text(ctx, line2, 0, 92, { font: '600 46px Jost', fill: PAL.white, align: 'center', track: 6, maxW: 1200 });
+  ctx.restore();
+  const kt = back(seg(t, 0.5, 1.2), 2);
+  if (tag && kt > 0) { ctx.save(); ctx.translate(W / 2 - 640, H / 2 - 230); ctx.rotate(-0.14); ctx.scale(kt, kt); star(ctx, 0, 0, 110, { n: 12, inner: 0.8, fill: PAL.mustard, line: 5, seed: 802 }); text(ctx, tag, 0, 20, { font: '60px Slab', fill: PAL.ink, align: 'center' }); ctx.restore(); }
+}
+function vacancySign(ctx, t, T) {   // local origin = centre of the board
+  ctx.save();
+  ink(ctx, [[-40, 300], [-40, 520]], 22, { seed: 810, taper: false, color: PAL.brown }); ink(ctx, [[40, 300], [40, 520]], 22, { seed: 811, taper: false, color: PAL.brown });
+  shape(ctx, rrect(-300, -330, 600, 660, 26), { fill: PAL.kraftL, line: 6, seed: 812, grain: 0.4, breaks: 0.15 });
+  shape(ctx, rrect(-276, -306, 552, 140, 18), { fill: PAL.coral, line: 4, seed: 813, grain: 0.3 });
+  text(ctx, 'VACANCY', 0, -206, { font: '104px Slab', fill: PAL.white, plate: PAL.coralD, off: [5, 5], align: 'center', maxW: 500 });
+  const a = (t0) => back(seg(t, t0, t0 + 0.5), 1.5);
+  let k = a(T.carp); if (k > 0) { ctx.save(); ctx.translate(0, -90); ctx.scale(k, k); text(ctx, 'CARPENTER', 0, 20, { font: '78px Slab', fill: PAL.ink, align: 'center', maxW: 520 }); ctx.restore(); }
+  k = a(T.five); if (k > 0) { ctx.save(); ctx.translate(0, 0); ctx.scale(k, k); text(ctx, '$500 per month', 0, 20, { font: '700 56px Oleo', fill: PAL.coralD, align: 'center', maxW: 520 }); ctx.restore(); }
+  k = a(T.sixty); if (k > 0) { ctx.save(); ctx.translate(0, 82); ctx.scale(k, k); text(ctx, '+ $60 superannuation', 0, 20, { font: '600 40px Jost', fill: PAL.ink, align: 'center', maxW: 520 }); ctx.restore(); }
+  k = a(T.work); if (k > 0) {
+    ctx.save(); ctx.translate(0, 214); ctx.rotate(-0.03); ctx.scale(k, k);
+    shape(ctx, rrect(-262, -62, 524, 124, 22), { fill: PAL.mustard, line: 4.5, seed: 814, grain: 0.3 });
+    text(ctx, 'Work till you drop...', 0, -8, { font: '700 46px Oleo', fill: PAL.ink, align: 'center', maxW: 480 });
+    text(ctx, '...onto a stool!', 0, 40, { font: '700 46px Oleo', fill: PAL.coralD, align: 'center', maxW: 480 });
+    ctx.restore();
+  }
+  ctx.restore();
+}
+function notes(ctx, x, y, rot, s, label) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  for (let i = 2; i >= 0; i--) { shape(ctx, rrect(-70 + i * 6, -34 - i * 6, 140, 68, 8), { fill: i ? PAL.avocadoL || '#9FBF7A' : PAL.avocado, line: 3.4, seed: 820 + i, grain: 0.25 }); }
+  text(ctx, '$', -4, 14, { font: '44px Slab', fill: PAL.white, align: 'center' });
+  ctx.restore();
+}
+function scene02a(ctx, t) {
+  const tV = ls('v1'), tH = ls('h1'), tEnd = TL.end;
+  const cut1 = tV - 0.9, cut2 = tH - 0.8;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, "Let's hire a new staff", 'MEET THE TEAM OF ONE', 'DAY 2'); }
+  else if (t < cut2 + 0.45) {
+    const T = { carp: wt('v1', 'carpenter'), five: wt('v1', 'Five'), sixty: wt('v1', 'sixty'), work: wt('v1', 'Work') };
+    const u = seg(t, tV, tEnd);
+    ctx.save(); camT(ctx, { x: lerp(1000, 1340, eio(seg(t, tV, tV + 2.2))), y: lerp(540, 470, eio(seg(t, tV, tV + 2.2))), z: lerp(1.0, 1.28, eio(seg(t, tV, tV + 2.2))) });
+    building(ctx, t, { sign: 1 });
+    person(ctx, { ...JUNE, x: 1040, s: 1.0 }, t, { face: 'happy', look: [4, 0], armF: ik({ ...JUNE, x: 1040 }, 'F', 1180, 520 + wig(t) * 60, 1), handF: 'point' });
+    const k = back(seg(t, tV + 0.2, tV + 0.9), 1.3);
+    ctx.save(); ctx.translate(1500, 520); ctx.scale(k, k); vacancySign(ctx, t, T); ctx.restore();
+    ctx.restore();
+  } else {
+    const tShake = wt('h1', 'shakes'), tPay = wt('h1', 'pays');
+    const walk = seg(t, cut2 + 0.2, tShake - 0.1), bob = walk > 0 && walk < 1 ? Math.abs(Math.sin(t * 9)) * 7 : 0;
+    const cx = lerp(1700, 1010, eio(walk));
+    ctx.save(); camT(ctx, { x: lerp(1000, 960, seg(t, cut2, tEnd)), y: 540, z: 1.12 });
+    building(ctx, t, { sign: 1 });
+    const j = { ...JUNE, x: 760, s: 1.0 }, c = { ...CARP, x: cx, y: FY + 4 - bob };
+    const hs = seg(t, tShake - 0.1, tShake + 0.5), hand = [885, 640 + Math.sin(t * 14) * 8 * (hs > 0.9 && t < tShake + 1.6 ? 1 : 0)];
+    const jF = hs > 0 ? mix(REST_F, ik(j, 'F', hand[0], hand[1]), eo(hs)) : REST_F;
+    const cF = hs > 0 ? mix(REST_F, ik(c, 'F', hand[0] + 6, hand[1]), eo(hs)) : REST_F;
+    // June's other hand holds the notes, then hands them over
+    const give = seg(t, tPay - 0.2, tPay + 0.9);
+    const jB = mix(REST_B, give > 0 ? mix(ik(j, 'B', 880, 700), ik(j, 'B', 960, 690), eo(give)) : ik(j, 'B', 840, 700), eo(seg(t, tShake + 0.4, tPay - 0.3)));
+    person(ctx, j, t, { face: 'happy', armF: jF, armB: jB, handF: hs > 0.5 ? 'grip' : 'open', handB: 'flat', look: [4, 0] });
+    person(ctx, c, t, { face: 'happy', armF: cF, armB: { a1: 2.25, a2: -1.45 }, handB: 'grip', prop: { kind: 'hammer', hand: 'B', rot: -0.4 }, handF: hs > 0.5 ? 'grip' : 'open', look: [-4, 0] });
+    const nx = lerp(840, 1010, eo(give)), ny = lerp(690, 680, eo(give));
+    if (t > tShake + 0.4) notes(ctx, nx, ny - 14, -0.12, 0.8);
+    const kp = back(seg(t, tPay + 0.5, tPay + 1.2), 1.8);
+    if (kp > 0) { ctx.save(); ctx.translate(1330, 360); ctx.scale(kp, kp); star(ctx, 0, 0, 120, { n: 14, inner: 0.82, fill: PAL.mustard, line: 5, seed: 830 }); text(ctx, '$500', 0, 24, { font: '80px Slab', fill: PAL.ink, align: 'center' }); ctx.restore(); }
+    ctx.restore();
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2);
+}
+
+// ================================================================ SCENE 3A: training on the Universal Stool Maker
+const LCARS = ['#F29B4B', '#B79AD4', '#6FA8DC', '#F2C14E', '#E4613F'];
+function cogs(ctx, cx, cy, r, rot, fill, seed) {
+  const pts = []; const n = 10;
+  for (let i = 0; i < n * 2; i++) { const a = rot + i / (n * 2) * TAU, rr = i % 2 ? r * 0.8 : r; pts.push([cx + Math.cos(a) * rr, cy + Math.sin(a) * rr]); }
+  shape(ctx, pts, { fill, line: 3, seed, grain: 0.2 }); shape(ctx, ellipse(cx, cy, r * 0.3, r * 0.3, 14), { fill: PAL.ink, line: 0, off: [0, 0], grain: 0 });
+}
+function belt(ctx, t, x0, x1, y, run, seed) {
+  shape(ctx, rrect(x0, y, x1 - x0, 40, 20), { fill: '#3C3F4A', line: 4, seed, grain: 0.3 });
+  const off = run ? (t * 90) % 36 : 0;
+  for (let x = x0 + 22 + off; x < x1 - 14; x += 36) ink(ctx, [[x, y + 8], [x - 8, y + 32]], 3, { seed: seed + 1, color: '#6B7080', taper: false });
+  [x0 + 20, x1 - 20].forEach((x, i) => shape(ctx, ellipse(x, y + 20, 22, 22, 18), { fill: '#7C8190', line: 3.4, seed: seed + 2 + i, grain: 0.2 }));
+  [x0 + 90, (x0 + x1) / 2, x1 - 90].forEach((x, i) => ink(ctx, [[x, y + 40], [x, y + 74]], 12, { seed: seed + 5 + i, taper: false, color: '#3C3F4A' }));
+}
+function plank(ctx, x, y, seed) { shape(ctx, rrect(x, y - 30, 150, 30, 6), { fill: PAL.kraftL, line: 3.4, seed, grain: 0.4, breaks: 0.1 }); ink(ctx, [[x + 14, y - 15], [x + 100, y - 15]], 2.2, { seed: seed + 1, color: PAL.kraft, taper: false }); }
+function machine(ctx, t, run, T) {
+  const sh = run ? Math.sin(t * 38) * 3 : 0, MX = 760, MW = 400;
+  ctx.save(); ctx.translate(sh, 0);
+  // body
+  shape(ctx, rrect(MX, 250, MW, 650, 28), { fill: PAL.blueL, line: 5, seed: 600, grain: 0.35, breaks: 0.15, shade: [{ pts: [[MX + MW - 110, 250], [MX + MW, 250], [MX + MW, 900], [MX + MW - 110, 900]], color: PAL.blueD, alpha: 0.5 }] });
+  // antenna with a spinning dish, and steam
+  ink(ctx, [[960, 250], [960, 186]], 7, { seed: 601, taper: false });
+  ctx.save(); ctx.translate(960, 178); ctx.rotate(run ? t * 7 : 0.4); shape(ctx, spline([[-34, 0], [-16, -20], [16, -20], [34, 0], [16, -8], [-16, -8]], true, 4), { fill: PAL.mustard, line: 3.4, seed: 602, grain: 0.2 }); ctx.restore();
+  shape(ctx, ellipse(960, 168, 8, 8, 10), { fill: PAL.coral, line: 2.4, seed: 603, grain: 0 });
+  if (run) for (let i = 0; i < 4; i++) { const u = ((t * 0.7 + i / 4) % 1); shape(ctx, ellipse(1090 + Math.sin(u * 6 + i) * 18, 244 - u * 150, 20 + u * 26, 20 + u * 26, 16), { fill: PAL.white, line: 0, grain: 0.1, off: [0, 0], alpha: (1 - u) * 0.85 }); }
+  // the name plate
+  shape(ctx, rrect(MX + 24, 282, MW - 48, 84, 18), { fill: '#2A3350', line: 4.5, seed: 604, grain: 0.25 });
+  text(ctx, 'UNIVERSAL', 960, 322, { font: '600 26px Jost', fill: PAL.mustard, align: 'center', track: 8 });
+  text(ctx, 'STOOL MAKER', 960, 358, { font: '40px Slab', fill: PAL.white, align: 'center', maxW: 320 });
+  // the porthole with two cogs
+  shape(ctx, ellipse(960, 480, 104, 104, 40), { fill: '#C9D3DC', line: 5, seed: 605, grain: 0.3 });
+  shape(ctx, ellipse(960, 480, 84, 84, 36), { fill: '#1F2540', line: 4, seed: 606, grain: 0.2 });
+  ctx.save(); ctx.beginPath(); ctx.arc(960, 480, 80, 0, TAU); ctx.clip();
+  cogs(ctx, 934, 478, 46, run ? t * 3 : 0.2, PAL.mustard, 607); cogs(ctx, 996, 462, 34, run ? -t * 4.2 + 0.2 : 0.4, PAL.coral, 608);
+  ctx.restore();
+  // two blinking lights
+  [[830, 424], [1090, 424]].forEach(([x, y], i) => shape(ctx, ellipse(x, y, 11, 11, 12), { fill: run && Math.floor(t * 6 + i) % 2 ? PAL.coral : PAL.avocado, line: 2.6, seed: 609 + i, grain: 0 }));
+  // control panel (LCARS-style)
+  shape(ctx, rrect(MX + 24, 590, MW - 48, 270, 22), { fill: '#161B33', line: 4.5, seed: 611, grain: 0.2 });
+  shape(ctx, rrect(MX + 40, 604, MW - 80, 56, 28), { fill: '#0E1226', line: 0, off: [0, 0], grain: 0 });
+  ink(ctx, Array.from({ length: 30 }, (_, i) => [MX + 60 + i * 9.4, 632 + Math.sin(i * 0.9 + (run ? t * 9 : 0)) * (run ? 14 : 4)]), 3.4, { seed: 612, color: '#6FE3C6', taper: false });
+  const rows = [[672, [[90, 0], [60, 1], [110, 2]]], [724, [[56, 3], [100, 1], [84, 4]]], [776, [[110, 2], [70, 0], [66, 3]]]];
+  rows.forEach(([y, pills], r) => { let x = MX + 44; pills.forEach(([w, c], i) => { const lit = T.press && Math.floor(t * 5 + r * 2 + i) % 3 === 0; shape(ctx, rrect(x, y, w, 36, 18), { fill: lit ? PAL.white : LCARS[c], line: 3, seed: 620 + r * 3 + i, grain: 0.15 }); x += w + 12; }); });
+  [[1088, 818], [1038, 818]].forEach(([x, y], i) => shape(ctx, ellipse(x, y, 16, 16, 14), { fill: i ? PAL.avocado : PAL.coral, line: 3, seed: 640 + i, grain: 0 }));
+  // the in and out slots
+  shape(ctx, rrect(MX - 14, 770, 50, 90, 12), { fill: '#161B33', line: 4, seed: 650, grain: 0.2 });
+  shape(ctx, rrect(MX + MW - 36, 770, 50, 90, 12), { fill: '#161B33', line: 4, seed: 651, grain: 0.2 });
+  ctx.restore();
+}
+function scene03a(ctx, t) {
+  const tL = wt('a2', 'loads'), tP = wt('a2', 'Presses'), tO = wt('a2', 'out'), tK = wt('a3', 'picks'), tS = wt('a3', 'sits'), tM = wt('a3', 'smiles'), tY = wt('a4', 'pays');
+  const tEnd = TL.end, run = t > tP + 0.3 && t < tO + 2.4, pressing = t > tP + 0.3 && t < tO;
+  // camera: wide, then push in on the seated carpenter
+  const zk = eio(seg(t, tM - 0.2, tM + 2.6));
+  ctx.save(); camT(ctx, { x: lerp(960 + 14 * seg(t, 0, tEnd), 1470, zk), y: lerp(540, 640, zk), z: lerp(1, 1.9, zk) });
+  room(ctx, t, { stool: false });
+  // wall banner
+  ctx.save(); ctx.translate(1450, 190); ctx.rotate(0.03);
+  shape(ctx, rrect(-250, -60, 500, 120, 14), { fill: PAL.mustard, line: 4.5, seed: 700, grain: 0.3 });
+  text(ctx, 'STOOL ACADEMY', 0, -6, { font: '48px Slab', fill: PAL.ink, align: 'center', maxW: 450 });
+  text(ctx, 'LESSON 1: OPERATING THE MACHINE', 0, 34, { font: '600 21px Jost', fill: PAL.coralD, align: 'center', track: 2, maxW: 460 });
+  ctx.restore();
+  belt(ctx, t, 100, 760, 826, t > tL + 0.2 && t < tO + 3.4, 710);
+  belt(ctx, t, 1160, 1840, 826, t > tO - 0.2, 730);
+  // planks on the left belt, loaded one by one and carried into the machine
+  for (let i = 0; i < 3; i++) { const t0 = tL + 0.5 + i * 0.9; if (t < t0) continue; const x = 150 + (t - t0) * 150; if (x < 760) plank(ctx, x, 826 - 2, 750 + i * 4); }
+  if (t < tL + 0.4) { plank(ctx, 150, 826 - 2, 760); }
+  machine(ctx, t, run, { press: pressing });
+  // the stool out of the right slot, riding the belt, then picked up and set down
+  const sOut = tO + 0.4, sx = lerp(1180, 1500, clamp((t - sOut) / 3.2)), pk = seg(t, tK, tK + 1.2);
+  let stx = sx, sty = 826 - 4;
+  if (t > tK) { stx = lerp(1500, 1560, eio(pk)); sty = lerp(822, FY + 2, eio(pk)) - Math.sin(pk * Math.PI) * 90; }
+  if (t > sOut) { const k = back(seg(t, sOut, sOut + 0.45), 1.6); ctx.save(); ctx.translate(stx, sty); const gs = lerp(0.5, 1.17, eio(pk)); ctx.scale(gs * k, gs * k); ctx.translate(-stx, -sty); stool(ctx, stx, sty, 1.0, t, false); ctx.restore(); if (t < sOut + 1) sparkles(ctx, t, stx, sty - 90, sOut, 6, 120); }
+  // the carpenter
+  const c = { ...CARP, dir: 1 };
+  let cx = 520, face = 'happy', armF, armB = { a1: 1.86, a2: 1.7 }, sit = false, cy = FY + 4;
+  const bobW = (a, b) => (t > a && t < b ? Math.abs(Math.sin(t * 9)) * 6 : 0);
+  if (t < tP - 1.3) { cx = 470; const k = Math.sin(t * 5); armF = t > tL ? ik({ ...c, x: cx }, 'F', 400 + 40 * (k > 0 ? 1 : 0), 790 - 30 * (k > 0 ? 0 : 1)) : undefined; }
+  else if (t < tP - 0.1) { const u = eio(seg(t, tP - 1.3, tP - 0.2)); cx = lerp(470, 740, u); cy -= bobW(tP - 1.3, tP - 0.2); }
+  else if (t < tO + 0.5) { cx = 740; const btn = [[860, 700], [900, 752], [1010, 700], [960, 800], [880, 804]]; const k = Math.max(0, Math.floor((t - tP) * 2.4)) % btn.length, dip = 0.5 + 0.5 * Math.sin((t - tP) * 2.4 * TAU); armF = ik({ ...c, x: cx }, 'F', btn[k][0] - 14 * dip, btn[k][1]); face = 'wow'; }
+  else if (t < tK - 0.2) { const u = eio(seg(t, tO + 0.5, tK - 0.3)); cx = lerp(740, 1470, u); cy -= bobW(tO + 0.5, tK - 0.3); }
+  else if (t < tS) { cx = 1470; armF = ik({ ...c, x: cx }, 'F', stx - 36, sty - 70); armB = ik({ ...c, x: cx }, 'B', stx - 20, sty - 60); }
+  else { cx = 1560 - 6; sit = true; face = t > tM - 0.1 ? 'happy' : 'neutral'; }
+  if (t > tS && t < tS + 0.6 && !sit) { /* fallthrough */ }
+  if (sit) {
+    // the stool legs first, then the seated carpenter, then the seat edge in front of his lap
+    stool(ctx, 1560, FY + 2, 1.17, t, false);
+    person(ctx, { ...c, x: cx, y: FY + 4, sit: true }, t, { face: 'happy', armF: { a1: 1.5, a2: 1.35 }, armB: { a1: 1.9, a2: 1.2 }, handB: 'flat', handF: 'flat', prop: undefined });
+  } else {
+    person(ctx, { ...c, x: cx, y: cy }, t, { face: t > tP + 0.3 && t < tO + 0.5 ? 'wow' : 'happy', armF, armB, handF: pressing ? 'point' : 'open', look: [4, 2] });
+  }
+  if (t < tS && t > tK - 0.2 && false) { }
+  // the price tag
+  const kp = back(seg(t, tY + 0.3, tY + 1.0), 1.8);
+  if (kp > 0) { ctx.save(); ctx.translate(1290, 560); ctx.scale(kp, kp); star(ctx, 0, 0, 90, { n: 14, inner: 0.82, fill: PAL.mustard, line: 5, seed: 790 }); text(ctx, '$150', 0, 18, { font: '56px Slab', fill: PAL.ink, align: 'center' }); ctx.restore(); }
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+}
+
+// ================================================================ the frame
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a };
+export function renderFilm(ctx, t) {
+  setClock(t);
+  ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);
+  SCENES[SCENE](ctx, t);
+  paperFinish(ctx, W, H, 1);
+  const S = CUES.find(c => t >= c.c0 && t < c.c1);
+  if (S) caption(ctx, S.text, Math.min(1, (t - S.c0) / 0.15, (S.c1 - t) / 0.15));
+}

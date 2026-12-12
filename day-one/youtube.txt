@@ -1,0 +1,57 @@
+YOUTUBE TITLE
+=============
+Chart of Accounts, Equity & Balance Sheet Explained: Start a Company and Get Audited (Accounting for Developers, Ep 1)
+
+(Alternates)
+- Accounting for Software Engineers: Journal Entry, Equity and the Balance Sheet in 4 Minutes
+- Day One of a Company: Chart of Accounts, Equity, Balance Sheet and Your First Audit
+
+YOUTUBE DESCRIPTION
+===================
+New to accounting? This animated story walks you through a company's very first day, using ideas software engineers already know.
+
+June starts Amazing Stools Limited and her investors put in $100,000. In under four minutes you will see how that one event becomes:
+
+- A chart of accounts (account numbers and names)
+- A journal entry where debits equal credits
+- Equity, explained as what the company has minus what it owes
+- A balance sheet, "a photograph of the company on one day"
+- Note 1: Cash, split between a transaction account and a 3-month deposit
+- An audit: the auditor checks the bank statement, ticks the numbers, and hands over the audit report
+
+CHAPTERS
+0:00 Let's start a company
+0:23 Where does the money go?
+0:45 Chart of accounts
+1:15 The journal entry: debits and credits
+1:37 What is equity?
+2:02 The balance sheet and the Cash note
+2:43 The auditor arrives
+2:58 Checking the bank statement
+3:35 The audit report
+
+This is Episode 1 of the Amazing Stools series. Next up: buying materials, the general ledger and the trial balance, then subledgers, the income statement, and the full audit process (risk, materiality, controls, evidence and opinion).
+
+Episode 0 covers debit and credit basics. Watch it first if the journal entry felt fast.
+
+Amazing Stools Limited, the Bank of Promises and all characters are fictional. This video is for general education and is not accounting, audit or financial advice. Terms such as "true and fair view" vary by country.
+
+Credits: see the pinned comment (fonts under the SIL Open Font License, narration by Kokoro TTS, music and sound synthesised).
+
+TAGS
+====
+accounting for beginners, accounting for developers, accounting for software engineers, chart of accounts, journal entry, debits and credits, what is equity, balance sheet explained, balance sheet for beginners, cash note, financial statements, what is an audit, audit process, auditor, bank statement audit, audit evidence, start a company accounting, share capital, double entry bookkeeping, animated explainer, accounting animation, Amazing Stools
+
+HASHTAGS
+========
+#accounting #audit #balancesheet
+
+SUGGESTED SETTINGS
+==================
+Thumbnail: poster.jpg
+Subtitles: upload subtitles_en.srt
+Category: Education
+Playlist: Amazing Stools: Accounting & Audit
+Pinned comment: paste the contents of CREDITS.txt
+
+Cover image: youtube-cover.jpg (1280x720)
