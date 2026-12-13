@@ -1,6 +1,6 @@
 // Day One, the Mid-century Cartoon acts: Act 1 (June, the building, the investors) and Act 3 (the audit).
 // Film time is the master timeline (timeline.json). Rendered in two segments: A1 and A3.
-import { PAL, setClock, shape, plane, ink, rays, ellipse, rect, rrect, spline, move, star, sparkle, text, paperFinish, clamp, lerp, seg, ss, eo, eio, back, twos, TAU, dashed, subpath, pointAt } from './engine/toon.js';
+import { PAL, setClock, shape, plane, ink, rays, ellipse, rect, rrect, spline, move, star, sparkle, text, paperFinish, clamp, lerp, seg, ss, eo, eio, back, twos, TAU, dashed, subpath, pointAt, arrow } from './engine/toon.js';
 import { drawPerson, OUTFITS, armJoints, toScreen, drawHand } from './engine/people.js';
 
 const W = 1920, H = 1080, FY = 900, PAPER = '#fbfaf6', GREEN = '#4FA35A', GREEND = '#2F7A3C';
@@ -960,8 +960,91 @@ function scene09a(ctx, t) {
   blockCut(ctx, t, cut1);
 }
 
+// ================================================================ SCENE 10A: depreciation
+function monthTiles(ctx, t, x0, y0, used, k) {   // 60 tiles, 12 a row; used = 0..1 of the first tile gone
+  if (k <= 0) return;
+  text(ctx, '5 years = 60 months', x0 + 296, y0 - 26, { font: '40px Slab', fill: PAL.ink, align: 'center', maxW: 590 });
+  for (let i = 0; i < 60; i++) {
+    const ki = clamp(k * 60 - i * 0.6); if (ki <= 0) continue;
+    const c = i % 12, r = Math.floor(i / 12), x = x0 + c * 50, y = y0 + r * 50, sz = 42 * eo(ki);
+    const gone = i === 0 ? used : 0;
+    shape(ctx, rrect(x + 21 - sz / 2, y + 21 - sz / 2, sz, sz, 8), { fill: gone > 0.5 ? PAL.paperDD : PAL.blueL, line: 3, seed: 1500 + i, grain: 0.2, alpha: 1 - gone * 0.6 });
+    if (gone > 0) ink(ctx, [[x + 4, y + 38], [x + 4 + 34 * gone, y + 4 + 34 * (1 - gone)]], 5, { seed: 1570, color: PAL.coral, taper: false });
+  }
+}
+function explainCard(ctx, t, k, tArrow) {
+  if (k <= 0) return; ctx.save(); ctx.translate(960, 470); ctx.scale(k, k);
+  shape(ctx, rrect(-620, -280, 1240, 560, 36), { fill: PAL.white, line: 6, seed: 1580, grain: 0.2 });
+  shape(ctx, rrect(-596, -256, 1192, 130, 26), { fill: PAL.blue, line: 0, seed: 1581, grain: 0.3 });
+  text(ctx, 'DEPRECIATION', 0, -164, { font: '96px Slab', fill: PAL.white, align: 'center', maxW: 1100 });
+  text(ctx, 'the value an asset loses over time', 0, -50, { font: '600 46px Jost', fill: PAL.ink, align: 'center', maxW: 1100 });
+  shape(ctx, rrect(-520, 40, 360, 150, 22), { fill: PAL.blueL, line: 4.5, seed: 1582, grain: 0.3 });
+  text(ctx, 'MACHINE', -340, 110, { font: '52px Slab', fill: PAL.ink, align: 'center' }); text(ctx, 'an asset', -340, 158, { font: '600 30px Jost', fill: PAL.ink, align: 'center' });
+  shape(ctx, rrect(160, 40, 360, 150, 22), { fill: PAL.coralL ?? '#F6CFC4', line: 4.5, seed: 1583, grain: 0.3 });
+  text(ctx, 'EXPENSES', 340, 110, { font: '52px Slab', fill: PAL.ink, align: 'center' }); text(ctx, 'used up', 340, 158, { font: '600 30px Jost', fill: PAL.coralD, align: 'center' });
+  const ua = seg(t, tArrow - 0.3, tArrow + 0.6);
+  if (ua > 0) arrow(ctx, [-140, 110], [140, 110], { u: eo(ua), bend: -0.25, seed: 1584 });
+  if (ua > 0.6) { const u = ((t - tArrow) * 0.6) % 1; coin(ctx, lerp(-150, 150, u), 110 - Math.sin(u * Math.PI) * 90); }
+  ctx.restore();
+}
+function barChart(ctx, x, y, title, sub, vals, k, col, seed) {   // x,y = bottom-left of the plot
+  text(ctx, title, x + 280, y - 420, { font: '64px Slab', fill: PAL.ink, align: 'center', maxW: 560 });
+  text(ctx, sub, x + 280, y - 370, { font: '600 32px Jost', fill: PAL.coralD, align: 'center', maxW: 560 });
+  ink(ctx, [[x - 10, y], [x + 570, y]], 5, { seed, taper: false });
+  vals.forEach((v, i) => {
+    const kb = clamp(k * 5 - i * 0.7); if (kb <= 0) return;
+    const h = v / 4000 * 280 * eo(kb), bx = x + 20 + i * 110;
+    shape(ctx, rect(bx, y - h, 84, h), { fill: col, line: 4, seed: seed + 1 + i, grain: 0.3 });
+    text(ctx, v.toLocaleString('en-US'), bx + 42, y - h - 14, { font: '600 28px Jost', fill: PAL.ink, align: 'center' });
+    text(ctx, 'yr ' + (i + 1), bx + 42, y + 40, { font: '600 28px Jost', fill: PAL.ink, align: 'center' });
+  });
+}
+function scene10a(ctx, t) {
+  const tM = ls('m1'), tK = ls('k1'), tS = ls('s1'), tEnd = TL.end;
+  const cut1 = tM - 0.9, cut2 = tK - 0.9, cut3 = tS - 0.9;
+  if (t < cut1 + 0.45) titleCard(ctx, t, 'Nothing lasts forever', 'DEPRECIATION', 'DAY 2');
+  else if (t < cut2 + 0.45 || t >= cut3 + 0.45) {
+    const late = t >= cut3 + 0.45;
+    const tSix = wt('m1', 'sixty'), tLose = wt('m1', 'loses'), tDep = wt('d1', 'depreciation'), tBit = wt('d1', 'Bit');
+    ctx.save(); camT(ctx, { x: 960, y: 540, z: late ? lerp(1.0, 1.03, seg(t, cut3, tEnd)) : lerp(1.0, 1.03, seg(t, cut1, cut2)) });
+    room(ctx, t, { stool: false });
+    belt(ctx, t, 100, 760, 826, true, 710); belt(ctx, t, 1160, 1840, 826, true, 730);
+    machine(ctx, t, true, {});
+    const used = late ? eio(seg(t, tS - 0.2, tS + 0.8)) : seg(t, tLose, tLose + 1.2) * 0.25;
+    monthTiles(ctx, t, 1270, 400, used, late ? 1 : seg(t, tSix - 0.6, tSix + 0.6));
+    if (!late) {
+      const g = { ...GEORGE, x: 560, dir: 1 }, pat = t > tM + 0.3 && t < tM + 2.6;
+      person(ctx, g, t, { face: 'happy', look: [4, 0], armF: pat ? ik(g, 'F', 760, 540 + 14 * Math.sin(t * 9)) : REST_F, armB: { a1: 2.25, a2: -1.45 }, handB: 'grip', prop: { kind: 'hammer', hand: 'B', rot: -0.4 } });
+      const kc = seg(t, tDep - 0.7, tDep - 0.1);
+      if (kc > 0) { ctx.fillStyle = `rgba(20,24,44,${0.4 * kc})`; ctx.fillRect(-100, -100, W + 200, H + 200); }
+      explainCard(ctx, t, back(kc, 1.4), tBit);
+    } else {
+      const tOne = wt('s1', 'one'), tNine = wt('s1', 'nine'), tMon = wt('s1', 'money');
+      const j = { ...JUNE, x: 380, dir: 1 };
+      person(ctx, j, t, { face: 'happy', look: [4, 0], armF: t > tMon - 0.6 ? ik(j, 'F', 490, 640) : REST_F, handF: 'grip' });
+      bankCard(ctx, 510, 620, back(seg(t, tMon - 0.6, tMon), 1.4), -0.06, '$38,922');
+      tag(ctx, 400, 230, back(seg(t, tMon, tMon + 0.5), 1.6), 'no cash moves', null, { w: 300, size: 38, seed: 1590, rot: -0.04 });
+      badge(ctx, 1700, 760, back(seg(t, tOne - 0.1, tOne + 0.5), 1.6), '$167', { r: 110, size: 60, dy: 6, sub: 'a month', seed: 1591 });
+      tag(ctx, 1220, 250, back(seg(t, tS + 0.2, tS + 0.8), 1.6), t > tNine + 0.3 ? '$9,833' : '$10,000', 'on the books', { w: 240, seed: 1592, rot: 0.06 });
+    }
+    ctx.restore();
+    if (late) cover(ctx, t, tEnd - 1.6);
+  } else {
+    // the two methods
+    const tSt = wt('k1', 'Straight'), tUse = wt('k1', 'use'), tAc = wt('k1', 'Accelerated');
+    plane(ctx, rect(-80, -80, W + 160, H + 160), PAL.mustardL, { grain: 0.25 });
+    rays(ctx, W / 2, H / 2, 28, 1300, PAL.mustard, { rot: twos(t) * 0.03, alpha: 0.25 });
+    text(ctx, 'Two ways to depreciate', W / 2, 140, { font: '72px Slab', fill: PAL.ink, align: 'center' });
+    barChart(ctx, 200, 800, 'Straight line', 'the same every year', [2000, 2000, 2000, 2000, 2000], seg(t, tSt - 0.2, tSt + 1.4), PAL.blueL, 1600);
+    barChart(ctx, 1140, 800, 'Accelerated', 'more at the start', [4000, 2400, 1440, 1080, 1080], seg(t, tAc - 0.2, tAc + 1.4), PAL.coral, 1610);
+    const ku = back(seg(t, tUse - 0.1, tUse + 0.5), 1.6);
+    if (ku > 0) { tick(ctx, 760, 330, 1.1, seg(t, tUse, tUse + 0.5)); tag(ctx, 470, 236, ku, 'what we use', '$167 a month', { w: 320, seed: 1620, rot: -0.04 }); }
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
+}
+
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);

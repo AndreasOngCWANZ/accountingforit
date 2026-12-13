@@ -1,0 +1,1118 @@
+{
+ "lines": [
+  {
+   "id": "c1",
+   "t0": 1.4,
+   "t1": 8.963,
+   "pieces": [
+    {
+     "text": "This one is not a transaction.",
+     "disp": "This one is not a transaction.",
+     "t0": 1.4,
+     "t1": 3.272
+    },
+    {
+     "text": "Nobody sent a bill, and no money moved.",
+     "disp": "Nobody sent a bill, and no money moved.",
+     "t0": 3.772,
+     "t1": 6.31
+    },
+    {
+     "text": "At month end, we make an adjustment.",
+     "disp": "At month end, we make an adjustment.",
+     "t0": 6.81,
+     "t1": 8.963
+    }
+   ],
+   "words": [
+    [
+     "This",
+     1.4,
+     1.684
+    ],
+    [
+     "one",
+     1.684,
+     1.921
+    ],
+    [
+     "is",
+     1.921,
+     2.111
+    ],
+    [
+     "not",
+     2.111,
+     2.348
+    ],
+    [
+     "a",
+     2.348,
+     2.49
+    ],
+    [
+     "transaction.",
+     2.49,
+     3.131
+    ],
+    [
+     "Nobody",
+     3.772,
+     4.166
+    ],
+    [
+     "sent",
+     4.166,
+     4.462
+    ],
+    [
+     "a",
+     4.462,
+     4.61
+    ],
+    [
+     "bill,",
+     4.61,
+     4.933
+    ],
+    [
+     "and",
+     5.004,
+     5.25
+    ],
+    [
+     "no",
+     5.25,
+     5.448
+    ],
+    [
+     "money",
+     5.448,
+     5.793
+    ],
+    [
+     "moved.",
+     5.793,
+     6.217
+    ],
+    [
+     "At",
+     6.81,
+     6.991
+    ],
+    [
+     "month",
+     6.991,
+     7.309
+    ],
+    [
+     "end,",
+     7.309,
+     7.569
+    ],
+    [
+     "we",
+     7.626,
+     7.807
+    ],
+    [
+     "make",
+     7.807,
+     8.079
+    ],
+    [
+     "an",
+     8.079,
+     8.26
+    ],
+    [
+     "adjustment.",
+     8.26,
+     8.836
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "t0": 10.563,
+   "t1": 20.475,
+   "pieces": [
+    {
+     "text": "We need two new accounts.",
+     "disp": "We need two new accounts.",
+     "t0": 10.563,
+     "t1": 12.07
+    },
+    {
+     "text": "Depreciation expense.",
+     "disp": "Depreciation expense.",
+     "t0": 12.57,
+     "t1": 14.165
+    },
+    {
+     "text": "And accumulated depreciation, which sits under the machine and counts how much is used up.",
+     "disp": "And accumulated depreciation, which sits under the machine and counts how much is used up.",
+     "t0": 14.565,
+     "t1": 20.475
+    }
+   ],
+   "words": [
+    [
+     "We",
+     10.563,
+     10.743
+    ],
+    [
+     "need",
+     10.743,
+     11.013
+    ],
+    [
+     "two",
+     11.013,
+     11.238
+    ],
+    [
+     "new",
+     11.238,
+     11.463
+    ],
+    [
+     "accounts.",
+     11.463,
+     11.961
+    ],
+    [
+     "Depreciation",
+     12.57,
+     13.413
+    ],
+    [
+     "expense.",
+     13.413,
+     14.03
+    ],
+    [
+     "And",
+     14.565,
+     14.835
+    ],
+    [
+     "accumulated",
+     14.835,
+     15.536
+    ],
+    [
+     "depreciation,",
+     15.536,
+     16.244
+    ],
+    [
+     "which",
+     16.4,
+     16.778
+    ],
+    [
+     "sits",
+     16.778,
+     17.102
+    ],
+    [
+     "under",
+     17.102,
+     17.479
+    ],
+    [
+     "the",
+     17.479,
+     17.749
+    ],
+    [
+     "machine",
+     17.749,
+     18.235
+    ],
+    [
+     "and",
+     18.235,
+     18.505
+    ],
+    [
+     "counts",
+     18.505,
+     18.936
+    ],
+    [
+     "how",
+     18.936,
+     19.206
+    ],
+    [
+     "much",
+     19.206,
+     19.53
+    ],
+    [
+     "is",
+     19.53,
+     19.746
+    ],
+    [
+     "used",
+     19.746,
+     20.07
+    ],
+    [
+     "up.",
+     20.07,
+     20.402
+    ]
+   ]
+  },
+  {
+   "id": "j1",
+   "t0": 22.175,
+   "t1": 40.025,
+   "pieces": [
+    {
+     "text": "Now the adjusting entry.",
+     "disp": "Now the adjusting entry.",
+     "t0": 22.175,
+     "t1": 23.763
+    },
+    {
+     "text": "Depreciation expense goes up one hundred and sixty seven, on the left.",
+     "disp": "Depreciation expense goes up $167, on the left.",
+     "t0": 24.263,
+     "t1": 28.798
+    },
+    {
+     "text": "Accumulated depreciation goes up one hundred and sixty seven, on the right.",
+     "disp": "Accumulated depreciation goes up $167, on the right.",
+     "t0": 29.198,
+     "t1": 34.331
+    },
+    {
+     "text": "That is one sixty six sixty seven, rounded. No cash, and no GST.",
+     "disp": "That is $166.67, rounded. No cash, and no GST.",
+     "t0": 34.831,
+     "t1": 40.025
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     22.175,
+     22.427
+    ],
+    [
+     "the",
+     22.427,
+     22.679
+    ],
+    [
+     "adjusting",
+     22.679,
+     23.234
+    ],
+    [
+     "entry.",
+     23.234,
+     23.668
+    ],
+    [
+     "Depreciation",
+     24.263,
+     24.997
+    ],
+    [
+     "expense",
+     24.997,
+     25.469
+    ],
+    [
+     "goes",
+     25.469,
+     25.783
+    ],
+    [
+     "up",
+     25.783,
+     25.993
+    ],
+    [
+     "one",
+     25.993,
+     26.255
+    ],
+    [
+     "hundred",
+     26.255,
+     26.727
+    ],
+    [
+     "and",
+     26.727,
+     26.989
+    ],
+    [
+     "sixty",
+     26.989,
+     27.356
+    ],
+    [
+     "seven,",
+     27.356,
+     27.743
+    ],
+    [
+     "on",
+     27.828,
+     28.038
+    ],
+    [
+     "the",
+     28.038,
+     28.3
+    ],
+    [
+     "left.",
+     28.3,
+     28.708
+    ],
+    [
+     "Accumulated",
+     29.198,
+     29.927
+    ],
+    [
+     "depreciation",
+     29.927,
+     30.713
+    ],
+    [
+     "goes",
+     30.713,
+     31.049
+    ],
+    [
+     "up",
+     31.049,
+     31.273
+    ],
+    [
+     "one",
+     31.273,
+     31.554
+    ],
+    [
+     "hundred",
+     31.554,
+     32.059
+    ],
+    [
+     "and",
+     32.059,
+     32.339
+    ],
+    [
+     "sixty",
+     32.339,
+     32.732
+    ],
+    [
+     "seven,",
+     32.732,
+     33.146
+    ],
+    [
+     "on",
+     33.237,
+     33.461
+    ],
+    [
+     "the",
+     33.461,
+     33.742
+    ],
+    [
+     "right.",
+     33.742,
+     34.225
+    ],
+    [
+     "That",
+     34.831,
+     35.197
+    ],
+    [
+     "is",
+     35.197,
+     35.442
+    ],
+    [
+     "one",
+     35.442,
+     35.747
+    ],
+    [
+     "sixty",
+     35.747,
+     36.175
+    ],
+    [
+     "six",
+     36.175,
+     36.481
+    ],
+    [
+     "sixty",
+     36.481,
+     36.908
+    ],
+    [
+     "seven,",
+     36.908,
+     37.359
+    ],
+    [
+     "rounded.",
+     37.458,
+     38.085
+    ],
+    [
+     "No",
+     38.222,
+     38.467
+    ],
+    [
+     "cash,",
+     38.467,
+     38.868
+    ],
+    [
+     "and",
+     38.956,
+     39.261
+    ],
+    [
+     "no",
+     39.261,
+     39.506
+    ],
+    [
+     "GST.",
+     39.506,
+     39.932
+    ]
+   ]
+  },
+  {
+   "id": "s1",
+   "t0": 41.925,
+   "t1": 55.865,
+   "pieces": [
+    {
+     "text": "Now the income statement.",
+     "disp": "Now the income statement.",
+     "t0": 41.925,
+     "t1": 43.431
+    },
+    {
+     "text": "Depreciation adds one hundred and sixty seven.",
+     "disp": "Depreciation adds $167.",
+     "t0": 43.931,
+     "t1": 47.206
+    },
+    {
+     "text": "Expenses grow to one thousand, one hundred and sixty five.",
+     "disp": "Expenses grow to $1,165.",
+     "t0": 47.706,
+     "t1": 51.799
+    },
+    {
+     "text": "So the loss for day two is nine hundred and sixty five.",
+     "disp": "So the loss for day two is $965.",
+     "t0": 52.299,
+     "t1": 55.865
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     41.925,
+     42.157
+    ],
+    [
+     "the",
+     42.157,
+     42.388
+    ],
+    [
+     "income",
+     42.388,
+     42.759
+    ],
+    [
+     "statement.",
+     42.759,
+     43.31
+    ],
+    [
+     "Depreciation",
+     43.931,
+     44.742
+    ],
+    [
+     "adds",
+     44.742,
+     45.09
+    ],
+    [
+     "one",
+     45.09,
+     45.38
+    ],
+    [
+     "hundred",
+     45.38,
+     45.902
+    ],
+    [
+     "and",
+     45.902,
+     46.192
+    ],
+    [
+     "sixty",
+     46.192,
+     46.597
+    ],
+    [
+     "seven.",
+     46.597,
+     47.097
+    ],
+    [
+     "Expenses",
+     47.706,
+     48.271
+    ],
+    [
+     "grow",
+     48.271,
+     48.61
+    ],
+    [
+     "to",
+     48.61,
+     48.835
+    ],
+    [
+     "one",
+     48.835,
+     49.118
+    ],
+    [
+     "thousand,",
+     49.118,
+     49.673
+    ],
+    [
+     "one",
+     49.795,
+     50.077
+    ],
+    [
+     "hundred",
+     50.077,
+     50.586
+    ],
+    [
+     "and",
+     50.586,
+     50.868
+    ],
+    [
+     "sixty",
+     50.868,
+     51.263
+    ],
+    [
+     "five.",
+     51.263,
+     51.703
+    ],
+    [
+     "So",
+     52.299,
+     52.502
+    ],
+    [
+     "the",
+     52.502,
+     52.755
+    ],
+    [
+     "loss",
+     52.755,
+     53.058
+    ],
+    [
+     "for",
+     53.058,
+     53.311
+    ],
+    [
+     "day",
+     53.311,
+     53.564
+    ],
+    [
+     "two",
+     53.564,
+     53.817
+    ],
+    [
+     "is",
+     53.817,
+     54.019
+    ],
+    [
+     "nine",
+     54.019,
+     54.322
+    ],
+    [
+     "hundred",
+     54.322,
+     54.778
+    ],
+    [
+     "and",
+     54.778,
+     55.031
+    ],
+    [
+     "sixty",
+     55.031,
+     55.385
+    ],
+    [
+     "five.",
+     55.385,
+     55.779
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "t0": 57.765,
+   "t1": 84.968,
+   "pieces": [
+    {
+     "text": "Now the balance sheet.",
+     "disp": "Now the balance sheet.",
+     "t0": 57.765,
+     "t1": 59.015
+    },
+    {
+     "text": "The machine cost ten thousand.",
+     "disp": "The machine cost $10,000.",
+     "t0": 59.515,
+     "t1": 61.326
+    },
+    {
+     "text": "Less one hundred and sixty seven used up, it shows at nine thousand, eight hundred and thirty three.",
+     "disp": "Less $167 used up, it shows at $9,833.",
+     "t0": 61.726,
+     "t1": 67.769
+    },
+    {
+     "text": "Equity falls to ninety nine thousand and thirty five.",
+     "disp": "Equity falls to $99,035.",
+     "t0": 68.269,
+     "t1": 71.543
+    },
+    {
+     "text": "Both sides agree: one hundred and ten thousand and ninety five.",
+     "disp": "Both sides agree: $110,095.",
+     "t0": 72.043,
+     "t1": 76.156
+    },
+    {
+     "text": "That was the last entry of day two, and it was an adjustment, not a transaction.",
+     "disp": "That was the last entry of day two, and it was an adjustment, not a transaction.",
+     "t0": 76.956,
+     "t1": 81.846
+    },
+    {
+     "text": "Next, we sort every entry into the ledger.",
+     "disp": "Next, we sort every entry into the ledger.",
+     "t0": 82.346,
+     "t1": 84.968
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     57.765,
+     57.977
+    ],
+    [
+     "the",
+     57.977,
+     58.189
+    ],
+    [
+     "balance",
+     58.189,
+     58.57
+    ],
+    [
+     "sheet.",
+     58.57,
+     58.935
+    ],
+    [
+     "The",
+     59.515,
+     59.75
+    ],
+    [
+     "machine",
+     59.75,
+     60.173
+    ],
+    [
+     "cost",
+     60.173,
+     60.455
+    ],
+    [
+     "ten",
+     60.455,
+     60.691
+    ],
+    [
+     "thousand.",
+     60.691,
+     61.211
+    ],
+    [
+     "Less",
+     61.726,
+     62.019
+    ],
+    [
+     "one",
+     62.019,
+     62.264
+    ],
+    [
+     "hundred",
+     62.264,
+     62.704
+    ],
+    [
+     "and",
+     62.704,
+     62.949
+    ],
+    [
+     "sixty",
+     62.949,
+     63.292
+    ],
+    [
+     "seven",
+     63.292,
+     63.634
+    ],
+    [
+     "used",
+     63.634,
+     63.928
+    ],
+    [
+     "up,",
+     63.928,
+     64.169
+    ],
+    [
+     "it",
+     64.221,
+     64.417
+    ],
+    [
+     "shows",
+     64.417,
+     64.76
+    ],
+    [
+     "at",
+     64.76,
+     64.956
+    ],
+    [
+     "nine",
+     64.956,
+     65.249
+    ],
+    [
+     "thousand,",
+     65.249,
+     65.731
+    ],
+    [
+     "eight",
+     65.836,
+     66.179
+    ],
+    [
+     "hundred",
+     66.179,
+     66.619
+    ],
+    [
+     "and",
+     66.619,
+     66.864
+    ],
+    [
+     "thirty",
+     66.864,
+     67.256
+    ],
+    [
+     "three.",
+     67.256,
+     67.677
+    ],
+    [
+     "Equity",
+     68.269,
+     68.669
+    ],
+    [
+     "falls",
+     68.669,
+     69.019
+    ],
+    [
+     "to",
+     69.019,
+     69.219
+    ],
+    [
+     "ninety",
+     69.219,
+     69.619
+    ],
+    [
+     "nine",
+     69.619,
+     69.919
+    ],
+    [
+     "thousand",
+     69.919,
+     70.418
+    ],
+    [
+     "and",
+     70.418,
+     70.668
+    ],
+    [
+     "thirty",
+     70.668,
+     71.068
+    ],
+    [
+     "five.",
+     71.068,
+     71.457
+    ],
+    [
+     "Both",
+     72.043,
+     72.351
+    ],
+    [
+     "sides",
+     72.351,
+     72.711
+    ],
+    [
+     "agree:",
+     72.711,
+     73.154
+    ],
+    [
+     "one",
+     73.251,
+     73.508
+    ],
+    [
+     "hundred",
+     73.508,
+     73.971
+    ],
+    [
+     "and",
+     73.971,
+     74.228
+    ],
+    [
+     "ten",
+     74.228,
+     74.485
+    ],
+    [
+     "thousand",
+     74.485,
+     74.999
+    ],
+    [
+     "and",
+     74.999,
+     75.256
+    ],
+    [
+     "ninety",
+     75.256,
+     75.668
+    ],
+    [
+     "five.",
+     75.668,
+     76.068
+    ],
+    [
+     "That",
+     76.956,
+     77.245
+    ],
+    [
+     "was",
+     77.245,
+     77.486
+    ],
+    [
+     "the",
+     77.486,
+     77.727
+    ],
+    [
+     "last",
+     77.727,
+     78.016
+    ],
+    [
+     "entry",
+     78.016,
+     78.353
+    ],
+    [
+     "of",
+     78.353,
+     78.546
+    ],
+    [
+     "day",
+     78.546,
+     78.787
+    ],
+    [
+     "two,",
+     78.787,
+     79.063
+    ],
+    [
+     "and",
+     79.124,
+     79.365
+    ],
+    [
+     "it",
+     79.365,
+     79.558
+    ],
+    [
+     "was",
+     79.558,
+     79.799
+    ],
+    [
+     "an",
+     79.799,
+     79.991
+    ],
+    [
+     "adjustment,",
+     79.991,
+     80.544
+    ],
+    [
+     "not",
+     80.666,
+     80.907
+    ],
+    [
+     "a",
+     80.907,
+     81.051
+    ],
+    [
+     "transaction.",
+     81.051,
+     81.703
+    ],
+    [
+     "Next,",
+     82.346,
+     82.662
+    ],
+    [
+     "we",
+     82.731,
+     82.923
+    ],
+    [
+     "sort",
+     82.923,
+     83.212
+    ],
+    [
+     "every",
+     83.212,
+     83.549
+    ],
+    [
+     "entry",
+     83.549,
+     83.885
+    ],
+    [
+     "into",
+     83.885,
+     84.174
+    ],
+    [
+     "the",
+     84.174,
+     84.415
+    ],
+    [
+     "ledger.",
+     84.415,
+     84.868
+    ]
+   ]
+  }
+ ],
+ "end": 87.568,
+ "speed": 0.88,
+ "scene": "s10b"
+}

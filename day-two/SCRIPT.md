@@ -17,7 +17,7 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 | 7 | Workshop supplies at DIY King ($10 + GST 1), plus the sausage sizzle (personal, not in the books). **7A story** out/s07a.mp4, **7B books** out/s07b.mp4 | **BUILT, awaiting review** |
 | 8 | Making the first stools: George experiments (10 kg of test stools = R&D expenses), then 50 stools, 40 kg left. **8A story** out/s08a.mp4, **8B books** out/s08b.mp4 | **BUILT, awaiting review** |
 | 9 | Interest in and out ($28 loan interest (27.50 rounded, to confirm), $200 deposit interest added to deposit) | to guide |
-| 10 | The machine starts to wear (depreciation $167) | to guide |
+| 10 | The machine starts to wear (depreciation $167) | BUILT, awaiting review |
 | 11 | From journal to general ledger (13 entries, 20 accounts) | to guide. **Money tracker appears here**, showing the running total as entries post |
 | 12 | The trial balance (111,427 each side) | to guide |
 | 13 | The loss and equity (loss $965, equity $99,035) | to guide |
@@ -75,3 +75,8 @@ Voice build: `python tools/build_scene.py s04a 0.88` (word timing estimated). Ti
 ## Scene 9: Interest in and out (BUILT, awaiting review)
 - 9A (toon): title "Money that makes money". Two Bank of Promises letters. Green: deposit interest, 60,000 x 4% / 12 = $200, coins into the deposit jar (60,000 -> 60,200). Red: loan interest $28 ($27.50 rounded), June pays by card (38,950 -> 38,922). The loan stays at $11,000: interest only for now (Andreas, 2026-12-12). A balance: $200 in, $28 out; no GST on interest.
 - 9B (page): new accounts 4100 Interest income and 6070 Interest expense. Dr Deposit 200 / Cr Interest income 200 (no cash moves); Dr Interest expense 28 / Cr Transaction 28. Income statement gets an Income section; expenses 998; loss (798), was (970). Balance sheet 110,262 both sides; equity 99,202. Ends on "next: the machine wears down".
+
+## Scene 10: The machine starts to wear (BUILT, awaiting review)
+- Andreas asked (2026-12-13) to explain what depreciation is (value an asset loses over time, moved into expenses), name straight line and accelerated, and treat it as a month-end adjustment, not a transaction.
+- 10A (toon): title "Nothing lasts forever". George pats the running machine; 60 month tiles (5 years). Explainer card: DEPRECIATION, machine (asset) -> expenses. Two bar charts: straight line (2,000 a year, "what we use", $167 a month) and accelerated (4,000, 2,400, 1,440, 1,080, 1,080). Back in the workshop the first tile is used; tag $10,000 -> $9,833 "on the books"; June's card stays $38,922, "no cash moves".
+- 10B (page): NOT A TRANSACTION, a month-end adjustment. New accounts 6080 Depreciation expense, 1610 Accumulated depreciation (minus asset). Dr 6080 167 / Cr 1610 167 ($166.67 rounded, no cash, no GST). Income statement: expenses 1,165, loss (965), was (798). Balance sheet: machinery cost 10,000 less (167) = 9,833 net (Andreas's go on the recommended display); equity 99,035; 110,095 both sides.
