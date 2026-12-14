@@ -19,7 +19,7 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 | 9 | Interest in and out ($28 loan interest (27.50 rounded, to confirm), $200 deposit interest added to deposit) | to guide |
 | 10 | The machine starts to wear (depreciation $167) | BUILT, awaiting review |
 | 11 | From journal to general ledger (13 entries, 20 accounts), cash tracker and a first look at the cash flow statement | BUILT, awaiting review |
-| 12 | The trial balance (111,427 each side) | to guide |
+| 12 | The trial balance (111,427 each side). **12A story** out/s12a.mp4, **12B books** out/s12b.mp4 | built 2026-12-14, awaiting review |
 | 13 | The loss and equity (loss $965, equity $99,035) | to guide |
 | 14 | The balance sheet (total $110,095) | to guide |
 | 15 | Where did the money go? ($1,078 = 938 expenses, 90 inventory, 50 GST claim; the machine and its GST came from the loan) | to guide |
@@ -92,3 +92,8 @@ Voice build: `python tools/build_scene.py s04a 0.88` (word timing estimated). Ti
 - Episode 2 is the **first month of the new financial year: July**. Episodes are monthly from now on (July, August, ...), not "Day 2, Day 3".
 - On 1 July the cash accounts start from an **opening balance** (Transaction 40,000, Deposit 60,000, share capital 100,000), not a "Shares" entry. The July journal therefore has 12 entries (the share issue belongs to June).
 - Wording to change when the clips are next regenerated: "DAY 2" title tags -> "JULY"; "for day 2" -> "for July"; "at the end of day 2" -> "at 31 July"; T-accounts "Shares" -> "Opening balance"; narration "day two/three/four" -> "July / August / September" (or "next month").
+
+## Scene 12: the trial balance (BUILT 2026-12-14, awaiting review)
+- Andreas (2026-12-14): show every account one by one; grouping comes later with the financial statements.
+- 12A (toon): title "Does it balance?". June takes a card from each of the 20 general ledger drawers and puts it on a scale: debits left, credits right. It wobbles, settles, $111,427 each side, green tick.
+- 12B (page): TRIAL BALANCE at 31 July, all 20 accounts in number order, debit and credit columns, totals 111,427 = 111,427; share capital noted as the opening balance from June. Then "A CHECKSUM": it shows something was copied wrong, but it cannot catch a missing entry or an entry in the wrong account (both still balance), so every entry needs a paper behind it. Next: the loss and equity (scene 13).
