@@ -1,0 +1,1347 @@
+{
+ "lines": [
+  {
+   "id": "c1",
+   "t0": 1.4,
+   "t1": 9.017,
+   "pieces": [
+    {
+     "text": "Here is the journal: thirteen entries.",
+     "disp": "Here is the journal: 13 entries.",
+     "t0": 1.4,
+     "t1": 3.826
+    },
+    {
+     "text": "Each one is posted to its accounts.",
+     "disp": "Each one is posted to its accounts.",
+     "t0": 4.326,
+     "t1": 6.31
+    },
+    {
+     "text": "Debits on the left, credits on the right.",
+     "disp": "Debits on the left, credits on the right.",
+     "t0": 6.71,
+     "t1": 9.017
+    }
+   ],
+   "words": [
+    [
+     "Here",
+     1.4,
+     1.691
+    ],
+    [
+     "is",
+     1.691,
+     1.885
+    ],
+    [
+     "the",
+     1.885,
+     2.128
+    ],
+    [
+     "journal:",
+     2.128,
+     2.625
+    ],
+    [
+     "thirteen",
+     2.734,
+     3.219
+    ],
+    [
+     "entries.",
+     3.219,
+     3.717
+    ],
+    [
+     "Each",
+     4.326,
+     4.588
+    ],
+    [
+     "one",
+     4.588,
+     4.806
+    ],
+    [
+     "is",
+     4.806,
+     4.98
+    ],
+    [
+     "posted",
+     4.98,
+     5.329
+    ],
+    [
+     "to",
+     5.329,
+     5.503
+    ],
+    [
+     "its",
+     5.503,
+     5.722
+    ],
+    [
+     "accounts.",
+     5.722,
+     6.204
+    ],
+    [
+     "Debits",
+     6.71,
+     7.055
+    ],
+    [
+     "on",
+     7.055,
+     7.228
+    ],
+    [
+     "the",
+     7.228,
+     7.443
+    ],
+    [
+     "left,",
+     7.443,
+     7.726
+    ],
+    [
+     "credits",
+     7.788,
+     8.176
+    ],
+    [
+     "on",
+     8.176,
+     8.349
+    ],
+    [
+     "the",
+     8.349,
+     8.564
+    ],
+    [
+     "right.",
+     8.564,
+     8.936
+    ]
+   ]
+  },
+  {
+   "id": "t1",
+   "t0": 10.717,
+   "t1": 23.01,
+   "pieces": [
+    {
+     "text": "First, the transaction account.",
+     "disp": "First, the transaction account.",
+     "t0": 10.717,
+     "t1": 12.642
+    },
+    {
+     "text": "It starts with forty thousand on the left.",
+     "disp": "It starts with $40,000 on the left.",
+     "t0": 13.142,
+     "t1": 15.483
+    },
+    {
+     "text": "Seven payments go out on the right.",
+     "disp": "Seven payments go out on the right.",
+     "t0": 15.883,
+     "t1": 17.828
+    },
+    {
+     "text": "The balance is the difference: thirty eight thousand, nine hundred and twenty two.",
+     "disp": "The balance is the difference: $38,922.",
+     "t0": 18.228,
+     "t1": 23.01
+    }
+   ],
+   "words": [
+    [
+     "First,",
+     10.717,
+     11.077
+    ],
+    [
+     "the",
+     11.156,
+     11.399
+    ],
+    [
+     "transaction",
+     11.399,
+     12.033
+    ],
+    [
+     "account.",
+     12.033,
+     12.532
+    ],
+    [
+     "It",
+     13.142,
+     13.317
+    ],
+    [
+     "starts",
+     13.317,
+     13.667
+    ],
+    [
+     "with",
+     13.667,
+     13.929
+    ],
+    [
+     "forty",
+     13.929,
+     14.236
+    ],
+    [
+     "thousand",
+     14.236,
+     14.673
+    ],
+    [
+     "on",
+     14.673,
+     14.848
+    ],
+    [
+     "the",
+     14.848,
+     15.067
+    ],
+    [
+     "left.",
+     15.067,
+     15.408
+    ],
+    [
+     "Seven",
+     15.883,
+     16.182
+    ],
+    [
+     "payments",
+     16.182,
+     16.61
+    ],
+    [
+     "go",
+     16.61,
+     16.781
+    ],
+    [
+     "out",
+     16.781,
+     16.994
+    ],
+    [
+     "on",
+     16.994,
+     17.165
+    ],
+    [
+     "the",
+     17.165,
+     17.379
+    ],
+    [
+     "right.",
+     17.379,
+     17.747
+    ],
+    [
+     "The",
+     18.228,
+     18.462
+    ],
+    [
+     "balance",
+     18.462,
+     18.884
+    ],
+    [
+     "is",
+     18.884,
+     19.072
+    ],
+    [
+     "the",
+     19.072,
+     19.306
+    ],
+    [
+     "difference:",
+     19.306,
+     19.902
+    ],
+    [
+     "thirty",
+     20.033,
+     20.408
+    ],
+    [
+     "eight",
+     20.408,
+     20.736
+    ],
+    [
+     "thousand,",
+     20.736,
+     21.198
+    ],
+    [
+     "nine",
+     21.299,
+     21.58
+    ],
+    [
+     "hundred",
+     21.58,
+     22.002
+    ],
+    [
+     "and",
+     22.002,
+     22.236
+    ],
+    [
+     "twenty",
+     22.236,
+     22.612
+    ],
+    [
+     "two.",
+     22.612,
+     22.938
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "t0": 24.61,
+   "t1": 36.002,
+   "pieces": [
+    {
+     "text": "Then the deposit.",
+     "disp": "Then the deposit.",
+     "t0": 24.61,
+     "t1": 25.824
+    },
+    {
+     "text": "Sixty thousand, plus two hundred of interest.",
+     "disp": "$60,000, plus $200 of interest.",
+     "t0": 26.224,
+     "t1": 29.02
+    },
+    {
+     "text": "Sixty thousand, two hundred.",
+     "disp": "$60,200.",
+     "t0": 29.42,
+     "t1": 31.307
+    },
+    {
+     "text": "Together, cash is ninety nine thousand, one hundred and twenty two.",
+     "disp": "Together, cash is $99,122.",
+     "t0": 31.807,
+     "t1": 36.002
+    }
+   ],
+   "words": [
+    [
+     "Then",
+     24.61,
+     24.92
+    ],
+    [
+     "the",
+     24.92,
+     25.178
+    ],
+    [
+     "deposit.",
+     25.178,
+     25.708
+    ],
+    [
+     "Sixty",
+     26.224,
+     26.57
+    ],
+    [
+     "thousand,",
+     26.57,
+     27.057
+    ],
+    [
+     "plus",
+     27.164,
+     27.461
+    ],
+    [
+     "two",
+     27.461,
+     27.708
+    ],
+    [
+     "hundred",
+     27.708,
+     28.154
+    ],
+    [
+     "of",
+     28.154,
+     28.352
+    ],
+    [
+     "interest.",
+     28.352,
+     28.899
+    ],
+    [
+     "Sixty",
+     29.42,
+     29.782
+    ],
+    [
+     "thousand,",
+     29.782,
+     30.29
+    ],
+    [
+     "two",
+     30.402,
+     30.661
+    ],
+    [
+     "hundred.",
+     30.661,
+     31.191
+    ],
+    [
+     "Together,",
+     31.807,
+     32.301
+    ],
+    [
+     "cash",
+     32.41,
+     32.711
+    ],
+    [
+     "is",
+     32.711,
+     32.912
+    ],
+    [
+     "ninety",
+     32.912,
+     33.314
+    ],
+    [
+     "nine",
+     33.314,
+     33.616
+    ],
+    [
+     "thousand,",
+     33.616,
+     34.11
+    ],
+    [
+     "one",
+     34.218,
+     34.47
+    ],
+    [
+     "hundred",
+     34.47,
+     34.922
+    ],
+    [
+     "and",
+     34.922,
+     35.173
+    ],
+    [
+     "twenty",
+     35.173,
+     35.575
+    ],
+    [
+     "two.",
+     35.575,
+     35.925
+    ]
+   ]
+  },
+  {
+   "id": "w1",
+   "t0": 37.702,
+   "t1": 44.509,
+   "pieces": [
+    {
+     "text": "Every other account gets the same treatment.",
+     "disp": "Every other account gets the same treatment.",
+     "t0": 37.702,
+     "t1": 40.099
+    },
+    {
+     "text": "Twenty accounts, twenty balances. That is the general ledger.",
+     "disp": "Twenty accounts, twenty balances. That is the general ledger.",
+     "t0": 40.499,
+     "t1": 44.509
+    }
+   ],
+   "words": [
+    [
+     "Every",
+     37.702,
+     38.01
+    ],
+    [
+     "other",
+     38.01,
+     38.318
+    ],
+    [
+     "account",
+     38.318,
+     38.713
+    ],
+    [
+     "gets",
+     38.713,
+     38.977
+    ],
+    [
+     "the",
+     38.977,
+     39.197
+    ],
+    [
+     "same",
+     39.197,
+     39.461
+    ],
+    [
+     "treatment.",
+     39.461,
+     39.984
+    ],
+    [
+     "Twenty",
+     40.499,
+     40.916
+    ],
+    [
+     "accounts,",
+     40.916,
+     41.428
+    ],
+    [
+     "twenty",
+     41.541,
+     41.957
+    ],
+    [
+     "balances.",
+     41.957,
+     42.534
+    ],
+    [
+     "That",
+     42.66,
+     42.973
+    ],
+    [
+     "is",
+     42.973,
+     43.181
+    ],
+    [
+     "the",
+     43.181,
+     43.441
+    ],
+    [
+     "general",
+     43.441,
+     43.91
+    ],
+    [
+     "ledger.",
+     43.91,
+     44.401
+    ]
+   ]
+  },
+  {
+   "id": "f1",
+   "t0": 46.409,
+   "t1": 64.869,
+   "pieces": [
+    {
+     "text": "Now, a first look at the cash flow statement.",
+     "disp": "Now, a first look at the cash flow statement.",
+     "t0": 46.409,
+     "t1": 49.115
+    },
+    {
+     "text": "It answers one question: where did the cash go?",
+     "disp": "It answers one question: where did the cash go?",
+     "t0": 49.615,
+     "t1": 52.54
+    },
+    {
+     "text": "We started with one hundred thousand.",
+     "disp": "We started with $100,000.",
+     "t0": 53.04,
+     "t1": 55.21
+    },
+    {
+     "text": "Two hundred came in. One thousand and seventy eight went out.",
+     "disp": "$200 came in. $1,078 went out.",
+     "t0": 55.61,
+     "t1": 59.198
+    },
+    {
+     "text": "We end with ninety nine thousand, one hundred and twenty two, the same as the tracker.",
+     "disp": "We end with $99,122, the same as the tracker.",
+     "t0": 59.598,
+     "t1": 64.869
+    }
+   ],
+   "words": [
+    [
+     "Now,",
+     46.409,
+     46.674
+    ],
+    [
+     "a",
+     46.733,
+     46.871
+    ],
+    [
+     "first",
+     46.871,
+     47.195
+    ],
+    [
+     "look",
+     47.195,
+     47.473
+    ],
+    [
+     "at",
+     47.473,
+     47.658
+    ],
+    [
+     "the",
+     47.658,
+     47.889
+    ],
+    [
+     "cash",
+     47.889,
+     48.167
+    ],
+    [
+     "flow",
+     48.167,
+     48.444
+    ],
+    [
+     "statement.",
+     48.444,
+     48.994
+    ],
+    [
+     "It",
+     49.615,
+     49.804
+    ],
+    [
+     "answers",
+     49.804,
+     50.228
+    ],
+    [
+     "one",
+     50.228,
+     50.464
+    ],
+    [
+     "question:",
+     50.464,
+     50.986
+    ],
+    [
+     "where",
+     51.101,
+     51.431
+    ],
+    [
+     "did",
+     51.431,
+     51.667
+    ],
+    [
+     "the",
+     51.667,
+     51.903
+    ],
+    [
+     "cash",
+     51.903,
+     52.186
+    ],
+    [
+     "go?",
+     52.186,
+     52.476
+    ],
+    [
+     "We",
+     53.04,
+     53.226
+    ],
+    [
+     "started",
+     53.226,
+     53.646
+    ],
+    [
+     "with",
+     53.646,
+     53.927
+    ],
+    [
+     "one",
+     53.927,
+     54.16
+    ],
+    [
+     "hundred",
+     54.16,
+     54.58
+    ],
+    [
+     "thousand.",
+     54.58,
+     55.097
+    ],
+    [
+     "Two",
+     55.61,
+     55.84
+    ],
+    [
+     "hundred",
+     55.84,
+     56.254
+    ],
+    [
+     "came",
+     56.254,
+     56.53
+    ],
+    [
+     "in.",
+     56.53,
+     56.813
+    ],
+    [
+     "One",
+     56.875,
+     57.105
+    ],
+    [
+     "thousand",
+     57.105,
+     57.565
+    ],
+    [
+     "and",
+     57.565,
+     57.795
+    ],
+    [
+     "seventy",
+     57.795,
+     58.209
+    ],
+    [
+     "eight",
+     58.209,
+     58.531
+    ],
+    [
+     "went",
+     58.531,
+     58.807
+    ],
+    [
+     "out.",
+     58.807,
+     59.128
+    ],
+    [
+     "We",
+     59.598,
+     59.794
+    ],
+    [
+     "end",
+     59.794,
+     60.039
+    ],
+    [
+     "with",
+     60.039,
+     60.334
+    ],
+    [
+     "ninety",
+     60.334,
+     60.726
+    ],
+    [
+     "nine",
+     60.726,
+     61.02
+    ],
+    [
+     "thousand,",
+     61.02,
+     61.503
+    ],
+    [
+     "one",
+     61.609,
+     61.854
+    ],
+    [
+     "hundred",
+     61.854,
+     62.295
+    ],
+    [
+     "and",
+     62.295,
+     62.54
+    ],
+    [
+     "twenty",
+     62.54,
+     62.933
+    ],
+    [
+     "two,",
+     62.933,
+     63.214
+    ],
+    [
+     "the",
+     63.276,
+     63.521
+    ],
+    [
+     "same",
+     63.521,
+     63.815
+    ],
+    [
+     "as",
+     63.815,
+     64.011
+    ],
+    [
+     "the",
+     64.011,
+     64.257
+    ],
+    [
+     "tracker.",
+     64.257,
+     64.759
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "t0": 66.569,
+   "t1": 82.493,
+   "pieces": [
+    {
+     "text": "Cash is grouped in three boxes.",
+     "disp": "Cash is grouped in three boxes.",
+     "t0": 66.569,
+     "t1": 68.568
+    },
+    {
+     "text": "Operating: running the business.",
+     "disp": "Operating: running the business.",
+     "t0": 69.068,
+     "t1": 71.044
+    },
+    {
+     "text": "Investing: buying long-lived things, like the machine.",
+     "disp": "Investing: buying long-lived things, like the machine.",
+     "t0": 71.444,
+     "t1": 74.569
+    },
+    {
+     "text": "Financing: money from owners and lenders.",
+     "disp": "Financing: money from owners and lenders.",
+     "t0": 74.969,
+     "t1": 77.701
+    },
+    {
+     "text": "The machine and the loan moved no cash, so today it is all operating.",
+     "disp": "The machine and the loan moved no cash, so today it is all operating.",
+     "t0": 78.201,
+     "t1": 82.493
+    }
+   ],
+   "words": [
+    [
+     "Cash",
+     66.569,
+     66.866
+    ],
+    [
+     "is",
+     66.866,
+     67.063
+    ],
+    [
+     "grouped",
+     67.063,
+     67.507
+    ],
+    [
+     "in",
+     67.507,
+     67.705
+    ],
+    [
+     "three",
+     67.705,
+     68.05
+    ],
+    [
+     "boxes.",
+     68.05,
+     68.475
+    ],
+    [
+     "Operating:",
+     69.068,
+     69.628
+    ],
+    [
+     "running",
+     69.751,
+     70.174
+    ],
+    [
+     "the",
+     70.174,
+     70.409
+    ],
+    [
+     "business.",
+     70.409,
+     70.93
+    ],
+    [
+     "Investing:",
+     71.444,
+     71.999
+    ],
+    [
+     "buying",
+     72.121,
+     72.494
+    ],
+    [
+     "long-lived",
+     72.494,
+     73.007
+    ],
+    [
+     "things,",
+     73.007,
+     73.389
+    ],
+    [
+     "like",
+     73.473,
+     73.753
+    ],
+    [
+     "the",
+     73.753,
+     73.986
+    ],
+    [
+     "machine.",
+     73.986,
+     74.464
+    ],
+    [
+     "Financing:",
+     74.969,
+     75.582
+    ],
+    [
+     "money",
+     75.716,
+     76.077
+    ],
+    [
+     "from",
+     76.077,
+     76.387
+    ],
+    [
+     "owners",
+     76.387,
+     76.799
+    ],
+    [
+     "and",
+     76.799,
+     77.057
+    ],
+    [
+     "lenders.",
+     77.057,
+     77.585
+    ],
+    [
+     "The",
+     78.201,
+     78.446
+    ],
+    [
+     "machine",
+     78.446,
+     78.888
+    ],
+    [
+     "and",
+     78.888,
+     79.133
+    ],
+    [
+     "the",
+     79.133,
+     79.378
+    ],
+    [
+     "loan",
+     79.378,
+     79.673
+    ],
+    [
+     "moved",
+     79.673,
+     80.016
+    ],
+    [
+     "no",
+     80.016,
+     80.212
+    ],
+    [
+     "cash,",
+     80.212,
+     80.534
+    ],
+    [
+     "so",
+     80.605,
+     80.801
+    ],
+    [
+     "today",
+     80.801,
+     81.144
+    ],
+    [
+     "it",
+     81.144,
+     81.34
+    ],
+    [
+     "is",
+     81.34,
+     81.537
+    ],
+    [
+     "all",
+     81.537,
+     81.782
+    ],
+    [
+     "operating.",
+     81.782,
+     82.365
+    ]
+   ]
+  },
+  {
+   "id": "z1",
+   "t0": 84.393,
+   "t1": 99.812,
+   "pieces": [
+    {
+     "text": "One puzzle.",
+     "disp": "One puzzle.",
+     "t0": 84.393,
+     "t1": 85.238
+    },
+    {
+     "text": "We made a loss of nine hundred and sixty five, but cash only fell eight hundred and seventy eight.",
+     "disp": "We made a loss of $965, but cash only fell $878.",
+     "t0": 85.738,
+     "t1": 91.608
+    },
+    {
+     "text": "Profit is not cash. That is a story for day four.",
+     "disp": "Profit is not cash. That is a story for day four.",
+     "t0": 92.108,
+     "t1": 95.498
+    },
+    {
+     "text": "Next, we list all twenty balances: the trial balance.",
+     "disp": "Next, we list all twenty balances: the trial balance.",
+     "t0": 96.298,
+     "t1": 99.812
+    }
+   ],
+   "words": [
+    [
+     "One",
+     84.393,
+     84.649
+    ],
+    [
+     "puzzle.",
+     84.649,
+     85.132
+    ],
+    [
+     "We",
+     85.738,
+     85.932
+    ],
+    [
+     "made",
+     85.932,
+     86.221
+    ],
+    [
+     "a",
+     86.221,
+     86.366
+    ],
+    [
+     "loss",
+     86.366,
+     86.656
+    ],
+    [
+     "of",
+     86.656,
+     86.849
+    ],
+    [
+     "nine",
+     86.849,
+     87.139
+    ],
+    [
+     "hundred",
+     87.139,
+     87.574
+    ],
+    [
+     "and",
+     87.574,
+     87.815
+    ],
+    [
+     "sixty",
+     87.815,
+     88.154
+    ],
+    [
+     "five,",
+     88.154,
+     88.47
+    ],
+    [
+     "but",
+     88.54,
+     88.782
+    ],
+    [
+     "cash",
+     88.782,
+     89.071
+    ],
+    [
+     "only",
+     89.071,
+     89.361
+    ],
+    [
+     "fell",
+     89.361,
+     89.651
+    ],
+    [
+     "eight",
+     89.651,
+     89.989
+    ],
+    [
+     "hundred",
+     89.989,
+     90.424
+    ],
+    [
+     "and",
+     90.424,
+     90.666
+    ],
+    [
+     "seventy",
+     90.666,
+     91.1
+    ],
+    [
+     "eight.",
+     91.1,
+     91.516
+    ],
+    [
+     "Profit",
+     92.108,
+     92.518
+    ],
+    [
+     "is",
+     92.518,
+     92.724
+    ],
+    [
+     "not",
+     92.724,
+     92.981
+    ],
+    [
+     "cash.",
+     92.981,
+     93.381
+    ],
+    [
+     "That",
+     93.469,
+     93.777
+    ],
+    [
+     "is",
+     93.777,
+     93.983
+    ],
+    [
+     "a",
+     93.983,
+     94.137
+    ],
+    [
+     "story",
+     94.137,
+     94.496
+    ],
+    [
+     "for",
+     94.496,
+     94.753
+    ],
+    [
+     "day",
+     94.753,
+     95.01
+    ],
+    [
+     "four.",
+     95.01,
+     95.41
+    ],
+    [
+     "Next,",
+     96.298,
+     96.632
+    ],
+    [
+     "we",
+     96.706,
+     96.909
+    ],
+    [
+     "list",
+     96.909,
+     97.215
+    ],
+    [
+     "all",
+     97.215,
+     97.469
+    ],
+    [
+     "twenty",
+     97.469,
+     97.877
+    ],
+    [
+     "balances:",
+     97.877,
+     98.44
+    ],
+    [
+     "the",
+     98.564,
+     98.819
+    ],
+    [
+     "trial",
+     98.819,
+     99.175
+    ],
+    [
+     "balance.",
+     99.175,
+     99.697
+    ]
+   ]
+  }
+ ],
+ "end": 102.412,
+ "speed": 0.88,
+ "scene": "s11b"
+}

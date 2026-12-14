@@ -18,7 +18,7 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 | 8 | Making the first stools: George experiments (10 kg of test stools = R&D expenses), then 50 stools, 40 kg left. **8A story** out/s08a.mp4, **8B books** out/s08b.mp4 | **BUILT, awaiting review** |
 | 9 | Interest in and out ($28 loan interest (27.50 rounded, to confirm), $200 deposit interest added to deposit) | to guide |
 | 10 | The machine starts to wear (depreciation $167) | BUILT, awaiting review |
-| 11 | From journal to general ledger (13 entries, 20 accounts) | to guide. **Money tracker appears here**, showing the running total as entries post |
+| 11 | From journal to general ledger (13 entries, 20 accounts), cash tracker and a first look at the cash flow statement | BUILT, awaiting review |
 | 12 | The trial balance (111,427 each side) | to guide |
 | 13 | The loss and equity (loss $965, equity $99,035) | to guide |
 | 14 | The balance sheet (total $110,095) | to guide |
@@ -80,3 +80,9 @@ Voice build: `python tools/build_scene.py s04a 0.88` (word timing estimated). Ti
 - Andreas asked (2026-12-13) to explain what depreciation is (value an asset loses over time, moved into expenses), name straight line and accelerated, and treat it as a month-end adjustment, not a transaction.
 - 10A (toon): title "Nothing lasts forever". George pats the running machine; 60 month tiles (5 years). Explainer card: DEPRECIATION, machine (asset) -> expenses. Two bar charts: straight line (2,000 a year, "what we use", $167 a month) and accelerated (4,000, 2,400, 1,440, 1,080, 1,080). Back in the workshop the first tile is used; tag $10,000 -> $9,833 "on the books"; June's card stays $38,922, "no cash moves".
 - 10B (page): NOT A TRANSACTION, a month-end adjustment. New accounts 6080 Depreciation expense, 1610 Accumulated depreciation (minus asset). Dr 6080 167 / Cr 1610 167 ($166.67 rounded, no cash, no GST). Income statement: expenses 1,165, loss (965), was (798). Balance sheet: machinery cost 10,000 less (167) = 9,833 net (Andreas's go on the recommended display); equity 99,035; 110,095 both sides.
+
+## Scene 11: General ledger, cash tracker, cash flow first look (BUILT, awaiting review)
+- Andreas (2026-12-13/14): the tracker follows ALL cash (transaction + deposit), and scene 11 gives a basic first look at the cash flow statement.
+- 11A (toon): title "A place for everything". June's journal scroll; a 20-drawer filing cabinet (the general ledger). Cash tracker: 100,000 -> 99,500 -> 99,335 -> 99,225 -> 99,181 -> 98,961 -> 98,950 -> 98,922 -> +200 deposit interest -> 99,122.
+- 11B (page): journal list of 13 entries, ticked as posted; T-accounts 1010 Transaction (40,000 less 1,078 = 38,922) and 1020 Deposit (60,000 + 200 = 60,200); cash 99,122; wall of 20 balances. Cash flow first look: opening 100,000, in 200, out (1,078), closing 99,122 = tracker. Three boxes: operating (878), investing 0, financing 0 (machine and loan moved no cash). Puzzle: loss (965) vs cash fell (878): "profit is not cash", Day 4.
+- Videos are never pushed to GitHub (`*.mp4` in .gitignore; Andreas, 2026-12-14). Clips go to the project files folder.

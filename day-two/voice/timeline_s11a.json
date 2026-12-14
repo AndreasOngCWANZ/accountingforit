@@ -1,0 +1,579 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 3.596,
+   "pieces": [
+    {
+     "text": "Day two is done. Now we tidy the books.",
+     "disp": "Day two is done. Now we tidy the books.",
+     "t0": 1.0,
+     "t1": 3.596
+    }
+   ],
+   "words": [
+    [
+     "Day",
+     1.0,
+     1.24
+    ],
+    [
+     "two",
+     1.24,
+     1.481
+    ],
+    [
+     "is",
+     1.481,
+     1.673
+    ],
+    [
+     "done.",
+     1.673,
+     2.047
+    ],
+    [
+     "Now",
+     2.13,
+     2.37
+    ],
+    [
+     "we",
+     2.37,
+     2.562
+    ],
+    [
+     "tidy",
+     2.562,
+     2.851
+    ],
+    [
+     "the",
+     2.851,
+     3.091
+    ],
+    [
+     "books.",
+     3.091,
+     3.505
+    ]
+   ]
+  },
+  {
+   "id": "j1",
+   "t0": 5.196,
+   "t1": 9.911,
+   "pieces": [
+    {
+     "text": "Every entry went into the journal, in the order it happened.",
+     "disp": "Every entry went into the journal, in the order it happened.",
+     "t0": 5.196,
+     "t1": 8.487
+    },
+    {
+     "text": "Like a diary.",
+     "disp": "Like a diary.",
+     "t0": 8.887,
+     "t1": 9.911
+    }
+   ],
+   "words": [
+    [
+     "Every",
+     5.196,
+     5.501
+    ],
+    [
+     "entry",
+     5.501,
+     5.806
+    ],
+    [
+     "went",
+     5.806,
+     6.067
+    ],
+    [
+     "into",
+     6.067,
+     6.329
+    ],
+    [
+     "the",
+     6.329,
+     6.547
+    ],
+    [
+     "journal,",
+     6.547,
+     6.94
+    ],
+    [
+     "in",
+     7.026,
+     7.201
+    ],
+    [
+     "the",
+     7.201,
+     7.419
+    ],
+    [
+     "order",
+     7.419,
+     7.724
+    ],
+    [
+     "it",
+     7.724,
+     7.898
+    ],
+    [
+     "happened.",
+     7.898,
+     8.381
+    ],
+    [
+     "Like",
+     8.887,
+     9.202
+    ],
+    [
+     "a",
+     9.202,
+     9.359
+    ],
+    [
+     "diary.",
+     9.359,
+     9.811
+    ]
+   ]
+  },
+  {
+   "id": "f1",
+   "t0": 11.411,
+   "t1": 18.018,
+   "pieces": [
+    {
+     "text": "But how much cash is left? A diary can't tell you quickly.",
+     "disp": "But how much cash is left? A diary can't tell you quickly.",
+     "t0": 11.411,
+     "t1": 14.942
+    },
+    {
+     "text": "So we sort every entry into its own account.",
+     "disp": "So we sort every entry into its own account.",
+     "t0": 15.442,
+     "t1": 18.018
+    }
+   ],
+   "words": [
+    [
+     "But",
+     11.411,
+     11.646
+    ],
+    [
+     "how",
+     11.646,
+     11.882
+    ],
+    [
+     "much",
+     11.882,
+     12.164
+    ],
+    [
+     "cash",
+     12.164,
+     12.447
+    ],
+    [
+     "is",
+     12.447,
+     12.635
+    ],
+    [
+     "left?",
+     12.635,
+     13.002
+    ],
+    [
+     "A",
+     13.082,
+     13.223
+    ],
+    [
+     "diary",
+     13.223,
+     13.553
+    ],
+    [
+     "can't",
+     13.553,
+     13.835
+    ],
+    [
+     "tell",
+     13.835,
+     14.118
+    ],
+    [
+     "you",
+     14.118,
+     14.353
+    ],
+    [
+     "quickly.",
+     14.353,
+     14.836
+    ],
+    [
+     "So",
+     15.442,
+     15.624
+    ],
+    [
+     "we",
+     15.624,
+     15.807
+    ],
+    [
+     "sort",
+     15.807,
+     16.08
+    ],
+    [
+     "every",
+     16.08,
+     16.399
+    ],
+    [
+     "entry",
+     16.399,
+     16.718
+    ],
+    [
+     "into",
+     16.718,
+     16.992
+    ],
+    [
+     "its",
+     16.992,
+     17.22
+    ],
+    [
+     "own",
+     17.22,
+     17.448
+    ],
+    [
+     "account.",
+     17.448,
+     17.915
+    ]
+   ]
+  },
+  {
+   "id": "m1",
+   "t0": 19.618,
+   "t1": 40.281,
+   "pieces": [
+    {
+     "text": "Twenty accounts together make the general ledger.",
+     "disp": "Twenty accounts together make the general ledger.",
+     "t0": 19.618,
+     "t1": 22.384
+    },
+    {
+     "text": "And this is our cash tracker.",
+     "disp": "And this is our cash tracker.",
+     "t0": 22.984,
+     "t1": 24.686
+    },
+    {
+     "text": "It starts at one hundred thousand dollars.",
+     "disp": "It starts at $100,000.",
+     "t0": 25.086,
+     "t1": 27.374
+    },
+    {
+     "text": "Wages, training, wood, power, rent, supplies, and loan interest go out.",
+     "disp": "Wages, training, wood, power, rent, supplies, and loan interest go out.",
+     "t0": 27.774,
+     "t1": 32.523
+    },
+    {
+     "text": "Then the deposit interest comes in: two hundred.",
+     "disp": "Then the deposit interest comes in: $200.",
+     "t0": 33.023,
+     "t1": 35.959
+    },
+    {
+     "text": "Cash ends at ninety nine thousand, one hundred and twenty two.",
+     "disp": "Cash ends at $99,122.",
+     "t0": 36.359,
+     "t1": 40.281
+    }
+   ],
+   "words": [
+    [
+     "Twenty",
+     19.618,
+     19.99
+    ],
+    [
+     "accounts",
+     19.99,
+     20.455
+    ],
+    [
+     "together",
+     20.455,
+     20.92
+    ],
+    [
+     "make",
+     20.92,
+     21.199
+    ],
+    [
+     "the",
+     21.199,
+     21.431
+    ],
+    [
+     "general",
+     21.431,
+     21.85
+    ],
+    [
+     "ledger.",
+     21.85,
+     22.288
+    ],
+    [
+     "And",
+     22.984,
+     23.205
+    ],
+    [
+     "this",
+     23.205,
+     23.471
+    ],
+    [
+     "is",
+     23.471,
+     23.647
+    ],
+    [
+     "our",
+     23.647,
+     23.868
+    ],
+    [
+     "cash",
+     23.868,
+     24.134
+    ],
+    [
+     "tracker.",
+     24.134,
+     24.587
+    ],
+    [
+     "It",
+     25.086,
+     25.26
+    ],
+    [
+     "starts",
+     25.26,
+     25.609
+    ],
+    [
+     "at",
+     25.609,
+     25.783
+    ],
+    [
+     "one",
+     25.783,
+     26.001
+    ],
+    [
+     "hundred",
+     26.001,
+     26.394
+    ],
+    [
+     "thousand",
+     26.394,
+     26.829
+    ],
+    [
+     "dollars.",
+     26.829,
+     27.276
+    ],
+    [
+     "Wages,",
+     27.774,
+     28.157
+    ],
+    [
+     "training,",
+     28.241,
+     28.752
+    ],
+    [
+     "wood,",
+     28.864,
+     29.204
+    ],
+    [
+     "power,",
+     29.279,
+     29.662
+    ],
+    [
+     "rent,",
+     29.746,
+     30.087
+    ],
+    [
+     "supplies,",
+     30.161,
+     30.672
+    ],
+    [
+     "and",
+     30.784,
+     31.044
+    ],
+    [
+     "loan",
+     31.044,
+     31.355
+    ],
+    [
+     "interest",
+     31.355,
+     31.874
+    ],
+    [
+     "go",
+     31.874,
+     32.082
+    ],
+    [
+     "out.",
+     32.082,
+     32.443
+    ],
+    [
+     "Then",
+     33.023,
+     33.307
+    ],
+    [
+     "the",
+     33.307,
+     33.544
+    ],
+    [
+     "deposit",
+     33.544,
+     33.97
+    ],
+    [
+     "interest",
+     33.97,
+     34.443
+    ],
+    [
+     "comes",
+     34.443,
+     34.775
+    ],
+    [
+     "in:",
+     34.775,
+     35.066
+    ],
+    [
+     "two",
+     35.13,
+     35.367
+    ],
+    [
+     "hundred.",
+     35.367,
+     35.852
+    ],
+    [
+     "Cash",
+     36.359,
+     36.662
+    ],
+    [
+     "ends",
+     36.662,
+     36.966
+    ],
+    [
+     "at",
+     36.966,
+     37.168
+    ],
+    [
+     "ninety",
+     37.168,
+     37.573
+    ],
+    [
+     "nine",
+     37.573,
+     37.877
+    ],
+    [
+     "thousand,",
+     37.877,
+     38.375
+    ],
+    [
+     "one",
+     38.484,
+     38.737
+    ],
+    [
+     "hundred",
+     38.737,
+     39.193
+    ],
+    [
+     "and",
+     39.193,
+     39.446
+    ],
+    [
+     "twenty",
+     39.446,
+     39.851
+    ],
+    [
+     "two.",
+     39.851,
+     40.203
+    ]
+   ]
+  }
+ ],
+ "end": 42.881,
+ "speed": 0.88,
+ "scene": "s11a"
+}

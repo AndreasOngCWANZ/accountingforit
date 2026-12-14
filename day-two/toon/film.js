@@ -1043,8 +1043,74 @@ function scene10a(ctx, t) {
   blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
 }
 
+// ================================================================ SCENE 11A: the general ledger and the cash tracker
+const ACCTS = ['Transaction', 'Deposit', 'GST rec.', 'Raw mat.', 'Fin. goods', 'Machinery', 'Acc. depr.', 'Bank loan', 'Super pay.', 'Share cap.', 'Int. income', 'Wages', 'Super', 'Training', 'Rent', 'Power', 'Supplies', 'R&D', 'Int. exp.', 'Depr.'];
+const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
+function scroll(ctx, x, y, k) {   // the journal: a paper scroll hanging over the table edge
+  shape(ctx, rect(x - 130, y, 260, 230 * k + 20), { fill: PAL.white, line: 4.5, seed: 1700, grain: 0.2 });
+  for (let i = 0; i < Math.floor(k * 9); i++) { ink(ctx, [[x - 104, y + 30 + i * 24], [x - 20 + (i * 37) % 60, y + 30 + i * 24]], 3, { seed: 1701 + i, color: PAL.ink, taper: false }); ink(ctx, [[x + 60, y + 30 + i * 24], [x + 104, y + 30 + i * 24]], 3, { seed: 1720 + i, color: PAL.coralD, taper: false }); }
+  shape(ctx, rrect(x - 150, y - 26, 300, 40, 18), { fill: PAL.kraftL, line: 4.5, seed: 1740, grain: 0.3 });
+  text(ctx, 'JOURNAL', x, y - 40, { font: '36px Slab', fill: PAL.ink, align: 'center' });
+}
+function cabinet(ctx, x, y, lit) {   // 20 drawers, 4 x 5; x,y = top-left
+  shape(ctx, rrect(x - 16, y - 16, 4 * 152 + 28, 5 * 86 + 28, 14), { fill: PAL.brown, line: 5, seed: 1750, grain: 0.35 });
+  ACCTS.forEach((a, i) => {
+    const c = i % 4, r = Math.floor(i / 4), dx = x + c * 152, dy = y + r * 86, on = lit[i] > 0;
+    shape(ctx, rrect(dx, dy, 142, 76, 8), { fill: on ? PAL.mustardL : PAL.kraftL, line: 3.4, seed: 1751 + i, grain: 0.25 });
+    shape(ctx, rrect(dx + 24, dy + 12, 94, 28, 5), { fill: PAL.white, line: 2.4, seed: 1780 + i, grain: 0.1 });
+    text(ctx, a, dx + 71, dy + 33, { font: '600 18px Jost', fill: PAL.ink, align: 'center', maxW: 88 });
+    shape(ctx, rrect(dx + 51, dy + 52, 40, 12, 6), { fill: PAL.brown, line: 2.4, seed: 1810 + i, grain: 0 });
+  });
+}
+function cashTracker(ctx, x, y, k, tr, dep, flash) {
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+  shape(ctx, rrect(-250, -120, 500, 240, 22), { fill: PAL.white, line: 5, seed: 1830, grain: 0.2 });
+  shape(ctx, rrect(-234, -104, 468, 54, 14), { fill: GREEN, line: 0, seed: 1831, grain: 0.3 });
+  text(ctx, 'CASH TRACKER', 0, -66, { font: '600 30px Jost', fill: PAL.white, align: 'center', track: 4 });
+  text(ctx, fmt(tr + dep), 0, 16, { font: '72px Slab', fill: PAL.ink, align: 'center' });
+  const tot = 100200, w = 440, wt1 = w * tr / tot, wt2 = w * dep / tot;
+  shape(ctx, rect(-220, 46, wt1, 34), { fill: PAL.blueL, line: 3, seed: 1832, grain: 0.2 });
+  shape(ctx, rect(-220 + wt1, 46, wt2, 34), { fill: '#CDEBD1', line: 3, seed: 1833, grain: 0.2 });
+  text(ctx, 'transaction', -220 + wt1 / 2, 72, { font: '600 20px Jost', fill: PAL.ink, align: 'center' });
+  text(ctx, 'deposit', -220 + wt1 + wt2 / 2, 72, { font: '600 20px Jost', fill: PAL.ink, align: 'center' });
+  if (flash) { shape(ctx, ellipse(-340, 0, 74, 52, 24), { fill: PAL.white, line: 4, seed: 1834, grain: 0.1 }); text(ctx, flash[0], -340, 16, { font: '46px Slab', fill: flash[1], align: 'center', maxW: 130 }); }
+  ctx.restore();
+}
+function scene11a(ctx, t) {
+  const tJ = ls('j1'), tM = ls('m1'), tEnd = TL.end, cut1 = tJ - 0.9;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, 'A place for everything', 'THE GENERAL LEDGER', 'DAY 2'); blockCut(ctx, t, cut1); return; }
+  const tSort = wt('f1', 'sort'), tCab = wt('f1', 'quickly') - 0.4, tTr = wt('m1', 'tracker'), tH = wt('m1', 'hundred');
+  const outs = [['Wages', 500, 11], ['training', 165, 13], ['wood', 110, 3], ['power', 44, 15], ['rent', 220, 14], ['supplies', 11, 16], ['loan', 28, 18]].map(([w, v, d]) => [wt('m1', w), v, d]);
+  const tIn = wt('m1', 'two'), tEndW = wt('m1', 'ninety');
+  ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.03, seg(t, cut1, tEnd)) });
+  room(ctx, t, { stool: false });
+  table(ctx, 360, 900, 700);
+  const j = { ...JUNE, x: 240, dir: 1 };
+  person(ctx, j, t, { face: t > tCab && t < tSort ? 'neutral' : 'happy', look: [4, 0], armF: t < tCab ? ik(j, 'F', 480, 690) : REST_F, handF: 'grip' });
+  scroll(ctx, 640, 700, seg(t, tJ, tJ + 2.5));
+  // the cabinet slides in from the right
+  const cx = lerp(2100, 1180, eo(seg(t, tCab, tCab + 0.9)));
+  const lit = ACCTS.map((_, i) => seg(t, tSort + 0.3 + i * 0.12, tSort + 0.4 + i * 0.12));
+  shape(ctx, rect(cx + 20, 870, 30, 30), { fill: PAL.brown, line: 3, seed: 1840 }); shape(ctx, rect(cx + 560, 870, 30, 30), { fill: PAL.brown, line: 3, seed: 1841 });
+  cabinet(ctx, cx, 420, lit);
+  // slips fly from the scroll into drawers
+  for (let i = 0; i < 20; i++) { const u = seg(t, tSort + i * 0.12 - 0.5, tSort + i * 0.12 + 0.3); if (u > 0 && u < 1) { const c = i % 4, r = Math.floor(i / 4); const x = lerp(640, cx + c * 152 + 71, eo(u)), y = lerp(760, 420 + r * 86 + 38, eo(u)) - Math.sin(u * Math.PI) * 160; shape(ctx, rect(x - 30, y - 16, 60, 32), { fill: PAL.white, line: 3, seed: 1850 + i, grain: 0.1 }); } }
+  tag(ctx, 1490, 330, back(seg(t, tM + 0.2, tM + 0.8), 1.6) * (t < tTr ? 1 : 0), 'General ledger', '20 accounts', { w: 340, seed: 1860, rot: 0.03 });
+  // the cash tracker: steps with each payment, then the deposit interest
+  let tr = 40000, dep = 60000, flash = null, hi = -1;
+  outs.forEach(([tw, v, d], i) => { if (t > tw) { tr -= v; flash = ['-' + v, PAL.coralD]; hi = d; } });
+  if (t > tIn) { dep += 200; flash = ['+200', GREEND]; hi = 1; }
+  if (t > tEndW - 0.4) flash = null;
+  cashTracker(ctx, 1490, 250, back(seg(t, tTr - 0.2, tTr + 0.4), 1.4), tr, dep, flash);
+  if (hi >= 0 && t < tEndW) { const c = hi % 4, r = Math.floor(hi / 4); shape(ctx, rrect(cx + c * 152 - 6, 420 + r * 86 - 6, 154, 88, 10), { line: 6, seed: 1870, grain: 0, lineColor: PAL.coral }); }
+  if (t > tEndW) sparkles(ctx, t, 1490, 250, tEndW, 8, 200);
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+  blockCut(ctx, t, cut1);
+}
+
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);
