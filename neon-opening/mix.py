@@ -8,7 +8,7 @@ from scipy.io import wavfile
 sys.path.insert(0, os.path.join(os.environ.get('LIB', os.path.expanduser('~/lemo-opuscar')), 'core', 'audio'))
 from sfx import SR, t_, env_exp, bp, lp, hp, noise, norm, brown, thump, add, limit
 
-HUM = os.environ.get('HUM') == '1'   # Andreas 2026-12-14: no hum (transformer buzz and low city rumble off)
+HUM = os.environ.get('HUM', '1') == '1'   # HUM=0: no transformer hum or city rumble (tried 2026-12-14, Andreas preferred the hum)
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = json.load(open(os.path.join(HERE, 'events.json')))
 DUR, EV = D['dur'], D['ev']
