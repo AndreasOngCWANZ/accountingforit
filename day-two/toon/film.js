@@ -1181,8 +1181,56 @@ function scene11a(ctx, t) {
   blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
 }
 
+// ================================================================ SCENE 12A: the trial balance on a scale
+const DR = [0, 1, 2, 3, 4, 5, 11, 12, 13, 14, 15, 16, 17, 18, 19], CRS = [6, 7, 8, 9, 10];
+function tbScale(ctx, x, y, tilt, nL, nR, label) {   // beam pivot at (x, y); cards stack in the pans
+  shape(ctx, rect(x - 14, y, 28, FY - y - 30), { fill: PAL.brown, line: 4, seed: 2000, grain: 0.3 });
+  shape(ctx, rrect(x - 130, FY - 40, 260, 40, 12), { fill: PAL.brown, line: 4, seed: 2001, grain: 0.3 });
+  const L = 280, ax = x - Math.cos(tilt) * L, ay = y + Math.sin(tilt) * L, bx = x + Math.cos(tilt) * L, by = y - Math.sin(tilt) * L;
+  ink(ctx, [[ax, ay], [bx, by]], 13, { seed: 2002, taper: false });
+  shape(ctx, ellipse(x, y, 22, 22, 16), { fill: PAL.mustard, line: 3.5, seed: 2003 });
+  [[ax, ay, nL, 'DEBITS', PAL.blueL, 2010], [bx, by, nR, 'CREDITS', '#F6CFC4', 2030]].forEach(([px, py, n, lab, col, sd]) => {
+    ink(ctx, [[px, py], [px - 110, py + 170]], 3, { seed: sd, taper: false }); ink(ctx, [[px, py], [px + 110, py + 170]], 3, { seed: sd + 1, taper: false });
+    for (let i = 0; i < n; i++) shape(ctx, rect(px - 70 + (i % 3) * 6, py + 160 - 10 - i * 7, 140, 22), { fill: PAL.white, line: 2.4, seed: sd + 2 + i, grain: 0.1 });
+    shape(ctx, [[px - 140, py + 170], [px + 140, py + 170], [px + 100, py + 212], [px - 100, py + 212]], { fill: col, line: 4.5, seed: sd + 19, grain: 0.3 });
+    text(ctx, lab, px, py + 200, { font: '600 24px Jost', fill: PAL.ink, align: 'center', track: 3 });
+    if (label > 0) { ctx.save(); ctx.translate(px, py + 280); ctx.scale(label, label); shape(ctx, rrect(-130, -40, 260, 72, 14), { fill: PAL.white, line: 4, seed: sd + 18, grain: 0.1 }); text(ctx, '$111,427', 0, 12, { font: '46px Slab', fill: PAL.ink, align: 'center' }); ctx.restore(); }
+  });
+}
+function scene12a(ctx, t) {
+  const tS = ls('s1'), tB = ls('b1'), tEnd = TL.end, cut1 = tS - 0.9;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, 'Does it balance?', 'THE TRIAL BALANCE', 'JULY'); blockCut(ctx, t, cut1); return; }
+  const tJ = wt('s1', 'June'), tW = wt('b1', 'wobbles'), tSet = wt('b1', 'settles'), tOne = wt('b1', 'One'), tBal = wt('b1', 'balance');
+  ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.03, seg(t, cut1, tEnd)) });
+  room(ctx, t, { stool: false });
+  const j = { ...JUNE, x: 170, dir: 1 };
+  person(ctx, j, t, { face: 'happy', look: [4, -2], armF: t > tJ - 0.3 && t < tW ? ik(j, 'F', 260, 560) : REST_F, handF: 'point' });
+  cabinet(ctx, 1240, 420, ACCTS.map(() => 1));
+  // cards fly from the drawers onto the pans
+  const T0 = tJ, step = Math.max(0.12, (tW - 0.4 - tJ) / 20);
+  const order = [...Array(20).keys()];
+  let nL = 0, nR = 0;
+  order.forEach((i, k) => {
+    const t0 = T0 + k * step, u = seg(t, t0, t0 + 0.6), left = DR.includes(i);
+    if (u >= 1) { if (left) nL++; else nR++; return; }
+    if (u <= 0) return;
+    const c = i % 4, r = Math.floor(i / 4), sx = 1240 + c * 152 + 71, sy = 420 + r * 86 + 38, ex = left ? 440 : 1000, ey = 600;
+    const x = lerp(sx, ex, eo(u)), y = lerp(sy, ey, eo(u)) - Math.sin(u * Math.PI) * 220;
+    shape(ctx, rect(x - 50, y - 14, 100, 28), { fill: PAL.white, line: 2.4, seed: 2050 + i, grain: 0.1 });
+  });
+  // the tilt: follows the count, wobbles, then settles level
+  const imb = clamp((nL - nR * 3) / 15, -1, 1) * 0.16;
+  const wob = t > tW && t < tSet + 0.4 ? Math.sin((t - tW) * 9) * 0.12 * (1 - seg(t, tW, tSet + 0.4)) : 0;
+  const tilt = (t < tW ? imb : 0) * (1 - seg(t, tW - 0.2, tW)) + wob;
+  tbScale(ctx, 720, 430, -tilt, Math.min(nL, 15), nR, back(seg(t, tOne - 0.2, tOne + 0.4), 1.5));
+  if (t > tBal - 0.2) { tick(ctx, 720, 250, 1.4, seg(t, tBal - 0.2, tBal + 0.3)); if (t < tBal + 1) sparkles(ctx, t, 720, 250, tBal, 8, 160); }
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+  blockCut(ctx, t, cut1);
+}
+
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);
