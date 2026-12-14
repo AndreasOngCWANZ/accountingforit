@@ -11,3 +11,5 @@ LIB="$LIB" "$LIB/.venv/bin/python" "$HERE/mix.py"
 sh "$HERE/master.sh"
 # alternative without the hum
 HUM=0 LIB="$LIB" "$LIB/.venv/bin/python" "$HERE/mix.py" && sh "$HERE/master-nohum.sh"
+# v3: hum only while each sign strikes and flickers, then quiet
+HUM=blink LIB="$LIB" "$LIB/.venv/bin/python" "$HERE/mix.py" && sh "$HERE/master-v3.sh"

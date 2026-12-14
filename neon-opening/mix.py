@@ -8,7 +8,9 @@ from scipy.io import wavfile
 sys.path.insert(0, os.path.join(os.environ.get('LIB', os.path.expanduser('~/lemo-opuscar')), 'core', 'audio'))
 from sfx import SR, t_, env_exp, bp, lp, hp, noise, norm, brown, thump, add, limit
 
-HUM = os.environ.get('HUM', '1') == '1'   # HUM=0: no transformer hum or city rumble (tried 2026-12-14, Andreas preferred the hum)
+MODE = os.environ.get('HUM', '1')   # 1: hum stays on (main) · 0: no hum, no rumble · blink: hum only while a sign strikes and flickers (v3)
+HUM = MODE != '0'
+BLINK = MODE == 'blink'
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = json.load(open(os.path.join(HERE, 'events.json')))
 DUR, EV = D['dur'], D['ev']
@@ -22,7 +24,7 @@ PAN = {'made': -.15, 'claude': 0.0, 'lemo': .1, 'border': .25}
 tt = t_(DUR)
 rain = hp(lp(noise(DUR), 7000), 900) * (.8 + .2 * np.sin(2 * np.pi * .3 * tt))
 add(buf, norm(rain), 0, .022, pan=-.2); add(buf, norm(hp(lp(noise(DUR), 6000), 1200)), 0, .02, pan=.3)
-if HUM: add(buf, norm(lp(brown(DUR), 120)), 0, .10)
+if HUM and not BLINK: add(buf, norm(lp(brown(DUR), 120)), 0, .10)
 for k in range(16):
     at = rng.random() * DUR; d = .08
     add(buf, norm(np.sin(2 * np.pi * (900 + 700 * rng.random()) * t_(d) * (1 + 2 * t_(d))) * env_exp(d, .015)), at, .03, pan=rng.random() * 1.6 - .8)
@@ -47,7 +49,15 @@ for g, f0, gain in [('made', 120, .08), ('claude', 100, .13), ('lemo', 120.6, .0
         count = len(members)
     lvl[last:] = count / max(1, len({x['id'] for x in pts}))
     k = int(.006 * SR); lvl = np.convolve(lvl, np.ones(k) / k, mode='same')     # 6 ms smoothing, no clicks
-    if HUM: add(buf, hum_voice(f0) * lvl, 0, gain, pan=PAN[g])
+    if BLINK:   # keep the buzz only around each switch-on (strike and flickers), dying away 0.25 s after
+        win = np.zeros(N)
+        for e in pts:
+            if e['type'] in ('on', 'chase'):
+                a = int(e['t'] * SR); hold = int(.12 * SR); dec = int(.25 * SR)
+                seg_ = np.concatenate([np.ones(hold), np.linspace(1, 0, dec)])[:max(0, N - a)]
+                win[a:a + len(seg_)] = np.maximum(win[a:a + len(seg_)], seg_)
+        lvl = lvl * win
+    if HUM: add(buf, hum_voice(f0) * lvl, 0, gain * (1.4 if BLINK else 1), pan=PAN[g])
 
 # switch-on edges: relay click, gas zap; the first strike of each sign also gets the transformer thunk
 seen = set()
