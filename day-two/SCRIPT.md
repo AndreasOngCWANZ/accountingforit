@@ -114,3 +114,7 @@ Voice build: `python tools/build_scene.py s04a 0.88` (word timing estimated). Ti
 - Balance sheet: current assets 100,262 (cash 99,122, GST 1,050, inventories 90); non-current machine 9,833; total 110,095. Current liability super 60; non-current bank loan 11,000 (no repayment date yet); total liabilities 11,060; net assets 99,035 = equity (share capital 100,000, accumulated losses (965)).
 - Cash flow: operating (1,050) = employees (500) + suppliers incl. GST (550: training 165, wood 110, rent 220, power 44, supplies 11); investing +200 interest received; financing (28) loan interest paid (my choice, pairs with interest received in investing; IAS 7 allows either); net decrease (878); 100,000 -> 99,122. Non-cash note: machine and GST 11,000 paid by the loan.
 - Checks: loss into equity; equity = balance sheet; cash = balance sheet = bank; trial balance debits = credits. Ends on a wide shot of all six cards.
+
+## Ledger signs (Andreas, 2026-12-15)
+- Scene 11B general ledger: credit balances in brackets (accum. depr. (167), bank loan (11,000), super payable (60), share capital (100,000), interest income (200)); plain = debit balance, (brackets) = credit balance; all 20 add to zero. Narration added to 11B; re-rendered.
+- Trial balance (12B) keeps separate debit and credit columns (no brackets needed). In the statements (13B, 14C) brackets mean "subtract" (expenses, losses, cash out), not "credit".

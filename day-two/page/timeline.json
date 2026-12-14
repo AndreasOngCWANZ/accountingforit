@@ -1,1962 +1,1316 @@
 {
  "lines": [
   {
-   "id": "t1",
-   "t0": 1.2,
-   "t1": 9.218,
+   "id": "w1",
+   "t0": 1.4,
+   "t1": 24.874,
    "pieces": [
     {
-     "text": "The financial statements for July, twenty twenty six.",
-     "disp": "The financial statements for July 2026.",
-     "t0": 1.2,
-     "t1": 4.615
+     "text": "Here is June's general ledger.",
+     "disp": "Here is June's general ledger.",
+     "t0": 1.4,
+     "t1": 3.193
     },
     {
-     "text": "Four statements, line items only. The notes come next month.",
-     "disp": "Four statements, line items only. The notes come next month.",
-     "t0": 5.115,
-     "t1": 9.218
+     "text": "Every entry from this month is already in it.",
+     "disp": "Every entry from this month is already in it.",
+     "t0": 3.693,
+     "t1": 6.218
+    },
+    {
+     "text": "Twenty accounts, twenty balances.",
+     "disp": "Twenty accounts, twenty balances.",
+     "t0": 6.618,
+     "t1": 8.78
+    },
+    {
+     "text": "A plain number is a debit balance.",
+     "disp": "A plain number is a debit balance.",
+     "t0": 9.28,
+     "t1": 11.53
+    },
+    {
+     "text": "A number in brackets is a credit balance: what is owed, the owners' money, and income.",
+     "disp": "A number in brackets is a credit balance: what is owed, the owners' money, and income.",
+     "t0": 11.93,
+     "t1": 17.334
+    },
+    {
+     "text": "Add all twenty, and they come to zero.",
+     "disp": "Add all twenty, and they come to zero.",
+     "t0": 17.834,
+     "t1": 20.184
+    },
+    {
+     "text": "A subledger, with the detail behind one account, comes in August.",
+     "disp": "A subledger, with the detail behind one account, comes in August.",
+     "t0": 20.684,
+     "t1": 24.874
     }
    ],
    "words": [
     [
-     "The",
-     1.2,
-     1.461
-    ],
-    [
-     "financial",
-     1.461,
-     2.034
-    ],
-    [
-     "statements",
-     2.034,
-     2.66
-    ],
-    [
-     "for",
-     2.66,
-     2.92
-    ],
-    [
-     "July,",
-     2.92,
-     3.262
-    ],
-    [
-     "twenty",
-     3.337,
-     3.755
-    ],
-    [
-     "twenty",
-     3.755,
-     4.172
-    ],
-    [
-     "six.",
-     4.172,
-     4.535
-    ],
-    [
-     "Four",
-     5.115,
-     5.434
-    ],
-    [
-     "statements,",
-     5.434,
-     6.046
-    ],
-    [
-     "line",
-     6.181,
-     6.5
-    ],
-    [
-     "items",
-     6.5,
-     6.873
-    ],
-    [
-     "only.",
-     6.873,
-     7.288
-    ],
-    [
-     "The",
-     7.38,
-     7.646
-    ],
-    [
-     "notes",
-     7.646,
-     8.019
-    ],
-    [
-     "come",
-     8.019,
-     8.339
-    ],
-    [
-     "next",
-     8.339,
-     8.658
-    ],
-    [
-     "month.",
-     8.658,
-     9.117
-    ]
-   ]
-  },
-  {
-   "id": "i1",
-   "t0": 10.918,
-   "t1": 19.728,
-   "pieces": [
-    {
-     "text": "First, the income statement.",
-     "disp": "First, the income statement.",
-     "t0": 10.918,
-     "t1": 12.622
-    },
-    {
-     "text": "Interest income of two hundred, less the expenses.",
-     "disp": "Interest income of $200, less the expenses.",
-     "t0": 13.022,
-     "t1": 16.158
-    },
-    {
-     "text": "A loss for the month of nine hundred and sixty five.",
-     "disp": "A loss for the month of $965.",
-     "t0": 16.558,
-     "t1": 19.728
-    }
-   ],
-   "words": [
-    [
-     "First,",
-     10.918,
-     11.263
-    ],
-    [
-     "the",
-     11.338,
-     11.572
-    ],
-    [
-     "income",
-     11.572,
-     11.945
-    ],
-    [
-     "statement.",
-     11.945,
-     12.5
-    ],
-    [
-     "Interest",
-     13.022,
-     13.524
-    ],
-    [
-     "income",
-     13.524,
-     13.925
-    ],
-    [
-     "of",
-     13.925,
-     14.126
-    ],
-    [
-     "two",
-     14.126,
-     14.377
-    ],
-    [
-     "hundred,",
-     14.377,
-     14.83
-    ],
-    [
-     "less",
-     14.929,
-     15.23
-    ],
-    [
-     "the",
-     15.23,
-     15.481
-    ],
-    [
-     "expenses.",
-     15.481,
-     16.036
-    ],
-    [
-     "A",
-     16.558,
-     16.701
-    ],
-    [
-     "loss",
-     16.701,
-     16.987
-    ],
-    [
-     "for",
-     16.987,
-     17.226
-    ],
-    [
-     "the",
-     17.226,
-     17.464
-    ],
-    [
-     "month",
-     17.464,
-     17.797
-    ],
-    [
-     "of",
-     17.797,
-     17.988
-    ],
-    [
-     "nine",
-     17.988,
-     18.274
-    ],
-    [
-     "hundred",
-     18.274,
-     18.703
-    ],
-    [
-     "and",
-     18.703,
-     18.941
-    ],
-    [
-     "sixty",
-     18.941,
-     19.275
-    ],
-    [
-     "five.",
-     19.275,
-     19.646
-    ]
-   ]
-  },
-  {
-   "id": "b1",
-   "t0": 21.628,
-   "t1": 33.693,
-   "pieces": [
-    {
-     "text": "Second, the balance sheet.",
-     "disp": "Second, the balance sheet.",
-     "t0": 21.628,
-     "t1": 23.039
-    },
-    {
-     "text": "Here, assets and liabilities are split by time.",
-     "disp": "Here, assets and liabilities are split by time.",
-     "t0": 23.539,
-     "t1": 26.584
-    },
-    {
-     "text": "Current means it turns into cash, or gets paid, within twelve months.",
-     "disp": "Current means it turns into cash, or gets paid, within 12 months.",
-     "t0": 26.984,
-     "t1": 31.24
-    },
-    {
-     "text": "Non current means longer than that.",
-     "disp": "Non current means longer than that.",
-     "t0": 31.64,
-     "t1": 33.693
-    }
-   ],
-   "words": [
-    [
-     "Second,",
-     21.628,
-     21.963
-    ],
-    [
-     "the",
-     22.037,
-     22.241
-    ],
-    [
-     "balance",
-     22.241,
-     22.609
-    ],
-    [
-     "sheet.",
-     22.609,
-     22.961
-    ],
-    [
-     "Here,",
-     23.539,
-     23.874
-    ],
-    [
-     "assets",
-     23.948,
-     24.358
-    ],
-    [
-     "and",
-     24.358,
-     24.613
-    ],
-    [
-     "liabilities",
-     24.613,
-     25.279
-    ],
-    [
-     "are",
-     25.279,
-     25.535
-    ],
-    [
-     "split",
-     25.535,
-     25.893
-    ],
-    [
-     "by",
-     25.893,
-     26.098
-    ],
-    [
-     "time.",
-     26.098,
-     26.496
-    ],
-    [
-     "Current",
-     26.984,
-     27.427
-    ],
-    [
-     "means",
-     27.427,
-     27.771
-    ],
-    [
-     "it",
-     27.771,
-     27.968
-    ],
-    [
-     "turns",
-     27.968,
-     28.312
-    ],
-    [
-     "into",
-     28.312,
-     28.607
-    ],
-    [
-     "cash,",
-     28.607,
-     28.93
-    ],
-    [
-     "or",
-     29.001,
-     29.198
-    ],
-    [
-     "gets",
-     29.198,
-     29.493
-    ],
-    [
-     "paid,",
-     29.493,
-     29.816
-    ],
-    [
-     "within",
-     29.887,
-     30.28
-    ],
-    [
-     "twelve",
-     30.28,
-     30.674
-    ],
-    [
-     "months.",
-     30.674,
-     31.138
-    ],
-    [
-     "Non",
-     31.64,
-     31.87
-    ],
-    [
-     "current",
-     31.87,
-     32.286
-    ],
-    [
-     "means",
-     32.286,
-     32.609
-    ],
-    [
-     "longer",
-     32.609,
-     32.978
-    ],
-    [
-     "than",
-     32.978,
-     33.255
-    ],
-    [
-     "that.",
-     33.255,
-     33.614
-    ]
-   ]
-  },
-  {
-   "id": "b2",
-   "t0": 35.293,
-   "t1": 47.858,
-   "pieces": [
-    {
-     "text": "Cash, GST receivable and inventories are current assets.",
-     "disp": "Cash, GST receivable and inventories are current assets.",
-     "t0": 35.293,
-     "t1": 39.398
-    },
-    {
-     "text": "The machine is a non current asset. It will work for years.",
-     "disp": "The machine is a non current asset. It will work for years.",
-     "t0": 39.798,
-     "t1": 43.535
-    },
-    {
-     "text": "Total assets: one hundred and ten thousand and ninety five.",
-     "disp": "Total assets: $110,095.",
-     "t0": 43.935,
-     "t1": 47.858
-    }
-   ],
-   "words": [
-    [
-     "Cash,",
-     35.293,
-     35.687
-    ],
-    [
-     "GST",
-     35.773,
-     36.072
-    ],
-    [
-     "receivable",
-     36.072,
-     36.792
-    ],
-    [
-     "and",
-     36.792,
-     37.091
-    ],
-    [
-     "inventories",
-     37.091,
-     37.87
-    ],
-    [
-     "are",
-     37.87,
-     38.17
-    ],
-    [
-     "current",
-     38.17,
-     38.709
-    ],
-    [
-     "assets.",
-     38.709,
-     39.274
-    ],
-    [
-     "The",
-     39.798,
-     40.041
-    ],
-    [
-     "machine",
-     40.041,
-     40.478
+     "Here",
+     1.4,
+     1.687
     ],
     [
      "is",
-     40.478,
-     40.672
+     1.687,
+     1.878
     ],
     [
-     "a",
-     40.672,
-     40.818
+     "June's",
+     1.878,
+     2.213
     ],
     [
-     "non",
-     40.818,
-     41.06
+     "general",
+     2.213,
+     2.643
     ],
     [
-     "current",
-     41.06,
-     41.497
+     "ledger.",
+     2.643,
+     3.094
     ],
     [
-     "asset.",
-     41.497,
-     41.915
+     "Every",
+     3.693,
+     4.0
     ],
     [
-     "It",
-     42.007,
-     42.201
-    ],
-    [
-     "will",
-     42.201,
-     42.492
-    ],
-    [
-     "work",
-     42.492,
-     42.783
-    ],
-    [
-     "for",
-     42.783,
-     43.026
-    ],
-    [
-     "years.",
-     43.026,
-     43.443
-    ],
-    [
-     "Total",
-     43.935,
-     44.301
-    ],
-    [
-     "assets:",
-     44.301,
-     44.795
-    ],
-    [
-     "one",
-     44.903,
-     45.164
-    ],
-    [
-     "hundred",
-     45.164,
-     45.635
-    ],
-    [
-     "and",
-     45.635,
-     45.897
-    ],
-    [
-     "ten",
-     45.897,
-     46.158
-    ],
-    [
-     "thousand",
-     46.158,
-     46.681
-    ],
-    [
-     "and",
-     46.681,
-     46.943
-    ],
-    [
-     "ninety",
-     46.943,
-     47.361
-    ],
-    [
-     "five.",
-     47.361,
-     47.769
-    ]
-   ]
-  },
-  {
-   "id": "b3",
-   "t0": 49.458,
-   "t1": 58.927,
-   "pieces": [
-    {
-     "text": "Super payable is a current liability. It is paid soon.",
-     "disp": "Super payable is a current liability. It is paid soon.",
-     "t0": 49.458,
-     "t1": 53.041
-    },
-    {
-     "text": "The bank loan is non current.",
-     "disp": "The bank loan is non current.",
-     "t0": 53.441,
-     "t1": 55.204
-    },
-    {
-     "text": "Total liabilities: eleven thousand and sixty.",
-     "disp": "Total liabilities: $11,060.",
-     "t0": 55.604,
-     "t1": 58.927
-    }
-   ],
-   "words": [
-    [
-     "Super",
-     49.458,
-     49.816
-    ],
-    [
-     "payable",
-     49.816,
-     50.277
-    ],
-    [
-     "is",
-     50.277,
-     50.482
-    ],
-    [
-     "a",
-     50.482,
-     50.635
-    ],
-    [
-     "current",
-     50.635,
-     51.096
-    ],
-    [
-     "liability.",
-     51.096,
-     51.705
-    ],
-    [
-     "It",
-     51.838,
-     52.043
-    ],
-    [
-     "is",
-     52.043,
-     52.248
-    ],
-    [
-     "paid",
-     52.248,
-     52.555
-    ],
-    [
-     "soon.",
-     52.555,
-     52.954
-    ],
-    [
-     "The",
-     53.441,
-     53.67
-    ],
-    [
-     "bank",
-     53.67,
-     53.945
-    ],
-    [
-     "loan",
-     53.945,
-     54.22
-    ],
-    [
-     "is",
-     54.22,
-     54.403
-    ],
-    [
-     "non",
-     54.403,
-     54.632
-    ],
-    [
-     "current.",
-     54.632,
-     55.101
-    ],
-    [
-     "Total",
-     55.604,
-     56.012
-    ],
-    [
-     "liabilities:",
-     56.012,
-     56.801
-    ],
-    [
-     "eleven",
-     56.974,
-     57.44
-    ],
-    [
-     "thousand",
-     57.44,
-     58.023
-    ],
-    [
-     "and",
-     58.023,
-     58.315
-    ],
-    [
-     "sixty.",
-     58.315,
-     58.816
-    ]
-   ]
-  },
-  {
-   "id": "b4",
-   "t0": 60.527,
-   "t1": 70.592,
-   "pieces": [
-    {
-     "text": "Assets less liabilities are the net assets.",
-     "disp": "Assets less liabilities are the net assets.",
-     "t0": 60.527,
-     "t1": 63.262
-    },
-    {
-     "text": "Ninety nine thousand and thirty five: what belongs to the owners.",
-     "disp": "$99,035: what belongs to the owners.",
-     "t0": 63.662,
-     "t1": 67.846
-    },
-    {
-     "text": "And net assets always equal equity.",
-     "disp": "And net assets always equal equity.",
-     "t0": 68.246,
-     "t1": 70.592
-    }
-   ],
-   "words": [
-    [
-     "Assets",
-     60.527,
-     60.936
-    ],
-    [
-     "less",
-     60.936,
-     61.242
-    ],
-    [
-     "liabilities",
-     61.242,
-     61.907
-    ],
-    [
-     "are",
-     61.907,
-     62.163
-    ],
-    [
-     "the",
-     62.163,
-     62.419
-    ],
-    [
-     "net",
-     62.419,
-     62.674
-    ],
-    [
-     "assets.",
-     62.674,
-     63.156
-    ],
-    [
-     "Ninety",
-     63.662,
-     64.07
-    ],
-    [
-     "nine",
-     64.07,
-     64.377
-    ],
-    [
-     "thousand",
-     64.377,
-     64.887
-    ],
-    [
-     "and",
-     64.887,
-     65.142
-    ],
-    [
-     "thirty",
-     65.142,
-     65.55
-    ],
-    [
-     "five:",
-     65.55,
-     65.948
-    ],
-    [
-     "what",
-     66.035,
-     66.341
-    ],
-    [
-     "belongs",
-     66.341,
-     66.8
-    ],
-    [
-     "to",
-     66.8,
-     67.004
-    ],
-    [
-     "the",
-     67.004,
-     67.259
-    ],
-    [
-     "owners.",
-     67.259,
-     67.741
-    ],
-    [
-     "And",
-     68.246,
-     68.51
-    ],
-    [
-     "net",
-     68.51,
-     68.773
-    ],
-    [
-     "assets",
-     68.773,
-     69.195
-    ],
-    [
-     "always",
-     69.195,
-     69.617
-    ],
-    [
-     "equal",
-     69.617,
-     69.986
-    ],
-    [
-     "equity.",
-     69.986,
-     70.483
-    ]
-   ]
-  },
-  {
-   "id": "f1",
-   "t0": 72.492,
-   "t1": 77.62,
-   "pieces": [
-    {
-     "text": "Third, the cash flow statement.",
-     "disp": "Third, the cash flow statement.",
-     "t0": 72.492,
-     "t1": 74.374
-    },
-    {
-     "text": "It sorts every dollar of cash into three groups.",
-     "disp": "It sorts every dollar of cash into three groups.",
-     "t0": 74.774,
-     "t1": 77.62
-    }
-   ],
-   "words": [
-    [
-     "Third,",
-     72.492,
-     72.835
-    ],
-    [
-     "the",
-     72.91,
-     73.143
-    ],
-    [
-     "cash",
-     73.143,
-     73.421
-    ],
-    [
-     "flow",
-     73.421,
-     73.7
-    ],
-    [
-     "statement.",
-     73.7,
-     74.252
-    ],
-    [
-     "It",
-     74.774,
-     74.962
-    ],
-    [
-     "sorts",
-     74.962,
-     75.291
-    ],
-    [
-     "every",
-     75.291,
-     75.62
-    ],
-    [
-     "dollar",
-     75.62,
-     75.997
-    ],
-    [
-     "of",
-     75.997,
-     76.185
-    ],
-    [
-     "cash",
-     76.185,
-     76.467
-    ],
-    [
-     "into",
-     76.467,
-     76.75
-    ],
-    [
-     "three",
-     76.75,
-     77.079
-    ],
-    [
-     "groups.",
-     77.079,
-     77.523
-    ]
-   ]
-  },
-  {
-   "id": "f2",
-   "t0": 79.12,
-   "t1": 85.856,
-   "pieces": [
-    {
-     "text": "Operating is running the business: paying George, and paying suppliers.",
-     "disp": "Operating is running the business: paying George, and paying suppliers.",
-     "t0": 79.12,
-     "t1": 83.602
-    },
-    {
-     "text": "Minus one thousand and fifty.",
-     "disp": "Minus $1,050.",
-     "t0": 84.002,
-     "t1": 85.856
-    }
-   ],
-   "words": [
-    [
-     "Operating",
-     79.12,
-     79.68
-    ],
-    [
-     "is",
-     79.68,
-     79.884
-    ],
-    [
-     "running",
-     79.884,
-     80.342
-    ],
-    [
-     "the",
-     80.342,
-     80.597
-    ],
-    [
-     "business:",
-     80.597,
-     81.161
-    ],
-    [
-     "paying",
-     81.284,
-     81.692
-    ],
-    [
-     "George,",
-     81.692,
-     82.11
-    ],
-    [
-     "and",
-     82.201,
-     82.456
-    ],
-    [
-     "paying",
-     82.456,
-     82.863
-    ],
-    [
-     "suppliers.",
-     82.863,
-     83.469
-    ],
-    [
-     "Minus",
-     84.002,
-     84.348
-    ],
-    [
-     "one",
-     84.348,
-     84.595
-    ],
-    [
-     "thousand",
-     84.595,
-     85.09
-    ],
-    [
-     "and",
-     85.09,
-     85.337
-    ],
-    [
-     "fifty.",
-     85.337,
-     85.763
-    ]
-   ]
-  },
-  {
-   "id": "f3",
-   "t0": 87.356,
-   "t1": 95.049,
-   "pieces": [
-    {
-     "text": "Investing is buying or selling long term assets, and what investments earn.",
-     "disp": "Investing is buying or selling long term assets, and what investments earn.",
-     "t0": 87.356,
-     "t1": 92.141
-    },
-    {
-     "text": "The deposit interest: plus two hundred.",
-     "disp": "The deposit interest: plus $200.",
-     "t0": 92.541,
-     "t1": 95.049
-    }
-   ],
-   "words": [
-    [
-     "Investing",
-     87.356,
-     87.932
-    ],
-    [
-     "is",
-     87.932,
-     88.141
-    ],
-    [
-     "buying",
-     88.141,
-     88.559
-    ],
-    [
-     "or",
-     88.559,
-     88.768
-    ],
-    [
-     "selling",
-     88.768,
-     89.239
-    ],
-    [
-     "long",
-     89.239,
-     89.553
-    ],
-    [
-     "term",
-     89.553,
-     89.867
-    ],
-    [
-     "assets,",
-     89.867,
-     90.295
-    ],
-    [
-     "and",
-     90.389,
-     90.651
-    ],
-    [
-     "what",
-     90.651,
-     90.965
-    ],
-    [
-     "investments",
-     90.965,
-     91.645
-    ],
-    [
-     "earn.",
-     91.645,
-     92.052
-    ],
-    [
-     "The",
-     92.541,
-     92.787
-    ],
-    [
-     "deposit",
-     92.787,
-     93.23
-    ],
-    [
-     "interest:",
-     93.23,
-     93.774
-    ],
-    [
-     "plus",
-     93.894,
-     94.189
-    ],
-    [
-     "two",
-     94.189,
-     94.435
-    ],
-    [
-     "hundred.",
-     94.435,
-     94.939
-    ]
-   ]
-  },
-  {
-   "id": "f4",
-   "t0": 96.549,
-   "t1": 104.756,
-   "pieces": [
-    {
-     "text": "Financing is how the business is funded: loans, shares, and the interest on loans.",
-     "disp": "Financing is how the business is funded: loans, shares, and the interest on loans.",
-     "t0": 96.549,
-     "t1": 102.065
-    },
-    {
-     "text": "The loan interest: minus twenty eight.",
-     "disp": "The loan interest: minus $28.",
-     "t0": 102.465,
-     "t1": 104.756
-    }
-   ],
-   "words": [
-    [
-     "Financing",
-     96.549,
-     97.133
-    ],
-    [
-     "is",
-     97.133,
-     97.345
-    ],
-    [
-     "how",
-     97.345,
-     97.61
-    ],
-    [
-     "the",
-     97.61,
-     97.875
-    ],
-    [
-     "business",
-     97.875,
-     98.406
-    ],
-    [
-     "is",
-     98.406,
-     98.618
-    ],
-    [
-     "funded:",
-     98.618,
-     99.118
-    ],
-    [
-     "loans,",
-     99.228,
-     99.619
-    ],
-    [
-     "shares,",
-     99.705,
-     100.14
-    ],
-    [
-     "and",
-     100.235,
-     100.501
-    ],
-    [
-     "the",
-     100.501,
-     100.766
-    ],
-    [
-     "interest",
-     100.766,
-     101.296
-    ],
-    [
-     "on",
-     101.296,
-     101.508
-    ],
-    [
-     "loans.",
-     101.508,
-     101.965
-    ],
-    [
-     "The",
-     102.465,
-     102.694
-    ],
-    [
-     "loan",
-     102.694,
-     102.969
-    ],
-    [
-     "interest:",
-     102.969,
-     103.476
-    ],
-    [
-     "minus",
-     103.588,
-     103.908
-    ],
-    [
-     "twenty",
-     103.908,
-     104.275
-    ],
-    [
-     "eight.",
-     104.275,
-     104.67
-    ]
-   ]
-  },
-  {
-   "id": "f5",
-   "t0": 106.256,
-   "t1": 118.841,
-   "pieces": [
-    {
-     "text": "Together, cash fell by eight hundred and seventy eight.",
-     "disp": "Together, cash fell by $878.",
-     "t0": 106.256,
-     "t1": 109.153
-    },
-    {
-     "text": "From one hundred thousand to ninety nine thousand, one hundred and twenty two.",
-     "disp": "From $100,000 to $99,122.",
-     "t0": 109.553,
-     "t1": 114.219
-    },
-    {
-     "text": "The machine came straight from the loan, so it is a note, not a cash flow.",
-     "disp": "The machine came straight from the loan, so it is a note, not a cash flow.",
-     "t0": 114.619,
-     "t1": 118.841
-    }
-   ],
-   "words": [
-    [
-     "Together,",
-     106.256,
-     106.672
-    ],
-    [
-     "cash",
-     106.764,
-     107.017
-    ],
-    [
-     "fell",
-     107.017,
-     107.271
-    ],
-    [
-     "by",
-     107.271,
-     107.44
-    ],
-    [
-     "eight",
-     107.44,
-     107.736
-    ],
-    [
-     "hundred",
-     107.736,
-     108.117
-    ],
-    [
-     "and",
-     108.117,
-     108.328
-    ],
-    [
-     "seventy",
-     108.328,
-     108.709
-    ],
-    [
-     "eight.",
-     108.709,
-     109.073
-    ],
-    [
-     "From",
-     109.553,
-     109.846
-    ],
-    [
-     "one",
-     109.846,
-     110.09
-    ],
-    [
-     "hundred",
-     110.09,
-     110.53
-    ],
-    [
-     "thousand",
-     110.53,
-     111.019
-    ],
-    [
-     "to",
-     111.019,
-     111.214
-    ],
-    [
-     "ninety",
-     111.214,
-     111.605
-    ],
-    [
-     "nine",
-     111.605,
-     111.898
-    ],
-    [
-     "thousand,",
-     111.898,
-     112.379
-    ],
-    [
-     "one",
-     112.485,
-     112.729
-    ],
-    [
-     "hundred",
-     112.729,
-     113.169
-    ],
-    [
-     "and",
-     113.169,
-     113.413
-    ],
-    [
-     "twenty",
-     113.413,
-     113.804
-    ],
-    [
-     "two.",
-     113.804,
-     114.144
-    ],
-    [
-     "The",
-     114.619,
-     114.84
-    ],
-    [
-     "machine",
-     114.84,
-     115.238
-    ],
-    [
-     "came",
-     115.238,
-     115.503
-    ],
-    [
-     "straight",
-     115.503,
-     115.945
+     "entry",
+     4.0,
+     4.308
     ],
     [
      "from",
-     115.945,
-     116.211
+     4.308,
+     4.571
     ],
     [
-     "the",
-     116.211,
-     116.432
+     "this",
+     4.571,
+     4.835
     ],
     [
-     "loan,",
-     116.432,
-     116.721
-    ],
-    [
-     "so",
-     116.785,
-     116.962
-    ],
-    [
-     "it",
-     116.962,
-     117.139
+     "month",
+     4.835,
+     5.142
     ],
     [
      "is",
-     117.139,
-     117.316
+     5.142,
+     5.318
     ],
     [
-     "a",
-     117.316,
-     117.448
-    ],
-    [
-     "note,",
-     117.448,
-     117.738
-    ],
-    [
-     "not",
-     117.802,
-     118.023
-    ],
-    [
-     "a",
-     118.023,
-     118.155
-    ],
-    [
-     "cash",
-     118.155,
-     118.421
-    ],
-    [
-     "flow.",
-     118.421,
-     118.765
-    ]
-   ]
-  },
-  {
-   "id": "e1",
-   "t0": 120.741,
-   "t1": 133.562,
-   "pieces": [
-    {
-     "text": "Fourth, the statement of changes in equity.",
-     "disp": "Fourth, the statement of changes in equity.",
-     "t0": 120.741,
-     "t1": 123.33
-    },
-    {
-     "text": "Share capital of one hundred thousand.",
-     "disp": "Share capital of $100,000.",
-     "t0": 123.73,
-     "t1": 126.006
-    },
-    {
-     "text": "Accumulated losses of nine hundred and sixty five.",
-     "disp": "Accumulated losses of $965.",
-     "t0": 126.406,
-     "t1": 129.863
-    },
-    {
-     "text": "Total equity: ninety nine thousand and thirty five.",
-     "disp": "Total equity: $99,035.",
-     "t0": 130.263,
-     "t1": 133.562
-    }
-   ],
-   "words": [
-    [
-     "Fourth,",
-     120.741,
-     121.13
-    ],
-    [
-     "the",
-     121.216,
-     121.453
-    ],
-    [
-     "statement",
-     121.453,
-     121.976
-    ],
-    [
-     "of",
-     121.976,
-     122.166
-    ],
-    [
-     "changes",
-     122.166,
-     122.594
+     "already",
+     5.318,
+     5.713
     ],
     [
      "in",
-     122.594,
-     122.784
+     5.713,
+     5.889
     ],
     [
-     "equity.",
-     122.784,
-     123.232
+     "it.",
+     5.889,
+     6.159
     ],
     [
-     "Share",
-     123.73,
-     124.066
+     "Twenty",
+     6.618,
+     7.035
     ],
     [
-     "capital",
-     124.066,
-     124.497
+     "accounts,",
+     7.035,
+     7.547
     ],
     [
-     "of",
-     124.497,
-     124.689
+     "twenty",
+     7.66,
+     8.077
+    ],
+    [
+     "balances.",
+     8.077,
+     8.653
+    ],
+    [
+     "A",
+     9.28,
+     9.431
+    ],
+    [
+     "plain",
+     9.431,
+     9.785
+    ],
+    [
+     "number",
+     9.785,
+     10.19
+    ],
+    [
+     "is",
+     10.19,
+     10.392
+    ],
+    [
+     "a",
+     10.392,
+     10.544
+    ],
+    [
+     "debit",
+     10.544,
+     10.898
+    ],
+    [
+     "balance.",
+     10.898,
+     11.416
+    ],
+    [
+     "A",
+     11.93,
+     12.078
+    ],
+    [
+     "number",
+     12.078,
+     12.475
+    ],
+    [
+     "in",
+     12.475,
+     12.673
+    ],
+    [
+     "brackets",
+     12.673,
+     13.169
+    ],
+    [
+     "is",
+     13.169,
+     13.367
+    ],
+    [
+     "a",
+     13.367,
+     13.516
+    ],
+    [
+     "credit",
+     13.516,
+     13.913
+    ],
+    [
+     "balance:",
+     13.913,
+     14.421
+    ],
+    [
+     "what",
+     14.533,
+     14.83
+    ],
+    [
+     "is",
+     14.83,
+     15.028
+    ],
+    [
+     "owed,",
+     15.028,
+     15.354
+    ],
+    [
+     "the",
+     15.425,
+     15.673
+    ],
+    [
+     "owners'",
+     15.673,
+     16.07
+    ],
+    [
+     "money,",
+     16.07,
+     16.436
+    ],
+    [
+     "and",
+     16.516,
+     16.764
+    ],
+    [
+     "income.",
+     16.764,
+     17.231
+    ],
+    [
+     "Add",
+     17.834,
+     18.067
+    ],
+    [
+     "all",
+     18.067,
+     18.299
+    ],
+    [
+     "twenty,",
+     18.299,
+     18.681
+    ],
+    [
+     "and",
+     18.764,
+     18.997
+    ],
+    [
+     "they",
+     18.997,
+     19.276
+    ],
+    [
+     "come",
+     19.276,
+     19.555
+    ],
+    [
+     "to",
+     19.555,
+     19.742
+    ],
+    [
+     "zero.",
+     19.742,
+     20.104
+    ],
+    [
+     "A",
+     20.684,
+     20.838
+    ],
+    [
+     "subledger,",
+     20.838,
+     21.386
+    ],
+    [
+     "with",
+     21.506,
+     21.815
+    ],
+    [
+     "the",
+     21.815,
+     22.072
+    ],
+    [
+     "detail",
+     22.072,
+     22.483
+    ],
+    [
+     "behind",
+     22.483,
+     22.895
     ],
     [
      "one",
-     124.689,
-     124.928
+     22.895,
+     23.152
     ],
     [
-     "hundred",
-     124.928,
-     125.359
+     "account,",
+     23.152,
+     23.616
     ],
     [
-     "thousand.",
-     125.359,
-     125.89
+     "comes",
+     23.717,
+     24.077
     ],
     [
-     "Accumulated",
-     126.406,
-     127.137
+     "in",
+     24.077,
+     24.283
     ],
     [
-     "losses",
-     127.137,
-     127.587
-    ],
-    [
-     "of",
-     127.587,
-     127.812
-    ],
-    [
-     "nine",
-     127.812,
-     128.149
-    ],
-    [
-     "hundred",
-     128.149,
-     128.655
-    ],
-    [
-     "and",
-     128.655,
-     128.936
-    ],
-    [
-     "sixty",
-     128.936,
-     129.329
-    ],
-    [
-     "five.",
-     129.329,
-     129.767
-    ],
-    [
-     "Total",
-     130.263,
-     130.618
-    ],
-    [
-     "equity:",
-     130.618,
-     131.097
-    ],
-    [
-     "ninety",
-     131.202,
-     131.608
-    ],
-    [
-     "nine",
-     131.608,
-     131.913
-    ],
-    [
-     "thousand",
-     131.913,
-     132.42
-    ],
-    [
-     "and",
-     132.42,
-     132.674
-    ],
-    [
-     "thirty",
-     132.674,
-     133.08
-    ],
-    [
-     "five.",
-     133.08,
-     133.476
+     "August.",
+     24.283,
+     24.768
     ]
    ]
   },
   {
-   "id": "k1",
-   "t0": 135.462,
-   "t1": 147.252,
+   "id": "t1",
+   "t0": 26.574,
+   "t1": 49.564,
    "pieces": [
     {
-     "text": "Now the checks.",
-     "disp": "Now the checks.",
-     "t0": 135.462,
-     "t1": 136.457
+     "text": "Now, the two cash accounts.",
+     "disp": "Now, the two cash accounts.",
+     "t0": 26.574,
+     "t1": 28.341
     },
     {
-     "text": "The loss flows into equity.",
-     "disp": "The loss flows into equity.",
-     "t0": 136.957,
-     "t1": 138.652
+     "text": "The transaction account: an opening balance of forty thousand, and one thousand and seventy eight out.",
+     "disp": "The transaction account: an opening balance of $40,000, and $1,078 out.",
+     "t0": 28.841,
+     "t1": 35.391
     },
     {
-     "text": "Equity matches the balance sheet.",
-     "disp": "Equity matches the balance sheet.",
-     "t0": 139.052,
-     "t1": 140.727
+     "text": "Balance: thirty eight thousand, nine hundred and twenty two.",
+     "disp": "Balance: $38,922.",
+     "t0": 35.791,
+     "t1": 39.257
     },
     {
-     "text": "Closing cash matches the balance sheet, and the bank.",
-     "disp": "Closing cash matches the balance sheet, and the bank.",
-     "t0": 141.127,
-     "t1": 144.195
+     "text": "The deposit: an opening balance of sixty thousand, plus two hundred of interest.",
+     "disp": "The deposit: an opening balance of $60,000, plus $200 of interest.",
+     "t0": 39.757,
+     "t1": 44.969
     },
     {
-     "text": "And the trial balance debits equal the credits.",
-     "disp": "And the trial balance debits equal the credits.",
-     "t0": 144.595,
-     "t1": 147.252
+     "text": "Together, cash is ninety nine thousand, one hundred and twenty two.",
+     "disp": "Together, cash is $99,122.",
+     "t0": 45.369,
+     "t1": 49.564
     }
    ],
    "words": [
     [
-     "Now",
-     135.462,
-     135.694
+     "Now,",
+     26.574,
+     26.852
     ],
     [
      "the",
-     135.694,
-     135.925
+     26.913,
+     27.155
     ],
     [
-     "checks.",
-     135.925,
-     136.361
-    ],
-    [
-     "The",
-     136.957,
-     137.196
-    ],
-    [
-     "loss",
-     137.196,
-     137.482
-    ],
-    [
-     "flows",
-     137.482,
-     137.816
-    ],
-    [
-     "into",
-     137.816,
-     138.103
-    ],
-    [
-     "equity.",
-     138.103,
-     138.553
-    ],
-    [
-     "Equity",
-     139.052,
-     139.374
-    ],
-    [
-     "matches",
-     139.374,
-     139.738
-    ],
-    [
-     "the",
-     139.738,
-     139.939
-    ],
-    [
-     "balance",
-     139.939,
-     140.303
-    ],
-    [
-     "sheet.",
-     140.303,
-     140.65
-    ],
-    [
-     "Closing",
-     141.127,
-     141.542
+     "two",
+     27.155,
+     27.397
     ],
     [
      "cash",
-     141.542,
-     141.819
+     27.397,
+     27.687
     ],
     [
-     "matches",
-     141.819,
-     142.234
+     "accounts.",
+     27.687,
+     28.223
     ],
     [
-     "the",
-     142.234,
-     142.465
+     "The",
+     28.841,
+     29.103
+    ],
+    [
+     "transaction",
+     29.103,
+     29.784
+    ],
+    [
+     "account:",
+     29.784,
+     30.321
+    ],
+    [
+     "an",
+     30.439,
+     30.648
+    ],
+    [
+     "opening",
+     30.648,
+     31.12
     ],
     [
      "balance",
-     142.465,
-     142.88
+     31.12,
+     31.592
     ],
     [
-     "sheet,",
-     142.88,
-     143.22
+     "of",
+     31.592,
+     31.801
+    ],
+    [
+     "forty",
+     31.801,
+     32.168
+    ],
+    [
+     "thousand,",
+     32.168,
+     32.684
     ],
     [
      "and",
-     143.295,
-     143.526
+     32.797,
+     33.059
     ],
     [
-     "the",
-     143.526,
-     143.757
+     "one",
+     33.059,
+     33.321
     ],
     [
-     "bank.",
-     143.757,
-     144.116
+     "thousand",
+     33.321,
+     33.845
     ],
     [
-     "And",
-     144.595,
-     144.822
+     "and",
+     33.845,
+     34.107
     ],
     [
-     "the",
-     144.822,
-     145.049
+     "seventy",
+     34.107,
+     34.579
     ],
     [
-     "trial",
-     145.049,
-     145.367
+     "eight",
+     34.579,
+     34.946
+    ],
+    [
+     "out.",
+     34.946,
+     35.311
+    ],
+    [
+     "Balance:",
+     35.791,
+     36.259
+    ],
+    [
+     "thirty",
+     36.361,
+     36.726
+    ],
+    [
+     "eight",
+     36.726,
+     37.045
+    ],
+    [
+     "thousand,",
+     37.045,
+     37.494
+    ],
+    [
+     "nine",
+     37.593,
+     37.866
+    ],
+    [
+     "hundred",
+     37.866,
+     38.277
+    ],
+    [
+     "and",
+     38.277,
+     38.505
+    ],
+    [
+     "twenty",
+     38.505,
+     38.87
+    ],
+    [
+     "two.",
+     38.87,
+     39.188
+    ],
+    [
+     "The",
+     39.757,
+     40.018
+    ],
+    [
+     "deposit:",
+     40.018,
+     40.552
+    ],
+    [
+     "an",
+     40.669,
+     40.878
+    ],
+    [
+     "opening",
+     40.878,
+     41.347
     ],
     [
      "balance",
-     145.367,
-     145.776
+     41.347,
+     41.816
     ],
     [
-     "debits",
-     145.776,
-     146.139
+     "of",
+     41.816,
+     42.025
     ],
     [
-     "equal",
-     146.139,
-     146.457
+     "sixty",
+     42.025,
+     42.389
     ],
     [
-     "the",
-     146.457,
-     146.684
+     "thousand,",
+     42.389,
+     42.902
     ],
     [
-     "credits.",
-     146.684,
-     147.149
+     "plus",
+     43.015,
+     43.328
+    ],
+    [
+     "two",
+     43.328,
+     43.588
+    ],
+    [
+     "hundred",
+     43.588,
+     44.057
+    ],
+    [
+     "of",
+     44.057,
+     44.266
+    ],
+    [
+     "interest.",
+     44.266,
+     44.843
+    ],
+    [
+     "Together,",
+     45.369,
+     45.864
+    ],
+    [
+     "cash",
+     45.972,
+     46.274
+    ],
+    [
+     "is",
+     46.274,
+     46.475
+    ],
+    [
+     "ninety",
+     46.475,
+     46.877
+    ],
+    [
+     "nine",
+     46.877,
+     47.178
+    ],
+    [
+     "thousand,",
+     47.178,
+     47.672
+    ],
+    [
+     "one",
+     47.781,
+     48.032
+    ],
+    [
+     "hundred",
+     48.032,
+     48.484
+    ],
+    [
+     "and",
+     48.484,
+     48.735
+    ],
+    [
+     "twenty",
+     48.735,
+     49.137
+    ],
+    [
+     "two.",
+     49.137,
+     49.487
     ]
    ]
   },
   {
    "id": "n1",
-   "t0": 149.152,
-   "t1": 152.367,
+   "t0": 51.464,
+   "t1": 81.679,
    "pieces": [
     {
-     "text": "All balanced. July is closed, ready for August.",
-     "disp": "All balanced. July is closed, ready for August.",
-     "t0": 149.152,
-     "t1": 152.367
+     "text": "Now June writes her first cash flow statement.",
+     "disp": "Now June writes her first cash flow statement.",
+     "t0": 51.464,
+     "t1": 54.113
+    },
+    {
+     "text": "Opening cash on the first of July: one hundred thousand.",
+     "disp": "Opening cash on 1 July: $100,000.",
+     "t0": 54.613,
+     "t1": 58.298
+    },
+    {
+     "text": "Cash in: the deposit interest, two hundred.",
+     "disp": "Cash in: the deposit interest, $200.",
+     "t0": 58.798,
+     "t1": 61.623
+    },
+    {
+     "text": "Cash out: wages, training, wood, power, rent, supplies, and loan interest.",
+     "disp": "Cash out: wages, training, wood, power, rent, supplies, and loan interest.",
+     "t0": 62.123,
+     "t1": 67.082
+    },
+    {
+     "text": "One thousand and seventy eight in total.",
+     "disp": "$1,078 in total.",
+     "t0": 67.482,
+     "t1": 69.801
+    },
+    {
+     "text": "Cash at the end: ninety nine thousand, one hundred and twenty two.",
+     "disp": "Cash at the end: $99,122.",
+     "t0": 70.301,
+     "t1": 74.516
+    },
+    {
+     "text": "And it matches the bank: thirty eight thousand, nine hundred and twenty two, plus sixty thousand, two hundred.",
+     "disp": "And it matches the bank: $38,922, plus $60,200.",
+     "t0": 75.116,
+     "t1": 81.679
     }
    ],
    "words": [
     [
-     "All",
-     149.152,
-     149.411
+     "Now",
+     51.464,
+     51.694
     ],
     [
-     "balanced.",
-     149.411,
-     149.985
+     "June",
+     51.694,
+     51.971
     ],
     [
-     "July",
-     150.111,
-     150.422
+     "writes",
+     51.971,
+     52.339
+    ],
+    [
+     "her",
+     52.339,
+     52.57
+    ],
+    [
+     "first",
+     52.57,
+     52.892
+    ],
+    [
+     "cash",
+     52.892,
+     53.169
+    ],
+    [
+     "flow",
+     53.169,
+     53.445
+    ],
+    [
+     "statement.",
+     53.445,
+     53.993
+    ],
+    [
+     "Opening",
+     54.613,
+     55.074
+    ],
+    [
+     "cash",
+     55.074,
+     55.381
+    ],
+    [
+     "on",
+     55.381,
+     55.586
+    ],
+    [
+     "the",
+     55.586,
+     55.842
+    ],
+    [
+     "first",
+     55.842,
+     56.2
+    ],
+    [
+     "of",
+     56.2,
+     56.404
+    ],
+    [
+     "July:",
+     56.404,
+     56.803
+    ],
+    [
+     "one",
+     56.891,
+     57.147
+    ],
+    [
+     "hundred",
+     57.147,
+     57.607
+    ],
+    [
+     "thousand.",
+     57.607,
+     58.174
+    ],
+    [
+     "Cash",
+     58.798,
+     59.095
+    ],
+    [
+     "in:",
+     59.095,
+     59.4
+    ],
+    [
+     "the",
+     59.467,
+     59.715
+    ],
+    [
+     "deposit",
+     59.715,
+     60.161
+    ],
+    [
+     "interest,",
+     60.161,
+     60.649
+    ],
+    [
+     "two",
+     60.756,
+     61.003
+    ],
+    [
+     "hundred.",
+     61.003,
+     61.511
+    ],
+    [
+     "Cash",
+     62.123,
+     62.43
+    ],
+    [
+     "out:",
+     62.43,
+     62.786
+    ],
+    [
+     "wages,",
+     62.864,
+     63.241
+    ],
+    [
+     "training,",
+     63.324,
+     63.827
+    ],
+    [
+     "wood,",
+     63.938,
+     64.273
+    ],
+    [
+     "power,",
+     64.347,
+     64.724
+    ],
+    [
+     "rent,",
+     64.807,
+     65.142
+    ],
+    [
+     "supplies,",
+     65.216,
+     65.719
+    ],
+    [
+     "and",
+     65.829,
+     66.085
+    ],
+    [
+     "loan",
+     66.085,
+     66.391
+    ],
+    [
+     "interest.",
+     66.391,
+     66.957
+    ],
+    [
+     "One",
+     67.482,
+     67.711
+    ],
+    [
+     "thousand",
+     67.711,
+     68.171
+    ],
+    [
+     "and",
+     68.171,
+     68.4
+    ],
+    [
+     "seventy",
+     68.4,
+     68.814
+    ],
+    [
+     "eight",
+     68.814,
+     69.135
+    ],
+    [
+     "in",
+     69.135,
+     69.319
+    ],
+    [
+     "total.",
+     69.319,
+     69.714
+    ],
+    [
+     "Cash",
+     70.301,
+     70.599
+    ],
+    [
+     "at",
+     70.599,
+     70.797
+    ],
+    [
+     "the",
+     70.797,
+     71.045
+    ],
+    [
+     "end:",
+     71.045,
+     71.39
+    ],
+    [
+     "ninety",
+     71.466,
+     71.863
+    ],
+    [
+     "nine",
+     71.863,
+     72.16
+    ],
+    [
+     "thousand,",
+     72.16,
+     72.648
+    ],
+    [
+     "one",
+     72.755,
+     73.003
+    ],
+    [
+     "hundred",
+     73.003,
+     73.45
+    ],
+    [
+     "and",
+     73.45,
+     73.697
+    ],
+    [
+     "twenty",
+     73.697,
+     74.094
+    ],
+    [
+     "two.",
+     74.094,
+     74.44
+    ],
+    [
+     "And",
+     75.116,
+     75.355
+    ],
+    [
+     "it",
+     75.355,
+     75.547
+    ],
+    [
+     "matches",
+     75.547,
+     75.978
+    ],
+    [
+     "the",
+     75.978,
+     76.217
+    ],
+    [
+     "bank:",
+     76.217,
+     76.591
+    ],
+    [
+     "thirty",
+     76.673,
+     77.056
+    ],
+    [
+     "eight",
+     77.056,
+     77.391
+    ],
+    [
+     "thousand,",
+     77.391,
+     77.863
+    ],
+    [
+     "nine",
+     77.966,
+     78.253
+    ],
+    [
+     "hundred",
+     78.253,
+     78.685
+    ],
+    [
+     "and",
+     78.685,
+     78.924
+    ],
+    [
+     "twenty",
+     78.924,
+     79.307
+    ],
+    [
+     "two,",
+     79.307,
+     79.582
+    ],
+    [
+     "plus",
+     79.643,
+     79.93
+    ],
+    [
+     "sixty",
+     79.93,
+     80.265
+    ],
+    [
+     "thousand,",
+     80.265,
+     80.737
+    ],
+    [
+     "two",
+     80.84,
+     81.08
+    ],
+    [
+     "hundred.",
+     81.08,
+     81.571
+    ]
+   ]
+  },
+  {
+   "id": "z1",
+   "t0": 83.579,
+   "t1": 99.079,
+   "pieces": [
+    {
+     "text": "One puzzle.",
+     "disp": "One puzzle.",
+     "t0": 83.579,
+     "t1": 84.424
+    },
+    {
+     "text": "We made a loss of nine hundred and sixty five, but cash only fell eight hundred and seventy eight.",
+     "disp": "We made a loss of $965, but cash only fell $878.",
+     "t0": 84.924,
+     "t1": 90.793
+    },
+    {
+     "text": "Profit is not cash. That is a story for September.",
+     "disp": "Profit is not cash. That is a story for September.",
+     "t0": 91.293,
+     "t1": 94.765
+    },
+    {
+     "text": "Next, we list all twenty balances: the trial balance.",
+     "disp": "Next, we list all twenty balances: the trial balance.",
+     "t0": 95.565,
+     "t1": 99.079
+    }
+   ],
+   "words": [
+    [
+     "One",
+     83.579,
+     83.835
+    ],
+    [
+     "puzzle.",
+     83.835,
+     84.318
+    ],
+    [
+     "We",
+     84.924,
+     85.117
+    ],
+    [
+     "made",
+     85.117,
+     85.407
+    ],
+    [
+     "a",
+     85.407,
+     85.552
+    ],
+    [
+     "loss",
+     85.552,
+     85.842
+    ],
+    [
+     "of",
+     85.842,
+     86.035
+    ],
+    [
+     "nine",
+     86.035,
+     86.325
+    ],
+    [
+     "hundred",
+     86.325,
+     86.759
+    ],
+    [
+     "and",
+     86.759,
+     87.001
+    ],
+    [
+     "sixty",
+     87.001,
+     87.339
+    ],
+    [
+     "five,",
+     87.339,
+     87.656
+    ],
+    [
+     "but",
+     87.726,
+     87.967
+    ],
+    [
+     "cash",
+     87.967,
+     88.257
+    ],
+    [
+     "only",
+     88.257,
+     88.547
+    ],
+    [
+     "fell",
+     88.547,
+     88.837
+    ],
+    [
+     "eight",
+     88.837,
+     89.175
+    ],
+    [
+     "hundred",
+     89.175,
+     89.609
+    ],
+    [
+     "and",
+     89.609,
+     89.851
+    ],
+    [
+     "seventy",
+     89.851,
+     90.286
+    ],
+    [
+     "eight.",
+     90.286,
+     90.702
+    ],
+    [
+     "Profit",
+     91.293,
+     91.714
     ],
     [
      "is",
-     150.422,
-     150.629
+     91.714,
+     91.924
     ],
     [
-     "closed,",
-     150.629,
-     151.055
+     "not",
+     91.924,
+     92.187
     ],
     [
-     "ready",
-     151.148,
-     151.511
+     "cash.",
+     92.187,
+     92.597
+    ],
+    [
+     "That",
+     92.687,
+     93.003
+    ],
+    [
+     "is",
+     93.003,
+     93.213
+    ],
+    [
+     "a",
+     93.213,
+     93.371
+    ],
+    [
+     "story",
+     93.371,
+     93.739
     ],
     [
      "for",
-     151.511,
-     151.77
+     93.739,
+     94.002
     ],
     [
-     "August.",
-     151.77,
-     152.259
+     "September.",
+     94.002,
+     94.628
+    ],
+    [
+     "Next,",
+     95.565,
+     95.899
+    ],
+    [
+     "we",
+     95.972,
+     96.176
+    ],
+    [
+     "list",
+     96.176,
+     96.482
+    ],
+    [
+     "all",
+     96.482,
+     96.736
+    ],
+    [
+     "twenty",
+     96.736,
+     97.144
+    ],
+    [
+     "balances:",
+     97.144,
+     97.707
+    ],
+    [
+     "the",
+     97.831,
+     98.086
+    ],
+    [
+     "trial",
+     98.086,
+     98.442
+    ],
+    [
+     "balance.",
+     98.442,
+     98.964
     ]
    ]
   }
  ],
- "end": 154.967,
+ "end": 101.679,
  "speed": 0.88,
- "scene": "s14c"
+ "scene": "s11b"
 }

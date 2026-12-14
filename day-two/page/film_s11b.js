@@ -21,7 +21,7 @@ function blockA(bx, by) {
   const X = x => bx + x, Y = y => by + y;
   const tw = ls('w1');
   cardTitle(X, Y, 'THE GENERAL LEDGER', tw, 680);
-  const L = [['Transaction', '38,922'], ['Deposit', '60,200'], ['GST receivable', '1,050'], ['Raw materials', '40'], ['Finished goods', '50'], ['Machinery', '10,000'], ['Accum. depr.', '(167)'], ['Bank loan', '11,000'], ['Super payable', '60'], ['Share capital', '100,000'], ['Interest income', '200'], ['Wages', '500'], ['Super', '60'], ['Training', '150'], ['Rent', '200'], ['Electricity', '40'], ['Supplies', '10'], ['R&D expenses', '10'], ['Interest exp.', '28'], ['Depreciation', '167']];
+  const L = [['Transaction', '38,922'], ['Deposit', '60,200'], ['GST receivable', '1,050'], ['Raw materials', '40'], ['Finished goods', '50'], ['Machinery', '10,000'], ['Accum. depr.', '(167)'], ['Bank loan', '(11,000)'], ['Super payable', '(60)'], ['Share capital', '(100,000)'], ['Interest income', '(200)'], ['Wages', '500'], ['Super', '60'], ['Training', '150'], ['Rent', '200'], ['Electricity', '40'], ['Supplies', '10'], ['R&D expenses', '10'], ['Interest exp.', '28'], ['Depreciation', '167']];
   const t0a = wt('w1', 'Every') - 0.2;
   L.forEach(([a, b], i) => {
     const c = i % 4, r = Math.floor(i / 4), x = 40 + c * 232, y = 140 + r * 150, t0 = t0a + i * 0.16;
@@ -30,7 +30,13 @@ function blockA(bx, by) {
     TXT(b, X(x + 108), Y(y + 106), 38, { f: 'KB', align: 'center' }, t0 + 0.2, 0.3);
   });
   TXT('20 accounts, 20 balances', X(500), Y(930), 40, { f: 'KB', align: 'center' }, wt('w1', 'Twenty'), 0.9);
-  TXT('subledger (detail behind one account): August', X(500), Y(985), 30, { f: 'PH', align: 'center', col: INK2 }, wt('w1', 'subledger'), 1.0);
+  const tB = wt('w1', 'brackets');
+  [6, 7, 8, 9, 10].forEach((i, k) => { const c = i % 4, r = Math.floor(i / 4), x = 40 + c * 232, y = 140 + r * 150; MST(ell(X(x + 108), Y(y + 94), 92, 28, -0.2, -0.2 + TAU * 1.05, 50), { w: 5, col: YELD, amp: 1.4 }, tB + 0.3 + k * 0.25, 0.35); });
+  TXT('plain = debit balance', X(270), Y(990), 32, { f: 'KB', align: 'center' }, wt('w1', 'plain'), 0.7);
+  TXT('(brackets) = credit balance', X(730), Y(990), 32, { f: 'KB', align: 'center' }, tB - 0.2, 0.8);
+  TXT('owed, owners\' money, income', X(730), Y(1030), 26, { f: 'PH', align: 'center', col: INK2 }, tB + 0.6, 0.8);
+  TXT('add all 20:  0', X(500), Y(1090), 36, { f: 'KB', align: 'center' }, wt('w1', 'zero') - 0.3, 0.6);
+  TXT('subledger (detail behind one account): August', X(500), Y(1140), 30, { f: 'PH', align: 'center', col: INK2 }, wt('w1', 'subledger'), 1.0);
 }
 
 // ----- B: the two cash accounts as T-accounts -----
@@ -121,7 +127,7 @@ function camKeys() {
   const z = 1.04, a = B(0, 0, 60), b = B(1, 0), c = B(2, 0), d = B(2, 1, -200);
   const end = TO + 5;
   return [
-    [0, a[0], a[1] - 20, z * 0.9], [ls('w1') + 1.0, a[0], a[1], z * 0.9], [ls('t1') - 1.0, a[0], a[1], z * 0.9],
+    [0, a[0], a[1] - 20, z * 0.9], [ls('w1') + 1.0, a[0], a[1], z * 0.9], [wt('w1', 'plain') - 0.6, a[0], a[1], z * 0.9], [wt('w1', 'plain') + 0.6, a[0], a[1] + 230, z * 0.9], [ls('t1') - 1.0, a[0], a[1] + 230, z * 0.9],
     [ls('t1') - 0.2, a[0] + 260, a[1], z * 0.98, 'whip'], [ls('t1') + 0.8, b[0], b[1] - 80, z * 1.02], [wt('t1', 'deposit') - 0.4, b[0], b[1] - 80, z * 1.02], [wt('t1', 'deposit') + 1.0, b[0], b[1] + 30, z * 1.02], [ls('n1') - 1.0, b[0], b[1] + 30, z * 1.02],
     [ls('n1') - 0.2, b[0] + 260, b[1], z * 0.98, 'whip'], [ls('n1') + 0.8, c[0], c[1] - 60, z * 1.0], [wt('n1', 'out') + 0.5, c[0], c[1] + 40, z * 1.0], [wt('n1', 'end') - 0.5, c[0], c[1] + 90, z * 1.0], [ls('z1') - 1.0, c[0], c[1] + 90, z * 1.0],
     [ls('z1') - 0.1, c[0], c[1] + 300, z * 0.98, 'whip'], [ls('z1') + 0.9, d[0], d[1], z * 1.04], [TO - 0.2, d[0], d[1], z * 1.04], [end, d[0], d[1], z * 1.04]];
