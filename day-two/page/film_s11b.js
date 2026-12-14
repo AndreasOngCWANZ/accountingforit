@@ -1,4 +1,4 @@
-// Day Two, scene 11B (Sketchnote): journal posted to the general ledger; cash (transaction + deposit) 99,122; a first look at the cash flow statement.
+// Day Two, scene 11B (Sketchnote): June's month-end review: the general ledger, the two cash accounts, a basic cash flow statement that matches the bank.
 // Film time = scene time (timeline.json). Rendered by core/render/video.mjs with window.render(t).
 let TL = null, GRAIN = null;
 const QS = new URLSearchParams(location.search), NOSUB = !!QS.get('nosub');
@@ -16,130 +16,115 @@ const cardTitle = (X, Y, label, t, w = 600) => ribbon(X(500), Y(50), w, 70, labe
 
 const tickAt = (x, y, t0) => INK_([[x, y], [x + 10, y + 12], [x + 30, y - 16]], { w: 4, amp: 0.6, passes: 1 }, t0, 0.2);
 
-// ----- A: the journal, 13 entries -----
+// ----- A: the general ledger, 20 balances -----
 function blockA(bx, by) {
   const X = x => bx + x, Y = y => by + y;
-  const tn = ls('c1');
-  cardTitle(X, Y, 'THE JOURNAL', tn, 560);
-  box(X(30), Y(120), 940, 780, tn + 0.2, 0.5);
-  TXT('in date order: 13 entries', X(500), Y(180), 34, { f: 'PH', align: 'center', col: INK2 }, wt('c1', 'journal'), 0.8);
-  const rows = [['Shares issued', '100,000'], ['Wages', '500'], ['Super', '60'], ['Training + GST', '165'], ['Machine (loan)', '11,000'], ['Wood + GST', '110'], ['Electricity + GST', '44'], ['Rent + GST', '220'], ['Supplies + GST', '11'], ['Loan interest', '28'], ['Deposit interest', '200'], ['Production', '60'], ['Depreciation', '167']];
-  const tp = wt('c1', 'posted');
-  rows.forEach(([a, b], i) => {
-    const y = 240 + i * 50, t0 = tn + 0.6 + i * 0.18;
-    TXT(String(i + 1), X(90), Y(y), 30, { f: 'KB', align: 'right', col: INK2 }, t0, 0.2);
-    TXT(a, X(120), Y(y), 32, { f: 'PH' }, t0 + 0.05, 0.3); numRight(b, X(800), Y(y), 34, t0 + 0.1, { d: 0.25 });
-    tickAt(X(860), Y(y - 10), tp + i * 0.22);
+  const tw = ls('w1');
+  cardTitle(X, Y, 'THE GENERAL LEDGER', tw, 680);
+  const L = [['Transaction', '38,922'], ['Deposit', '60,200'], ['GST receivable', '1,050'], ['Raw materials', '40'], ['Finished goods', '50'], ['Machinery', '10,000'], ['Accum. depr.', '(167)'], ['Bank loan', '11,000'], ['Super payable', '60'], ['Share capital', '100,000'], ['Interest income', '200'], ['Wages', '500'], ['Super', '60'], ['Training', '150'], ['Rent', '200'], ['Electricity', '40'], ['Supplies', '10'], ['R&D expenses', '10'], ['Interest exp.', '28'], ['Depreciation', '167']];
+  const t0a = wt('w1', 'Every') - 0.2;
+  L.forEach(([a, b], i) => {
+    const c = i % 4, r = Math.floor(i / 4), x = 40 + c * 232, y = 140 + r * 150, t0 = t0a + i * 0.16;
+    box(X(x), Y(y), 216, 132, t0, 0.25);
+    TXT(a, X(x + 108), Y(y + 50), 26, { f: 'PH', align: 'center' }, t0 + 0.1, 0.3);
+    TXT(b, X(x + 108), Y(y + 106), 38, { f: 'KB', align: 'center' }, t0 + 0.2, 0.3);
   });
-  TXT('Debits on the left, credits on the right', X(500), Y(880), 32, { f: 'KB', align: 'center' }, wt('c1', 'Debits'), 1.0);
+  TXT('20 accounts, 20 balances', X(500), Y(930), 40, { f: 'KB', align: 'center' }, wt('w1', 'Twenty'), 0.9);
+  TXT('subledger (detail behind one account): Day 3', X(500), Y(985), 30, { f: 'PH', align: 'center', col: INK2 }, wt('w1', 'subledger'), 1.0);
 }
 
 // ----- B: the two cash accounts as T-accounts -----
 function blockB(bx, by) {
   const X = x => bx + x, Y = y => by + y;
-  const tt = wt('t1', 'transaction');
+  const tt = wt('t1', 'cash');
   cardTitle(X, Y, 'THE CASH ACCOUNTS', tt - 0.3, 640);
   box(X(30), Y(120), 940, 840, tt - 0.1, 0.5);
-  TXT('1010 Transaction', X(500), Y(186), 42, { f: 'KB', align: 'center' }, tt, 0.6);
-  INK_(line(X(60), Y(206), X(940), Y(206)), { w: 3, amp: 0.8, passes: 1 }, tt + 0.4, 0.3);
-  INK_(line(X(500), Y(206), X(500), Y(530)), { w: 3, amp: 0.8, passes: 1 }, tt + 0.5, 0.3);
+  const tx = wt('t1', 'transaction');
+  TXT('1010 Transaction', X(500), Y(186), 42, { f: 'KB', align: 'center' }, tx, 0.6);
+  INK_(line(X(60), Y(206), X(940), Y(206)), { w: 3, amp: 0.8, passes: 1 }, tx + 0.4, 0.3);
+  INK_(line(X(500), Y(206), X(500), Y(530)), { w: 3, amp: 0.8, passes: 1 }, tx + 0.5, 0.3);
   TXT('Shares', X(70), Y(252), 32, { f: 'PH' }, wt('t1', 'forty') - 0.3, 0.3); numRight('40,000', X(470), Y(252), 38, wt('t1', 'forty'), { d: 0.4 });
-  const ts = wt('t1', 'payments');
+  const ts = wt('t1', 'one') - 0.4;
   [['Wages', '500'], ['Training', '165'], ['Wood', '110'], ['Power', '44'], ['Rent', '220'], ['Supplies', '11'], ['Interest', '28']].forEach(([a, b], i) => {
-    const y = 252 + i * 36, t0 = ts - 0.6 + i * 0.22; TXT(a, X(530), Y(y), 30, { f: 'PH' }, t0, 0.25); numRight(b, X(930), Y(y), 32, t0 + 0.08, { d: 0.2 });
+    const y = 252 + i * 36, t0 = ts + i * 0.18; TXT(a, X(530), Y(y), 30, { f: 'PH' }, t0, 0.25); numRight(b, X(930), Y(y), 32, t0 + 0.08, { d: 0.2 });
   });
-  INK_(line(X(530), Y(520), X(930), Y(520)), { w: 2, amp: 0.8, passes: 1 }, ts + 1.4, 0.2);
-  numRight('1,078', X(930), Y(560), 36, ts + 1.5, { d: 0.3 });
-  const tb = wt('t1', 'difference');
+  INK_(line(X(530), Y(520), X(930), Y(520)), { w: 2, amp: 0.8, passes: 1 }, wt('t1', 'seventy'), 0.2);
+  numRight('1,078', X(930), Y(560), 36, wt('t1', 'seventy') + 0.1, { d: 0.3 });
+  const tb = wt('t1', 'Balance');
   INK_(line(X(70), Y(520), X(470), Y(520)), { w: 2, amp: 0.8, passes: 1 }, tb - 0.2, 0.2);
   TXT('Balance', X(70), Y(560), 34, { f: 'KB' }, tb, 0.4); numRight('38,922', X(470), Y(560), 42, wt('t1', 'thirty'), { d: 0.5 });
-  MST(ell(X(370), Y(546), 120, 38, -0.2, -0.2 + TAU * 1.05, 50), { w: 6, col: YELD, amp: 1.6 }, wt('t1', 'twenty') + 0.4, 0.4);
-  const td = wt('d1', 'deposit');
+  MST(ell(X(370), Y(546), 120, 38, -0.2, -0.2 + TAU * 1.05, 50), { w: 6, col: YELD, amp: 1.6 }, wt('t1', 'two', 1) + 0.3, 0.4);
+  const td = wt('t1', 'deposit');
   TXT('1020 Deposit', X(500), Y(650), 42, { f: 'KB', align: 'center' }, td, 0.6);
   INK_(line(X(60), Y(670), X(940), Y(670)), { w: 3, amp: 0.8, passes: 1 }, td + 0.4, 0.3);
   INK_(line(X(500), Y(670), X(500), Y(840)), { w: 3, amp: 0.8, passes: 1 }, td + 0.5, 0.3);
-  TXT('Shares', X(70), Y(714), 32, { f: 'PH' }, wt('d1', 'Sixty') - 0.2, 0.3); numRight('60,000', X(470), Y(714), 38, wt('d1', 'Sixty'), { d: 0.4 });
-  TXT('Interest', X(70), Y(752), 32, { f: 'PH' }, wt('d1', 'two') - 0.2, 0.3); numRight('200', X(470), Y(752), 38, wt('d1', 'two'), { d: 0.3 });
-  TXT('nothing out', X(715), Y(714), 28, { f: 'PH', align: 'center', col: INK2 }, wt('d1', 'two') + 0.5, 0.4);
-  INK_(line(X(70), Y(770), X(470), Y(770)), { w: 2, amp: 0.8, passes: 1 }, wt('d1', 'Sixty', 1) - 0.2, 0.2);
-  TXT('Balance', X(70), Y(810), 34, { f: 'KB' }, wt('d1', 'Sixty', 1), 0.4); numRight('60,200', X(470), Y(810), 42, wt('d1', 'Sixty', 1) + 0.2, { d: 0.5 });
-  const tg = wt('d1', 'Together');
+  TXT('Shares', X(70), Y(714), 32, { f: 'PH' }, wt('t1', 'sixty') - 0.2, 0.3); numRight('60,000', X(470), Y(714), 38, wt('t1', 'sixty'), { d: 0.4 });
+  TXT('Interest', X(70), Y(752), 32, { f: 'PH' }, wt('t1', 'two', 2) - 0.2, 0.3); numRight('200', X(470), Y(752), 38, wt('t1', 'two', 2), { d: 0.3 });
+  TXT('nothing out', X(715), Y(714), 28, { f: 'PH', align: 'center', col: INK2 }, wt('t1', 'two', 2) + 0.5, 0.4);
+  INK_(line(X(70), Y(770), X(470), Y(770)), { w: 2, amp: 0.8, passes: 1 }, wt('t1', 'interest') + 0.2, 0.2);
+  TXT('Balance', X(70), Y(810), 34, { f: 'KB' }, wt('t1', 'interest') + 0.3, 0.4); numRight('60,200', X(470), Y(810), 42, wt('t1', 'interest') + 0.5, { d: 0.5 });
+  const tg = wt('t1', 'Together');
   TXT('CASH = 38,922 + 60,200 = 99,122', X(500), Y(910), 44, { f: 'KB', align: 'center' }, tg, 1.4);
-  MST(ell(X(810), Y(896), 110, 40, -0.2, -0.2 + TAU * 1.05, 50), { w: 7, col: YELD, amp: 2 }, wt('d1', 'ninety') + 0.6, 0.5);
+  MST(ell(X(810), Y(896), 110, 40, -0.2, -0.2 + TAU * 1.05, 50), { w: 7, col: YELD, amp: 2 }, wt('t1', 'ninety') + 0.6, 0.5);
 }
 
-// ----- C: the general ledger, 20 balances -----
+// ----- C: the basic cash flow statement, matched to the bank -----
 function blockC(bx, by) {
   const X = x => bx + x, Y = y => by + y;
-  const tw = wt('w1', 'Every');
-  cardTitle(X, Y, 'THE GENERAL LEDGER', tw - 0.3, 680);
-  const L = [['Transaction', '38,922'], ['Deposit', '60,200'], ['GST receivable', '1,050'], ['Raw materials', '40'], ['Finished goods', '50'], ['Machinery', '10,000'], ['Accum. depr.', '(167)'], ['Bank loan', '11,000'], ['Super payable', '60'], ['Share capital', '100,000'], ['Interest income', '200'], ['Wages', '500'], ['Super', '60'], ['Training', '150'], ['Rent', '200'], ['Electricity', '40'], ['Supplies', '10'], ['R&D expenses', '10'], ['Interest exp.', '28'], ['Depreciation', '167']];
-  L.forEach(([a, b], i) => {
-    const c = i % 4, r = Math.floor(i / 4), x = 40 + c * 232, y = 140 + r * 150, t0 = tw + i * 0.16;
-    box(X(x), Y(y), 216, 132, t0, 0.25);
-    TXT(a, X(x + 108), Y(y + 50), 26, { f: 'PH', align: 'center' }, t0 + 0.1, 0.3);
-    TXT(b, X(x + 108), Y(y + 106), 38, { f: 'KB', align: 'center' }, t0 + 0.2, 0.3);
+  const tf = wt('n1', 'cash');
+  cardTitle(X, Y, 'CASH FLOW STATEMENT', tf - 0.3, 720);
+  box(X(30), Y(120), 940, 820, tf - 0.1, 0.5);
+  TXT('Amazing Stools Limited, day 2', X(500), Y(180), 36, { f: 'PH', align: 'center', col: INK2 }, tf + 0.4, 0.8);
+  const ts = wt('n1', 'start');
+  TXT('Cash at the start', X(70), Y(250), 40, { f: 'KB' }, ts - 0.3, 0.5); numRight('100,000', X(930), Y(250), 44, wt('n1', 'hundred'), { d: 0.5 });
+  const ti = wt('n1', 'in');
+  TXT('CASH IN', X(70), Y(306), 30, { f: 'KB', col: INK2 }, ti, 0.3);
+  TXT('Deposit interest', X(100), Y(346), 34, { f: 'PH' }, wt('n1', 'deposit'), 0.4); numRight('200', X(930), Y(346), 38, wt('n1', 'two'), { d: 0.3 });
+  const to = wt('n1', 'out');
+  TXT('CASH OUT', X(70), Y(400), 30, { f: 'KB', col: INK2 }, to, 0.3);
+  [['Wages', '(500)', 'wages'], ['Training', '(165)', 'training'], ['Wood', '(110)', 'wood'], ['Power', '(44)', 'power'], ['Rent', '(220)', 'rent'], ['Supplies', '(11)', 'supplies'], ['Loan interest', '(28)', 'loan']].forEach(([a, b, w], i) => {
+    const y = 440 + i * 36, t0 = wt('n1', w); TXT(a, X(100), Y(y), 30, { f: 'PH' }, t0 - 0.1, 0.25); numRight(b, X(930), Y(y), 32, t0, { d: 0.2 });
   });
-  MST(ell(X(272), Y(206), 250, 90, -0.1, -0.1 + TAU * 1.05, 60), { w: 6, col: YELD, amp: 1.6 }, tw + 3.6, 0.5);
-  TXT('cash', X(520), Y(110), 30, { f: 'PH', col: INK2 }, tw + 3.9, 0.3);
-  TXT('20 accounts, 20 balances', X(500), Y(930), 40, { f: 'KB', align: 'center' }, wt('w1', 'Twenty'), 0.9);
+  INK_(line(X(600), Y(670), X(940), Y(670)), { w: 2, amp: 0.8, passes: 1 }, wt('n1', 'One', 1) - 0.2, 0.2);
+  TXT('Total cash out', X(100), Y(706), 32, { f: 'PH' }, wt('n1', 'One', 1), 0.4); numRight('(1,078)', X(930), Y(706), 38, wt('n1', 'seventy'), { d: 0.3 });
+  const te = wt('n1', 'end');
+  INK_(line(X(56), Y(734), X(944), Y(734)), { w: 2.6, amp: 0.9, passes: 1 }, te - 0.3, 0.3);
+  INK_(line(X(56), Y(742), X(944), Y(742)), { w: 2.6, amp: 0.9, passes: 1 }, te - 0.2, 0.3);
+  TXT('Cash at the end', X(70), Y(800), 46, { f: 'KB' }, te - 0.3, 0.5); numRight('99,122', X(930), Y(800), 50, wt('n1', 'ninety'), { d: 0.5 });
+  MST(ell(X(830), Y(784), 120, 44, -0.2, -0.2 + TAU * 1.05, 60), { w: 7, col: YELD, amp: 2 }, wt('n1', 'matches') - 0.2, 0.5);
+  const tm = wt('n1', 'matches');
+  TXT('Bank statements:', X(70), Y(866), 30, { f: 'PH', col: INK2 }, tm, 0.4);
+  TXT('38,922 + 60,200 = 99,122', X(600), Y(866), 34, { f: 'KB', align: 'center' }, wt('n1', 'thirty'), 1.6);
+  tickAt(X(880), Y(856), wt('n1', 'sixty') + 1.0);
+  TXT('matches the bank', X(500), Y(916), 30, { f: 'PH', align: 'center', col: INK2 }, wt('n1', 'sixty') + 1.2, 0.6);
 }
 
-// ----- D: the cash flow statement, a first look -----
+// ----- D: the puzzle -----
 function blockD(bx, by) {
   const X = x => bx + x, Y = y => by + y;
-  const tf = wt('f1', 'first');
-  cardTitle(X, Y, 'CASH FLOW STATEMENT', tf - 0.3, 720);
-  box(X(30), Y(120), 940, 640, tf - 0.1, 0.5);
-  TXT('Where did the cash go?', X(500), Y(200), 46, { f: 'KB', align: 'center' }, wt('f1', 'question'), 1.0);
-  INK_(line(X(56), Y(230), X(944), Y(230)), { w: 2.4, amp: 0.9, passes: 1 }, wt('f1', 'question') + 1.0, 0.3);
-  TXT('Opening cash', X(70), Y(300), 38, { f: 'PH' }, wt('f1', 'started'), 0.4); numRight('100,000', X(930), Y(300), 42, wt('f1', 'hundred'), { d: 0.5 });
-  TXT('Cash in: deposit interest', X(70), Y(366), 38, { f: 'PH' }, wt('f1', 'Two') - 0.3, 0.5); numRight('200', X(930), Y(366), 42, wt('f1', 'Two'), { d: 0.3 });
-  TXT('Cash out: payments', X(70), Y(432), 38, { f: 'PH' }, wt('f1', 'one', 1) - 0.3, 0.5); numRight('(1,078)', X(930), Y(432), 42, wt('f1', 'seventy'), { d: 0.4 });
-  INK_(line(X(56), Y(462), X(944), Y(462)), { w: 2.6, amp: 0.9, passes: 1 }, wt('f1', 'end') - 0.3, 0.3);
-  TXT('Closing cash', X(70), Y(524), 46, { f: 'KB' }, wt('f1', 'end'), 0.5); numRight('99,122', X(930), Y(524), 50, wt('f1', 'ninety'), { d: 0.5 });
-  MST(ell(X(830), Y(508), 120, 44, -0.2, -0.2 + TAU * 1.05, 60), { w: 7, col: YELD, amp: 2 }, wt('f1', 'tracker') - 0.2, 0.5);
-  TXT('= the cash tracker', X(640), Y(600), 36, { f: 'PH' }, wt('f1', 'tracker') - 0.1, 0.6); tickAt(X(900), Y(588), wt('f1', 'tracker') + 0.5);
-  TXT('a first look: the full statement comes on Day 4', X(500), Y(700), 28, { f: 'PH', align: 'center', col: INK2 }, wt('f1', 'tracker') + 0.9, 1.0);
-}
-
-// ----- E: three boxes, and the puzzle -----
-function blockE(bx, by) {
-  const X = x => bx + x, Y = y => by + y;
-  const tg = wt('g1', 'boxes');
-  cardTitle(X, Y, 'THREE BOXES', tg - 0.3, 560);
-  box(X(30), Y(120), 940, 820, tg - 0.1, 0.5);
-  [['OPERATING', 'running the business', '(878)', 'Operating', 160], ['INVESTING', 'long-lived things, like the machine', '0', 'Investing', 320], ['FINANCING', 'money from owners and lenders', '0', 'Financing', 480]].forEach(([a, d, v, w, y]) => {
-    const t0 = wt('g1', w);
-    box(X(60), Y(y), 880, 136, t0 - 0.2, 0.3);
-    TXT(a, X(90), Y(y + 56), 42, { f: 'KB' }, t0, 0.5);
-    TXT(d, X(90), Y(y + 108), 30, { f: 'PH', col: INK2 }, t0 + 0.3, 0.7);
-    numRight(v, X(910), Y(y + 84), 48, v === '0' ? wt('g1', 'machine', 1) + 0.6 : wt('g1', 'all'), { d: 0.4 });
-  });
-  MST(ell(X(830), Y(228), 100, 44, -0.2, -0.2 + TAU * 1.05, 60), { w: 6, col: YELD, amp: 1.8 }, wt('g1', 'all') + 0.4, 0.4);
-  TXT('machine and loan: no cash moved (the bank paid the seller)', X(500), Y(660), 28, { f: 'PH', align: 'center', col: INK2 }, wt('g1', 'machine', 1), 1.4);
   const tz = wt('z1', 'puzzle');
-  INK_(line(X(56), Y(690), X(944), Y(690)), { w: 2.4, amp: 0.9, passes: 1 }, tz, 0.3);
-  TXT('Loss', X(150), Y(760), 40, { f: 'KB', align: 'center' }, wt('z1', 'loss'), 0.4); numRight('(965)', X(400), Y(760), 48, wt('z1', 'nine'), { d: 0.4 });
-  TXT('is not', X(500), Y(756), 32, { f: 'PH', align: 'center', col: INK2 }, wt('z1', 'cash') - 0.2, 0.4);
-  TXT('Cash fell', X(680), Y(760), 40, { f: 'KB', align: 'center' }, wt('z1', 'cash'), 0.4); numRight('(878)', X(930), Y(760), 48, wt('z1', 'eight'), { d: 0.4 });
-  TXT('Profit is not cash: Day 4', X(500), Y(860), 46, { f: 'KB', align: 'center' }, wt('z1', 'Profit'), 0.9);
-  MST(bez([X(220), Y(876)], [X(420), Y(882)], [X(620), Y(870)], [X(790), Y(878)]), { w: 20, col: YEL, amp: 1.2 }, wt('z1', 'four') + 0.2, 0.4);
+  cardTitle(X, Y, 'ONE PUZZLE', tz - 0.3, 520);
+  box(X(30), Y(120), 940, 380, tz - 0.1, 0.5);
+  TXT('Loss', X(150), Y(240), 40, { f: 'KB', align: 'center' }, wt('z1', 'loss'), 0.4); numRight('(965)', X(400), Y(240), 50, wt('z1', 'nine'), { d: 0.4 });
+  TXT('is not', X(500), Y(236), 32, { f: 'PH', align: 'center', col: INK2 }, wt('z1', 'cash') - 0.2, 0.4);
+  TXT('Cash fell', X(680), Y(240), 40, { f: 'KB', align: 'center' }, wt('z1', 'cash'), 0.4); numRight('(878)', X(930), Y(240), 50, wt('z1', 'eight'), { d: 0.4 });
+  TXT('Profit is not cash: Day 4', X(500), Y(360), 50, { f: 'KB', align: 'center' }, wt('z1', 'Profit'), 0.9);
+  MST(bez([X(200), Y(378)], [X(420), Y(384)], [X(620), Y(372)], [X(810), Y(380)]), { w: 20, col: YEL, amp: 1.2 }, wt('z1', 'four') + 0.2, 0.4);
+  TXT('next: the trial balance', X(500), Y(450), 32, { f: 'PH', align: 'center', col: INK2 }, wt('z1', 'trial'), 0.8);
 }
 
-function buildPage() { blockA(BX[0], BY[0]); blockB(BX[1], BY[0]); blockC(BX[2], BY[0]); blockD(BX[2], BY[1]); blockE(BX[1], BY[1]); }
+function buildPage() { blockA(BX[0], BY[0]); blockB(BX[1], BY[0]); blockC(BX[2], BY[0]); blockD(BX[2], BY[1]); }
 
 // ---------- camera ----------
 function camKeys() {
   const B = (c, r, dy = 0) => [BX[c] + 500, BY[r] + 500 + dy];
-  const z = 1.04, a = B(0, 0), b = B(1, 0), c = B(2, 0, 50), d = B(2, 1, -80), e = B(1, 1, -20);
+  const z = 1.04, a = B(0, 0, 60), b = B(1, 0), c = B(2, 0), d = B(2, 1, -200);
   const end = TO + 5;
   return [
-    [0, a[0], a[1] - 20, z * 0.97], [ls('c1') + 1.0, a[0], a[1], z], [ls('t1') - 1.0, a[0], a[1], z],
-    [ls('t1') - 0.2, a[0] + 260, a[1], z * 0.98, 'whip'], [ls('t1') + 0.8, b[0], b[1] - 80, z * 1.02], [ls('d1') - 0.4, b[0], b[1] - 80, z * 1.02], [ls('d1') + 1.0, b[0], b[1] + 30, z * 1.02], [ls('w1') - 1.0, b[0], b[1] + 30, z * 1.02],
-    [ls('w1') - 0.2, b[0] + 260, b[1], z * 0.98, 'whip'], [ls('w1') + 0.8, c[0], c[1], z * 0.98], [ls('f1') - 1.0, c[0], c[1], z * 0.98],
-    [ls('f1') - 0.1, c[0], c[1] + 300, z * 0.98, 'whip'], [ls('f1') + 0.9, d[0], d[1], z * 1.04], [ls('g1') - 1.0, d[0], d[1], z * 1.04],
-    [ls('g1') - 0.2, d[0] - 260, d[1], z * 0.98, 'whip'], [ls('g1') + 0.8, e[0], e[1] - 60, z * 1.0], [ls('z1') + 0.2, e[0], e[1] + 40, z * 1.0], [TO - 0.2, e[0], e[1] + 40, z * 1.0], [end, e[0], e[1] + 40, z * 1.0]];
+    [0, a[0], a[1] - 20, z * 0.9], [ls('w1') + 1.0, a[0], a[1], z * 0.9], [ls('t1') - 1.0, a[0], a[1], z * 0.9],
+    [ls('t1') - 0.2, a[0] + 260, a[1], z * 0.98, 'whip'], [ls('t1') + 0.8, b[0], b[1] - 80, z * 1.02], [wt('t1', 'deposit') - 0.4, b[0], b[1] - 80, z * 1.02], [wt('t1', 'deposit') + 1.0, b[0], b[1] + 30, z * 1.02], [ls('n1') - 1.0, b[0], b[1] + 30, z * 1.02],
+    [ls('n1') - 0.2, b[0] + 260, b[1], z * 0.98, 'whip'], [ls('n1') + 0.8, c[0], c[1] - 60, z * 1.0], [wt('n1', 'out') + 0.5, c[0], c[1] + 40, z * 1.0], [wt('n1', 'end') - 0.5, c[0], c[1] + 90, z * 1.0], [ls('z1') - 1.0, c[0], c[1] + 90, z * 1.0],
+    [ls('z1') - 0.1, c[0], c[1] + 300, z * 0.98, 'whip'], [ls('z1') + 0.9, d[0], d[1], z * 1.04], [TO - 0.2, d[0], d[1], z * 1.04], [end, d[0], d[1], z * 1.04]];
 }
 let CAM2 = [];
 const toScreen = (c, x, y) => [(x - c.x) * c.z + W / 2, (y - c.y) * c.z + H / 2];

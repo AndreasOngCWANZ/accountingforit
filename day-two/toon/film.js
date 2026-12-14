@@ -1076,37 +1076,109 @@ function cashTracker(ctx, x, y, k, tr, dep, flash) {
   if (flash) { shape(ctx, ellipse(-340, 0, 74, 52, 24), { fill: PAL.white, line: 4, seed: 1834, grain: 0.1 }); text(ctx, flash[0], -340, 16, { font: '46px Slab', fill: flash[1], align: 'center', maxW: 130 }); }
   ctx.restore();
 }
-function scene11a(ctx, t) {
-  const tJ = ls('j1'), tM = ls('m1'), tEnd = TL.end, cut1 = tJ - 0.9;
-  if (t < cut1 + 0.45) { titleCard(ctx, t, 'A place for everything', 'THE GENERAL LEDGER', 'DAY 2'); blockCut(ctx, t, cut1); return; }
-  const tSort = wt('f1', 'sort'), tCab = wt('f1', 'quickly') - 0.4, tTr = wt('m1', 'tracker'), tH = wt('m1', 'hundred');
-  const outs = [['Wages', 500, 11], ['training', 165, 13], ['wood', 110, 3], ['power', 44, 15], ['rent', 220, 14], ['supplies', 11, 16], ['loan', 28, 18]].map(([w, v, d]) => [wt('m1', w), v, d]);
-  const tIn = wt('m1', 'two'), tEndW = wt('m1', 'ninety');
-  ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.03, seg(t, cut1, tEnd)) });
-  room(ctx, t, { stool: false });
-  table(ctx, 360, 900, 700);
-  const j = { ...JUNE, x: 240, dir: 1 };
-  person(ctx, j, t, { face: t > tCab && t < tSort ? 'neutral' : 'happy', look: [4, 0], armF: t < tCab ? ik(j, 'F', 480, 690) : REST_F, handF: 'grip' });
-  scroll(ctx, 640, 700, seg(t, tJ, tJ + 2.5));
-  // the cabinet slides in from the right
-  const cx = lerp(2100, 1180, eo(seg(t, tCab, tCab + 0.9)));
-  const lit = ACCTS.map((_, i) => seg(t, tSort + 0.3 + i * 0.12, tSort + 0.4 + i * 0.12));
-  shape(ctx, rect(cx + 20, 870, 30, 30), { fill: PAL.brown, line: 3, seed: 1840 }); shape(ctx, rect(cx + 560, 870, 30, 30), { fill: PAL.brown, line: 3, seed: 1841 });
-  cabinet(ctx, cx, 420, lit);
-  // slips fly from the scroll into drawers
-  for (let i = 0; i < 20; i++) { const u = seg(t, tSort + i * 0.12 - 0.5, tSort + i * 0.12 + 0.3); if (u > 0 && u < 1) { const c = i % 4, r = Math.floor(i / 4); const x = lerp(640, cx + c * 152 + 71, eo(u)), y = lerp(760, 420 + r * 86 + 38, eo(u)) - Math.sin(u * Math.PI) * 160; shape(ctx, rect(x - 30, y - 16, 60, 32), { fill: PAL.white, line: 3, seed: 1850 + i, grain: 0.1 }); } }
-  tag(ctx, 1490, 330, back(seg(t, tM + 0.2, tM + 0.8), 1.6) * (t < tTr ? 1 : 0), 'General ledger', '20 accounts', { w: 340, seed: 1860, rot: 0.03 });
-  // the cash tracker: steps with each payment, then the deposit interest
-  let tr = 40000, dep = 60000, flash = null, hi = -1;
-  outs.forEach(([tw, v, d], i) => { if (t > tw) { tr -= v; flash = ['-' + v, PAL.coralD]; hi = d; } });
-  if (t > tIn) { dep += 200; flash = ['+200', GREEND]; hi = 1; }
-  if (t > tEndW - 0.4) flash = null;
-  cashTracker(ctx, 1490, 250, back(seg(t, tTr - 0.2, tTr + 0.4), 1.4), tr, dep, flash);
-  if (hi >= 0 && t < tEndW) { const c = hi % 4, r = Math.floor(hi / 4); shape(ctx, rrect(cx + c * 152 - 6, 420 + r * 86 - 6, 154, 88, 10), { line: 6, seed: 1870, grain: 0, lineColor: PAL.coral }); }
-  if (t > tEndW) sparkles(ctx, t, 1490, 250, tEndW, 8, 200);
+function docCard(ctx, x, y, k, label, seed, ok) {   // a small supporting document with a tick
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate((seed % 3 - 1) * 0.04); ctx.scale(k, k);
+  shape(ctx, rect(-62, -80, 124, 160), { fill: PAL.white, line: 4, seed, grain: 0.2, breaks: 0.1 });
+  for (let i = 0; i < 4; i++) ink(ctx, [[-44, -30 + i * 22], [44 - (i % 2) * 30, -30 + i * 22]], 3, { seed: seed + 1 + i, taper: false, color: PAL.blueL });
+  text(ctx, label, 0, -50, { font: '600 19px Jost', fill: PAL.ink, align: 'center', maxW: 112 });
+  if (ok > 0) tick(ctx, 30, 56, 0.55, ok);
   ctx.restore();
-  cover(ctx, t, tEnd - 1.6);
-  blockCut(ctx, t, cut1);
+}
+function invoiceDoc(ctx, x, y, k, hl) {   // the machine's tax invoice, local 560 x 720
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(-0.03); ctx.scale(k, k);
+  shape(ctx, rect(-280, -360, 560, 720), { fill: PAL.white, line: 5, seed: 1900, grain: 0.2, breaks: 0.08 });
+  shape(ctx, rect(-280, -360, 560, 100), { fill: PAL.plum, line: 0, seed: 1901, grain: 0.3 });
+  text(ctx, 'TAX INVOICE', 0, -292, { font: '58px Slab', fill: PAL.white, align: 'center' });
+  text(ctx, 'From: Machine Shop', -240, -206, { font: '600 30px Jost', fill: PAL.ink });
+  text(ctx, 'To: Amazing Stools Ltd', -240, -164, { font: '600 30px Jost', fill: PAL.ink });
+  text(ctx, 'Date: day 2', -240, -122, { font: '600 30px Jost', fill: PAL.inkSoft });
+  ink(ctx, [[-240, -90], [240, -90]], 3, { seed: 1902, taper: false });
+  text(ctx, 'Universal Stool Maker', -240, -36, { font: '600 30px Jost', fill: PAL.ink, maxW: 300 }); text(ctx, '$10,000', 240, -36, { font: '600 32px Jost', fill: PAL.ink, align: 'right' });
+  text(ctx, 'GST 10%', -240, 14, { font: '600 30px Jost', fill: PAL.ink }); text(ctx, '$1,000', 240, 14, { font: '600 32px Jost', fill: PAL.ink, align: 'right' });
+  ink(ctx, [[-240, 44], [240, 44]], 3, { seed: 1903, taper: false });
+  text(ctx, 'Total', -240, 98, { font: '44px Slab', fill: PAL.ink }); text(ctx, '$11,000', 240, 98, { font: '44px Slab', fill: PAL.coralD, align: 'right' });
+  text(ctx, 'Paid by: Bank of Promises (loan)', 0, 180, { font: '600 26px Jost', fill: PAL.tealDD, align: 'center', maxW: 480 });
+  shape(ctx, rrect(-110, 230, 220, 70, 12), { line: 5, seed: 1904, grain: 0, lineColor: GREEND });
+  text(ctx, 'PAID', 0, 280, { font: '46px Slab', fill: GREEND, align: 'center' });
+  if (hl > 0) shape(ctx, ellipse(60, 2, 230 * hl, 32, 40), { line: 6, seed: 1905, grain: 0, lineColor: PAL.mustardD });
+  ctx.restore();
+}
+function loanDoc(ctx, x, y, k, hl, sign) {   // the loan agreement, local 560 x 720
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(0.03); ctx.scale(k, k);
+  shape(ctx, rect(-280, -360, 560, 720), { fill: PAL.white, line: 5, seed: 1910, grain: 0.2, breaks: 0.08 });
+  shape(ctx, rect(-280, -360, 560, 100), { fill: PAL.teal, line: 0, seed: 1911, grain: 0.3 });
+  text(ctx, 'LOAN AGREEMENT', 0, -292, { font: '50px Slab', fill: PAL.white, align: 'center', maxW: 520 });
+  text(ctx, 'Bank of Promises', -240, -206, { font: '600 30px Jost', fill: PAL.ink });
+  text(ctx, 'Borrower: Amazing Stools Ltd', -240, -164, { font: '600 30px Jost', fill: PAL.ink, maxW: 480 });
+  ink(ctx, [[-240, -132], [240, -132]], 3, { seed: 1912, taper: false });
+  [['Amount', '$11,000'], ['Rate', '3% a year'], ['Repay', 'interest only'], ['Paid to', 'Machine Shop']].forEach(([a, b], i) => {
+    text(ctx, a, -240, -78 + i * 52, { font: '600 30px Jost', fill: PAL.inkSoft }); text(ctx, b, 240, -78 + i * 52, { font: '600 32px Jost', fill: PAL.ink, align: 'right' });
+  });
+  if (hl > 0) shape(ctx, rrect(-250, -4, 500 * hl, 44, 14), { line: 6, seed: 1913, grain: 0, lineColor: PAL.mustardD });
+  ink(ctx, [[-240, 250], [-30, 250]], 3, { seed: 1914, taper: false }); ink(ctx, [[30, 250], [240, 250]], 3, { seed: 1915, taper: false });
+  text(ctx, 'June', -135, 284, { font: '600 24px Jost', fill: PAL.inkSoft, align: 'center' }); text(ctx, 'the bank', 135, 284, { font: '600 24px Jost', fill: PAL.inkSoft, align: 'center' });
+  if (sign > 0) { ink(ctx, subpath([[-220, 236], [-196, 204], [-180, 240], [-158, 208], [-140, 238], [-116, 212], [-90, 232], [-50, 218]], clamp(sign)), 4.5, { seed: 1916, color: PAL.blueD }); ink(ctx, subpath([[50, 232], [80, 206], [110, 238], [150, 210], [200, 230], [230, 220]], clamp(sign)), 4.5, { seed: 1917, color: PAL.blueD }); }
+  ctx.restore();
+}
+function folder(ctx, x, y, k, label) {
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+  shape(ctx, [[-200, -120], [-90, -120], [-70, -96], [200, -96], [200, 120], [-200, 120]], { fill: PAL.kraft, line: 5, seed: 1920, grain: 0.35 });
+  shape(ctx, rect(-200, -70, 400, 190), { fill: PAL.kraftL, line: 5, seed: 1921, grain: 0.35 });
+  shape(ctx, rrect(-170, -20, 340, 90, 10), { fill: PAL.white, line: 3.4, seed: 1922, grain: 0.1 });
+  text(ctx, label, 0, 38, { font: '600 28px Jost', fill: PAL.ink, align: 'center', maxW: 320, track: 2 });
+  ctx.restore();
+}
+function scene11a(ctx, t) {
+  const tG = ls('g1'), tI = ls('i1'), tM = ls('m1'), tEnd = TL.end;
+  const cut1 = tG - 0.9, cut2 = tI - 0.9, cut3 = tM - 0.9;
+  if (t < cut1 + 0.45) titleCard(ctx, t, 'Month-end review', 'JUNE CHECKS HER BOOKS', 'DAY 2');
+  else if (t >= cut2 + 0.45 && t < cut3 + 0.45) {
+    // close-up: the machine invoice and the loan agreement, then into the folder
+    const tTax = wt('i1', 'tax'), tGst = wt('i1', 'GST'), tLoan = wt('i1', 'loan'), tOnly = wt('i1', 'only'), tFile = wt('i1', 'files');
+    plane(ctx, rect(-80, -80, W + 160, H + 160), PAL.mustardL, { grain: 0.25 });
+    rays(ctx, W / 2, H / 2, 28, 1300, PAL.mustard, { rot: twos(t) * 0.03, alpha: 0.25 });
+    text(ctx, 'Two papers that matter most', W / 2, 120, { font: '64px Slab', fill: PAL.ink, align: 'center', alpha: 1 - seg(t, tFile - 0.4, tFile) });
+    const into = eio(seg(t, tFile, tFile + 1.0));
+    const kIv = back(seg(t, tTax - 0.4, tTax + 0.3), 1.3) * lerp(0.95, 0.2, into), kLn = back(seg(t, tLoan - 0.4, tLoan + 0.3), 1.3) * lerp(0.95, 0.2, into);
+    invoiceDoc(ctx, lerp(560, 960, into), lerp(500, 860, into), kIv, seg(t, tGst - 0.4, tGst + 0.2));
+    loanDoc(ctx, lerp(1360, 960, into), lerp(500, 860, into), kLn, seg(t, tOnly - 1.6, tOnly), seg(t, tLoan + 0.2, tLoan + 1.4));
+    folder(ctx, 960, 900, back(seg(t, tFile - 0.6, tFile), 1.4), 'SUPPORTING DOCUMENTS');
+  } else {
+    const late = t >= cut3 + 0.45;
+    const tCab = cut1 + 0.6, tTw = wt('g1', 'Twenty');
+    ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.03, seg(t, late ? cut3 : cut1, late ? tEnd : cut2)) });
+    room(ctx, t, { stool: false });
+    table(ctx, 360, 900, 700);
+    const j = { ...JUNE, x: 240, dir: 1 };
+    person(ctx, j, t, { face: 'happy', look: [4, 0], armF: late ? REST_F : ik(j, 'F', 470, 690), handF: 'grip' });
+    // a mug on the table
+    shape(ctx, rrect(800, 640, 54, 60, 10), { fill: PAL.coral, line: 4, seed: 1930, grain: 0.3 }); ink(ctx, [[854, 656], [872, 664], [870, 684], [854, 688]], 4, { seed: 1931, taper: false });
+    const cx = late ? 1180 : lerp(2100, 1180, eo(seg(t, tCab, tCab + 0.9)));
+    const lit = ACCTS.map((_, i) => late ? 1 : seg(t, tTw - 0.6 + i * 0.1, tTw - 0.5 + i * 0.1));
+    shape(ctx, rect(cx + 20, 870, 30, 30), { fill: PAL.brown, line: 3, seed: 1840 }); shape(ctx, rect(cx + 560, 870, 30, 30), { fill: PAL.brown, line: 3, seed: 1841 });
+    cabinet(ctx, cx, 420, lit);
+    if (!late) {
+      tag(ctx, 1490, 320, back(seg(t, wt('g1', 'general') - 0.2, wt('g1', 'general') + 0.4), 1.6), 'General ledger', '20 accounts', { w: 340, seed: 1860, rot: 0.03 });
+      // the supporting documents, each ticked as June checks it
+      const D = [['PAYSLIP', 'Payslips'], ['INVOICE', 'invoices'], ['RECEIPT', 'receipts'], ['BANK STATEMENT', 'bank'], ['WORKING PAPER', 'working']];
+      D.forEach(([lab, w], i) => { const tw = wt('d1', w); docCard(ctx, 440 + i * 140, 470, back(seg(t, tw - 0.5, tw), 1.4), lab, 1940 + i * 7, seg(t, tw + 0.1, tw + 0.5)); });
+      tag(ctx, 720, 262, back(seg(t, wt('d1', 'paper') - 0.2, wt('d1', 'paper') + 0.4), 1.6), 'a paper behind every entry', null, { w: 520, size: 38, seed: 1980, rot: -0.03 });
+    } else {
+      folder(ctx, 620, 650, 0.62, 'SUPPORTING DOCS');
+      const outs = [['Wages', 500, 11], ['training', 165, 13], ['wood', 110, 3], ['power', 44, 15], ['rent', 220, 14], ['supplies', 11, 16], ['loan', 28, 18]].map(([w, v, d]) => [wt('m1', w), v, d]);
+      const tTr = ls('m1'), tIn = wt('m1', 'two'), tEndW = wt('m1', 'ninety');
+      let tr = 40000, dep = 60000, flash = null, hi = -1;
+      outs.forEach(([tw, v, d]) => { if (t > tw) { tr -= v; flash = ['-' + v, PAL.coralD]; hi = d; } });
+      if (t > tIn) { dep += 200; flash = ['+200', GREEND]; hi = 1; }
+      if (t > tEndW - 0.4) flash = null;
+      cashTracker(ctx, 1490, 250, back(seg(t, tTr - 0.2, tTr + 0.4), 1.4), tr, dep, flash);
+      if (hi >= 0 && t < tEndW) { const c = hi % 4, r = Math.floor(hi / 4); shape(ctx, rrect(cx + c * 152 - 6, 420 + r * 86 - 6, 154, 88, 10), { line: 6, seed: 1870, grain: 0, lineColor: PAL.coral }); }
+      if (t > tEndW) sparkles(ctx, t, 1490, 250, tEndW, 8, 200);
+    }
+    ctx.restore();
+    if (late) cover(ctx, t, tEnd - 1.6);
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
 }
 
 // ================================================================ the frame
