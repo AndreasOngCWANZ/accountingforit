@@ -20,9 +20,8 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 | 10 | The machine starts to wear (depreciation $167) | BUILT, awaiting review |
 | 11 | From journal to general ledger (13 entries, 20 accounts), cash tracker and a first look at the cash flow statement | BUILT, awaiting review |
 | 12 | The trial balance (111,427 each side). **12A story** out/s12a.mp4, **12B books** out/s12b.mp4 | built 2026-12-14, awaiting review |
-| 13 | The loss and equity (loss $965, equity $99,035) | to guide |
-| 14 | The balance sheet (total $110,095) | to guide |
-| 15 | Where did the money go? ($1,078 = 938 expenses, 90 inventory, 50 GST claim; the machine and its GST came from the loan) | to guide |
+| 13 | The loss and equity: income statement (grouped), balance sheet (loss flows in), statement of changes in equity reconciling to balance sheet equity. **13A story** out/s13a.mp4, **13B books** out/s13b.mp4 | built 2026-12-14, awaiting review |
+| 14 | Where did the money go? ($1,078 = 938 expenses, 90 inventory, 50 GST claim; the machine and its GST came from the loan) | to guide |
 
 ## Scene 1 - Where will the money go? (LOCKED)
 - **Style:** Mid-century Cartoon, the Day 1 office. Goes straight in: no Day 1 recap.
@@ -97,3 +96,8 @@ Voice build: `python tools/build_scene.py s04a 0.88` (word timing estimated). Ti
 - Andreas (2026-12-14): show every account one by one; grouping comes later with the financial statements.
 - 12A (toon): title "Does it balance?". June takes a card from each of the 20 general ledger drawers and puts it on a scale: debits left, credits right. It wobbles, settles, $111,427 each side, green tick.
 - 12B (page): TRIAL BALANCE at 31 July, all 20 accounts in number order, debit and credit columns, totals 111,427 = 111,427; share capital noted as the opening balance from June. Then "A CHECKSUM": it shows something was copied wrong, but it cannot catch a missing entry or an entry in the wrong account (both still balance), so every entry needs a paper behind it. Next: the loss and equity (scene 13).
+
+## Scene 13: loss and equity (BUILT 2026-12-14, awaiting review)
+- Andreas (2026-12-14): Block B is the balance sheet, showing the income statement result flowing into it; then a basic statement of changes in equity, and show it reconciling to the balance sheet equity section. The balance sheet moved here, so the old scene 14 is gone and "Where did the money go?" is now scene 14, the last July scene.
+- 13A (toon): "Did July make money?" JULY scoreboard (in $200, out nine bills $1,165, LOSS ($965) turns red); George: no sales yet; the EQUITY jar (the owners' money) drops $100,000 -> $99,035; AUGUST tag, first sales.
+- 13B (page): income statement with grouped expenses (employee costs 710 = wages 500 + super 60 + training 150; premises 240 = rent 200 + electricity 40; workshop 20 = supplies 10 + R&D 10; depreciation 167; finance costs 28), paper icon on each line; loss (965). Balance sheet at 31 July: cash 99,122, GST receivable 1,050, inventory 90, machine 9,833 = 110,095; loan 11,000, super payable 60, share capital 100,000, loss (965) (arrow from the income statement), total equity 99,035, total 110,095. Changes in equity: 100,000 - 965 = 99,035, arrow to balance sheet total equity. For engineers: income and expenses are counters for one month; the result rolls into equity, the running total.

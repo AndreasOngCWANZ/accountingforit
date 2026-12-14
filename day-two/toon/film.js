@@ -1229,8 +1229,70 @@ function scene12a(ctx, t) {
   blockCut(ctx, t, cut1);
 }
 
+// ================================================================ SCENE 13A: did July make money?
+function scoreBoard(ctx, x, y, k, t, o) {   // centre-top at (x, y); o = { kIn, nBills, kOut, kRes, red }
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+  shape(ctx, rrect(-380, 0, 760, 500, 30), { fill: PAL.white, line: 6, seed: 2100, grain: 0.2 });
+  shape(ctx, rrect(-356, 22, 712, 90, 22), { fill: PAL.blue, line: 0, seed: 2101, grain: 0.3 });
+  text(ctx, 'JULY', 0, 88, { font: '72px Slab', fill: PAL.white, align: 'center', track: 6 });
+  ink(ctx, [[0, 130], [0, 360]], 4, { seed: 2102, taper: false });
+  text(ctx, 'IN', -190, 170, { font: '600 34px Jost', fill: GREEND, align: 'center', track: 4 });
+  text(ctx, 'OUT', 190, 170, { font: '600 34px Jost', fill: PAL.coralD, align: 'center', track: 4 });
+  if (o.kIn > 0) { ctx.save(); ctx.translate(-190, 250); ctx.scale(o.kIn, o.kIn); coin(ctx, 0, -10); text(ctx, '$200', 0, 80, { font: '60px Slab', fill: PAL.ink, align: 'center' }); ctx.restore(); }
+  for (let i = 0; i < o.nBills; i++) shape(ctx, rect(130 + (i % 2) * 8, 262 - i * 9, 120, 22), { fill: '#F6CFC4', line: 2.4, seed: 2110 + i, grain: 0.1 });
+  if (o.kOut > 0) { ctx.save(); ctx.translate(190, 330); ctx.scale(o.kOut, o.kOut); text(ctx, '$1,165', 0, 0, { font: '60px Slab', fill: PAL.ink, align: 'center' }); ctx.restore(); }
+  ink(ctx, [[-340, 376], [340, 376]], 4, { seed: 2103, taper: false });
+  if (o.kRes > 0) {
+    if (o.red > 0) shape(ctx, rrect(-340, 392, 680, 88, 18), { fill: PAL.coral, line: 0, seed: 2104, grain: 0.3, alpha: o.red });
+    ctx.save(); ctx.translate(0, 460); ctx.scale(o.kRes, o.kRes);
+    text(ctx, 'LOSS  ($965)', 0, 0, { font: '64px Slab', fill: o.red > 0.5 ? PAL.white : PAL.ink, align: 'center' }); ctx.restore();
+  }
+  ctx.restore();
+}
+function ownersJar(ctx, x, y, fill, label, k) {   // the owners' money; fill 0..1
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+  shape(ctx, rrect(-130, -300, 260, 300, 44), { fill: '#E4F1EE', line: 5, seed: 2120, grain: 0.15 });
+  shape(ctx, rrect(-100, -334, 200, 44, 10), { fill: PAL.mustard, line: 4.5, seed: 2121, grain: 0.3 });
+  const n = Math.round(6 + fill * 14);
+  for (let i = 0; i < n; i++) { const r = Math.floor(i / 6), c = i % 6; shape(ctx, ellipse(-86 + c * 34 + (r % 2) * 14, -26 - r * 22, 28, 12, 18), { fill: GREEN, line: 3, seed: 2130 + i, grain: 0.2 }); }
+  shape(ctx, rrect(-110, -236, 220, 64, 10), { fill: PAL.white, line: 3.5, seed: 2122, grain: 0.1 });
+  text(ctx, 'EQUITY', 0, -192, { font: '38px Slab', fill: PAL.tealDD, align: 'center', maxW: 200 });
+  text(ctx, "the owners' money", 0, -136, { font: '600 26px Jost', fill: PAL.ink, align: 'center', maxW: 230 });
+  if (label) text(ctx, label, 0, -360, { font: '600 54px Jost', fill: PAL.ink, align: 'center', maxW: 320 });
+  ctx.restore();
+}
+function scene13a(ctx, t) {
+  const tS = ls('s1'), tL = ls('l1'), tG = ls('g1'), tJ = ls('j1'), tE = ls('e1'), tEnd = TL.end, cut1 = tS - 0.9;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, 'Did July make money?', 'THE LOSS AND EQUITY', 'JULY'); blockCut(ctx, t, cut1); return; }
+  const tIn = wt('s1', 'In'), tTwo = wt('s1', 'two'), tOut = wt('s1', 'Out'), tEl = wt('s1', 'eleven');
+  const tRed = wt('l1', 'red'), tShrug = wt('g1', 'shrugs'), tOne = wt('j1', 'One'), tBec = wt('j1', 'becomes'), tSm = wt('e1', 'smiles'), tAug = wt('e1', 'August');
+  ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.03, seg(t, cut1, tEnd)) });
+  room(ctx, t, { stool: false });
+  const j = { ...JUNE, x: 230, dir: 1 }, g = { ...GEORGE, x: 1700, dir: -1 };
+  const mv = eio(seg(t, tJ - 0.4, tJ + 0.5));   // the board steps aside for the jar
+  const bx = lerp(900, 700, mv), bk = lerp(1, 0.72, mv) * back(seg(t, cut1 + 0.4, cut1 + 1.0), 1.3);
+  const nB = Math.round(9 * seg(t, tOut - 0.1, tEl + 0.4));
+  scoreBoard(ctx, bx, lerp(130, 200, mv), bk, t, { kIn: back(seg(t, tIn - 0.1, tTwo + 0.3), 1.5), nBills: nB, kOut: back(seg(t, tEl - 0.1, tEl + 0.5), 1.5), kRes: back(seg(t, tL - 0.1, tL + 0.5), 1.5), red: seg(t, tRed - 0.2, tRed + 0.3) });
+  // the owners' jar: the loss drips out
+  const drip = seg(t, tBec - 0.3, tBec + 0.9);
+  const kj = back(seg(t, tJ - 0.1, tJ + 0.5), 1.4);
+  ownersJar(ctx, 1260, FY - 4, 1 - 0.25 * drip, drip > 0.6 ? '$99,035' : '$100,000', kj);
+  if (kj > 0) for (let i = 0; i < 4; i++) { const u = seg(t, tBec - 0.2 + i * 0.2, tBec + 0.5 + i * 0.2); if (u > 0 && u < 1) shape(ctx, ellipse(1360 + i * 6, lerp(FY - 120, FY + 60, u), 22, 10, 16), { fill: PAL.coral, line: 3, seed: 2150 + i, grain: 0.2, alpha: 1 - u }); }
+  if (kj > 0) tag(ctx, 1260, 260, back(seg(t, tBec + 0.4, tBec + 1.0), 1.6), '- $965', 'the loss for July', { w: 280, seed: 2160, rot: 0.04 });
+  // June: neutral at the red score, smiles at August
+  const happy = t < tRed - 0.2 || t > tSm - 0.2;
+  person(ctx, j, t, { face: happy ? 'happy' : 'focus', look: [4, -2], armF: t > tSm && t < tEnd - 1.6 ? ik(j, 'F', 420, 600) : REST_F, handF: 'point' });
+  const sh = seg(t, tShrug - 0.2, tShrug + 0.4) * (1 - seg(t, tShrug + 1.2, tShrug + 1.8));
+  person(ctx, g, t, { face: 'happy', look: [-4, 0], armF: sh > 0 ? ik(g, 'F', 1590, lerp(700, 560, sh)) : REST_F, handF: 'flat', armB: sh > 0 ? ik(g, 'B', 1820, lerp(700, 560, sh)) : REST_B, handB: 'flat' });
+  tag(ctx, 1700, 390, back(seg(t, tShrug + 0.3, tShrug + 0.9), 1.6) * (1 - seg(t, tJ - 0.4, tJ)), 'No sales yet', null, { w: 320, size: 42, seed: 2170, rot: -0.04 });
+  tag(ctx, 720, 700, back(seg(t, tAug - 0.3, tAug + 0.3), 1.6), 'AUGUST', 'first sales', { w: 300, seed: 2180, rot: -0.05, fill: '#CDEBD1' });
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+  blockCut(ctx, t, cut1);
+}
+
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);

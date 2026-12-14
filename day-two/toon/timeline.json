@@ -1,868 +1,1399 @@
 {
  "lines": [
   {
-   "id": "c1",
+   "id": "i1",
    "t0": 1.4,
-   "t1": 12.088,
+   "t1": 9.481,
    "pieces": [
     {
-     "text": "This is the trial balance, at thirty one July.",
-     "disp": "This is the trial balance, at 31 July.",
+     "text": "First, the income statement for July.",
+     "disp": "First, the income statement for July.",
      "t0": 1.4,
-     "t1": 4.383
+     "t1": 3.734
     },
     {
-     "text": "Every account in the general ledger, with its balance.",
-     "disp": "Every account in the general ledger, with its balance.",
-     "t0": 4.883,
-     "t1": 7.973
+     "text": "June takes the income and expense rows from the trial balance,",
+     "disp": "June takes the income and expense rows from the trial balance,",
+     "t0": 4.234,
+     "t1": 8.188
     },
     {
-     "text": "Debit balances on the left, credit balances on the right.",
-     "disp": "Debit balances on the left, credit balances on the right.",
-     "t0": 8.473,
-     "t1": 12.088
+     "text": "and groups them.",
+     "disp": "and groups them.",
+     "t0": 8.488,
+     "t1": 9.481
     }
    ],
    "words": [
     [
-     "This",
+     "First,",
      1.4,
-     1.701
-    ],
-    [
-     "is",
-     1.701,
-     1.901
+     1.763
     ],
     [
      "the",
-     1.901,
-     2.152
+     1.842,
+     2.088
     ],
     [
-     "trial",
-     2.152,
-     2.503
+     "income",
+     2.088,
+     2.481
     ],
     [
-     "balance,",
-     2.503,
-     2.955
+     "statement",
+     2.481,
+     3.021
     ],
     [
-     "at",
-     3.055,
-     3.255
-    ],
-    [
-     "thirty",
-     3.255,
-     3.656
-    ],
-    [
-     "one",
-     3.656,
-     3.907
+     "for",
+     3.021,
+     3.267
     ],
     [
      "July.",
-     3.907,
-     4.298
+     3.267,
+     3.65
     ],
     [
-     "Every",
-     4.883,
-     5.204
+     "June",
+     4.234,
+     4.55
     ],
     [
-     "account",
-     5.204,
-     5.616
-    ],
-    [
-     "in",
-     5.616,
-     5.799
+     "takes",
+     4.55,
+     4.919
     ],
     [
      "the",
-     5.799,
-     6.028
+     4.919,
+     5.183
     ],
     [
-     "general",
-     6.028,
-     6.44
-    ],
-    [
-     "ledger,",
-     6.44,
-     6.815
-    ],
-    [
-     "with",
-     6.897,
-     7.172
-    ],
-    [
-     "its",
-     7.172,
-     7.401
-    ],
-    [
-     "balance.",
-     7.401,
-     7.87
-    ],
-    [
-     "Debit",
-     8.473,
-     8.827
-    ],
-    [
-     "balances",
-     8.827,
-     9.333
-    ],
-    [
-     "on",
-     9.333,
-     9.535
-    ],
-    [
-     "the",
-     9.535,
-     9.788
-    ],
-    [
-     "left,",
-     9.788,
-     10.119
-    ],
-    [
-     "credit",
-     10.192,
-     10.597
-    ],
-    [
-     "balances",
-     10.597,
-     11.102
-    ],
-    [
-     "on",
-     11.102,
-     11.305
-    ],
-    [
-     "the",
-     11.305,
-     11.557
-    ],
-    [
-     "right.",
-     11.557,
-     11.993
-    ]
-   ]
-  },
-  {
-   "id": "d1",
-   "t0": 13.788,
-   "t1": 25.952,
-   "pieces": [
-    {
-     "text": "On the left: cash, GST receivable, wood, stools, and the machine.",
-     "disp": "On the left: cash, GST receivable, wood, stools, and the machine.",
-     "t0": 13.788,
-     "t1": 18.504
-    },
-    {
-     "text": "And the nine expenses.",
-     "disp": "And the nine expenses.",
-     "t0": 19.004,
-     "t1": 20.438
-    },
-    {
-     "text": "Total debits: one hundred and eleven thousand, four hundred and twenty seven.",
-     "disp": "Total debits: $111,427.",
-     "t0": 20.938,
-     "t1": 25.952
-    }
-   ],
-   "words": [
-    [
-     "On",
-     13.788,
-     14.008
-    ],
-    [
-     "the",
-     14.008,
-     14.282
-    ],
-    [
-     "left:",
-     14.282,
-     14.709
-    ],
-    [
-     "cash,",
-     14.803,
-     15.162
-    ],
-    [
-     "GST",
-     15.241,
-     15.516
-    ],
-    [
-     "receivable,",
-     15.516,
-     16.145
-    ],
-    [
-     "wood,",
-     16.283,
-     16.643
-    ],
-    [
-     "stools,",
-     16.722,
-     17.171
+     "income",
+     5.183,
+     5.605
     ],
     [
      "and",
-     17.27,
-     17.544
+     5.605,
+     5.868
     ],
     [
-     "the",
-     17.544,
-     17.818
+     "expense",
+     5.868,
+     6.343
     ],
     [
-     "machine.",
-     17.818,
-     18.38
-    ],
-    [
-     "And",
-     19.004,
-     19.247
-    ],
-    [
-     "the",
-     19.247,
-     19.49
-    ],
-    [
-     "nine",
-     19.49,
-     19.781
-    ],
-    [
-     "expenses.",
-     19.781,
-     20.319
-    ],
-    [
-     "Total",
-     20.938,
-     21.303
-    ],
-    [
-     "debits:",
-     21.303,
-     21.796
-    ],
-    [
-     "one",
-     21.904,
-     22.165
-    ],
-    [
-     "hundred",
-     22.165,
-     22.635
-    ],
-    [
-     "and",
-     22.635,
-     22.896
-    ],
-    [
-     "eleven",
-     22.896,
-     23.314
-    ],
-    [
-     "thousand,",
-     23.314,
-     23.828
-    ],
-    [
-     "four",
-     23.941,
-     24.254
-    ],
-    [
-     "hundred",
-     24.254,
-     24.724
-    ],
-    [
-     "and",
-     24.724,
-     24.986
-    ],
-    [
-     "twenty",
-     24.986,
-     25.403
-    ],
-    [
-     "seven.",
-     25.403,
-     25.853
-    ]
-   ]
-  },
-  {
-   "id": "r1",
-   "t0": 27.652,
-   "t1": 42.87,
-   "pieces": [
-    {
-     "text": "On the right: accumulated depreciation, super owed, and the bank loan.",
-     "disp": "On the right: accumulated depreciation, super owed, and the bank loan.",
-     "t0": 27.652,
-     "t1": 32.262
-    },
-    {
-     "text": "Share capital, the opening balance from June.",
-     "disp": "Share capital, the opening balance from June.",
-     "t0": 32.762,
-     "t1": 35.454
-    },
-    {
-     "text": "And interest income.",
-     "disp": "And interest income.",
-     "t0": 35.954,
-     "t1": 37.281
-    },
-    {
-     "text": "Total credits: one hundred and eleven thousand, four hundred and twenty seven.",
-     "disp": "Total credits: $111,427.",
-     "t0": 37.781,
-     "t1": 42.87
-    }
-   ],
-   "words": [
-    [
-     "On",
-     27.652,
-     27.859
-    ],
-    [
-     "the",
-     27.859,
-     28.118
-    ],
-    [
-     "right:",
-     28.118,
-     28.564
-    ],
-    [
-     "accumulated",
-     28.662,
-     29.335
-    ],
-    [
-     "depreciation,",
-     29.335,
-     30.015
-    ],
-    [
-     "super",
-     30.164,
-     30.527
-    ],
-    [
-     "owed,",
-     30.527,
-     30.866
-    ],
-    [
-     "and",
-     30.941,
-     31.2
-    ],
-    [
-     "the",
-     31.2,
-     31.459
-    ],
-    [
-     "bank",
-     31.459,
-     31.77
-    ],
-    [
-     "loan.",
-     31.77,
-     32.173
-    ],
-    [
-     "Share",
-     32.762,
-     33.095
-    ],
-    [
-     "capital,",
-     33.095,
-     33.525
-    ],
-    [
-     "the",
-     33.619,
-     33.858
-    ],
-    [
-     "opening",
-     33.858,
-     34.287
-    ],
-    [
-     "balance",
-     34.287,
-     34.715
+     "rows",
+     6.343,
+     6.659
     ],
     [
      "from",
-     34.715,
-     35.001
+     6.659,
+     6.975
     ],
     [
-     "June.",
-     35.001,
-     35.373
+     "the",
+     6.975,
+     7.239
     ],
     [
-     "And",
-     35.954,
-     36.204
+     "trial",
+     7.239,
+     7.608
+    ],
+    [
+     "balance,",
+     7.608,
+     8.084
+    ],
+    [
+     "and",
+     8.488,
+     8.709
+    ],
+    [
+     "groups",
+     8.709,
+     9.062
+    ],
+    [
+     "them.",
+     9.062,
+     9.406
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "t0": 11.081,
+   "t1": 24.184,
+   "pieces": [
+    {
+     "text": "Wages, super and training are employee costs.",
+     "disp": "Wages, super and training are employee costs.",
+     "t0": 11.081,
+     "t1": 14.156
+    },
+    {
+     "text": "Rent and power are premises.",
+     "disp": "Rent and power are premises.",
+     "t0": 14.656,
+     "t1": 16.589
+    },
+    {
+     "text": "Supplies and R and D are workshop costs.",
+     "disp": "Supplies and R&D are workshop costs.",
+     "t0": 17.089,
+     "t1": 19.865
+    },
+    {
+     "text": "Then depreciation, and the loan interest as finance costs.",
+     "disp": "Then depreciation, and the loan interest as finance costs.",
+     "t0": 20.365,
+     "t1": 24.184
+    }
+   ],
+   "words": [
+    [
+     "Wages,",
+     11.081,
+     11.483
+    ],
+    [
+     "super",
+     11.571,
+     11.952
+    ],
+    [
+     "and",
+     11.952,
+     12.224
+    ],
+    [
+     "training",
+     12.224,
+     12.768
+    ],
+    [
+     "are",
+     12.768,
+     13.04
+    ],
+    [
+     "employee",
+     13.04,
+     13.585
+    ],
+    [
+     "costs.",
+     13.585,
+     14.053
+    ],
+    [
+     "Rent",
+     14.656,
+     14.974
+    ],
+    [
+     "and",
+     14.974,
+     15.238
+    ],
+    [
+     "power",
+     15.238,
+     15.609
+    ],
+    [
+     "are",
+     15.609,
+     15.874
+    ],
+    [
+     "premises.",
+     15.874,
+     16.46
+    ],
+    [
+     "Supplies",
+     17.089,
+     17.628
+    ],
+    [
+     "and",
+     17.628,
+     17.897
+    ],
+    [
+     "R",
+     17.897,
+     18.059
+    ],
+    [
+     "and",
+     18.059,
+     18.329
+    ],
+    [
+     "D",
+     18.329,
+     18.49
+    ],
+    [
+     "are",
+     18.49,
+     18.76
+    ],
+    [
+     "workshop",
+     18.76,
+     19.299
+    ],
+    [
+     "costs.",
+     19.299,
+     19.763
+    ],
+    [
+     "Then",
+     20.365,
+     20.686
+    ],
+    [
+     "depreciation,",
+     20.686,
+     21.387
+    ],
+    [
+     "and",
+     21.54,
+     21.807
+    ],
+    [
+     "the",
+     21.807,
+     22.075
+    ],
+    [
+     "loan",
+     22.075,
+     22.395
     ],
     [
      "interest",
-     36.204,
-     36.705
+     22.395,
+     22.929
     ],
     [
-     "income.",
-     36.705,
-     37.177
+     "as",
+     22.929,
+     23.143
     ],
     [
-     "Total",
-     37.781,
-     38.148
+     "finance",
+     23.143,
+     23.624
     ],
     [
-     "credits:",
-     38.148,
-     38.686
-    ],
+     "costs.",
+     23.624,
+     24.084
+    ]
+   ]
+  },
+  {
+   "id": "l1",
+   "t0": 25.784,
+   "t1": 32.832,
+   "pieces": [
+    {
+     "text": "Two hundred in, eleven hundred and sixty five out.",
+     "disp": "$200 in, $1,165 out.",
+     "t0": 25.784,
+     "t1": 29.176
+    },
+    {
+     "text": "A loss for July of nine hundred and sixty five.",
+     "disp": "A loss for July of $965.",
+     "t0": 29.676,
+     "t1": 32.832
+    }
+   ],
+   "words": [
     [
-     "one",
-     38.804,
-     39.066
+     "Two",
+     25.784,
+     26.052
     ],
     [
      "hundred",
-     39.066,
-     39.539
+     26.052,
+     26.532
     ],
     [
-     "and",
-     39.539,
-     39.801
+     "in,",
+     26.532,
+     26.795
     ],
     [
      "eleven",
-     39.801,
-     40.221
-    ],
-    [
-     "thousand,",
-     40.221,
-     40.737
-    ],
-    [
-     "four",
-     40.85,
-     41.165
+     26.853,
+     27.28
     ],
     [
      "hundred",
-     41.165,
-     41.637
+     27.28,
+     27.761
     ],
     [
      "and",
-     41.637,
-     41.9
+     27.761,
+     28.028
     ],
     [
-     "twenty",
-     41.9,
-     42.319
+     "sixty",
+     28.028,
+     28.402
     ],
     [
-     "seven.",
-     42.319,
-     42.771
+     "five",
+     28.402,
+     28.722
+    ],
+    [
+     "out.",
+     28.722,
+     29.095
+    ],
+    [
+     "A",
+     29.676,
+     29.833
+    ],
+    [
+     "loss",
+     29.833,
+     30.146
+    ],
+    [
+     "for",
+     30.146,
+     30.407
+    ],
+    [
+     "July",
+     30.407,
+     30.719
+    ],
+    [
+     "of",
+     30.719,
+     30.928
+    ],
+    [
+     "nine",
+     30.928,
+     31.241
+    ],
+    [
+     "hundred",
+     31.241,
+     31.71
+    ],
+    [
+     "and",
+     31.71,
+     31.971
+    ],
+    [
+     "sixty",
+     31.971,
+     32.336
+    ],
+    [
+     "five.",
+     32.336,
+     32.742
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "t0": 34.732,
+   "t1": 48.297,
+   "pieces": [
+    {
+     "text": "Now the balance sheet, at thirty one July.",
+     "disp": "Now the balance sheet, at 31 July.",
+     "t0": 34.732,
+     "t1": 37.365
+    },
+    {
+     "text": "Assets: cash, GST receivable, inventory, and the machine after depreciation.",
+     "disp": "Assets: cash, GST receivable, inventory, and the machine after depreciation.",
+     "t0": 37.865,
+     "t1": 43.874
+    },
+    {
+     "text": "Total assets: one hundred and ten thousand and ninety five.",
+     "disp": "Total assets: $110,095.",
+     "t0": 44.374,
+     "t1": 48.297
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     34.732,
+     34.973
+    ],
+    [
+     "the",
+     34.973,
+     35.215
+    ],
+    [
+     "balance",
+     35.215,
+     35.65
+    ],
+    [
+     "sheet,",
+     35.65,
+     36.006
+    ],
+    [
+     "at",
+     36.085,
+     36.278
+    ],
+    [
+     "thirty",
+     36.278,
+     36.664
+    ],
+    [
+     "one",
+     36.664,
+     36.906
+    ],
+    [
+     "July.",
+     36.906,
+     37.282
+    ],
+    [
+     "Assets:",
+     37.865,
+     38.462
+    ],
+    [
+     "cash,",
+     38.592,
+     39.007
+    ],
+    [
+     "GST",
+     39.098,
+     39.415
+    ],
+    [
+     "receivable,",
+     39.415,
+     40.141
+    ],
+    [
+     "inventory,",
+     40.3,
+     40.975
+    ],
+    [
+     "and",
+     41.123,
+     41.439
+    ],
+    [
+     "the",
+     41.439,
+     41.755
+    ],
+    [
+     "machine",
+     41.755,
+     42.324
+    ],
+    [
+     "after",
+     42.324,
+     42.767
+    ],
+    [
+     "depreciation.",
+     42.767,
+     43.675
+    ],
+    [
+     "Total",
+     44.374,
+     44.74
+    ],
+    [
+     "assets:",
+     44.74,
+     45.233
+    ],
+    [
+     "one",
+     45.342,
+     45.603
+    ],
+    [
+     "hundred",
+     45.603,
+     46.074
+    ],
+    [
+     "and",
+     46.074,
+     46.335
+    ],
+    [
+     "ten",
+     46.335,
+     46.597
+    ],
+    [
+     "thousand",
+     46.597,
+     47.12
+    ],
+    [
+     "and",
+     47.12,
+     47.382
+    ],
+    [
+     "ninety",
+     47.382,
+     47.8
+    ],
+    [
+     "five.",
+     47.8,
+     48.207
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "t0": 49.997,
+   "t1": 60.525,
+   "pieces": [
+    {
+     "text": "On the other side: the bank loan and super owed.",
+     "disp": "On the other side: the bank loan and super owed.",
+     "t0": 49.997,
+     "t1": 52.948
+    },
+    {
+     "text": "Then equity. Share capital, the opening balance.",
+     "disp": "Then equity. Share capital, the opening balance.",
+     "t0": 53.448,
+     "t1": 56.35
+    },
+    {
+     "text": "And the loss flows down from the income statement, into equity.",
+     "disp": "And the loss flows down from the income statement, into equity.",
+     "t0": 56.85,
+     "t1": 60.525
+    }
+   ],
+   "words": [
+    [
+     "On",
+     49.997,
+     50.181
+    ],
+    [
+     "the",
+     50.181,
+     50.412
+    ],
+    [
+     "other",
+     50.412,
+     50.735
+    ],
+    [
+     "side:",
+     50.735,
+     51.094
+    ],
+    [
+     "the",
+     51.173,
+     51.403
+    ],
+    [
+     "bank",
+     51.403,
+     51.68
+    ],
+    [
+     "loan",
+     51.68,
+     51.957
+    ],
+    [
+     "and",
+     51.957,
+     52.187
+    ],
+    [
+     "super",
+     52.187,
+     52.51
+    ],
+    [
+     "owed.",
+     52.51,
+     52.869
+    ],
+    [
+     "Then",
+     53.448,
+     53.729
+    ],
+    [
+     "equity.",
+     53.729,
+     54.17
+    ],
+    [
+     "Share",
+     54.267,
+     54.595
+    ],
+    [
+     "capital,",
+     54.595,
+     55.017
+    ],
+    [
+     "the",
+     55.109,
+     55.343
+    ],
+    [
+     "opening",
+     55.343,
+     55.765
+    ],
+    [
+     "balance.",
+     55.765,
+     56.244
+    ],
+    [
+     "And",
+     56.85,
+     57.084
+    ],
+    [
+     "the",
+     57.084,
+     57.318
+    ],
+    [
+     "loss",
+     57.318,
+     57.599
+    ],
+    [
+     "flows",
+     57.599,
+     57.926
+    ],
+    [
+     "down",
+     57.926,
+     58.207
+    ],
+    [
+     "from",
+     58.207,
+     58.488
+    ],
+    [
+     "the",
+     58.488,
+     58.722
+    ],
+    [
+     "income",
+     58.722,
+     59.097
+    ],
+    [
+     "statement,",
+     59.097,
+     59.596
+    ],
+    [
+     "into",
+     59.705,
+     59.986
+    ],
+    [
+     "equity.",
+     59.986,
+     60.428
     ]
    ]
   },
   {
    "id": "k1",
-   "t0": 44.77,
-   "t1": 51.406,
+   "t0": 62.125,
+   "t1": 67.928,
    "pieces": [
     {
-     "text": "They match.",
-     "disp": "They match.",
-     "t0": 44.77,
-     "t1": 45.589
+     "text": "Both sides: one hundred and ten thousand and ninety five.",
+     "disp": "Both sides: $110,095.",
+     "t0": 62.125,
+     "t1": 65.834
     },
     {
-     "text": "For engineers, it is a checksum.",
-     "disp": "For engineers, it is a checksum.",
-     "t0": 46.189,
-     "t1": 48.225
-    },
-    {
-     "text": "If they did not match, something was copied wrong.",
-     "disp": "If they did not match, something was copied wrong.",
-     "t0": 48.725,
-     "t1": 51.406
+     "text": "The balance sheet balances.",
+     "disp": "The balance sheet balances.",
+     "t0": 66.334,
+     "t1": 67.928
     }
    ],
    "words": [
     [
-     "They",
-     44.77,
-     45.068
+     "Both",
+     62.125,
+     62.43
     ],
     [
-     "match.",
-     45.068,
-     45.495
+     "sides:",
+     62.43,
+     62.867
     ],
     [
-     "For",
-     46.189,
-     46.429
+     "one",
+     62.963,
+     63.217
     ],
     [
-     "engineers,",
-     46.429,
-     46.939
+     "hundred",
+     63.217,
+     63.674
     ],
     [
-     "it",
-     47.051,
-     47.243
+     "and",
+     63.674,
+     63.928
     ],
     [
-     "is",
-     47.243,
-     47.435
+     "ten",
+     63.928,
+     64.182
     ],
     [
-     "a",
-     47.435,
-     47.578
+     "thousand",
+     64.182,
+     64.69
     ],
     [
-     "checksum.",
-     47.578,
-     48.109
+     "and",
+     64.69,
+     64.944
     ],
     [
-     "If",
-     48.725,
-     48.894
+     "ninety",
+     64.944,
+     65.351
     ],
     [
-     "they",
-     48.894,
-     49.147
+     "five.",
+     65.351,
+     65.747
     ],
     [
-     "did",
-     49.147,
-     49.358
+     "The",
+     66.334,
+     66.565
     ],
     [
-     "not",
-     49.358,
-     49.57
+     "balance",
+     66.565,
+     66.981
     ],
     [
-     "match,",
-     49.57,
-     49.881
+     "sheet",
+     66.981,
+     67.304
     ],
     [
-     "something",
-     49.95,
-     50.414
-    ],
-    [
-     "was",
-     50.414,
-     50.625
-    ],
-    [
-     "copied",
-     50.625,
-     50.963
-    ],
-    [
-     "wrong.",
-     50.963,
-     51.326
+     "balances.",
+     67.304,
+     67.816
     ]
    ]
   },
   {
-   "id": "w1",
-   "t0": 53.306,
-   "t1": 63.653,
+   "id": "e1",
+   "t0": 69.828,
+   "t1": 83.522,
    "pieces": [
     {
-     "text": "But a checksum can't catch everything.",
-     "disp": "But a checksum can't catch everything.",
-     "t0": 53.306,
-     "t1": 55.339
+     "text": "Last, the statement of changes in equity.",
+     "disp": "Last, the statement of changes in equity.",
+     "t0": 69.828,
+     "t1": 72.42
     },
     {
-     "text": "A missing entry, or an entry in the wrong account, still balances.",
-     "disp": "A missing entry, or an entry in the wrong account, still balances.",
-     "t0": 55.839,
-     "t1": 59.888
+     "text": "Opening balance on the first of July: one hundred thousand.",
+     "disp": "Opening balance on 1 July: $100,000.",
+     "t0": 72.92,
+     "t1": 76.684
     },
     {
-     "text": "That is why June keeps a paper behind every entry.",
-     "disp": "That is why June keeps a paper behind every entry.",
-     "t0": 60.388,
-     "t1": 63.653
+     "text": "Less the loss for July.",
+     "disp": "Less the loss for July.",
+     "t0": 77.184,
+     "t1": 78.746
+    },
+    {
+     "text": "Equity at thirty one July: ninety nine thousand and thirty five.",
+     "disp": "Equity at 31 July: $99,035.",
+     "t0": 79.246,
+     "t1": 83.522
     }
    ],
    "words": [
     [
-     "But",
-     53.306,
-     53.525
-    ],
-    [
-     "a",
-     53.525,
-     53.656
-    ],
-    [
-     "checksum",
-     53.656,
-     54.093
-    ],
-    [
-     "can't",
-     54.093,
-     54.355
-    ],
-    [
-     "catch",
-     54.355,
-     54.661
-    ],
-    [
-     "everything.",
-     54.661,
-     55.217
-    ],
-    [
-     "A",
-     55.839,
-     55.984
-    ],
-    [
-     "missing",
-     55.984,
-     56.421
-    ],
-    [
-     "entry,",
-     56.421,
-     56.779
-    ],
-    [
-     "or",
-     56.857,
-     57.051
-    ],
-    [
-     "an",
-     57.051,
-     57.245
-    ],
-    [
-     "entry",
-     57.245,
-     57.585
-    ],
-    [
-     "in",
-     57.585,
-     57.779
+     "Last,",
+     69.828,
+     70.152
     ],
     [
      "the",
-     57.779,
-     58.021
+     70.223,
+     70.47
     ],
     [
-     "wrong",
-     58.021,
-     58.361
+     "statement",
+     70.47,
+     71.013
     ],
     [
-     "account,",
-     58.361,
-     58.798
+     "of",
+     71.013,
+     71.21
     ],
     [
-     "still",
-     58.894,
-     59.234
+     "changes",
+     71.21,
+     71.654
     ],
     [
-     "balances.",
-     59.234,
-     59.771
+     "in",
+     71.654,
+     71.852
     ],
     [
-     "That",
-     60.388,
-     60.697
+     "equity.",
+     71.852,
+     72.317
     ],
     [
-     "is",
-     60.697,
-     60.903
+     "Opening",
+     72.92,
+     73.371
     ],
     [
-     "why",
-     60.903,
-     61.16
+     "balance",
+     73.371,
+     73.823
     ],
     [
-     "June",
-     61.16,
-     61.468
+     "on",
+     73.823,
+     74.024
     ],
     [
-     "keeps",
-     61.468,
-     61.828
+     "the",
+     74.024,
+     74.275
     ],
     [
-     "a",
-     61.828,
-     61.982
+     "first",
+     74.275,
+     74.626
     ],
     [
-     "paper",
-     61.982,
-     62.342
+     "of",
+     74.626,
+     74.827
     ],
     [
-     "behind",
-     62.342,
-     62.753
+     "July:",
+     74.827,
+     75.218
     ],
     [
-     "every",
-     62.753,
-     63.113
+     "one",
+     75.304,
+     75.555
     ],
     [
-     "entry.",
-     63.113,
-     63.556
+     "hundred",
+     75.555,
+     76.007
+    ],
+    [
+     "thousand.",
+     76.007,
+     76.562
+    ],
+    [
+     "Less",
+     77.184,
+     77.482
+    ],
+    [
+     "the",
+     77.482,
+     77.73
+    ],
+    [
+     "loss",
+     77.73,
+     78.027
+    ],
+    [
+     "for",
+     78.027,
+     78.275
+    ],
+    [
+     "July.",
+     78.275,
+     78.661
+    ],
+    [
+     "Equity",
+     79.246,
+     79.668
+    ],
+    [
+     "at",
+     79.668,
+     79.88
+    ],
+    [
+     "thirty",
+     79.88,
+     80.302
+    ],
+    [
+     "one",
+     80.302,
+     80.566
+    ],
+    [
+     "July:",
+     80.566,
+     80.977
+    ],
+    [
+     "ninety",
+     81.068,
+     81.49
+    ],
+    [
+     "nine",
+     81.49,
+     81.807
+    ],
+    [
+     "thousand",
+     81.807,
+     82.335
+    ],
+    [
+     "and",
+     82.335,
+     82.599
+    ],
+    [
+     "thirty",
+     82.599,
+     83.021
+    ],
+    [
+     "five.",
+     83.021,
+     83.432
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 85.222,
+   "t1": 94.393,
+   "pieces": [
+    {
+     "text": "And it matches the equity in the balance sheet.",
+     "disp": "And it matches the equity in the balance sheet.",
+     "t0": 85.222,
+     "t1": 87.499
+    },
+    {
+     "text": "One hundred thousand, less nine hundred and sixty five.",
+     "disp": "$100,000 less $965.",
+     "t0": 87.999,
+     "t1": 91.58
+    },
+    {
+     "text": "Ninety nine thousand and thirty five.",
+     "disp": "$99,035.",
+     "t0": 92.08,
+     "t1": 94.393
+    }
+   ],
+   "words": [
+    [
+     "And",
+     85.222,
+     85.414
+    ],
+    [
+     "it",
+     85.414,
+     85.567
+    ],
+    [
+     "matches",
+     85.567,
+     85.911
+    ],
+    [
+     "the",
+     85.911,
+     86.102
+    ],
+    [
+     "equity",
+     86.102,
+     86.408
+    ],
+    [
+     "in",
+     86.408,
+     86.562
+    ],
+    [
+     "the",
+     86.562,
+     86.753
+    ],
+    [
+     "balance",
+     86.753,
+     87.097
+    ],
+    [
+     "sheet.",
+     87.097,
+     87.427
+    ],
+    [
+     "One",
+     87.999,
+     88.26
+    ],
+    [
+     "hundred",
+     88.26,
+     88.731
+    ],
+    [
+     "thousand,",
+     88.731,
+     89.245
+    ],
+    [
+     "less",
+     89.358,
+     89.672
+    ],
+    [
+     "nine",
+     89.672,
+     89.985
+    ],
+    [
+     "hundred",
+     89.985,
+     90.456
+    ],
+    [
+     "and",
+     90.456,
+     90.717
+    ],
+    [
+     "sixty",
+     90.717,
+     91.083
+    ],
+    [
+     "five.",
+     91.083,
+     91.49
+    ],
+    [
+     "Ninety",
+     92.08,
+     92.478
+    ],
+    [
+     "nine",
+     92.478,
+     92.776
+    ],
+    [
+     "thousand",
+     92.776,
+     93.273
+    ],
+    [
+     "and",
+     93.273,
+     93.522
+    ],
+    [
+     "thirty",
+     93.522,
+     93.92
+    ],
+    [
+     "five.",
+     93.92,
+     94.308
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "t0": 96.293,
+   "t1": 104.425,
+   "pieces": [
+    {
+     "text": "For engineers: income and expenses are counters for one month.",
+     "disp": "For engineers: income and expenses are counters for one month.",
+     "t0": 96.293,
+     "t1": 100.462
+    },
+    {
+     "text": "At the end, the result rolls into equity, the running total.",
+     "disp": "At the end, the result rolls into equity, the running total.",
+     "t0": 100.962,
+     "t1": 104.425
+    }
+   ],
+   "words": [
+    [
+     "For",
+     96.293,
+     96.56
+    ],
+    [
+     "engineers:",
+     96.56,
+     97.195
+    ],
+    [
+     "income",
+     97.335,
+     97.763
+    ],
+    [
+     "and",
+     97.763,
+     98.03
+    ],
+    [
+     "expenses",
+     98.03,
+     98.564
+    ],
+    [
+     "are",
+     98.564,
+     98.832
+    ],
+    [
+     "counters",
+     98.832,
+     99.366
+    ],
+    [
+     "for",
+     99.366,
+     99.634
+    ],
+    [
+     "one",
+     99.634,
+     99.901
+    ],
+    [
+     "month.",
+     99.901,
+     100.361
+    ],
+    [
+     "At",
+     100.962,
+     101.143
+    ],
+    [
+     "the",
+     101.143,
+     101.37
+    ],
+    [
+     "end,",
+     101.37,
+     101.629
+    ],
+    [
+     "the",
+     101.686,
+     101.913
+    ],
+    [
+     "result",
+     101.913,
+     102.275
+    ],
+    [
+     "rolls",
+     102.275,
+     102.592
+    ],
+    [
+     "into",
+     102.592,
+     102.864
+    ],
+    [
+     "equity,",
+     102.864,
+     103.235
+    ],
+    [
+     "the",
+     103.316,
+     103.543
+    ],
+    [
+     "running",
+     103.543,
+     103.95
+    ],
+    [
+     "total.",
+     103.95,
+     104.34
     ]
    ]
   },
   {
    "id": "n1",
-   "t0": 65.253,
-   "t1": 68.128,
+   "t0": 106.025,
+   "t1": 109.779,
    "pieces": [
     {
-     "text": "The books balance. Next, the loss and equity.",
-     "disp": "The books balance. Next, the loss and equity.",
-     "t0": 65.253,
-     "t1": 68.128
+     "text": "A loss, but no sales yet. Next: where did the money go?",
+     "disp": "A loss, but no sales yet. Next: where did the money go?",
+     "t0": 106.025,
+     "t1": 109.779
     }
    ],
    "words": [
     [
-     "The",
-     65.253,
-     65.492
+     "A",
+     106.025,
+     106.173
     ],
     [
-     "books",
-     65.492,
-     65.828
+     "loss,",
+     106.173,
+     106.495
     ],
     [
-     "balance.",
-     65.828,
-     66.319
+     "but",
+     106.565,
+     106.811
     ],
     [
-     "Next,",
-     66.427,
-     66.741
+     "no",
+     106.811,
+     107.007
+    ],
+    [
+     "sales",
+     107.007,
+     107.35
+    ],
+    [
+     "yet.",
+     107.35,
+     107.692
+    ],
+    [
+     "Next:",
+     107.767,
+     108.15
+    ],
+    [
+     "where",
+     108.233,
+     108.577
+    ],
+    [
+     "did",
+     108.577,
+     108.822
     ],
     [
      "the",
-     66.81,
-     67.05
+     108.822,
+     109.068
     ],
     [
-     "loss",
-     67.05,
-     67.337
+     "money",
+     109.068,
+     109.411
     ],
     [
-     "and",
-     67.337,
-     67.577
-    ],
-    [
-     "equity.",
-     67.577,
-     68.029
+     "go?",
+     109.411,
+     109.713
     ]
    ]
   }
  ],
- "end": 70.728,
+ "end": 112.379,
  "speed": 0.88,
- "scene": "s12b"
+ "scene": "s13b"
 }
