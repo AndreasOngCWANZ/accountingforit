@@ -1,0 +1,5 @@
+Neon opening ("made with Claude", "LEMO OPUSCAR"), 9.5 s
+Style: Neon Tubes, from the Lemo-Opuscar library (see its LICENSE); all drawing is code in main.js (Canvas 2D).
+Names: "Claude" is Anthropic's product name and "Lemo-Opuscar" is the film library's name, used here as a "made with" credit. No logo artwork is reproduced.
+Font: Quicksand, SIL Open Font License 1.1 (fonts/OFL-Quicksand.txt).
+Sound: all synthesised in mix.py (numpy, the library's sfx.py); no recordings, samples or music.
