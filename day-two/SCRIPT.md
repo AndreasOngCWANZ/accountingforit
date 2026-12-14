@@ -22,6 +22,7 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 | 12 | The trial balance (111,427 each side). **12A story** out/s12a.mp4, **12B books** out/s12b.mp4 | built 2026-12-14, awaiting review |
 | 13 | The loss and equity: income statement (grouped), balance sheet (loss flows in), statement of changes in equity reconciling to balance sheet equity. **13A story** out/s13a.mp4, **13B books** out/s13b.mp4 | built 2026-12-14, awaiting review |
 | 14 | Where did the money go? (July finale). **14A story** out/s14a.mp4, **14B books** out/s14b.mp4 | built 2026-12-14, awaiting review |
+| 14C | The July 2026 financial statements (line items; notes in August). out/s14c.mp4 | built 2026-12-15, awaiting review |
 
 ## Scene 1 - Where will the money go? (LOCKED)
 - **Style:** Mid-century Cartoon, the Day 1 office. Goes straight in: no Day 1 recap.
@@ -107,3 +108,9 @@ Voice build: `python tools/build_scene.py s04a 0.88` (word timing estimated). Ti
 - 14B (page): where the cash went (938 + 90 + 50 = 1,078 out, 200 in, cash fell 878; 100,000 -> 99,122); no cash moved (machine and GST 11,000 by loan, depreciation 167, super 60 owed); July in four numbers (loss (965), cash 99,122, equity 99,035, balance sheet 110,095); loss 965 vs cash fell 878, why the gap? September.
 - Correction to the plan: deposit interest is NOT a "no cash" item. The deposit counts as cash, so the $200 is cash in.
 - Price: stools sell for $30 + GST ($33) from August (Andreas, 2026-12-14).
+
+## Scene 14C: the July 2026 financial statements (BUILT 2026-12-15, awaiting review)
+- Andreas (2026-12-14/15): a final page scene with the 31 July 2026 statements, line items only (notes next month): income statement, balance sheet, cash flow statement, changes in equity; ends "all balanced, ready for August". Explain current vs non-current (12 months) and net assets; explain operating, investing and financing; deposit interest received sits in **investing**.
+- Balance sheet: current assets 100,262 (cash 99,122, GST 1,050, inventories 90); non-current machine 9,833; total 110,095. Current liability super 60; non-current bank loan 11,000 (no repayment date yet); total liabilities 11,060; net assets 99,035 = equity (share capital 100,000, accumulated losses (965)).
+- Cash flow: operating (1,050) = employees (500) + suppliers incl. GST (550: training 165, wood 110, rent 220, power 44, supplies 11); investing +200 interest received; financing (28) loan interest paid (my choice, pairs with interest received in investing; IAS 7 allows either); net decrease (878); 100,000 -> 99,122. Non-cash note: machine and GST 11,000 paid by the loan.
+- Checks: loss into equity; equity = balance sheet; cash = balance sheet = bank; trial balance debits = credits. Ends on a wide shot of all six cards.
