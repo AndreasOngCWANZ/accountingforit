@@ -3,3 +3,7 @@ node_modules/
 .venv/
 __pycache__/
 .claude/settings.local.json
+
+# Reusable channel openings (Andreas asked to keep these in git)
+!bright-rovers-opening-v2/silent-opening.mp4
+!bright-rovers-opening-v2/audio-opening.mp4
