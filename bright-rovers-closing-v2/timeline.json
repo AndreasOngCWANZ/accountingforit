@@ -1,0 +1,28 @@
+{
+ "pieces": [
+  {
+   "id": "c1",
+   "text": "If you like the story, please subscribe,",
+   "t0": 1.0,
+   "t1": 3.862
+  },
+  {
+   "id": "c2",
+   "text": "like,",
+   "t0": 4.75,
+   "t1": 5.409
+  },
+  {
+   "id": "c3",
+   "text": "and share this video.",
+   "t0": 5.65,
+   "t1": 7.44
+  },
+  {
+   "id": "c4",
+   "text": "See you on the next story.",
+   "t0": 8.7,
+   "t1": 10.803
+  }
+ ]
+}
