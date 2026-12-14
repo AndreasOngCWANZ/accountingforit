@@ -47,3 +47,9 @@ Purchase commitment: 9 more deliveries x $100 = $900 (not a liability; a note).
 
 ## Decisions parked
 Audit planning (materiality, risk, sampling) for later. Subledgers, sales, receivables, cost of goods sold on Day 3. Cash flow statement on Day 4.
+
+## Calendar decision (Andreas, 2026-12-14; recorded, videos not yet changed)
+- Amazing Stools Limited was set up in **June**, with a **30 June year end**. Day 1 (Episode 1) happens in June: shares issued, and that first short period is what gets audited.
+- Episode 2 is the **first month of the new financial year: July**. Episodes are monthly from now on (July, August, ...), not "Day 2, Day 3".
+- On 1 July the cash accounts start from an **opening balance** (Transaction 40,000, Deposit 60,000, share capital 100,000), not a "Shares" entry. The July journal therefore has 12 entries (the share issue belongs to June).
+- Wording to change when the clips are next regenerated: "DAY 2" title tags -> "JULY"; "for day 2" -> "for July"; "at the end of day 2" -> "at 31 July"; T-accounts "Shares" -> "Opening balance"; narration "day two/three/four" -> "July / August / September" (or "next month").
