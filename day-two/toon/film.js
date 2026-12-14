@@ -1291,8 +1291,66 @@ function scene13a(ctx, t) {
   blockCut(ctx, t, cut1);
 }
 
+// ================================================================ SCENE 14A: where did the money go?
+function paidPile(ctx, x, y, k) {   // a stack of paid bills
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+  for (let i = 0; i < 7; i++) { ctx.save(); ctx.translate((i % 2) * 10 - 5, -i * 16); ctx.rotate((i % 3 - 1) * 0.05); shape(ctx, rect(-110, -14, 220, 28), { fill: i % 2 ? PAL.white : '#F6CFC4', line: 3, seed: 2200 + i, grain: 0.1 }); ctx.restore(); }
+  ctx.save(); ctx.translate(0, -150); ctx.rotate(-0.2); shape(ctx, rrect(-90, -32, 180, 64, 10), { line: 5, seed: 2210, grain: 0, lineColor: PAL.coral }); text(ctx, 'PAID', 0, 16, { font: '44px Slab', fill: PAL.coral, align: 'center' }); ctx.restore();
+  ctx.restore();
+}
+function shelfPile(ctx, x, y, k, t) {   // a shelf: wood planks and small stools
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+  shape(ctx, rect(-150, -12, 300, 24), { fill: PAL.kraft, line: 4, seed: 2220, grain: 0.35 });
+  ink(ctx, [[-130, 12], [-130, 90]], 10, { seed: 2221, color: PAL.brown, taper: false }); ink(ctx, [[130, 12], [130, 90]], 10, { seed: 2222, color: PAL.brown, taper: false });
+  plank(ctx, -140, -12, 2230); plank(ctx, -140, -42, 2232);
+  stool(ctx, 60, -12, 0.36, t, false); stool(ctx, 120, -12, 0.36, t, false);
+  ctx.restore();
+}
+function scene14a(ctx, t) {
+  const tC = ls('c1'), tS = ls('s1'), tP1 = ls('p1'), tP2 = ls('p2'), tP3 = ls('p3'), tN = ls('n1'), tE = ls('e1'), tEnd = TL.end;
+  const cut1 = tC - 0.9, cut2 = tE - 0.8;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, 'Where did the money go?', 'THE END OF JULY', 'JULY'); blockCut(ctx, t, cut1); return; }
+  if (t < cut2 + 0.45) {
+    const tChk = wt('c1', 'checks'), tBank = wt('n1', 'bank'), tSup = wt('n1', 'super'), tNo = wt('n1', 'cost');
+    ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.03, seg(t, cut1, cut2)) });
+    room(ctx, t, { stool: false });
+    const j = { ...JUNE, x: 230, dir: 1 };
+    const holding = t > tChk - 0.5 && t < tS + 0.5;
+    person(ctx, j, t, { face: t > tS && t < tP3 ? 'focus' : 'happy', look: [4, -2], armF: holding ? ik(j, 'F', 360, 560) : REST_F, handF: 'grip' });
+    bankCard(ctx, 420, 520, back(seg(t, tChk - 0.5, tChk), 1.4) * (1 - seg(t, tS + 0.3, tS + 0.7)), -0.06, '$99,122');
+    badge(ctx, 1180, 250, back(seg(t, tS - 0.1, tS + 0.5), 1.6) * (1 - seg(t, tN - 0.5, tN)), '$1,078', { r: 130, size: 56, dy: 4, sub: 'went out', seed: 2240, fill: '#F6CFC4' });
+    const out = 1 - seg(t, tN - 0.5, tN);
+    // three piles
+    paidPile(ctx, 720, 700, back(seg(t, tP1 - 0.1, tP1 + 0.5), 1.4) * out);
+    tag(ctx, 720, 420, back(seg(t, tP1 + 0.2, tP1 + 0.8), 1.6) * out, '$938', 'bills paid, gone', { w: 280, seed: 2241, rot: -0.04 });
+    shelfPile(ctx, 1180, 700, back(seg(t, tP2 - 0.1, tP2 + 0.5), 1.4) * out, t);
+    tag(ctx, 1180, 480, back(seg(t, tP2 + 0.2, tP2 + 0.8), 1.6) * out, '$90', 'wood and stools', { w: 280, seed: 2242, rot: 0.04 });
+    if (out > 0) { const ke = back(seg(t, tP3 - 0.1, tP3 + 0.5), 1.4) * out; if (ke > 0) { envelope(ctx, 1620, 660, 0.9 * ke, 0.05, { fill: '#CDEBD1' }); if (ke > 0.5) text(ctx, 'GST', 1620, 712, { font: '40px Slab', fill: GREEND, align: 'center' }); } }
+    tag(ctx, 1620, 480, back(seg(t, tP3 + 0.2, tP3 + 0.8), 1.6) * out, '$50', 'GST to claim back', { w: 280, seed: 2243, rot: -0.03 });
+    // no cash moved
+    tag(ctx, 1150, 260, back(seg(t, tNo - 0.2, tNo + 0.4), 1.6), 'NO CASH MOVED', null, { w: 460, size: 46, seed: 2250, rot: -0.02, fill: PAL.mustardL });
+    if (t > tBank - 0.3) { const kb = back(seg(t, tBank - 0.3, tBank + 0.3), 1.4); bankIcon(ctx, 820, 640, 0.7 * kb); }
+    tag(ctx, 820, 440, back(seg(t, tBank, tBank + 0.6), 1.6), 'Machine $11,000', 'paid by the bank', { w: 360, size: 40, seed: 2251, rot: -0.04 });
+    if (t > tSup - 0.5) { const g = { ...GEORGE, x: 1330, dir: -1 }; person(ctx, g, t, { face: 'happy', look: [-4, 0] }); }
+    tag(ctx, 1660, 540, back(seg(t, tSup, tSup + 0.6), 1.6), 'Super $60', 'owed, pay later', { w: 300, size: 40, seed: 2252, rot: 0.04 });
+    ctx.restore();
+  } else {
+    // evening outside: June locks up; the door sign for August (no price yet)
+    const tLock = wt('e1', 'locks'), tAug = wt('e1', 'August');
+    ctx.save(); camT(ctx, { x: lerp(700, 660, seg(t, cut2, tEnd)), y: 520, z: 1.12 });
+    building(ctx, t, { sign: 1 });
+    const j = { ...JUNE, x: 760, dir: -1 };
+    person(ctx, j, t, { face: 'happy', look: [-4, 0], armF: t > tLock - 0.3 && t < tLock + 1.2 ? ik(j, 'F', 600, 690) : REST_F, handF: 'grip' });
+    tag(ctx, 530, 640, back(seg(t, tAug - 0.3, tAug + 0.3), 1.6), 'AUGUST', 'stools for sale', { w: 250, size: 44, seed: 2260, rot: -0.05, fill: '#CDEBD1' });
+    ctx.restore();
+    ctx.fillStyle = 'rgba(40,40,90,0.18)'; ctx.fillRect(0, 0, W, H);
+  }
+  cover(ctx, t, tEnd - 1.6);
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2);
+}
+
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);

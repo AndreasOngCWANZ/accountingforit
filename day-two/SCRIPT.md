@@ -21,7 +21,7 @@ Possible split: Part A = scenes 1-10 (money out), Part B = scenes 11-15 (the boo
 | 11 | From journal to general ledger (13 entries, 20 accounts), cash tracker and a first look at the cash flow statement | BUILT, awaiting review |
 | 12 | The trial balance (111,427 each side). **12A story** out/s12a.mp4, **12B books** out/s12b.mp4 | built 2026-12-14, awaiting review |
 | 13 | The loss and equity: income statement (grouped), balance sheet (loss flows in), statement of changes in equity reconciling to balance sheet equity. **13A story** out/s13a.mp4, **13B books** out/s13b.mp4 | built 2026-12-14, awaiting review |
-| 14 | Where did the money go? ($1,078 = 938 expenses, 90 inventory, 50 GST claim; the machine and its GST came from the loan) | to guide |
+| 14 | Where did the money go? (July finale). **14A story** out/s14a.mp4, **14B books** out/s14b.mp4 | built 2026-12-14, awaiting review |
 
 ## Scene 1 - Where will the money go? (LOCKED)
 - **Style:** Mid-century Cartoon, the Day 1 office. Goes straight in: no Day 1 recap.
@@ -101,3 +101,9 @@ Voice build: `python tools/build_scene.py s04a 0.88` (word timing estimated). Ti
 - Andreas (2026-12-14): Block B is the balance sheet, showing the income statement result flowing into it; then a basic statement of changes in equity, and show it reconciling to the balance sheet equity section. The balance sheet moved here, so the old scene 14 is gone and "Where did the money go?" is now scene 14, the last July scene.
 - 13A (toon): "Did July make money?" JULY scoreboard (in $200, out nine bills $1,165, LOSS ($965) turns red); George: no sales yet; the EQUITY jar (the owners' money) drops $100,000 -> $99,035; AUGUST tag, first sales.
 - 13B (page): income statement with grouped expenses (employee costs 710 = wages 500 + super 60 + training 150; premises 240 = rent 200 + electricity 40; workshop 20 = supplies 10 + R&D 10; depreciation 167; finance costs 28), paper icon on each line; loss (965). Balance sheet at 31 July: cash 99,122, GST receivable 1,050, inventory 90, machine 9,833 = 110,095; loan 11,000, super payable 60, share capital 100,000, loss (965) (arrow from the income statement), total equity 99,035, total 110,095. Changes in equity: 100,000 - 965 = 99,035, arrow to balance sheet total equity. For engineers: income and expenses are counters for one month; the result rolls into equity, the running total.
+
+## Scene 14: where did the money go? (BUILT 2026-12-14, awaiting review; July finale)
+- 14A (toon): evening of 31 July; June's bank card $99,122; "$1,078 went out" splits into bills paid $938 (gone), wood and stools on the shelf $90, GST to claim back $50; NO CASH MOVED: machine $11,000 paid by the bank, George's super $60 owed; outside, June locks up, door sign "AUGUST, stools for sale" (no price: Andreas, 2026-12-14).
+- 14B (page): where the cash went (938 + 90 + 50 = 1,078 out, 200 in, cash fell 878; 100,000 -> 99,122); no cash moved (machine and GST 11,000 by loan, depreciation 167, super 60 owed); July in four numbers (loss (965), cash 99,122, equity 99,035, balance sheet 110,095); loss 965 vs cash fell 878, why the gap? September.
+- Correction to the plan: deposit interest is NOT a "no cash" item. The deposit counts as cash, so the $200 is cash in.
+- Price: stools sell for $30 + GST ($33) from August (Andreas, 2026-12-14).
