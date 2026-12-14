@@ -20,7 +20,7 @@ Film library: `C:\Users\andreas.ong\lemo-opuscar` (`$LIB`), used through the `le
 
 - Company: **Amazing Stools Limited**. Founder: **June** (girl). Auditor: a man with glasses and a suit. Bank: **Bank of Promises**. Carpenter: **George**. Wood supplier: **Tom's Timber** (June's uncle Tom). Everyone and everything is fictional.
 - Day 1 facts: $100,000 raised; $40,000 in a transaction account (account 1010) and $60,000 in a **3-month deposit** (1020); share capital 3000.
-- Price of a stool: **$20 plus GST** ($22 on the shelf).
+- Price of a stool: **$30 plus GST** ($33 on the shelf) from August, the first sales month (Andreas, 2026-12-14; was $20 + GST). Do not show a price in the July scenes.
 
 ## Series arc ("Follow the money")
 

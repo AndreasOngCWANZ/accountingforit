@@ -53,3 +53,6 @@ Audit planning (materiality, risk, sampling) for later. Subledgers, sales, recei
 - Episode 2 is the **first month of the new financial year: July**. Episodes are monthly from now on (July, August, ...), not "Day 2, Day 3".
 - On 1 July the cash accounts start from an **opening balance** (Transaction 40,000, Deposit 60,000, share capital 100,000), not a "Shares" entry. The July journal therefore has 12 entries (the share issue belongs to June).
 - Wording to change when the clips are next regenerated: "DAY 2" title tags -> "JULY"; "for day 2" -> "for July"; "at the end of day 2" -> "at 31 July"; T-accounts "Shares" -> "Opening balance"; narration "day two/three/four" -> "July / August / September" (or "next month").
+
+## Price decision (Andreas, 2026-12-14)
+Stools sell for **$30 plus GST ($33)** from August; no price is shown in July. The month 2 break-even and cost figures above assume $20 and must be redone when August is planned.

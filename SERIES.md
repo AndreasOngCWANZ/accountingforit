@@ -55,7 +55,7 @@ Audit planning (materiality, risk, sampling) is parked for a later arc. Goal for
 | Day | Theme | Content |
 |---|---|---|
 | 2 | Money out | Transactions, general ledger, trial balance, income statement, statement of changes in equity. Files: day-two/NUMBERS.md, SCRIPT.md |
-| 3 | Money back in | Selling at $20 + GST, receivables and subledger, cost of goods sold, GST collected |
+| 3 | Money back in (August) | Selling at $30 + GST ($33; Andreas 2026-12-14), receivables and subledger, cost of goods sold, GST collected |
 | 4 | Profit isn't cash | Cash flow statement beside the income statement; GST and super paid; loan repaid |
 | 5 | The cycle | Cash -> wood -> stools -> customers -> cash; month 2 at 80 stools; holiday boost needs cash |
 
