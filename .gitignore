@@ -7,3 +7,5 @@ __pycache__/
 # Reusable channel openings (Andreas asked to keep these in git)
 !bright-rovers-opening-v2/silent-opening.mp4
 !bright-rovers-opening-v2/audio-opening.mp4
+!neon-opening/neon-opening-audio.mp4
+!neon-opening/neon-opening-silent.mp4
