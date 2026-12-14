@@ -2,17 +2,22 @@
 import { PAL, setClock, shape, plane, ink, rays, ellipse, rect, rrect, spline, move, star, sparkle, text, measure, paperFinish, clamp, lerp, seg, ss, eo, eio, back, twos, TAU } from './engine/toon.js';
 import { drawOwner } from './engine/chars.js';
 
-export const DUR = 8.0;
+export let DUR = 8.0;                              // 8 s at the old voice; stretched by K (timing.json) to fit the new v01
 const W = 1920, H = 1080, FY = 900;
 const BOARD = '#f6f5f1';
-let WORDS = [];
+let WORDS = [], K = 1;
+const KT = x => x * K;
 const V0 = 0.7;                                   // narration line v01 starts here
 
-export async function setup() { WORDS = (await (await fetch('words.json')).json()).v01; }
-export function events() { return [{ t: V0, type: 'vo', id: 'v01' }, { t: 0.0, type: 'toon' }, { t: 1.2, type: 'pop', id: 'debit' }, { t: 2.3, type: 'pop', id: 'credit' }, { t: 4.2, type: 'pop', id: 'sub' }, { t: 6.2, type: 'wipe' }]; }
+export async function setup() {
+  WORDS = (await (await fetch('words.json')).json()).v01;
+  try { K = (await (await fetch('timing.json')).json()).K; } catch (e) { K = 1; }
+  DUR = KT(8.0);
+}
+export function events() { return [{ t: V0, type: 'vo', id: 'v01' }, { t: 0.0, type: 'toon' }, { t: KT(1.2), type: 'pop', id: 'debit' }, { t: KT(2.3), type: 'pop', id: 'credit' }, { t: KT(4.2), type: 'pop', id: 'sub' }, { t: KT(6.2), type: 'wipe' }]; }
 
 // captions from the narration's own word times (estimated until the speech check can run)
-const CAP = [['Debit and credit.', 0, 2], ['Two words every accountant lives by,', 3, 7], ['and every engineer misreads.', 8, 11]];
+const CAP = [['Debit and credit.', 0, 2], ['Two words every accountant lives by,', 3, 8], ['and every engineer misreads.', 9, 12]];
 export function subs() {
   return CAP.map(([text, a, b]) => ({ t0: V0 + WORDS[a][1] - .05, t1: V0 + WORDS[Math.min(b, WORDS.length - 1)][2] + .35, text }));
 }
@@ -33,7 +38,7 @@ export function renderFilm(ctx, t) {
   // wall and floor: one ground colour, a lighter wall and a darker floor
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);
   ctx.save();
-  const push = 1 + 0.035 * seg(t, 0, 7);                           // the stand: a slow push
+  const push = 1 + 0.035 * seg(t, 0, KT(7));                           // the stand: a slow push
   ctx.translate(W / 2, H / 2); ctx.scale(push, push); ctx.translate(-W / 2, -H / 2);
   plane(ctx, rect(-60, -60, W + 120, FY + 60), PAL.tealL, { grain: 0.3 });
   plane(ctx, rect(-60, FY, W + 120, H - FY + 80), PAL.teal, { grain: 0.35 });
@@ -60,7 +65,7 @@ export function renderFilm(ctx, t) {
   }
 
   // title: two-plate lettering popping on the narrator's words
-  const kd = back(seg(t, 1.2, 1.5)), kc = back(seg(t, 2.3, 2.6)), ks = back(seg(t, 4.2, 4.5));
+  const kd = back(seg(t, KT(1.2), KT(1.2) + .3)), kc = back(seg(t, KT(2.3), KT(2.3) + .3)), ks = back(seg(t, KT(4.2), KT(4.2) + .3));
   if (kd > 0) { ctx.save(); ctx.translate(120, 330); ctx.scale(kd, kd); text(ctx, 'Debit', 0, 0, { font: '700 190px Oleo', fill: PAL.ink, plate: PAL.white, off: [7, 7], rot: -0.05 }); ctx.restore(); }
   if (kc > 0) { ctx.save(); ctx.translate(230, 530); ctx.scale(kc, kc); text(ctx, '& Credit', 0, 0, { font: '700 190px Oleo', fill: PAL.ink, plate: PAL.coral, off: [7, 7], rot: -0.05 }); ctx.restore(); }
   if (ks > 0) {
@@ -68,12 +73,12 @@ export function renderFilm(ctx, t) {
     text(ctx, 'FOR PEOPLE WHO THINK IN CODE', 0, 0, { font: '600 40px Jost', fill: PAL.ink, plate: PAL.mustard, off: [4, 4], track: 3 });
     ctx.restore();
   }
-  for (let i = 0; i < 4; i++) { const k = seg(t, 1.3 + i * .35, 1.9 + i * .35); if (k > 0 && k < 1) sparkle(ctx, 140 + i * 210, 250 - (i % 2) * 40, 26 * Math.sin(k * Math.PI), { fill: i % 2 ? PAL.coral : PAL.white }); }
+  for (let i = 0; i < 4; i++) { const k = seg(t, KT(1.3) + i * .35, KT(1.3) + .6 + i * .35); if (k > 0 && k < 1) sparkle(ctx, 140 + i * 210, 250 - (i % 2) * 40, 26 * Math.sin(k * Math.PI), { fill: i % 2 ? PAL.coral : PAL.white }); }
 
   // the presenter: a held drawing, only arms, eyes and mouth move
   const wig = Math.floor(tu * 6) % 2 ? 0.08 : -0.04;
-  const pose = t >= 1.2 ? { armB: { a1: 1.95, a2: 1.72 }, armF: { a1: -0.35, a2: -0.15 + (t < 6 ? wig : 0) }, face: 'happy', handB: 'open', handF: 'open' }
-    : t >= 0.9 ? { armB: { a1: -2.25, a2: -2.05 }, armF: { a1: -0.9, a2: -1.1 }, face: 'happy', handB: 'open', handF: 'open' }
+  const pose = t >= KT(1.2) ? { armB: { a1: 1.95, a2: 1.72 }, armF: { a1: -0.35, a2: -0.15 + (t < KT(6) ? wig : 0) }, face: 'happy', handB: 'open', handF: 'open' }
+    : t >= KT(0.9) ? { armB: { a1: -2.25, a2: -2.05 }, armF: { a1: -0.9, a2: -1.1 }, face: 'happy', handB: 'open', handF: 'open' }
       : { armB: { a1: 2.5, a2: 2.9 }, armF: { a1: 2.2, a2: 2.75 }, face: 'wow', handB: 'open', handF: 'open' };
   drawOwner(ctx, { x: 1560, y: FY + 4, s: 1.04, dir: -1, view: 'q', blink: (t % 3.1) < 0.12 ? 1 : 0, ...pose }, t);
   ctx.restore();
@@ -83,9 +88,9 @@ export function renderFilm(ctx, t) {
   if (S) caption(ctx, S.text, Math.min(1, (t - S.t0) / 0.15, (S.t1 - t) / 0.15));
 
   // colour-block wipe, bottom-up, into the whiteboard's own colour
-  for (const [c, a] of [[PAL.mustard, 6.1], [PAL.coral, 6.35], [BOARD, 6.6]]) {
+  for (const [c, a] of [[PAL.mustard, KT(6.1)], [PAL.coral, KT(6.1) + .25], [BOARD, KT(6.1) + .5]]) {
     const k = eio(seg(t, a, a + 1.2));
     if (k > 0) { ctx.fillStyle = c; ctx.fillRect(0, H * (1 - k), W, H * k + 2); }
   }
-  if (t < 6.1) paperFinish(ctx, W, H, 1);
+  if (t < KT(6.1)) paperFinish(ctx, W, H, 1);
 }
