@@ -12,4 +12,4 @@ node core/render/video.mjs "$HERE" --fps 24 --workers 5 --out "$HERE/out/video.m
 LIB="$LIB" .venv/bin/python "$HERE/mix.py"
 sh "$HERE/master.sh"
 ffmpeg -v error -y -i "$HERE/out/video.mp4" -f lavfi -i anullsrc=r=48000:cl=stereo -map 0:v -map 1:a \
-  -c:v copy -c:a aac -b:a 128k -shortest -movflags +faststart "$HERE/closing-v2-silent.mp4"
+  -c:v copy -c:a aac -b:a 128k -shortest -movflags +faststart "$HERE/closing-silent.mp4"
