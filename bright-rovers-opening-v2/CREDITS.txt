@@ -1,0 +1,5 @@
+Bright Rovers Productions: opening ident v2 (17 s, silent)
+Styles: Scratchboard Long Take, Silkscreen Travel Poster and Art Deco, from the Lemo-Opuscar library (see its LICENSE); all drawing is code in main.js.
+Logo: logo.webp, Bright Rovers (owner's own artwork).
+Fonts: Limelight and Josefin Sans, SIL Open Font License 1.1 (fonts/OFL-*.txt).
+No music, voice, sound or sample libraries (silent track only).
