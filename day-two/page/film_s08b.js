@@ -31,7 +31,7 @@ function blockA(bx, by) {
   INK_(line(X(56), Y(322), X(944), Y(322)), { w: 2.4, amp: 0.9, passes: 1 }, wt('c1', 'experiments'), 0.3);
   const tj = ls('j1');
   TXT('JOURNAL ENTRIES', X(60), Y(374), 36, { f: 'KB' }, tj, 0.8);
-  TXT('day 2', X(940), Y(374), 34, { f: 'PH', align: 'right', col: INK2 }, tj + 0.9, 0.3);
+  TXT('July', X(940), Y(374), 34, { f: 'PH', align: 'right', col: INK2 }, tj + 0.9, 0.3);
   TXT('DEBIT', X(280), Y(428), 40, { f: 'KB', align: 'center' }, tj + 0.7, 0.5);
   TXT('CREDIT', X(750), Y(428), 40, { f: 'KB', align: 'center' }, tj + 1.0, 0.5);
   INK_(line(X(56), Y(448), X(944), Y(448)), { w: 2.4, amp: 0.9, passes: 1 }, tj + 1.1, 0.3);
@@ -82,7 +82,7 @@ function blockB(bx, by) {
   cardTitle(X, Y, 'INCOME STATEMENT', wt('s1', 'income'), 700);
   box(X(30), Y(120), 940, 760, ti, 0.5);
   TXT('Amazing Stools Limited', X(500), Y(186), 44, { f: 'KB', align: 'center' }, ti + 0.5, 1.0);
-  TXT('for day 2', X(500), Y(232), 36, { f: 'PH', align: 'center', col: INK2 }, ti + 1.3, 0.5);
+  TXT('for July', X(500), Y(232), 36, { f: 'PH', align: 'center', col: INK2 }, ti + 1.3, 0.5);
   INK_(line(X(56), Y(256), X(944), Y(256)), { w: 2.4, amp: 0.9, passes: 1 }, ti + 1.6, 0.3);
   const tr = ti + 1.6;
   [['Wages', '500', 306], ['Superannuation', '60', 352], ['Training', '150', 398], ['Rent', '200', 444], ['Electricity', '40', 490], ['Workshop supplies', '10', 536]].forEach(([a, b, y], i) => {
@@ -98,7 +98,7 @@ function blockB(bx, by) {
   TXT('Loss for the year', X(70), Y(740), 50, { f: 'KB' }, tl, 0.8);
   numRight('(970)', X(930), Y(740), 56, wt('s1', 'seventy') - 0.1, { d: 0.6 });
   MST(ell(X(840), Y(724), 110, 44, -0.2, -0.2 + TAU * 1.05, 60), { w: 7, col: YELD, amp: 2 }, wt('s1', 'seventy') + 0.6, 0.5);
-  TXT('the 50 stools: not an expense until sold (Day 3)', X(500), Y(802), 28, { f: 'PH', col: INK2, align: 'center' }, wt('s1', 'sold') - 1.2, 1.2);
+  TXT('the 50 stools: not an expense until sold (August)', X(500), Y(802), 28, { f: 'PH', col: INK2, align: 'center' }, wt('s1', 'sold') - 1.2, 1.2);
   TXT('Research is always an expense; some development can be an asset (not test stools in the bin)', X(500), Y(852), 22, { f: 'PH', col: INK2, align: 'center' }, wt('s1', 'sold') + 0.2, 1.4);
 }
 
@@ -109,7 +109,7 @@ function blockC(bx, by) {
   cardTitle(X, Y, 'BALANCE SHEET', tb, 640);
   box(X(30), Y(120), 940, 700, tb - 0.2, 0.5);
   TXT('Amazing Stools Limited', X(500), Y(184), 42, { f: 'KB', align: 'center' }, tb + 0.4, 1.0);
-  TXT('at the end of day 2', X(500), Y(228), 34, { f: 'PH', align: 'center', col: INK2 }, tb + 1.2, 0.5);
+  TXT('at 31 July', X(500), Y(228), 34, { f: 'PH', align: 'center', col: INK2 }, tb + 1.2, 0.5);
   const t0 = tb + 1.0;
   TXT('ASSETS', X(265), Y(296), 40, { f: 'KB', align: 'center' }, t0, 0.5);
   TXT('LIABILITIES & EQUITY', X(735), Y(296), 32, { f: 'KB', align: 'center' }, t0 + 0.2, 0.9);

@@ -278,7 +278,7 @@ function notes(ctx, x, y, rot, s, label) {
 function scene02a(ctx, t) {
   const tV = ls('v1'), tH = ls('h1'), tEnd = TL.end;
   const cut1 = tV - 0.9, cut2 = tH - 0.8;
-  if (t < cut1 + 0.45) { titleCard(ctx, t, "Let's hire a new staff", 'MEET THE TEAM OF ONE', 'DAY 2'); }
+  if (t < cut1 + 0.45) { titleCard(ctx, t, "Let's hire a new staff", 'MEET THE TEAM OF ONE', 'JULY'); }
   else if (t < cut2 + 0.45) {
     const T = { carp: wt('v1', 'carpenter'), five: wt('v1', 'Five'), sixty: wt('v1', 'sixty'), work: wt('v1', 'Work') };
     const u = seg(t, tV, tEnd);
@@ -459,7 +459,7 @@ function shopFront(ctx, x, y, t) {   // the machine seller, a small shop on the 
 function scene04a(ctx, t) {
   const tP = ls('p1'), tL = ls('l1'), tB = ls('b1'), tD = ls('d1'), tEnd = TL.end;
   const cut1 = tP - 0.9, cut2 = tL - 0.8, cut3 = tB - 0.8, cut4 = tD - 0.8;
-  if (t < cut1 + 0.45) titleCard(ctx, t, 'Time to buy the machine', 'BORROWING FROM THE BANK', 'DAY 2');
+  if (t < cut1 + 0.45) titleCard(ctx, t, 'Time to buy the machine', 'BORROWING FROM THE BANK', 'JULY');
   else if (t < cut2 + 0.45) {
     // the showroom: the machine with its price, June does the sum
     const tTen = wt('p1', 'ten'), tPlus = wt('p1', 'plus'), tLot = wt('p1', 'bite');
@@ -625,7 +625,7 @@ function phoneSplit(ctx, t, tTon, tHun) {   // June in the office (left), Tom in
 function scene05a(ctx, t) {
   const tC = ls('c1'), tS = wt('c1', 'June') - 0.4, tD = ls('d1'), tW = ls('w1'), tEnd = TL.end;
   const cut1 = tC - 0.9, cut2 = tS, cut3 = tD - 0.8, cut4 = tW - 0.8;
-  if (t < cut1 + 0.45) titleCard(ctx, t, 'We need timber', 'RAW MATERIALS FOR THE STOOLS', 'DAY 2');
+  if (t < cut1 + 0.45) titleCard(ctx, t, 'We need timber', 'RAW MATERIALS FOR THE STOOLS', 'JULY');
   else if (t < cut2 + 0.45) phoneSplit(ctx, t, wt('c1', 'tonne'), wt('c1', 'hundred'));
   else if (t < cut3 + 0.45) {
     // June signs the agreement; then the question
@@ -699,7 +699,7 @@ function lightSwitch(ctx, x, y, on) {
 function scene06a(ctx, t) {
   const tR = ls('r1'), tE = ls('e1'), tEnd = TL.end;
   const cut1 = tR - 0.9, cut2 = tE - 0.8;
-  if (t < cut1 + 0.45) titleCard(ctx, t, 'Keeping the lights on', 'RENT AND ELECTRICITY', 'DAY 2');
+  if (t < cut1 + 0.45) titleCard(ctx, t, 'Keeping the lights on', 'RENT AND ELECTRICITY', 'JULY');
   else if (t < cut2 + 0.45) {
     // the workshop door: June pays Mrs Lee the rent
     const tPay = wt('r1', 'pays'), tTwo = wt('r1', 'Two'), give = seg(t, tPay, tTwo + 0.4);
@@ -782,7 +782,7 @@ function sizzleStall(ctx, x, y, t) {
 function scene07a(ctx, t) {
   const tS = ls('s1'), tZ = ls('z1'), tD = ls('d1'), tEnd = TL.end;
   const cut1 = tS - 0.9, cut2 = tZ - 0.8, cut3 = tD - 0.8;
-  if (t < cut1 + 0.45) titleCard(ctx, t, "Let's go shopping", 'WORKSHOP SUPPLIES', 'DAY 2');
+  if (t < cut1 + 0.45) titleCard(ctx, t, "Let's go shopping", 'WORKSHOP SUPPLIES', 'JULY');
   else if (t < cut2 + 0.45) {
     const tTen = wt('s1', 'Ten');
     ctx.save(); camT(ctx, { x: lerp(960, 990, seg(t, cut1, cut2)), y: 540, z: 1.04 });
@@ -843,7 +843,7 @@ function binBox(ctx, x, y, fill) {
 }
 function scene08a(ctx, t) {
   const tX = ls('x1'), tEnd = TL.end, cut1 = tX - 0.9;
-  if (t < cut1 + 0.45) { titleCard(ctx, t, 'The first stools', 'FINDING THE BEST STOOL', 'DAY 2'); blockCut(ctx, t, cut1); return; }
+  if (t < cut1 + 0.45) { titleCard(ctx, t, 'The first stools', 'FINDING THE BEST STOOL', 'JULY'); blockCut(ctx, t, cut1); return; }
   const tWb = wt('x1', 'wobbly'), tTl = wt('x1', 'tall'), tTn = wt('x1', 'tiny'), tTen = wt('x1', 'Ten'), tF = wt('r1', 'finds'), tOne = wt('r1', 'One'), tFif = wt('r1', 'Fifty'), tW = ls('w1');
   const run = t > tX + 0.6 && t < tW - 0.2;
   ctx.save(); camT(ctx, { x: lerp(960, 980, seg(t, cut1, tEnd)), y: lerp(540, 520, seg(t, tW - 0.6, tW + 1)), z: lerp(1.0, 0.96, eio(seg(t, tW - 0.6, tW + 1))) });
@@ -913,7 +913,7 @@ function scales(ctx, x, y, tilt, kIn, kOut) {   // a balance: green pan (left) h
 }
 function scene09a(ctx, t) {
   const tG = ls('g1'), tR = ls('r1'), tW = ls('w1'), tEnd = TL.end, cut1 = tG - 0.9;
-  if (t < cut1 + 0.45) { titleCard(ctx, t, 'Money that makes money', 'INTEREST IN AND OUT', 'DAY 2'); blockCut(ctx, t, cut1); return; }
+  if (t < cut1 + 0.45) { titleCard(ctx, t, 'Money that makes money', 'INTEREST IN AND OUT', 'JULY'); blockCut(ctx, t, cut1); return; }
   const tGood = wt('g1', 'Good'), tFour = wt('g1', 'four'), tTwo = wt('g1', 'two'), tAdds = wt('g1', 'adds');
   const tPay = wt('r1', 'pays'), tTw = wt('r1', 'twenty'), tIt = wt('r1', 'itself'), tIO = wt('r1', 'interest', 1);
   const tGst = wt('w1', 'GST');
@@ -1002,7 +1002,7 @@ function barChart(ctx, x, y, title, sub, vals, k, col, seed) {   // x,y = bottom
 function scene10a(ctx, t) {
   const tM = ls('m1'), tK = ls('k1'), tS = ls('s1'), tEnd = TL.end;
   const cut1 = tM - 0.9, cut2 = tK - 0.9, cut3 = tS - 0.9;
-  if (t < cut1 + 0.45) titleCard(ctx, t, 'Nothing lasts forever', 'DEPRECIATION', 'DAY 2');
+  if (t < cut1 + 0.45) titleCard(ctx, t, 'Nothing lasts forever', 'DEPRECIATION', 'JULY');
   else if (t < cut2 + 0.45 || t >= cut3 + 0.45) {
     const late = t >= cut3 + 0.45;
     const tSix = wt('m1', 'sixty'), tLose = wt('m1', 'loses'), tDep = wt('d1', 'depreciation'), tBit = wt('d1', 'Bit');
@@ -1091,7 +1091,7 @@ function invoiceDoc(ctx, x, y, k, hl) {   // the machine's tax invoice, local 56
   text(ctx, 'TAX INVOICE', 0, -292, { font: '58px Slab', fill: PAL.white, align: 'center' });
   text(ctx, 'From: Machine Shop', -240, -206, { font: '600 30px Jost', fill: PAL.ink });
   text(ctx, 'To: Amazing Stools Ltd', -240, -164, { font: '600 30px Jost', fill: PAL.ink });
-  text(ctx, 'Date: day 2', -240, -122, { font: '600 30px Jost', fill: PAL.inkSoft });
+  text(ctx, 'Date: 3 July', -240, -122, { font: '600 30px Jost', fill: PAL.inkSoft });
   ink(ctx, [[-240, -90], [240, -90]], 3, { seed: 1902, taper: false });
   text(ctx, 'Universal Stool Maker', -240, -36, { font: '600 30px Jost', fill: PAL.ink, maxW: 300 }); text(ctx, '$10,000', 240, -36, { font: '600 32px Jost', fill: PAL.ink, align: 'right' });
   text(ctx, 'GST 10%', -240, 14, { font: '600 30px Jost', fill: PAL.ink }); text(ctx, '$1,000', 240, 14, { font: '600 32px Jost', fill: PAL.ink, align: 'right' });
@@ -1131,7 +1131,7 @@ function folder(ctx, x, y, k, label) {
 function scene11a(ctx, t) {
   const tG = ls('g1'), tI = ls('i1'), tM = ls('m1'), tEnd = TL.end;
   const cut1 = tG - 0.9, cut2 = tI - 0.9, cut3 = tM - 0.9;
-  if (t < cut1 + 0.45) titleCard(ctx, t, 'Month-end review', 'JUNE CHECKS HER BOOKS', 'DAY 2');
+  if (t < cut1 + 0.45) titleCard(ctx, t, 'Month-end review', 'JUNE CHECKS HER BOOKS', 'JULY');
   else if (t >= cut2 + 0.45 && t < cut3 + 0.45) {
     // close-up: the machine invoice and the loan agreement, then into the folder
     const tTax = wt('i1', 'tax'), tGst = wt('i1', 'GST'), tLoan = wt('i1', 'loan'), tOnly = wt('i1', 'only'), tFile = wt('i1', 'files');

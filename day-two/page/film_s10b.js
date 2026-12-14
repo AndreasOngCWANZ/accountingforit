@@ -59,7 +59,7 @@ function blockB(bx, by) {
   cardTitle(X, Y, 'INCOME STATEMENT', wt('s1', 'income'), 700);
   box(X(30), Y(120), 940, 800, ti, 0.5);
   TXT('Amazing Stools Limited', X(500), Y(186), 44, { f: 'KB', align: 'center' }, ti + 0.5, 1.0);
-  TXT('for day 2', X(500), Y(232), 36, { f: 'PH', align: 'center', col: INK2 }, ti + 1.3, 0.5);
+  TXT('for July', X(500), Y(232), 36, { f: 'PH', align: 'center', col: INK2 }, ti + 1.3, 0.5);
   INK_(line(X(56), Y(256), X(944), Y(256)), { w: 2.4, amp: 0.9, passes: 1 }, ti + 1.6, 0.3);
   const tr = ti + 1.6;
   TXT('INCOME', X(70), Y(300), 32, { f: 'KB', col: INK2 }, tr, 0.4);
@@ -76,7 +76,7 @@ function blockB(bx, by) {
   INK_(line(X(56), Y(766), X(944), Y(766)), { w: 2.6, amp: 0.9, passes: 1 }, te - 0.2, 0.3);
   TXT('Total expenses', X(70), Y(812), 40, { f: 'KB' }, te, 0.5); numRight('1,165', X(930), Y(812), 44, wt('s1', 'sixty', 1), { d: 0.4 });
   const tl = wt('s1', 'loss');
-  TXT('Loss for day 2', X(70), Y(878), 48, { f: 'KB' }, tl, 0.8);
+  TXT('Loss for July', X(70), Y(878), 48, { f: 'KB' }, tl, 0.8);
   numRight('(965)', X(930), Y(878), 54, wt('s1', 'nine'), { d: 0.6 });
   TXT('was (798)', X(620), Y(874), 28, { f: 'PH', col: INK2, align: 'center' }, wt('s1', 'nine') + 0.4, 0.5);
   MST(ell(X(845), Y(862), 110, 42, -0.2, -0.2 + TAU * 1.05, 60), { w: 7, col: YELD, amp: 2 }, wt('s1', 'sixty', 2) + 0.4, 0.5);
@@ -89,7 +89,7 @@ function blockC(bx, by) {
   cardTitle(X, Y, 'BALANCE SHEET', tb, 640);
   box(X(30), Y(120), 940, 800, tb - 0.2, 0.5);
   TXT('Amazing Stools Limited', X(500), Y(184), 42, { f: 'KB', align: 'center' }, tb + 0.4, 1.0);
-  TXT('at the end of day 2', X(500), Y(228), 34, { f: 'PH', align: 'center', col: INK2 }, tb + 1.2, 0.5);
+  TXT('at 31 July', X(500), Y(228), 34, { f: 'PH', align: 'center', col: INK2 }, tb + 1.2, 0.5);
   const t0 = tb + 1.0;
   TXT('ASSETS', X(265), Y(296), 40, { f: 'KB', align: 'center' }, t0, 0.5);
   TXT('LIABILITIES & EQUITY', X(735), Y(296), 32, { f: 'KB', align: 'center' }, t0 + 0.2, 0.9);
@@ -117,7 +117,7 @@ function blockC(bx, by) {
   numRight('110,095', X(940), Y(830), 48, wt('b1', 'agree') + 0.5, { d: 0.7 });
   TXT('=', X(520), Y(828), 60, { f: 'KB', align: 'center' }, wt('b1', 'ninety', 1) - 0.2, 0.3);
   MST(ell(X(720), Y(816), 290, 52, -0.3, -0.3 + TAU * 1.05, 90), { w: 8, col: YELD, amp: 2.4 }, wt('b1', 'ninety', 1) + 0.2, 0.7);
-  TXT('the last entry of day 2: an adjustment', X(500), Y(890), 30, { f: 'PH', col: INK2, align: 'center' }, wt('b1', 'last'), 1.0);
+  TXT('the last entry for July: an adjustment', X(500), Y(890), 30, { f: 'PH', col: INK2, align: 'center' }, wt('b1', 'last'), 1.0);
 }
 
 function buildPage() { blockA(BX[0], BY[0]); blockB(BX[1], BY[0]); blockC(BX[2], BY[0]); }

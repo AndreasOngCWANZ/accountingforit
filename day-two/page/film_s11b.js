@@ -30,7 +30,7 @@ function blockA(bx, by) {
     TXT(b, X(x + 108), Y(y + 106), 38, { f: 'KB', align: 'center' }, t0 + 0.2, 0.3);
   });
   TXT('20 accounts, 20 balances', X(500), Y(930), 40, { f: 'KB', align: 'center' }, wt('w1', 'Twenty'), 0.9);
-  TXT('subledger (detail behind one account): Day 3', X(500), Y(985), 30, { f: 'PH', align: 'center', col: INK2 }, wt('w1', 'subledger'), 1.0);
+  TXT('subledger (detail behind one account): August', X(500), Y(985), 30, { f: 'PH', align: 'center', col: INK2 }, wt('w1', 'subledger'), 1.0);
 }
 
 // ----- B: the two cash accounts as T-accounts -----
@@ -43,7 +43,7 @@ function blockB(bx, by) {
   TXT('1010 Transaction', X(500), Y(186), 42, { f: 'KB', align: 'center' }, tx, 0.6);
   INK_(line(X(60), Y(206), X(940), Y(206)), { w: 3, amp: 0.8, passes: 1 }, tx + 0.4, 0.3);
   INK_(line(X(500), Y(206), X(500), Y(530)), { w: 3, amp: 0.8, passes: 1 }, tx + 0.5, 0.3);
-  TXT('Shares', X(70), Y(252), 32, { f: 'PH' }, wt('t1', 'forty') - 0.3, 0.3); numRight('40,000', X(470), Y(252), 38, wt('t1', 'forty'), { d: 0.4 });
+  TXT('Opening balance', X(70), Y(252), 32, { f: 'PH' }, wt('t1', 'forty') - 0.3, 0.3); numRight('40,000', X(470), Y(252), 38, wt('t1', 'forty'), { d: 0.4 });
   const ts = wt('t1', 'one') - 0.4;
   [['Wages', '500'], ['Training', '165'], ['Wood', '110'], ['Power', '44'], ['Rent', '220'], ['Supplies', '11'], ['Interest', '28']].forEach(([a, b], i) => {
     const y = 252 + i * 36, t0 = ts + i * 0.18; TXT(a, X(530), Y(y), 30, { f: 'PH' }, t0, 0.25); numRight(b, X(930), Y(y), 32, t0 + 0.08, { d: 0.2 });
@@ -58,7 +58,7 @@ function blockB(bx, by) {
   TXT('1020 Deposit', X(500), Y(650), 42, { f: 'KB', align: 'center' }, td, 0.6);
   INK_(line(X(60), Y(670), X(940), Y(670)), { w: 3, amp: 0.8, passes: 1 }, td + 0.4, 0.3);
   INK_(line(X(500), Y(670), X(500), Y(840)), { w: 3, amp: 0.8, passes: 1 }, td + 0.5, 0.3);
-  TXT('Shares', X(70), Y(714), 32, { f: 'PH' }, wt('t1', 'sixty') - 0.2, 0.3); numRight('60,000', X(470), Y(714), 38, wt('t1', 'sixty'), { d: 0.4 });
+  TXT('Opening balance', X(70), Y(714), 32, { f: 'PH' }, wt('t1', 'sixty') - 0.2, 0.3); numRight('60,000', X(470), Y(714), 38, wt('t1', 'sixty'), { d: 0.4 });
   TXT('Interest', X(70), Y(752), 32, { f: 'PH' }, wt('t1', 'two', 2) - 0.2, 0.3); numRight('200', X(470), Y(752), 38, wt('t1', 'two', 2), { d: 0.3 });
   TXT('nothing out', X(715), Y(714), 28, { f: 'PH', align: 'center', col: INK2 }, wt('t1', 'two', 2) + 0.5, 0.4);
   INK_(line(X(70), Y(770), X(470), Y(770)), { w: 2, amp: 0.8, passes: 1 }, wt('t1', 'interest') + 0.2, 0.2);
@@ -74,9 +74,9 @@ function blockC(bx, by) {
   const tf = wt('n1', 'cash');
   cardTitle(X, Y, 'CASH FLOW STATEMENT', tf - 0.3, 720);
   box(X(30), Y(120), 940, 820, tf - 0.1, 0.5);
-  TXT('Amazing Stools Limited, day 2', X(500), Y(180), 36, { f: 'PH', align: 'center', col: INK2 }, tf + 0.4, 0.8);
-  const ts = wt('n1', 'start');
-  TXT('Cash at the start', X(70), Y(250), 40, { f: 'KB' }, ts - 0.3, 0.5); numRight('100,000', X(930), Y(250), 44, wt('n1', 'hundred'), { d: 0.5 });
+  TXT('Amazing Stools Limited, July', X(500), Y(180), 36, { f: 'PH', align: 'center', col: INK2 }, tf + 0.4, 0.8);
+  const ts = wt('n1', 'Opening');
+  TXT('Opening cash, 1 July', X(70), Y(250), 40, { f: 'KB' }, ts - 0.3, 0.5); numRight('100,000', X(930), Y(250), 44, wt('n1', 'hundred'), { d: 0.5 });
   const ti = wt('n1', 'in');
   TXT('CASH IN', X(70), Y(306), 30, { f: 'KB', col: INK2 }, ti, 0.3);
   TXT('Deposit interest', X(100), Y(346), 34, { f: 'PH' }, wt('n1', 'deposit'), 0.4); numRight('200', X(930), Y(346), 38, wt('n1', 'two'), { d: 0.3 });
@@ -108,8 +108,8 @@ function blockD(bx, by) {
   TXT('Loss', X(150), Y(240), 40, { f: 'KB', align: 'center' }, wt('z1', 'loss'), 0.4); numRight('(965)', X(400), Y(240), 50, wt('z1', 'nine'), { d: 0.4 });
   TXT('is not', X(500), Y(236), 32, { f: 'PH', align: 'center', col: INK2 }, wt('z1', 'cash') - 0.2, 0.4);
   TXT('Cash fell', X(680), Y(240), 40, { f: 'KB', align: 'center' }, wt('z1', 'cash'), 0.4); numRight('(878)', X(930), Y(240), 50, wt('z1', 'eight'), { d: 0.4 });
-  TXT('Profit is not cash: Day 4', X(500), Y(360), 50, { f: 'KB', align: 'center' }, wt('z1', 'Profit'), 0.9);
-  MST(bez([X(200), Y(378)], [X(420), Y(384)], [X(620), Y(372)], [X(810), Y(380)]), { w: 20, col: YEL, amp: 1.2 }, wt('z1', 'four') + 0.2, 0.4);
+  TXT('Profit is not cash: September', X(500), Y(360), 50, { f: 'KB', align: 'center' }, wt('z1', 'Profit'), 0.9);
+  MST(bez([X(200), Y(378)], [X(420), Y(384)], [X(620), Y(372)], [X(810), Y(380)]), { w: 20, col: YEL, amp: 1.2 }, wt('z1', 'September') + 0.2, 0.4);
   TXT('next: the trial balance', X(500), Y(450), 32, { f: 'PH', align: 'center', col: INK2 }, wt('z1', 'trial'), 0.8);
 }
 

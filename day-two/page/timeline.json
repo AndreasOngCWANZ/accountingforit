@@ -1,1098 +1,404 @@
 {
  "lines": [
   {
-   "id": "w1",
-   "t0": 1.4,
-   "t1": 13.413,
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 3.897,
    "pieces": [
     {
-     "text": "Here is June's general ledger.",
-     "disp": "Here is June's general ledger.",
-     "t0": 1.4,
-     "t1": 3.193
+     "text": "Everything is ready.",
+     "disp": "Everything is ready.",
+     "t0": 1.0,
+     "t1": 2.208
     },
     {
-     "text": "Every entry from this month is already in it.",
-     "disp": "Every entry from this month is already in it.",
-     "t0": 3.693,
-     "t1": 6.218
-    },
-    {
-     "text": "Twenty accounts, twenty balances.",
-     "disp": "Twenty accounts, twenty balances.",
-     "t0": 6.618,
-     "t1": 8.78
-    },
-    {
-     "text": "A subledger, with the detail behind one account, comes on day three.",
-     "disp": "A subledger, with the detail behind one account, comes on Day 3.",
-     "t0": 9.28,
-     "t1": 13.413
+     "text": "Time to make stools.",
+     "disp": "Time to make stools.",
+     "t0": 2.608,
+     "t1": 3.897
     }
    ],
    "words": [
     [
-     "Here",
-     1.4,
-     1.687
+     "Everything",
+     1.0,
+     1.547
     ],
     [
      "is",
-     1.687,
-     1.878
+     1.547,
+     1.729
     ],
     [
-     "June's",
-     1.878,
-     2.213
+     "ready.",
+     1.729,
+     2.122
     ],
     [
-     "general",
-     2.213,
-     2.643
+     "Time",
+     2.608,
+     2.889
     ],
     [
-     "ledger.",
-     2.643,
-     3.094
+     "to",
+     2.889,
+     3.077
     ],
     [
-     "Every",
-     3.693,
-     4.0
+     "make",
+     3.077,
+     3.358
     ],
     [
-     "entry",
-     4.0,
-     4.308
+     "stools.",
+     3.358,
+     3.8
+    ]
+   ]
+  },
+  {
+   "id": "x1",
+   "t0": 5.597,
+   "t1": 17.723,
+   "pieces": [
+    {
+     "text": "Before the real thing, George experiments.",
+     "disp": "Before the real thing, George experiments.",
+     "t0": 5.597,
+     "t1": 8.063
+    },
+    {
+     "text": "Too wobbly.",
+     "disp": "Too wobbly.",
+     "t0": 8.763,
+     "t1": 9.647
+    },
+    {
+     "text": "Too tall.",
+     "disp": "Too tall.",
+     "t0": 10.247,
+     "t1": 11.035
+    },
+    {
+     "text": "Too tiny.",
+     "disp": "Too tiny.",
+     "t0": 11.635,
+     "t1": 12.468
+    },
+    {
+     "text": "Ten kilos of wood go into research: test stools that nobody will buy.",
+     "disp": "10 kg of wood go into research: test stools that nobody will buy.",
+     "t0": 13.168,
+     "t1": 17.723
+    }
+   ],
+   "words": [
+    [
+     "Before",
+     5.597,
+     5.973
     ],
     [
-     "from",
-     4.308,
-     4.571
+     "the",
+     5.973,
+     6.208
     ],
     [
-     "this",
-     4.571,
-     4.835
+     "real",
+     6.208,
+     6.49
     ],
     [
-     "month",
-     4.835,
-     5.142
+     "thing,",
+     6.49,
+     6.836
     ],
     [
-     "is",
-     5.142,
-     5.318
+     "George",
+     6.912,
+     7.288
     ],
     [
-     "already",
-     5.318,
-     5.713
+     "experiments.",
+     7.288,
+     7.924
     ],
     [
-     "in",
-     5.713,
-     5.889
+     "Too",
+     8.763,
+     9.031
+    ],
+    [
+     "wobbly.",
+     9.031,
+     9.536
+    ],
+    [
+     "Too",
+     10.247,
+     10.519
+    ],
+    [
+     "tall.",
+     10.519,
+     10.942
+    ],
+    [
+     "Too",
+     11.635,
+     11.922
+    ],
+    [
+     "tiny.",
+     11.922,
+     12.37
+    ],
+    [
+     "Ten",
+     13.168,
+     13.427
+    ],
+    [
+     "kilos",
+     13.427,
+     13.789
+    ],
+    [
+     "of",
+     13.789,
+     13.996
+    ],
+    [
+     "wood",
+     13.996,
+     14.307
+    ],
+    [
+     "go",
+     14.307,
+     14.514
+    ],
+    [
+     "into",
+     14.514,
+     14.824
+    ],
+    [
+     "research:",
+     14.824,
+     15.397
+    ],
+    [
+     "test",
+     15.523,
+     15.834
+    ],
+    [
+     "stools",
+     15.834,
+     16.248
+    ],
+    [
+     "that",
+     16.248,
+     16.558
+    ],
+    [
+     "nobody",
+     16.558,
+     16.972
+    ],
+    [
+     "will",
+     16.972,
+     17.283
+    ],
+    [
+     "buy.",
+     17.283,
+     17.643
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 19.223,
+   "t1": 25.295,
+   "pieces": [
+    {
+     "text": "Then he finds it.",
+     "disp": "Then he finds it.",
+     "t0": 19.223,
+     "t1": 20.4
+    },
+    {
+     "text": "One kilo of wood, one stool.",
+     "disp": "1 kg of wood, one stool.",
+     "t0": 21.0,
+     "t1": 22.921
+    },
+    {
+     "text": "Fifty kilos, fifty stools.",
+     "disp": "50 kg, 50 stools.",
+     "t0": 23.421,
+     "t1": 25.295
+    }
+   ],
+   "words": [
+    [
+     "Then",
+     19.223,
+     19.511
+    ],
+    [
+     "he",
+     19.511,
+     19.703
+    ],
+    [
+     "finds",
+     19.703,
+     20.039
     ],
     [
      "it.",
-     5.889,
-     6.159
+     20.039,
+     20.335
     ],
     [
-     "Twenty",
-     6.618,
-     7.035
+     "One",
+     21.0,
+     21.249
     ],
     [
-     "accounts,",
-     7.035,
-     7.547
-    ],
-    [
-     "twenty",
-     7.66,
-     8.077
-    ],
-    [
-     "balances.",
-     8.077,
-     8.653
-    ],
-    [
-     "A",
-     9.28,
-     9.425
-    ],
-    [
-     "subledger,",
-     9.425,
-     9.94
-    ],
-    [
-     "with",
-     10.053,
-     10.343
-    ],
-    [
-     "the",
-     10.343,
-     10.585
-    ],
-    [
-     "detail",
-     10.585,
-     10.972
-    ],
-    [
-     "behind",
-     10.972,
-     11.358
-    ],
-    [
-     "one",
-     11.358,
-     11.6
-    ],
-    [
-     "account,",
-     11.6,
-     12.036
-    ],
-    [
-     "comes",
-     12.132,
-     12.47
-    ],
-    [
-     "on",
-     12.47,
-     12.664
-    ],
-    [
-     "day",
-     12.664,
-     12.905
-    ],
-    [
-     "three.",
-     12.905,
-     13.322
-    ]
-   ]
-  },
-  {
-   "id": "t1",
-   "t0": 15.113,
-   "t1": 35.168,
-   "pieces": [
-    {
-     "text": "Now, the two cash accounts.",
-     "disp": "Now, the two cash accounts.",
-     "t0": 15.113,
-     "t1": 16.879
-    },
-    {
-     "text": "The transaction account: forty thousand in, one thousand and seventy eight out.",
-     "disp": "The transaction account: $40,000 in, $1,078 out.",
-     "t0": 17.379,
-     "t1": 22.435
-    },
-    {
-     "text": "Balance: thirty eight thousand, nine hundred and twenty two.",
-     "disp": "Balance: $38,922.",
-     "t0": 22.835,
-     "t1": 26.301
-    },
-    {
-     "text": "The deposit: sixty thousand, plus two hundred of interest.",
-     "disp": "The deposit: $60,000, plus $200 of interest.",
-     "t0": 26.801,
-     "t1": 30.573
-    },
-    {
-     "text": "Together, cash is ninety nine thousand, one hundred and twenty two.",
-     "disp": "Together, cash is $99,122.",
-     "t0": 30.973,
-     "t1": 35.168
-    }
-   ],
-   "words": [
-    [
-     "Now,",
-     15.113,
-     15.391
-    ],
-    [
-     "the",
-     15.452,
-     15.694
-    ],
-    [
-     "two",
-     15.694,
-     15.936
-    ],
-    [
-     "cash",
-     15.936,
-     16.226
-    ],
-    [
-     "accounts.",
-     16.226,
-     16.762
-    ],
-    [
-     "The",
-     17.379,
-     17.637
-    ],
-    [
-     "transaction",
-     17.637,
-     18.308
-    ],
-    [
-     "account:",
-     18.308,
-     18.837
-    ],
-    [
-     "forty",
-     18.953,
-     19.314
-    ],
-    [
-     "thousand",
-     19.314,
-     19.83
-    ],
-    [
-     "in,",
-     19.83,
-     20.083
-    ],
-    [
-     "one",
-     20.139,
-     20.397
-    ],
-    [
-     "thousand",
-     20.397,
-     20.913
-    ],
-    [
-     "and",
-     20.913,
-     21.171
-    ],
-    [
-     "seventy",
-     21.171,
-     21.635
-    ],
-    [
-     "eight",
-     21.635,
-     21.996
-    ],
-    [
-     "out.",
-     21.996,
-     22.356
-    ],
-    [
-     "Balance:",
-     22.835,
-     23.302
-    ],
-    [
-     "thirty",
-     23.405,
-     23.77
-    ],
-    [
-     "eight",
-     23.77,
-     24.089
-    ],
-    [
-     "thousand,",
-     24.089,
-     24.538
-    ],
-    [
-     "nine",
-     24.636,
-     24.91
-    ],
-    [
-     "hundred",
-     24.91,
-     25.32
-    ],
-    [
-     "and",
-     25.32,
-     25.548
-    ],
-    [
-     "twenty",
-     25.548,
-     25.913
-    ],
-    [
-     "two.",
-     25.913,
-     26.231
-    ],
-    [
-     "The",
-     26.801,
-     27.056
-    ],
-    [
-     "deposit:",
-     27.056,
-     27.578
-    ],
-    [
-     "sixty",
-     27.693,
-     28.05
-    ],
-    [
-     "thousand,",
-     28.05,
-     28.551
-    ],
-    [
-     "plus",
-     28.662,
-     28.967
-    ],
-    [
-     "two",
-     28.967,
-     29.222
-    ],
-    [
-     "hundred",
-     29.222,
-     29.681
+     "kilo",
+     21.249,
+     21.549
     ],
     [
      "of",
-     29.681,
-     29.885
-    ],
-    [
-     "interest.",
-     29.885,
-     30.449
-    ],
-    [
-     "Together,",
-     30.973,
-     31.467
-    ],
-    [
-     "cash",
-     31.576,
-     31.877
-    ],
-    [
-     "is",
-     31.877,
-     32.078
-    ],
-    [
-     "ninety",
-     32.078,
-     32.48
-    ],
-    [
-     "nine",
-     32.48,
-     32.782
-    ],
-    [
-     "thousand,",
-     32.782,
-     33.276
-    ],
-    [
-     "one",
-     33.384,
-     33.636
-    ],
-    [
-     "hundred",
-     33.636,
-     34.088
-    ],
-    [
-     "and",
-     34.088,
-     34.339
-    ],
-    [
-     "twenty",
-     34.339,
-     34.741
-    ],
-    [
-     "two.",
-     34.741,
-     35.091
-    ]
-   ]
-  },
-  {
-   "id": "n1",
-   "t0": 37.068,
-   "t1": 66.016,
-   "pieces": [
-    {
-     "text": "Now June writes her first cash flow statement.",
-     "disp": "Now June writes her first cash flow statement.",
-     "t0": 37.068,
-     "t1": 39.717
-    },
-    {
-     "text": "Cash at the start: one hundred thousand.",
-     "disp": "Cash at the start: $100,000.",
-     "t0": 40.217,
-     "t1": 42.635
-    },
-    {
-     "text": "Cash in: the deposit interest, two hundred.",
-     "disp": "Cash in: the deposit interest, $200.",
-     "t0": 43.135,
-     "t1": 45.96
-    },
-    {
-     "text": "Cash out: wages, training, wood, power, rent, supplies, and loan interest.",
-     "disp": "Cash out: wages, training, wood, power, rent, supplies, and loan interest.",
-     "t0": 46.46,
-     "t1": 51.419
-    },
-    {
-     "text": "One thousand and seventy eight in total.",
-     "disp": "$1,078 in total.",
-     "t0": 51.819,
-     "t1": 54.138
-    },
-    {
-     "text": "Cash at the end: ninety nine thousand, one hundred and twenty two.",
-     "disp": "Cash at the end: $99,122.",
-     "t0": 54.638,
-     "t1": 58.853
-    },
-    {
-     "text": "And it matches the bank: thirty eight thousand, nine hundred and twenty two, plus sixty thousand, two hundred.",
-     "disp": "And it matches the bank: $38,922, plus $60,200.",
-     "t0": 59.453,
-     "t1": 66.016
-    }
-   ],
-   "words": [
-    [
-     "Now",
-     37.068,
-     37.298
-    ],
-    [
-     "June",
-     37.298,
-     37.575
-    ],
-    [
-     "writes",
-     37.575,
-     37.943
-    ],
-    [
-     "her",
-     37.943,
-     38.174
-    ],
-    [
-     "first",
-     38.174,
-     38.496
-    ],
-    [
-     "cash",
-     38.496,
-     38.772
-    ],
-    [
-     "flow",
-     38.772,
-     39.049
-    ],
-    [
-     "statement.",
-     39.049,
-     39.597
-    ],
-    [
-     "Cash",
-     40.217,
-     40.491
-    ],
-    [
-     "at",
-     40.491,
-     40.673
-    ],
-    [
-     "the",
-     40.673,
-     40.901
-    ],
-    [
-     "start:",
-     40.901,
-     41.294
-    ],
-    [
-     "one",
-     41.38,
-     41.609
-    ],
-    [
-     "hundred",
-     41.609,
-     42.019
-    ],
-    [
-     "thousand.",
-     42.019,
-     42.524
-    ],
-    [
-     "Cash",
-     43.135,
-     43.433
-    ],
-    [
-     "in:",
-     43.433,
-     43.737
-    ],
-    [
-     "the",
-     43.804,
-     44.052
-    ],
-    [
-     "deposit",
-     44.052,
-     44.498
-    ],
-    [
-     "interest,",
-     44.498,
-     44.986
-    ],
-    [
-     "two",
-     45.093,
-     45.341
-    ],
-    [
-     "hundred.",
-     45.341,
-     45.849
-    ],
-    [
-     "Cash",
-     46.46,
-     46.767
-    ],
-    [
-     "out:",
-     46.767,
-     47.123
-    ],
-    [
-     "wages,",
-     47.201,
-     47.579
-    ],
-    [
-     "training,",
-     47.661,
-     48.165
+     21.549,
+     21.748
     ],
     [
      "wood,",
-     48.275,
-     48.61
-    ],
-    [
-     "power,",
-     48.684,
-     49.061
-    ],
-    [
-     "rent,",
-     49.144,
-     49.479
-    ],
-    [
-     "supplies,",
-     49.553,
-     50.056
-    ],
-    [
-     "and",
-     50.166,
-     50.422
-    ],
-    [
-     "loan",
-     50.422,
-     50.729
-    ],
-    [
-     "interest.",
-     50.729,
-     51.295
-    ],
-    [
-     "One",
-     51.819,
-     52.049
-    ],
-    [
-     "thousand",
-     52.049,
-     52.508
-    ],
-    [
-     "and",
-     52.508,
-     52.738
-    ],
-    [
-     "seventy",
-     52.738,
-     53.151
-    ],
-    [
-     "eight",
-     53.151,
-     53.472
-    ],
-    [
-     "in",
-     53.472,
-     53.656
-    ],
-    [
-     "total.",
-     53.656,
-     54.052
-    ],
-    [
-     "Cash",
-     54.638,
-     54.936
-    ],
-    [
-     "at",
-     54.936,
-     55.134
-    ],
-    [
-     "the",
-     55.134,
-     55.382
-    ],
-    [
-     "end:",
-     55.382,
-     55.728
-    ],
-    [
-     "ninety",
-     55.804,
-     56.2
-    ],
-    [
-     "nine",
-     56.2,
-     56.498
-    ],
-    [
-     "thousand,",
-     56.498,
-     56.986
+     21.748,
+     22.076
     ],
     [
      "one",
-     57.093,
-     57.341
+     22.148,
+     22.397
     ],
     [
-     "hundred",
-     57.341,
-     57.787
+     "stool.",
+     22.397,
+     22.827
     ],
     [
-     "and",
-     57.787,
-     58.035
+     "Fifty",
+     23.421,
+     23.801
     ],
     [
-     "twenty",
-     58.035,
-     58.431
+     "kilos,",
+     23.801,
+     24.202
     ],
     [
-     "two.",
-     58.431,
-     58.777
+     "fifty",
+     24.29,
+     24.671
     ],
     [
-     "And",
-     59.453,
-     59.692
-    ],
-    [
-     "it",
-     59.692,
-     59.884
-    ],
-    [
-     "matches",
-     59.884,
-     60.315
-    ],
-    [
-     "the",
-     60.315,
-     60.555
-    ],
-    [
-     "bank:",
-     60.555,
-     60.928
-    ],
-    [
-     "thirty",
-     61.01,
-     61.393
-    ],
-    [
-     "eight",
-     61.393,
-     61.728
-    ],
-    [
-     "thousand,",
-     61.728,
-     62.2
-    ],
-    [
-     "nine",
-     62.303,
-     62.591
-    ],
-    [
-     "hundred",
-     62.591,
-     63.022
-    ],
-    [
-     "and",
-     63.022,
-     63.261
-    ],
-    [
-     "twenty",
-     63.261,
-     63.645
-    ],
-    [
-     "two,",
-     63.645,
-     63.92
-    ],
-    [
-     "plus",
-     63.98,
-     64.267
-    ],
-    [
-     "sixty",
-     64.267,
-     64.603
-    ],
-    [
-     "thousand,",
-     64.603,
-     65.074
-    ],
-    [
-     "two",
-     65.178,
-     65.417
-    ],
-    [
-     "hundred.",
-     65.417,
-     65.908
+     "stools.",
+     24.671,
+     25.183
     ]
    ]
   },
   {
-   "id": "z1",
-   "t0": 67.916,
-   "t1": 83.335,
+   "id": "w1",
+   "t0": 27.095,
+   "t1": 32.071,
    "pieces": [
     {
-     "text": "One puzzle.",
-     "disp": "One puzzle.",
-     "t0": 67.916,
-     "t1": 68.761
-    },
-    {
-     "text": "We made a loss of nine hundred and sixty five, but cash only fell eight hundred and seventy eight.",
-     "disp": "We made a loss of $965, but cash only fell $878.",
-     "t0": 69.261,
-     "t1": 75.13
-    },
-    {
-     "text": "Profit is not cash. That is a story for day four.",
-     "disp": "Profit is not cash. That is a story for day four.",
-     "t0": 75.63,
-     "t1": 79.021
-    },
-    {
-     "text": "Next, we list all twenty balances: the trial balance.",
-     "disp": "Next, we list all twenty balances: the trial balance.",
-     "t0": 79.821,
-     "t1": 83.335
+     "text": "Fifty stools, ten kilos of research, and forty kilos left for next time.",
+     "disp": "50 stools, 10 kg of research, and 40 kg left for next time.",
+     "t0": 27.095,
+     "t1": 32.071
     }
    ],
    "words": [
     [
-     "One",
-     67.916,
-     68.172
+     "Fifty",
+     27.095,
+     27.48
     ],
     [
-     "puzzle.",
-     68.172,
-     68.655
+     "stools,",
+     27.48,
+     27.931
     ],
     [
-     "We",
-     69.261,
-     69.454
+     "ten",
+     28.03,
+     28.305
     ],
     [
-     "made",
-     69.454,
-     69.744
-    ],
-    [
-     "a",
-     69.744,
-     69.889
-    ],
-    [
-     "loss",
-     69.889,
-     70.179
+     "kilos",
+     28.305,
+     28.69
     ],
     [
      "of",
-     70.179,
-     70.372
+     28.69,
+     28.91
     ],
     [
-     "nine",
-     70.372,
-     70.662
-    ],
-    [
-     "hundred",
-     70.662,
-     71.097
+     "research,",
+     28.91,
+     29.451
     ],
     [
      "and",
-     71.097,
-     71.338
+     29.569,
+     29.844
     ],
     [
-     "sixty",
-     71.338,
-     71.676
+     "forty",
+     29.844,
+     30.229
     ],
     [
-     "five,",
-     71.676,
-     71.993
+     "kilos",
+     30.229,
+     30.614
     ],
     [
-     "but",
-     72.063,
-     72.304
-    ],
-    [
-     "cash",
-     72.304,
-     72.594
-    ],
-    [
-     "only",
-     72.594,
-     72.884
-    ],
-    [
-     "fell",
-     72.884,
-     73.174
-    ],
-    [
-     "eight",
-     73.174,
-     73.512
-    ],
-    [
-     "hundred",
-     73.512,
-     73.947
-    ],
-    [
-     "and",
-     73.947,
-     74.188
-    ],
-    [
-     "seventy",
-     74.188,
-     74.623
-    ],
-    [
-     "eight.",
-     74.623,
-     75.039
-    ],
-    [
-     "Profit",
-     75.63,
-     76.041
-    ],
-    [
-     "is",
-     76.041,
-     76.247
-    ],
-    [
-     "not",
-     76.247,
-     76.504
-    ],
-    [
-     "cash.",
-     76.504,
-     76.904
-    ],
-    [
-     "That",
-     76.992,
-     77.3
-    ],
-    [
-     "is",
-     77.3,
-     77.505
-    ],
-    [
-     "a",
-     77.505,
-     77.659
-    ],
-    [
-     "story",
-     77.659,
-     78.019
+     "left",
+     30.614,
+     30.944
     ],
     [
      "for",
-     78.019,
-     78.276
+     30.944,
+     31.219
     ],
     [
-     "day",
-     78.276,
-     78.533
+     "next",
+     31.219,
+     31.549
     ],
     [
-     "four.",
-     78.533,
-     78.933
-    ],
-    [
-     "Next,",
-     79.821,
-     80.155
-    ],
-    [
-     "we",
-     80.228,
-     80.432
-    ],
-    [
-     "list",
-     80.432,
-     80.737
-    ],
-    [
-     "all",
-     80.737,
-     80.992
-    ],
-    [
-     "twenty",
-     80.992,
-     81.399
-    ],
-    [
-     "balances:",
-     81.399,
-     81.963
-    ],
-    [
-     "the",
-     82.087,
-     82.342
-    ],
-    [
-     "trial",
-     82.342,
-     82.698
-    ],
-    [
-     "balance.",
-     82.698,
-     83.22
+     "time.",
+     31.549,
+     31.977
     ]
    ]
   }
  ],
- "end": 85.935,
+ "end": 34.671,
  "speed": 0.88,
- "scene": "s11b"
+ "scene": "s08a"
 }
