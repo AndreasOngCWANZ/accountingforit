@@ -1,5 +1,7 @@
 # Handover: Amazing Stools (Accounting for IT)
 
+> Historical note (2026-12-12). `CLAUDE.md` is now the current guide (af_heart voice, cloud tools, monthly episodes, assembly, YouTube); where this note differs, `CLAUDE.md` wins.
+
 Date: 2026-12-12. Read `CLAUDE.md` first (the working rules, accounting conventions, film method), then `SERIES.md` (series bible), then `day-two/NUMBERS.md` and `day-two/SCRIPT.md`.
 
 ## What this is

@@ -5,8 +5,6 @@
 #    series music (tools/score.py) under it: story ~15 dB, books ~31 dB under the narration while she speaks.
 # 3. One ffmpeg pass: every picture to 1920x1080, 24 fps, limited-range yuv420p (the scene clips are full range, the
 #    zoom-outs limited), joined with the concat filter, then the whole set to -14 LUFS (two-pass, linear), true peak -1.5 dB.
-# Inputs not in main: the opening, neon credit and closing clips and credits_card.py live on branch claude/project-thread-duj3xo
-#   (git checkout origin/claude/project-thread-duj3xo -- bright-rovers-opening-v2/audio-opening.mp4 neon-opening/neon-opening-audio.mp4 closing-toon/closing-audio.mp4 closing-toon/fonts)
 set -e
 R=$(cd "$(dirname "$0")/../.." && pwd); OUT=${OUT:-$R/day-two/assembly/out}; mkdir -p "$OUT"
 CLIPS=${CLIPS:-/mnt/project-files/day-two-july}; FLOW=${FLOW:-$CLIPS/flow}
