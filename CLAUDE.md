@@ -73,7 +73,8 @@ Day 2 money out (journal, general ledger, trial balance, income statement, state
 - Lead-in pauses are tuned by hand (for example a long lead so a poster title can finish drawing before a wipe).
 - Subtitles come from the same timeline (`make_srt.py` -> `subtitles_en.srt`) and are also burned in as washi-slip captions on the page.
 - **Not verified by speech-to-text** (Whisper cannot be downloaded here), so word timing is an estimate. Always say so, and do a listening check when possible.
-- Mix: voice 0 dB, music -8, foley -11, final -14 LUFS. Sound is synthesised (`core/audio/sfx.py`, `sampler.py`, `tools/mix.py`), with silence before key moments such as the green tick stamp. No third-party recordings.
+- **Background music (series standard from Day 2, approved 2026-12-15):** `tools/score.py`. Day One's groove (84 bpm, D major, D-Bm-Em-A): jazz combo under story scenes, marimba with pizzicato, kalimba and glock under page scenes. Page music 10 dB below story music; high pitches tamed (high layers an octave down, bright overtones off, page low-passed at 2.5 kHz, all at 6 kHz). Ducks 8 dB under speech; story music about 15 dB and page music about 31 dB below the narration while it speaks. Andreas found the page's high pitches annoying and the slow ambient "study" bed "not right": keep this sound.
+- Day One mix (for reference): voice 0 dB, music -8, foley -11, final -14 LUFS. Sound is synthesised (`core/audio/sfx.py`, `sampler.py`, `tools/mix.py`), with silence before key moments such as the green tick stamp. No third-party recordings.
 - Narration style: short plain sentences for engineers, one idea per line, numbers spelled the way they are heard, same British voice every episode.
 
 ## Final assembly (once an episode is finalised)
@@ -116,4 +117,4 @@ Order: opening, main (faded), closing, credits (3 s). Notes:
 - Hold the poster and final title long enough that the end wipe does not cut them off.
 
 ## Per-scene build (Day 2 onward)
-Each scene is built and validated on its own: `sh day-two/tools/scene.sh s01` voices the scene (`tools/spec.py`, `build_scene.py`), renders `toon/` with `scene=s01`, and muxes `out/s01.mp4` (about -14 LUFS, ends with the 2 s gap). No music per scene; music and the final join (with the opening, closing, fades and credits) come at the end.
+Each scene is built and validated on its own: `sh day-two/tools/scene.sh s01` voices the scene (`tools/spec.py`, `build_scene.py`), renders `toon/` with `scene=s01`, and muxes `out/s01.mp4` (about -14 LUFS, ends with the 2 s gap). No music per scene; music (`tools/score.py`) and the final join (with the opening, closing, fades and credits) come at the end.
