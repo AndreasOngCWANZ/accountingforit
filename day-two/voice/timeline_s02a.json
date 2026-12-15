@@ -1,0 +1,378 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 2.377,
+   "pieces": [
+    {
+     "text": "Let's hire a new staff.",
+     "disp": "Let's hire a new staff.",
+     "t0": 1.0,
+     "t1": 2.377
+    }
+   ],
+   "words": [
+    [
+     "Let's",
+     1.0,
+     1.271
+    ],
+    [
+     "hire",
+     1.271,
+     1.542
+    ],
+    [
+     "a",
+     1.542,
+     1.677
+    ],
+    [
+     "new",
+     1.677,
+     1.903
+    ],
+    [
+     "staff.",
+     1.903,
+     2.292
+    ]
+   ]
+  },
+  {
+   "id": "v1",
+   "t0": 4.077,
+   "t1": 15.464,
+   "pieces": [
+    {
+     "text": "June puts up a vacancy sign.",
+     "disp": "June puts up a vacancy sign.",
+     "t0": 4.077,
+     "t1": 6.079
+    },
+    {
+     "text": "A carpenter wanted.",
+     "disp": "A carpenter wanted.",
+     "t0": 6.679,
+     "t1": 7.989
+    },
+    {
+     "text": "Five hundred dollars a month,",
+     "disp": "$500 a month,",
+     "t0": 8.489,
+     "t1": 10.228
+    },
+    {
+     "text": "plus sixty dollars of superannuation.",
+     "disp": "plus $60 of superannuation.",
+     "t0": 10.528,
+     "t1": 12.899
+    },
+    {
+     "text": "Work till you drop, onto a stool.",
+     "disp": "Work till you drop, onto a stool.",
+     "t0": 13.599,
+     "t1": 15.464
+    }
+   ],
+   "words": [
+    [
+     "June",
+     4.077,
+     4.398
+    ],
+    [
+     "puts",
+     4.398,
+     4.718
+    ],
+    [
+     "up",
+     4.718,
+     4.931
+    ],
+    [
+     "a",
+     4.931,
+     5.091
+    ],
+    [
+     "vacancy",
+     5.091,
+     5.572
+    ],
+    [
+     "sign.",
+     5.572,
+     5.988
+    ],
+    [
+     "A",
+     6.679,
+     6.833
+    ],
+    [
+     "carpenter",
+     6.833,
+     7.398
+    ],
+    [
+     "wanted.",
+     7.398,
+     7.883
+    ],
+    [
+     "Five",
+     8.489,
+     8.779
+    ],
+    [
+     "hundred",
+     8.779,
+     9.214
+    ],
+    [
+     "dollars",
+     9.214,
+     9.648
+    ],
+    [
+     "a",
+     9.648,
+     9.793
+    ],
+    [
+     "month,",
+     9.793,
+     10.149
+    ],
+    [
+     "plus",
+     10.528,
+     10.84
+    ],
+    [
+     "sixty",
+     10.84,
+     11.205
+    ],
+    [
+     "dollars",
+     11.205,
+     11.674
+    ],
+    [
+     "of",
+     11.674,
+     11.882
+    ],
+    [
+     "superannuation.",
+     11.882,
+     12.716
+    ],
+    [
+     "Work",
+     13.599,
+     13.85
+    ],
+    [
+     "till",
+     13.85,
+     14.102
+    ],
+    [
+     "you",
+     14.102,
+     14.311
+    ],
+    [
+     "drop,",
+     14.311,
+     14.586
+    ],
+    [
+     "onto",
+     14.647,
+     14.898
+    ],
+    [
+     "a",
+     14.898,
+     15.024
+    ],
+    [
+     "stool.",
+     15.024,
+     15.385
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "t0": 17.264,
+   "t1": 23.566,
+   "pieces": [
+    {
+     "text": "A carpenter arrives.",
+     "disp": "A carpenter arrives.",
+     "t0": 17.264,
+     "t1": 18.607
+    },
+    {
+     "text": "June shakes his hand,",
+     "disp": "June shakes his hand,",
+     "t0": 19.207,
+     "t1": 20.591
+    },
+    {
+     "text": "and pays him five hundred dollars, up front.",
+     "disp": "and pays him $500, up front.",
+     "t0": 20.941,
+     "t1": 23.566
+    }
+   ],
+   "words": [
+    [
+     "A",
+     17.264,
+     17.416
+    ],
+    [
+     "carpenter",
+     17.416,
+     17.974
+    ],
+    [
+     "arrives.",
+     17.974,
+     18.493
+    ],
+    [
+     "June",
+     19.207,
+     19.515
+    ],
+    [
+     "shakes",
+     19.515,
+     19.925
+    ],
+    [
+     "his",
+     19.925,
+     20.181
+    ],
+    [
+     "hand,",
+     20.181,
+     20.518
+    ],
+    [
+     "and",
+     20.941,
+     21.174
+    ],
+    [
+     "pays",
+     21.174,
+     21.452
+    ],
+    [
+     "him",
+     21.452,
+     21.685
+    ],
+    [
+     "five",
+     21.685,
+     21.963
+    ],
+    [
+     "hundred",
+     21.963,
+     22.381
+    ],
+    [
+     "dollars,",
+     22.381,
+     22.8
+    ],
+    [
+     "up",
+     22.892,
+     23.078
+    ],
+    [
+     "front.",
+     23.078,
+     23.478
+    ]
+   ]
+  },
+  {
+   "id": "h2",
+   "t0": 24.966,
+   "t1": 28.243,
+   "pieces": [
+    {
+     "text": "The superannuation is owed, and will be paid later.",
+     "disp": "The superannuation is owed, and will be paid later.",
+     "t0": 24.966,
+     "t1": 28.243
+    }
+   ],
+   "words": [
+    [
+     "The",
+     24.966,
+     25.22
+    ],
+    [
+     "superannuation",
+     25.22,
+     26.033
+    ],
+    [
+     "is",
+     26.033,
+     26.236
+    ],
+    [
+     "owed,",
+     26.236,
+     26.569
+    ],
+    [
+     "and",
+     26.642,
+     26.896
+    ],
+    [
+     "will",
+     26.896,
+     27.201
+    ],
+    [
+     "be",
+     27.201,
+     27.404
+    ],
+    [
+     "paid",
+     27.404,
+     27.709
+    ],
+    [
+     "later.",
+     27.709,
+     28.147
+    ]
+   ]
+  }
+ ],
+ "end": 30.843,
+ "speed": 0.88,
+ "scene": "s02a"
+}

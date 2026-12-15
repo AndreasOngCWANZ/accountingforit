@@ -9,4 +9,5 @@ canvas{display:block}
 <body><canvas id="c" width="1920" height="1080"></canvas>
 <script src="engine.js"></script>
 <script>document.write('<script src="film_'+(new URLSearchParams(location.search).get('scene')||'s02b')+'.js"><\/script>')</script>
+<script>if(new URLSearchParams(location.search).get('flow'))document.write('<script src="flow.js"><\/script>')</script>
 </body></html>

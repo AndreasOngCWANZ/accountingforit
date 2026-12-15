@@ -1,0 +1,847 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 4.663,
+   "pieces": [
+    {
+     "text": "It's the end of the month. June sits down to review her books.",
+     "disp": "It's the end of the month. June sits down to review her books.",
+     "t0": 1.0,
+     "t1": 4.663
+    }
+   ],
+   "words": [
+    [
+     "It's",
+     1.0,
+     1.229
+    ],
+    [
+     "the",
+     1.229,
+     1.458
+    ],
+    [
+     "end",
+     1.458,
+     1.687
+    ],
+    [
+     "of",
+     1.687,
+     1.87
+    ],
+    [
+     "the",
+     1.87,
+     2.099
+    ],
+    [
+     "month.",
+     2.099,
+     2.493
+    ],
+    [
+     "June",
+     2.58,
+     2.854
+    ],
+    [
+     "sits",
+     2.854,
+     3.129
+    ],
+    [
+     "down",
+     3.129,
+     3.404
+    ],
+    [
+     "to",
+     3.404,
+     3.587
+    ],
+    [
+     "review",
+     3.587,
+     3.953
+    ],
+    [
+     "her",
+     3.953,
+     4.182
+    ],
+    [
+     "books.",
+     4.182,
+     4.577
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "t0": 6.263,
+   "t1": 13.231,
+   "pieces": [
+    {
+     "text": "All month, every entry went straight into her accounts.",
+     "disp": "All month, every entry went straight into her accounts.",
+     "t0": 6.263,
+     "t1": 9.286
+    },
+    {
+     "text": "Twenty accounts. Together, they are the general ledger.",
+     "disp": "Twenty accounts. Together, they are the general ledger.",
+     "t0": 9.786,
+     "t1": 13.231
+    }
+   ],
+   "words": [
+    [
+     "All",
+     6.263,
+     6.484
+    ],
+    [
+     "month,",
+     6.484,
+     6.809
+    ],
+    [
+     "every",
+     6.881,
+     7.19
+    ],
+    [
+     "entry",
+     7.19,
+     7.499
+    ],
+    [
+     "went",
+     7.499,
+     7.764
+    ],
+    [
+     "straight",
+     7.764,
+     8.205
+    ],
+    [
+     "into",
+     8.205,
+     8.47
+    ],
+    [
+     "her",
+     8.47,
+     8.691
+    ],
+    [
+     "accounts.",
+     8.691,
+     9.179
+    ],
+    [
+     "Twenty",
+     9.786,
+     10.18
+    ],
+    [
+     "accounts.",
+     10.18,
+     10.725
+    ],
+    [
+     "Together,",
+     10.844,
+     11.329
+    ],
+    [
+     "they",
+     11.435,
+     11.73
+    ],
+    [
+     "are",
+     11.73,
+     11.976
+    ],
+    [
+     "the",
+     11.976,
+     12.222
+    ],
+    [
+     "general",
+     12.222,
+     12.665
+    ],
+    [
+     "ledger.",
+     12.665,
+     13.129
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "t0": 14.831,
+   "t1": 28.421,
+   "pieces": [
+    {
+     "text": "First, she checks that every entry has a paper behind it.",
+     "disp": "First, she checks that every entry has a paper behind it.",
+     "t0": 14.831,
+     "t1": 18.302
+    },
+    {
+     "text": "Payslips, invoices, receipts, and the bank statement.",
+     "disp": "Payslips, invoices, receipts, and the bank statement.",
+     "t0": 18.802,
+     "t1": 22.106
+    },
+    {
+     "text": "For things with no outside paper, like depreciation, she keeps her own working papers.",
+     "disp": "For things with no outside paper, like depreciation, she keeps her own working papers.",
+     "t0": 22.606,
+     "t1": 28.421
+    }
+   ],
+   "words": [
+    [
+     "First,",
+     14.831,
+     15.184
+    ],
+    [
+     "she",
+     15.262,
+     15.501
+    ],
+    [
+     "checks",
+     15.501,
+     15.884
+    ],
+    [
+     "that",
+     15.884,
+     16.172
+    ],
+    [
+     "every",
+     16.172,
+     16.507
+    ],
+    [
+     "entry",
+     16.507,
+     16.842
+    ],
+    [
+     "has",
+     16.842,
+     17.081
+    ],
+    [
+     "a",
+     17.081,
+     17.225
+    ],
+    [
+     "paper",
+     17.225,
+     17.56
+    ],
+    [
+     "behind",
+     17.56,
+     17.943
+    ],
+    [
+     "it.",
+     17.943,
+     18.238
+    ],
+    [
+     "Payslips,",
+     18.802,
+     19.291
+    ],
+    [
+     "invoices,",
+     19.398,
+     19.887
+    ],
+    [
+     "receipts,",
+     19.995,
+     20.483
+    ],
+    [
+     "and",
+     20.591,
+     20.839
+    ],
+    [
+     "the",
+     20.839,
+     21.087
+    ],
+    [
+     "bank",
+     21.087,
+     21.385
+    ],
+    [
+     "statement.",
+     21.385,
+     21.976
+    ],
+    [
+     "For",
+     22.606,
+     22.881
+    ],
+    [
+     "things",
+     22.881,
+     23.322
+    ],
+    [
+     "with",
+     23.322,
+     23.653
+    ],
+    [
+     "no",
+     23.653,
+     23.873
+    ],
+    [
+     "outside",
+     23.873,
+     24.37
+    ],
+    [
+     "paper,",
+     24.37,
+     24.776
+    ],
+    [
+     "like",
+     24.866,
+     25.196
+    ],
+    [
+     "depreciation,",
+     25.196,
+     25.92
+    ],
+    [
+     "she",
+     26.078,
+     26.354
+    ],
+    [
+     "keeps",
+     26.354,
+     26.74
+    ],
+    [
+     "her",
+     26.74,
+     27.016
+    ],
+    [
+     "own",
+     27.016,
+     27.291
+    ],
+    [
+     "working",
+     27.291,
+     27.787
+    ],
+    [
+     "papers.",
+     27.787,
+     28.307
+    ]
+   ]
+  },
+  {
+   "id": "i1",
+   "t0": 30.021,
+   "t1": 47.034,
+   "pieces": [
+    {
+     "text": "Two papers matter most.",
+     "disp": "Two papers matter most.",
+     "t0": 30.021,
+     "t1": 31.574
+    },
+    {
+     "text": "The machine's tax invoice: ten thousand dollars, plus one thousand GST.",
+     "disp": "The machine's tax invoice: $10,000, plus $1,000 GST.",
+     "t0": 32.074,
+     "t1": 37.099
+    },
+    {
+     "text": "And the loan agreement from the Bank of Promises: eleven thousand, at three percent, interest only.",
+     "disp": "And the loan agreement from the Bank of Promises: $11,000, at 3%, interest only.",
+     "t0": 37.599,
+     "t1": 43.972
+    },
+    {
+     "text": "She files them all as supporting documents.",
+     "disp": "She files them all as supporting documents.",
+     "t0": 44.472,
+     "t1": 47.034
+    }
+   ],
+   "words": [
+    [
+     "Two",
+     30.021,
+     30.276
+    ],
+    [
+     "papers",
+     30.276,
+     30.683
+    ],
+    [
+     "matter",
+     30.683,
+     31.09
+    ],
+    [
+     "most.",
+     31.09,
+     31.487
+    ],
+    [
+     "The",
+     32.074,
+     32.359
+    ],
+    [
+     "machine's",
+     32.359,
+     32.93
+    ],
+    [
+     "tax",
+     32.93,
+     33.216
+    ],
+    [
+     "invoice:",
+     33.216,
+     33.801
+    ],
+    [
+     "ten",
+     33.93,
+     34.215
+    ],
+    [
+     "thousand",
+     34.215,
+     34.786
+    ],
+    [
+     "dollars,",
+     34.786,
+     35.301
+    ],
+    [
+     "plus",
+     35.414,
+     35.757
+    ],
+    [
+     "one",
+     35.757,
+     36.043
+    ],
+    [
+     "thousand",
+     36.043,
+     36.614
+    ],
+    [
+     "GST.",
+     36.614,
+     37.012
+    ],
+    [
+     "And",
+     37.599,
+     37.858
+    ],
+    [
+     "the",
+     37.858,
+     38.117
+    ],
+    [
+     "loan",
+     38.117,
+     38.428
+    ],
+    [
+     "agreement",
+     38.428,
+     38.998
+    ],
+    [
+     "from",
+     38.998,
+     39.309
+    ],
+    [
+     "the",
+     39.309,
+     39.568
+    ],
+    [
+     "Bank",
+     39.568,
+     39.879
+    ],
+    [
+     "of",
+     39.879,
+     40.086
+    ],
+    [
+     "Promises:",
+     40.086,
+     40.66
+    ],
+    [
+     "eleven",
+     40.786,
+     41.2
+    ],
+    [
+     "thousand,",
+     41.2,
+     41.71
+    ],
+    [
+     "at",
+     41.822,
+     42.029
+    ],
+    [
+     "three",
+     42.029,
+     42.392
+    ],
+    [
+     "percent,",
+     42.392,
+     42.859
+    ],
+    [
+     "interest",
+     42.962,
+     43.48
+    ],
+    [
+     "only.",
+     43.48,
+     43.884
+    ],
+    [
+     "She",
+     44.472,
+     44.712
+    ],
+    [
+     "files",
+     44.712,
+     45.047
+    ],
+    [
+     "them",
+     45.047,
+     45.334
+    ],
+    [
+     "all",
+     45.334,
+     45.574
+    ],
+    [
+     "as",
+     45.574,
+     45.765
+    ],
+    [
+     "supporting",
+     45.765,
+     46.34
+    ],
+    [
+     "documents.",
+     46.34,
+     46.909
+    ]
+   ]
+  },
+  {
+   "id": "m1",
+   "t0": 48.634,
+   "t1": 65.45,
+   "pieces": [
+    {
+     "text": "Then she follows her cash.",
+     "disp": "Then she follows her cash.",
+     "t0": 48.634,
+     "t1": 50.108
+    },
+    {
+     "text": "It started at one hundred thousand dollars.",
+     "disp": "It started at $100,000.",
+     "t0": 50.508,
+     "t1": 52.942
+    },
+    {
+     "text": "Wages, training, wood, power, rent, supplies, and loan interest went out.",
+     "disp": "Wages, training, wood, power, rent, supplies, and loan interest went out.",
+     "t0": 53.342,
+     "t1": 58.07
+    },
+    {
+     "text": "The deposit interest came in: two hundred.",
+     "disp": "The deposit interest came in: $200.",
+     "t0": 58.57,
+     "t1": 61.127
+    },
+    {
+     "text": "Cash ends at ninety nine thousand, one hundred and twenty two.",
+     "disp": "Cash ends at $99,122.",
+     "t0": 61.527,
+     "t1": 65.45
+    }
+   ],
+   "words": [
+    [
+     "Then",
+     48.634,
+     48.891
+    ],
+    [
+     "she",
+     48.891,
+     49.104
+    ],
+    [
+     "follows",
+     49.104,
+     49.488
+    ],
+    [
+     "her",
+     49.488,
+     49.702
+    ],
+    [
+     "cash.",
+     49.702,
+     50.035
+    ],
+    [
+     "It",
+     50.508,
+     50.69
+    ],
+    [
+     "started",
+     50.69,
+     51.099
+    ],
+    [
+     "at",
+     51.099,
+     51.281
+    ],
+    [
+     "one",
+     51.281,
+     51.509
+    ],
+    [
+     "hundred",
+     51.509,
+     51.918
+    ],
+    [
+     "thousand",
+     51.918,
+     52.373
+    ],
+    [
+     "dollars.",
+     52.373,
+     52.84
+    ],
+    [
+     "Wages,",
+     53.342,
+     53.715
+    ],
+    [
+     "training,",
+     53.797,
+     54.295
+    ],
+    [
+     "wood,",
+     54.404,
+     54.735
+    ],
+    [
+     "power,",
+     54.808,
+     55.181
+    ],
+    [
+     "rent,",
+     55.263,
+     55.595
+    ],
+    [
+     "supplies,",
+     55.668,
+     56.165
+    ],
+    [
+     "and",
+     56.275,
+     56.527
+    ],
+    [
+     "loan",
+     56.527,
+     56.831
+    ],
+    [
+     "interest",
+     56.831,
+     57.336
+    ],
+    [
+     "went",
+     57.336,
+     57.64
+    ],
+    [
+     "out.",
+     57.64,
+     57.992
+    ],
+    [
+     "The",
+     58.57,
+     58.802
+    ],
+    [
+     "deposit",
+     58.802,
+     59.221
+    ],
+    [
+     "interest",
+     59.221,
+     59.686
+    ],
+    [
+     "came",
+     59.686,
+     59.965
+    ],
+    [
+     "in:",
+     59.965,
+     60.251
+    ],
+    [
+     "two",
+     60.314,
+     60.546
+    ],
+    [
+     "hundred.",
+     60.546,
+     61.023
+    ],
+    [
+     "Cash",
+     61.527,
+     61.831
+    ],
+    [
+     "ends",
+     61.831,
+     62.135
+    ],
+    [
+     "at",
+     62.135,
+     62.337
+    ],
+    [
+     "ninety",
+     62.337,
+     62.742
+    ],
+    [
+     "nine",
+     62.742,
+     63.046
+    ],
+    [
+     "thousand,",
+     63.046,
+     63.544
+    ],
+    [
+     "one",
+     63.653,
+     63.906
+    ],
+    [
+     "hundred",
+     63.906,
+     64.362
+    ],
+    [
+     "and",
+     64.362,
+     64.615
+    ],
+    [
+     "twenty",
+     64.615,
+     65.019
+    ],
+    [
+     "two.",
+     65.019,
+     65.372
+    ]
+   ]
+  }
+ ],
+ "end": 68.05,
+ "speed": 0.88,
+ "scene": "s11a"
+}

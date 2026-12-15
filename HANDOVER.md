@@ -1,5 +1,7 @@
 # Handover: Amazing Stools (Accounting for IT)
 
+> Historical note (2026-12-12). `CLAUDE.md` is now the current guide (af_heart voice, cloud tools, monthly episodes, assembly, YouTube); where this note differs, `CLAUDE.md` wins.
+
 Date: 2026-12-12. Read `CLAUDE.md` first (the working rules, accounting conventions, film method), then `SERIES.md` (series bible), then `day-two/NUMBERS.md` and `day-two/SCRIPT.md`.
 
 ## What this is
@@ -13,11 +15,12 @@ A series of short animated videos teaching accounting (later audit) to software 
 | Episode 2 `day-two/` | In progress, scene by scene |
 | Day 2 scene 1 (where will the money go) | Approved |
 | Day 2 scene 2 (hire a carpenter: 2A story, 2B books) | Approved |
-| Day 2 scene 3 (training: 3A story, 3B books) | Built, awaiting review. The user said the flow is good |
-| Day 2 scenes 4 to 15 | Not started. The user steers each scene |
+| Day 2 scene 3 (training: 3A story, 3B books) | Approved (user will supply the clip) |
+| Day 2 scene 4 (machine on an $11,000 loan: 4A story, 4B books) | Built 2026-12-12 in a cloud session (Kokoro af_heart, the new narrator; conveyor belts added). **Approved and locked** 2026-12-12 |
+| Day 2 scenes 5 to 15 | Not started. The user steers each scene |
 | Music, opening/closing join, credits, deliverables | Not started (done once the episode is finalised) |
 
-Next step: ask the user for any scene 3 changes and their steer for **scene 4, buying the machine** ($10,000 plus $1,000 GST, 3% loan). Remaining scenes are listed in `day-two/SCRIPT.md`.
+Scenes 1 to 3 were re-voiced with af_heart on 2026-12-12 (clips in `day-two/out/s01.mp4` .. `s03b.mp4`, awaiting a listen). Scene 5 (first wood delivery from Tom's Timber, June's uncle; carpenter named George; commitment note) built 2026-12-12, awaiting review. Scene 6 (rent to Mrs Lee, power from Sparky Power; loss (950), balance sheet 110,110) built 2026-12-12, awaiting review; 5B also still awaits review. Scene 7 (DIY King supplies, sausage sizzle as a personal expense; loss (960), balance sheet 110,100) built 2026-12-12, awaiting review; 5B and 6B also await review. Scene 8 (George's test stools as R&D expenses, then 50 stools; loss (970), balance sheet 110,090) built 2026-12-12, awaiting review. Scene 9 (interest in and out: deposit +200 capitalised, loan interest $28 paid, loan interest-only for now; loss (798), balance sheet 110,262) built 2026-12-12, awaiting review. Scene 10 (depreciation as a month-end adjustment; straight line vs accelerated; loss (965), balance sheet 110,095) built 2026-12-13, awaiting review. Scene 11 (general ledger, all-cash tracker 99,122, first look at the cash flow statement) built 2026-12-14, awaiting review. Scene 12 (trial balance, all 20 accounts, 111,427 each side; a checksum that cannot catch a missing entry) built 2026-12-14, awaiting review. Episode 2 is now July (calendar decision 2026-12-14); all clips re-rendered. Scene 13 (income statement grouped, balance sheet with the loss flowing in, changes in equity reconciling) built 2026-12-14, awaiting review; the balance sheet moved into scene 13. Scene 14 (where did the money go?, the July finale) built 2026-12-14, awaiting review. Stools sell for $30 + GST from August; no price shown in July. Scene 14C (the July 2026 financial statements) built 2026-12-15. Next step: Andreas's review of July, then the final assembly (opening, fades, closing, credits) and deliverables. Never push .mp4 files; deliver clips through the project files folder. Remaining scenes are listed in `day-two/SCRIPT.md`.
 
 ## IMPORTANT: videos are not in git
 `*.mp4` is git-ignored. The repo has the sources, voice wavs, timelines and stills, but **not** the rendered clips (`day-one.mp4`, `day-two/out/scene0*.mp4`, the Bright Rovers opening and closing mp4s). Copy those by hand to the new machine, or re-render:
@@ -44,7 +47,7 @@ Per scene, from `day-two/`:
 
 ## Decisions the user has made (beyond CLAUDE.md)
 - Styles stay Sketchnote (page) and Mid-century Cartoon (story); do not switch.
-- Voice `bm_george`, en-gb, speed 0.88, slow.
+- Voice: Kokoro `af_heart` (en-us, speed 0.88) from Day 2 scene 4 on; earlier scenes used `bm_george`, en-gb, speed 0.88.
 - The carpenter is a stocky dwarf (cap, ginger beard, apron, hammer). Approved.
 - Scene 3 machine: "Universal Stool Maker", conveyor belt in on the left, tall box with a Star Trek style panel, belt out on the right; he loads wood, a stool comes out, he sits on it and smiles, then the camera zooms in and cuts to the books.
 - The money tracker appears at scene 11 (journal to general ledger), not before.
@@ -57,7 +60,7 @@ Per scene, from `day-two/`:
 - Scene 3B: the "The entry balances" caption sits over the journal's total row, and the balance sheet ribbon overlaps the edge of the box above. Accepted for now; a re-render fixes it.
 - Scene 3A: the seated carpenter's lap looks slightly odd; accepted.
 - 2A and 2B each include their own 2 s end gap, so the join inside scene 2 may need trimming at assembly.
-- Day 2 totals to check at the end: net loss (962), balance sheet 109,098, trial balance 110,427 each side. Scene 3 running numbers: loss (710), equity 99,290, balance sheet 99,350.
+- Day 2 totals to check at the end: net loss (965), balance sheet 110,095, trial balance 111,427 each side (after the $11,000 loan). Scene 3 running numbers: loss (710), equity 99,290, balance sheet 99,350.
 
 ## Final assembly (when Day 2 is finalised)
 Opening (17 s), main video with 1 s fade in and out, closing (16 s, convert audio to 48 kHz stereo), credits card (3 s, from `CREDITS.txt`), output `day-two-final.mp4` at -14 LUFS. Details in CLAUDE.md. Deliverables list: film, `poster.jpg`, `youtube-cover.jpg` (1280x720), `subtitles_en.srt`, `CREDITS.txt`, `youtube.txt`, `TREATMENT.md`, `build.sh`.

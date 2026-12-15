@@ -1,0 +1,182 @@
+[
+ {
+  "t0": 0.65,
+  "t1": 2.29,
+  "text": "Debit and credit."
+ },
+ {
+  "t0": 2.01,
+  "t1": 4.9,
+  "text": "Two words every accountant lives by,"
+ },
+ {
+  "t0": 4.57,
+  "t1": 6.88,
+  "text": "and every engineer misreads."
+ },
+ {
+  "t0": 9.04,
+  "t1": 10.58,
+  "text": "Start with the problem."
+ },
+ {
+  "t0": 10.73,
+  "t1": 14,
+  "text": "Medieval Italian merchants traded goods on credit,"
+ },
+ {
+  "t0": 14.04,
+  "t1": 15.79,
+  "text": "but kept one list of money in,"
+ },
+ {
+  "t0": 15.83,
+  "t1": 16.81,
+  "text": "and money out."
+ },
+ {
+  "t0": 16.85,
+  "t1": 18.76,
+  "text": "They could not see what they owned,"
+ },
+ {
+  "t0": 18.8,
+  "t1": 21.52,
+  "text": "what they owed, or what was left in stock."
+ },
+ {
+  "t0": 21.77,
+  "t1": 24.14,
+  "text": "A mistake could hide in plain sight."
+ },
+ {
+  "t0": 24.33,
+  "t1": 26.5,
+  "text": "So they wrote every event twice:"
+ },
+ {
+  "t0": 27.04,
+  "t1": 28.49,
+  "text": "where the value went,"
+ },
+ {
+  "t0": 28.7,
+  "t1": 29.95,
+  "text": "and where it came from."
+ },
+ {
+  "t0": 29.99,
+  "t1": 31.62,
+  "text": "If the two sides disagree,"
+ },
+ {
+  "t0": 31.66,
+  "t1": 33.19,
+  "text": "something is wrong."
+ },
+ {
+  "t0": 33.84,
+  "t1": 36.51,
+  "text": "Double entry is a checksum for money."
+ },
+ {
+  "t0": 36.9,
+  "t1": 38.64,
+  "text": "That is all the words mean."
+ },
+ {
+  "t0": 38.86,
+  "t1": 40.76,
+  "text": "Debit is the left column."
+ },
+ {
+  "t0": 41.11,
+  "t1": 42.52,
+  "text": "Credit is the right."
+ },
+ {
+  "t0": 42.56,
+  "t1": 45.98,
+  "text": "Not good, not bad. Just left, and right."
+ },
+ {
+  "t0": 46.57,
+  "t1": 48.79,
+  "text": "Pay a hundred dollars for hosting."
+ },
+ {
+  "t0": 49.65,
+  "t1": 52.38,
+  "text": "The expense goes up, on the left."
+ },
+ {
+  "t0": 52.42,
+  "t1": 54.4,
+  "text": "Cash goes down, on the right."
+ },
+ {
+  "t0": 54.84,
+  "t1": 56.65,
+  "text": "Debits equal credits."
+ },
+ {
+  "t0": 57.18,
+  "t1": 58.65,
+  "text": "Why left and right?"
+ },
+ {
+  "t0": 58.89,
+  "t1": 60.82,
+  "text": "The books follow one equation:"
+ },
+ {
+  "t0": 60.86,
+  "t1": 63.41,
+  "text": "assets equal liabilities plus equity."
+ },
+ {
+  "t0": 63.45,
+  "t1": 65.53,
+  "text": "Move everything to one side,"
+ },
+ {
+  "t0": 65.86,
+  "t1": 67.46,
+  "text": "and it sums to zero."
+ },
+ {
+  "t0": 68.54,
+  "t1": 71.24,
+  "text": "So software stores debits as positive,"
+ },
+ {
+  "t0": 71.72,
+  "t1": 73.41,
+  "text": "and credits as negative."
+ },
+ {
+  "t0": 73.45,
+  "t1": 75.34,
+  "text": "Every entry nets to zero,"
+ },
+ {
+  "t0": 75.87,
+  "t1": 77.82,
+  "text": "and so does the whole ledger."
+ },
+ {
+  "t0": 78.51,
+  "t1": 81.56,
+  "text": "It is a convention, like endianness."
+ },
+ {
+  "t0": 82.28,
+  "t1": 84.78,
+  "text": "Pick a side, agree on it,"
+ },
+ {
+  "t0": 84.9,
+  "t1": 86.79,
+  "text": "and the sums check themselves."
+ }
+]

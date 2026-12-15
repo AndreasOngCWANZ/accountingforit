@@ -3,3 +3,14 @@ node_modules/
 .venv/
 __pycache__/
 .claude/settings.local.json
+
+# story-craft-studio skill: licensed Pip Decks text for personal use only; this repo is public, so keep it out of git
+.claude/skills/story-craft-studio/
+
+# Reusable channel openings (Andreas asked to keep these in git)
+!bright-rovers-opening-v2/silent-opening.mp4
+!bright-rovers-opening-v2/audio-opening.mp4
+!neon-opening/neon-opening-audio.mp4
+!neon-opening/neon-opening-silent.mp4
+!closing-toon/closing-audio.mp4
+!closing-toon/closing-silent.mp4

@@ -2,12 +2,13 @@
 Usage: build_voice.py [speed]. Word times are estimated (Whisper cannot be downloaded here), same method as Episode 0."""
 import json, os, re, subprocess, sys, numpy as np, soundfile as sf
 sys.path.insert(0, os.path.dirname(__file__)); from spec import SPEC
-LIB = os.path.expanduser('~/lemo-opuscar'); ROOT = 'C:/Mono/anime/day-one/'
+LIB = os.environ.get('LIB') or os.path.expanduser('~/lemo-opuscar'); ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 SP = float(sys.argv[1]) if len(sys.argv) > 1 else .88
-V = 'bm_george'; tmp = ROOT + 'voice/pieces/'; os.makedirs(tmp, exist_ok=True)
-pieces = [{'id': f'{i}_{k}', 'text': t, 'voice': V, 'speed': SP, 'lang': 'en-gb'} for i, _, _, P in SPEC for k, (t, _, _) in enumerate(P)]
+V = os.environ.get('VOICE', 'af_heart'); LANG = 'en-gb' if V[:1] == 'b' else 'en-us'; tmp = ROOT + 'voice/pieces/'; os.makedirs(tmp, exist_ok=True)
+pieces = [{'id': f'{i}_{k}', 'text': t, 'voice': V, 'speed': SP, 'lang': LANG} for i, _, _, P in SPEC for k, (t, _, _) in enumerate(P)]
 json.dump(pieces, open(tmp + 'lines.json', 'w'))
-subprocess.run([LIB + '/.venv/Scripts/python.exe', LIB + '/core/tts/tts.py', tmp + 'lines.json', tmp], check=True, capture_output=True)
+PYV = LIB + ('/.venv/Scripts/python.exe' if os.name == 'nt' else '/.venv/bin/python')
+subprocess.run([PYV, LIB + '/core/tts/tts.py', tmp + 'lines.json', tmp], check=True, capture_output=True)
 SR = 24000; audio = []; t = 0.0; lines = []; acts = {}
 for lid, act, lead, P in SPEC:
     t += lead; l0 = t; ps = []; ws = []

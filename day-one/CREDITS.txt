@@ -8,7 +8,7 @@ Fonts (all SIL Open Font License 1.1; licence texts in page/fonts and toon/fonts
 - Alfa Slab One, Jost, Oleo Script (cartoon titles, captions and documents)
 
 Voice
-- Kokoro TTS (voice bm_george, British English), via kokoro-onnx. Apache-2.0.
+- Kokoro TTS (voice af_heart, American English), via kokoro-onnx. Apache-2.0.
 
 Music and sound
 - Synthesised in tools/mix.py (marimba, vibraphone, bass, glockenspiel, brushes, foley). No samples or third-party recordings.

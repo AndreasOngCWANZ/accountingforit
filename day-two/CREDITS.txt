@@ -1,0 +1,16 @@
+Amazing Stools, Episode 2: "July". Third-party assets and their licences.
+
+Engines and drawing code
+- Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar): the Sketchnote engine (page/engine.js, page/glyphs.json) and the Mid-century Cartoon engine (toon/engine/toon.js, chars.js, icons.js, adapted into people.js), render, TTS, sfx and mux tools. See that repository's LICENSE.
+
+Fonts (all SIL Open Font License 1.1; licence texts in page/fonts and toon/fonts)
+- Kalam Bold, Patrick Hand (hand lettering on the page)
+- Alfa Slab One, Jost, Oleo Script (cartoon titles, captions and documents)
+
+Voice
+- Kokoro TTS (voice af_heart, American English), via kokoro-onnx. Apache-2.0.
+
+Music and sound
+- Synthesised in tools/score.py and the scene tools (vibraphone, walking bass, brushes, marimba, pizzicato, kalimba, glockenspiel, foley). No samples or third-party recordings.
+
+Characters, the carpenter George, Tom's Timber, the bank "Bank of Promises" and all documents are fictional. Amazing Stools Limited is a fictional company.

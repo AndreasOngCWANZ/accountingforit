@@ -1,0 +1,16 @@
+Amazing Stools, Episode 0: "Debit and Credit". Third-party assets and their licences.
+
+Engines and drawing code
+- Lemo-Opuscar library (github.com/lemomo-ai/lemo-opuscar): the Whiteboard Explainer engine (board/engine/wb.js) and the Mid-century Cartoon engine (intro/engine/toon.js, chars.js, icons.js), render, TTS, sfx and mux tools. See that repository's LICENSE.
+
+Fonts (all SIL Open Font License 1.1; licence texts in board/fonts and intro/fonts)
+- Architects Daughter (subtitles on the board), EMS Tech (single-line marker lettering)
+- Alfa Slab One, Jost, Oleo Script (cartoon titles and captions)
+
+Voice
+- Kokoro TTS (voice af_heart, American English), via kokoro-onnx. Apache-2.0.
+
+Music and sound
+- Synthesised in mix.py (walking bass, vibraphone, marimba, glockenspiel, brushes, marker, magnet and eraser foley). No samples or third-party recordings.
+
+Characters and events are fictional. Amazing Stools Limited is a fictional company.

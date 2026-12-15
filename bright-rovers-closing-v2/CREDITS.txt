@@ -1,0 +1,5 @@
+Bright Rovers closing v2 (16 s): Art Deco style from the Lemo-Opuscar library (see its LICENSE); drawing is code in main.js.
+Logo: logo.webp, Bright Rovers (owner's own artwork).
+Narration: reused from bright-rovers-closing (Kokoro TTS, voice bm_george, en-gb).
+Fonts: Limelight and Josefin Sans, SIL Open Font License 1.1 (fonts/OFL-*.txt).
+Sound: all other sound synthesised in mix.py; no recordings, samples or music libraries.

@@ -1,0 +1,5 @@
+Channel closing (Mid-century Cartoon), 11.5 s
+Style: Mid-century Cartoon from the Lemo-Opuscar library; engine and June from day-two/toon/engine.
+Voice: Kokoro TTS, af_heart, en-us, speed 0.88 (narration timing estimated, not checked by speech-to-text).
+Fonts: Alfa Slab One, Jost, Oleo Script (SIL OFL 1.1, fonts/OFL-*.txt).
+Sound: clicks synthesised in mix.py; no music.

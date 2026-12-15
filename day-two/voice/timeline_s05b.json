@@ -1,0 +1,1083 @@
+{
+ "lines": [
+  {
+   "id": "c1",
+   "t0": 1.4,
+   "t1": 9.04,
+   "pieces": [
+    {
+     "text": "To record it, we need one new account.",
+     "disp": "To record it, we need one new account.",
+     "t0": 1.4,
+     "t1": 3.812
+    },
+    {
+     "text": "Raw materials, for wood waiting to become stools.",
+     "disp": "Raw materials, for wood waiting to become stools.",
+     "t0": 4.312,
+     "t1": 7.408
+    },
+    {
+     "text": "It is an asset.",
+     "disp": "It is an asset.",
+     "t0": 7.908,
+     "t1": 9.04
+    }
+   ],
+   "words": [
+    [
+     "To",
+     1.4,
+     1.591
+    ],
+    [
+     "record",
+     1.591,
+     1.973
+    ],
+    [
+     "it,",
+     1.973,
+     2.208
+    ],
+    [
+     "we",
+     2.26,
+     2.451
+    ],
+    [
+     "need",
+     2.451,
+     2.738
+    ],
+    [
+     "one",
+     2.738,
+     2.976
+    ],
+    [
+     "new",
+     2.976,
+     3.215
+    ],
+    [
+     "account.",
+     3.215,
+     3.705
+    ],
+    [
+     "Raw",
+     4.312,
+     4.564
+    ],
+    [
+     "materials,",
+     4.564,
+     5.101
+    ],
+    [
+     "for",
+     5.218,
+     5.47
+    ],
+    [
+     "wood",
+     5.47,
+     5.772
+    ],
+    [
+     "waiting",
+     5.772,
+     6.225
+    ],
+    [
+     "to",
+     6.225,
+     6.426
+    ],
+    [
+     "become",
+     6.426,
+     6.829
+    ],
+    [
+     "stools.",
+     6.829,
+     7.304
+    ],
+    [
+     "It",
+     7.908,
+     8.109
+    ],
+    [
+     "is",
+     8.109,
+     8.31
+    ],
+    [
+     "an",
+     8.31,
+     8.512
+    ],
+    [
+     "asset.",
+     8.512,
+     8.945
+    ]
+   ]
+  },
+  {
+   "id": "j1",
+   "t0": 10.74,
+   "t1": 25.283,
+   "pieces": [
+    {
+     "text": "Now the journal entry.",
+     "disp": "Now the journal entry.",
+     "t0": 10.74,
+     "t1": 12.204
+    },
+    {
+     "text": "Raw materials go up a hundred, on the left.",
+     "disp": "Raw materials go up $100, on the left.",
+     "t0": 12.704,
+     "t1": 15.444
+    },
+    {
+     "text": "GST receivable goes up ten, on the left too.",
+     "disp": "GST receivable goes up $10, on the left too.",
+     "t0": 15.844,
+     "t1": 19.057
+    },
+    {
+     "text": "The transaction account goes down a hundred and ten, on the right.",
+     "disp": "The transaction account goes down $110, on the right.",
+     "t0": 19.457,
+     "t1": 23.263
+    },
+    {
+     "text": "The entry balances.",
+     "disp": "The entry balances.",
+     "t0": 23.863,
+     "t1": 25.283
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     10.74,
+     10.988
+    ],
+    [
+     "the",
+     10.988,
+     11.237
+    ],
+    [
+     "journal",
+     11.237,
+     11.683
+    ],
+    [
+     "entry.",
+     11.683,
+     12.11
+    ],
+    [
+     "Raw",
+     12.704,
+     12.947
+    ],
+    [
+     "materials",
+     12.947,
+     13.48
+    ],
+    [
+     "go",
+     13.48,
+     13.674
+    ],
+    [
+     "up",
+     13.674,
+     13.868
+    ],
+    [
+     "a",
+     13.868,
+     14.013
+    ],
+    [
+     "hundred,",
+     14.013,
+     14.451
+    ],
+    [
+     "on",
+     14.547,
+     14.741
+    ],
+    [
+     "the",
+     14.741,
+     14.983
+    ],
+    [
+     "left.",
+     14.983,
+     15.361
+    ],
+    [
+     "GST",
+     15.844,
+     16.123
+    ],
+    [
+     "receivable",
+     16.123,
+     16.794
+    ],
+    [
+     "goes",
+     16.794,
+     17.129
+    ],
+    [
+     "up",
+     17.129,
+     17.353
+    ],
+    [
+     "ten,",
+     17.353,
+     17.674
+    ],
+    [
+     "on",
+     17.744,
+     17.968
+    ],
+    [
+     "the",
+     17.968,
+     18.247
+    ],
+    [
+     "left",
+     18.247,
+     18.582
+    ],
+    [
+     "too.",
+     18.582,
+     18.972
+    ],
+    [
+     "The",
+     19.457,
+     19.688
+    ],
+    [
+     "transaction",
+     19.688,
+     20.288
+    ],
+    [
+     "account",
+     20.288,
+     20.703
+    ],
+    [
+     "goes",
+     20.703,
+     20.98
+    ],
+    [
+     "down",
+     20.98,
+     21.257
+    ],
+    [
+     "a",
+     21.257,
+     21.395
+    ],
+    [
+     "hundred",
+     21.395,
+     21.81
+    ],
+    [
+     "and",
+     21.81,
+     22.041
+    ],
+    [
+     "ten,",
+     22.041,
+     22.306
+    ],
+    [
+     "on",
+     22.364,
+     22.548
+    ],
+    [
+     "the",
+     22.548,
+     22.779
+    ],
+    [
+     "right.",
+     22.779,
+     23.176
+    ],
+    [
+     "The",
+     23.863,
+     24.142
+    ],
+    [
+     "entry",
+     24.142,
+     24.531
+    ],
+    [
+     "balances.",
+     24.531,
+     25.148
+    ]
+   ]
+  },
+  {
+   "id": "s1",
+   "t0": 27.183,
+   "t1": 38.602,
+   "pieces": [
+    {
+     "text": "What about the income statement?",
+     "disp": "What about the income statement?",
+     "t0": 27.183,
+     "t1": 28.82
+    },
+    {
+     "text": "Nothing changes.",
+     "disp": "Nothing changes.",
+     "t0": 29.32,
+     "t1": 30.593
+    },
+    {
+     "text": "The wood is not an expense yet. It becomes part of a stool when we use it.",
+     "disp": "The wood is not an expense yet. It becomes part of a stool when we use it.",
+     "t0": 31.093,
+     "t1": 35.7
+    },
+    {
+     "text": "So the loss stays at seven hundred and ten.",
+     "disp": "So the loss stays at $710.",
+     "t0": 36.2,
+     "t1": 38.602
+    }
+   ],
+   "words": [
+    [
+     "What",
+     27.183,
+     27.425
+    ],
+    [
+     "about",
+     27.425,
+     27.708
+    ],
+    [
+     "the",
+     27.708,
+     27.911
+    ],
+    [
+     "income",
+     27.911,
+     28.234
+    ],
+    [
+     "statement?",
+     28.234,
+     28.715
+    ],
+    [
+     "Nothing",
+     29.32,
+     29.853
+    ],
+    [
+     "changes.",
+     29.853,
+     30.46
+    ],
+    [
+     "The",
+     31.093,
+     31.331
+    ],
+    [
+     "wood",
+     31.331,
+     31.615
+    ],
+    [
+     "is",
+     31.615,
+     31.805
+    ],
+    [
+     "not",
+     31.805,
+     32.043
+    ],
+    [
+     "an",
+     32.043,
+     32.233
+    ],
+    [
+     "expense",
+     32.233,
+     32.66
+    ],
+    [
+     "yet.",
+     32.66,
+     32.991
+    ],
+    [
+     "It",
+     33.064,
+     33.254
+    ],
+    [
+     "becomes",
+     33.254,
+     33.681
+    ],
+    [
+     "part",
+     33.681,
+     33.966
+    ],
+    [
+     "of",
+     33.966,
+     34.156
+    ],
+    [
+     "a",
+     34.156,
+     34.299
+    ],
+    [
+     "stool",
+     34.299,
+     34.631
+    ],
+    [
+     "when",
+     34.631,
+     34.916
+    ],
+    [
+     "we",
+     34.916,
+     35.106
+    ],
+    [
+     "use",
+     35.106,
+     35.344
+    ],
+    [
+     "it.",
+     35.344,
+     35.636
+    ],
+    [
+     "So",
+     36.2,
+     36.373
+    ],
+    [
+     "the",
+     36.373,
+     36.59
+    ],
+    [
+     "loss",
+     36.59,
+     36.849
+    ],
+    [
+     "stays",
+     36.849,
+     37.152
+    ],
+    [
+     "at",
+     37.152,
+     37.325
+    ],
+    [
+     "seven",
+     37.325,
+     37.628
+    ],
+    [
+     "hundred",
+     37.628,
+     38.018
+    ],
+    [
+     "and",
+     38.018,
+     38.235
+    ],
+    [
+     "ten.",
+     38.235,
+     38.536
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "t0": 40.502,
+   "t1": 62.595,
+   "pieces": [
+    {
+     "text": "Now the balance sheet.",
+     "disp": "Now the balance sheet.",
+     "t0": 40.502,
+     "t1": 41.752
+    },
+    {
+     "text": "The transaction account falls to thirty nine thousand, two hundred and twenty five.",
+     "disp": "The transaction account falls to $39,225.",
+     "t0": 42.252,
+     "t1": 47.224
+    },
+    {
+     "text": "Raw materials, one hundred. The GST claim grows to one thousand and twenty five.",
+     "disp": "Raw materials, $100. The GST claim grows to $1,025.",
+     "t0": 47.724,
+     "t1": 53.85
+    },
+    {
+     "text": "Cash has turned into wood, so the total does not change.",
+     "disp": "Cash has turned into wood, so the total does not change.",
+     "t0": 54.35,
+     "t1": 57.628
+    },
+    {
+     "text": "Both sides agree: one hundred and ten thousand, three hundred and fifty.",
+     "disp": "Both sides agree: $110,350.",
+     "t0": 58.128,
+     "t1": 62.595
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     40.502,
+     40.714
+    ],
+    [
+     "the",
+     40.714,
+     40.926
+    ],
+    [
+     "balance",
+     40.926,
+     41.307
+    ],
+    [
+     "sheet.",
+     41.307,
+     41.672
+    ],
+    [
+     "The",
+     42.252,
+     42.5
+    ],
+    [
+     "transaction",
+     42.5,
+     43.143
+    ],
+    [
+     "account",
+     43.143,
+     43.588
+    ],
+    [
+     "falls",
+     43.588,
+     43.934
+    ],
+    [
+     "to",
+     43.934,
+     44.132
+    ],
+    [
+     "thirty",
+     44.132,
+     44.528
+    ],
+    [
+     "nine",
+     44.528,
+     44.824
+    ],
+    [
+     "thousand,",
+     44.824,
+     45.311
+    ],
+    [
+     "two",
+     45.418,
+     45.665
+    ],
+    [
+     "hundred",
+     45.665,
+     46.111
+    ],
+    [
+     "and",
+     46.111,
+     46.358
+    ],
+    [
+     "twenty",
+     46.358,
+     46.754
+    ],
+    [
+     "five.",
+     46.754,
+     47.139
+    ],
+    [
+     "Raw",
+     47.724,
+     48.027
+    ],
+    [
+     "materials,",
+     48.027,
+     48.673
+    ],
+    [
+     "one",
+     48.815,
+     49.119
+    ],
+    [
+     "hundred.",
+     49.119,
+     49.74
+    ],
+    [
+     "The",
+     49.877,
+     50.18
+    ],
+    [
+     "GST",
+     50.18,
+     50.483
+    ],
+    [
+     "claim",
+     50.483,
+     50.908
+    ],
+    [
+     "grows",
+     50.908,
+     51.333
+    ],
+    [
+     "to",
+     51.333,
+     51.575
+    ],
+    [
+     "one",
+     51.575,
+     51.879
+    ],
+    [
+     "thousand",
+     51.879,
+     52.485
+    ],
+    [
+     "and",
+     52.485,
+     52.788
+    ],
+    [
+     "twenty",
+     52.788,
+     53.274
+    ],
+    [
+     "five.",
+     53.274,
+     53.746
+    ],
+    [
+     "Cash",
+     54.35,
+     54.625
+    ],
+    [
+     "has",
+     54.625,
+     54.854
+    ],
+    [
+     "turned",
+     54.854,
+     55.221
+    ],
+    [
+     "into",
+     55.221,
+     55.496
+    ],
+    [
+     "wood,",
+     55.496,
+     55.797
+    ],
+    [
+     "so",
+     55.863,
+     56.046
+    ],
+    [
+     "the",
+     56.046,
+     56.276
+    ],
+    [
+     "total",
+     56.276,
+     56.597
+    ],
+    [
+     "does",
+     56.597,
+     56.872
+    ],
+    [
+     "not",
+     56.872,
+     57.101
+    ],
+    [
+     "change.",
+     57.101,
+     57.533
+    ],
+    [
+     "Both",
+     58.128,
+     58.423
+    ],
+    [
+     "sides",
+     58.423,
+     58.766
+    ],
+    [
+     "agree:",
+     58.766,
+     59.189
+    ],
+    [
+     "one",
+     59.282,
+     59.527
+    ],
+    [
+     "hundred",
+     59.527,
+     59.969
+    ],
+    [
+     "and",
+     59.969,
+     60.214
+    ],
+    [
+     "ten",
+     60.214,
+     60.46
+    ],
+    [
+     "thousand,",
+     60.46,
+     60.943
+    ],
+    [
+     "three",
+     61.049,
+     61.392
+    ],
+    [
+     "hundred",
+     61.392,
+     61.834
+    ],
+    [
+     "and",
+     61.834,
+     62.08
+    ],
+    [
+     "fifty.",
+     62.08,
+     62.502
+    ]
+   ]
+  },
+  {
+   "id": "n1",
+   "t0": 64.495,
+   "t1": 79.058,
+   "pieces": [
+    {
+     "text": "One more thing, a note to the financial statements.",
+     "disp": "One more thing, a note to the financial statements.",
+     "t0": 64.495,
+     "t1": 67.568
+    },
+    {
+     "text": "We have agreed to buy nine hundred more kilos: nine hundred dollars, plus GST.",
+     "disp": "We have agreed to buy 900 more kg: $900, plus GST.",
+     "t0": 68.068,
+     "t1": 73.569
+    },
+    {
+     "text": "That is a commitment, not a liability.",
+     "disp": "That is a commitment, not a liability.",
+     "t0": 74.069,
+     "t1": 76.388
+    },
+    {
+     "text": "We owe nothing until the wood arrives.",
+     "disp": "We owe nothing until the wood arrives.",
+     "t0": 76.888,
+     "t1": 79.058
+    }
+   ],
+   "words": [
+    [
+     "One",
+     64.495,
+     64.733
+    ],
+    [
+     "more",
+     64.733,
+     65.019
+    ],
+    [
+     "thing,",
+     65.019,
+     65.371
+    ],
+    [
+     "a",
+     65.448,
+     65.591
+    ],
+    [
+     "note",
+     65.591,
+     65.877
+    ],
+    [
+     "to",
+     65.877,
+     66.067
+    ],
+    [
+     "the",
+     66.067,
+     66.306
+    ],
+    [
+     "financial",
+     66.306,
+     66.83
+    ],
+    [
+     "statements.",
+     66.83,
+     67.435
+    ],
+    [
+     "We",
+     68.068,
+     68.291
+    ],
+    [
+     "have",
+     68.291,
+     68.624
+    ],
+    [
+     "agreed",
+     68.624,
+     69.069
+    ],
+    [
+     "to",
+     69.069,
+     69.291
+    ],
+    [
+     "buy",
+     69.291,
+     69.569
+    ],
+    [
+     "nine",
+     69.569,
+     69.902
+    ],
+    [
+     "hundred",
+     69.902,
+     70.402
+    ],
+    [
+     "more",
+     70.402,
+     70.736
+    ],
+    [
+     "kilos:",
+     70.736,
+     71.214
+    ],
+    [
+     "nine",
+     71.319,
+     71.652
+    ],
+    [
+     "hundred",
+     71.652,
+     72.153
+    ],
+    [
+     "dollars,",
+     72.153,
+     72.654
+    ],
+    [
+     "plus",
+     72.764,
+     73.097
+    ],
+    [
+     "GST.",
+     73.097,
+     73.484
+    ],
+    [
+     "That",
+     74.069,
+     74.351
+    ],
+    [
+     "is",
+     74.351,
+     74.538
+    ],
+    [
+     "a",
+     74.538,
+     74.679
+    ],
+    [
+     "commitment,",
+     74.679,
+     75.216
+    ],
+    [
+     "not",
+     75.334,
+     75.569
+    ],
+    [
+     "a",
+     75.569,
+     75.709
+    ],
+    [
+     "liability.",
+     75.709,
+     76.266
+    ],
+    [
+     "We",
+     76.888,
+     77.067
+    ],
+    [
+     "owe",
+     77.067,
+     77.291
+    ],
+    [
+     "nothing",
+     77.291,
+     77.694
+    ],
+    [
+     "until",
+     77.694,
+     78.007
+    ],
+    [
+     "the",
+     78.007,
+     78.231
+    ],
+    [
+     "wood",
+     78.231,
+     78.499
+    ],
+    [
+     "arrives.",
+     78.499,
+     78.957
+    ]
+   ]
+  }
+ ],
+ "end": 81.658,
+ "speed": 0.88,
+ "scene": "s05b"
+}
