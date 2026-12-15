@@ -7,7 +7,7 @@ sys.path.insert(0, LIB)
 from core.audio.sfx import SR, bp, lp, hp, add, compress, limit
 from core.audio import sampler as S
 from core.audio import sfx
-ROOT = 'C:/Mono/anime/day-one/'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))) + '/'
 TL = json.load(open(ROOT + 'timeline.json')); EVJ = json.load(open(ROOT + 'out/events.json')); EV = EVJ['ev']
 DUR = float(TL['end']); NS = int((DUR + 1) * SR)
 A1E = TL['acts']['1'][1] + 1.5; A3S = TL['acts']['3'][0] - 2.2
