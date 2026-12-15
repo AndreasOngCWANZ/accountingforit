@@ -6,7 +6,7 @@ sys.path.insert(0, LIB)
 from core.audio.sfx import SR, bp, lp, hp, noise, add, compress, limit
 from core.audio import sampler as S
 HERE = os.path.dirname(os.path.abspath(__file__)); BOARD = os.path.join(HERE, 'board')
-OFF = 8.0
+TIM = json.load(open(os.path.join(HERE, 'intro', 'timing.json'))); K, OFF = TIM['K'], TIM['OFF']   # intro length follows the v01 voice
 ev = json.load(open(os.path.join(BOARD, 'events.json'))); E = ev['ev']; BDUR = ev['dur']; DUR = OFF + BDUR
 words = json.load(open(os.path.join(BOARD, 'voices', 'words.json')))
 rng = np.random.default_rng(11)
@@ -142,9 +142,9 @@ for e in E:
 put(fol, whoosh(2.6, .55), OFF + BDUR - 2.7, 1, 0)
 # intro (toon): title pops, ledger thump, colour wipe
 from core.audio import sfx
-for t0 in (1.2, 2.3, 4.2): put(fol, sfx.pop(.9), t0, 1, -.2)
+for t0 in (1.2, 2.3, 4.2): put(fol, sfx.pop(.9), t0 * K, 1, -.2)
 put(fol, sfx.thump(.5, 90), 0.45, 1, .2)
-put(fol, whoosh(1.4, .8), 6.1, 1, 0)
+put(fol, whoosh(1.4, .8), 6.1 * K, 1, 0)
 
 # ───────── room tone
 room_tone = lp(rng.standard_normal(NS), 900) * .010 + lp(rng.standard_normal(NS), 180) * .012
@@ -184,12 +184,12 @@ tt0 = 0.2
 for bar in range(3):
     for q in range(4):
         t = tt0 + (bar*4 + q)*IB
-        if t > 6.3: break
+        if t > 6.3 * K: break
         note(mf(midi(walk[bar % 4][q])), IB*.9, 'bass', .55, t, -.1)
         if q % 2 == 1: brush(t + .0, .22)
         if q % 2 == 0 and bar > 0 or (bar == 0 and q == 2):
             for p in vib[bar % 4]: note(mf(midi(p)), 1.0, 'vibes', .12, t + .01, .2)
-for t0, p in ((1.2, 'D6'), (2.3, 'A5'), (4.2, 'F#6')): note(mf(midi(p)), .9, 'glock', .22, t0, .2)
+for t0, p in ((1.2, 'D6'), (2.3, 'A5'), (4.2, 'F#6')): note(mf(midi(p)), .9, 'glock', .22, t0 * K, .2)
 # board: layers per section, 92 bpm, chords D A Bm G, one bar each; marimba figure r 5 8 5 10 5 8 5
 BB = 60 / 92; PROG = [('D', 'D', 'F#', 'A'), ('A', 'A', 'C#', 'E'), ('Bm', 'B', 'D', 'F#'), ('G', 'G', 'B', 'D')]
 ROOT = {'D': 'D2', 'A': 'A1', 'Bm': 'B1', 'G': 'G1'}

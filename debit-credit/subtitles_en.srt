@@ -1,0 +1,143 @@
+1
+00:00:00,650 --> 00:00:02,010
+Debit and credit.
+
+2
+00:00:02,010 --> 00:00:04,570
+Two words every accountant lives by,
+
+3
+00:00:04,570 --> 00:00:06,880
+and every engineer misreads.
+
+4
+00:00:09,040 --> 00:00:10,580
+Start with the problem.
+
+5
+00:00:10,730 --> 00:00:14,000
+Medieval Italian merchants traded goods on credit,
+
+6
+00:00:14,040 --> 00:00:15,790
+but kept one list of money in,
+
+7
+00:00:15,830 --> 00:00:16,810
+and money out.
+
+8
+00:00:16,850 --> 00:00:18,760
+They could not see what they owned,
+
+9
+00:00:18,800 --> 00:00:21,520
+what they owed, or what was left in stock.
+
+10
+00:00:21,770 --> 00:00:24,140
+A mistake could hide in plain sight.
+
+11
+00:00:24,330 --> 00:00:26,500
+So they wrote every event twice:
+
+12
+00:00:27,040 --> 00:00:28,490
+where the value went,
+
+13
+00:00:28,700 --> 00:00:29,950
+and where it came from.
+
+14
+00:00:29,990 --> 00:00:31,620
+If the two sides disagree,
+
+15
+00:00:31,660 --> 00:00:33,190
+something is wrong.
+
+16
+00:00:33,840 --> 00:00:36,510
+Double entry is a checksum for money.
+
+17
+00:00:36,900 --> 00:00:38,640
+That is all the words mean.
+
+18
+00:00:38,860 --> 00:00:40,760
+Debit is the left column.
+
+19
+00:00:41,110 --> 00:00:42,520
+Credit is the right.
+
+20
+00:00:42,560 --> 00:00:45,980
+Not good, not bad. Just left, and right.
+
+21
+00:00:46,570 --> 00:00:48,790
+Pay a hundred dollars for hosting.
+
+22
+00:00:49,650 --> 00:00:52,380
+The expense goes up, on the left.
+
+23
+00:00:52,420 --> 00:00:54,400
+Cash goes down, on the right.
+
+24
+00:00:54,840 --> 00:00:56,650
+Debits equal credits.
+
+25
+00:00:57,180 --> 00:00:58,650
+Why left and right?
+
+26
+00:00:58,890 --> 00:01:00,820
+The books follow one equation:
+
+27
+00:01:00,860 --> 00:01:03,410
+assets equal liabilities plus equity.
+
+28
+00:01:03,450 --> 00:01:05,530
+Move everything to one side,
+
+29
+00:01:05,860 --> 00:01:07,460
+and it sums to zero.
+
+30
+00:01:08,540 --> 00:01:11,240
+So software stores debits as positive,
+
+31
+00:01:11,720 --> 00:01:13,410
+and credits as negative.
+
+32
+00:01:13,450 --> 00:01:15,340
+Every entry nets to zero,
+
+33
+00:01:15,870 --> 00:01:17,820
+and so does the whole ledger.
+
+34
+00:01:18,510 --> 00:01:21,560
+It is a convention, like endianness.
+
+35
+00:01:22,280 --> 00:01:24,780
+Pick a side, agree on it,
+
+36
+00:01:24,900 --> 00:01:26,790
+and the sums check themselves.
