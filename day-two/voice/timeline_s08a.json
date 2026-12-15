@@ -1,0 +1,404 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 3.897,
+   "pieces": [
+    {
+     "text": "Everything is ready.",
+     "disp": "Everything is ready.",
+     "t0": 1.0,
+     "t1": 2.208
+    },
+    {
+     "text": "Time to make stools.",
+     "disp": "Time to make stools.",
+     "t0": 2.608,
+     "t1": 3.897
+    }
+   ],
+   "words": [
+    [
+     "Everything",
+     1.0,
+     1.547
+    ],
+    [
+     "is",
+     1.547,
+     1.729
+    ],
+    [
+     "ready.",
+     1.729,
+     2.122
+    ],
+    [
+     "Time",
+     2.608,
+     2.889
+    ],
+    [
+     "to",
+     2.889,
+     3.077
+    ],
+    [
+     "make",
+     3.077,
+     3.358
+    ],
+    [
+     "stools.",
+     3.358,
+     3.8
+    ]
+   ]
+  },
+  {
+   "id": "x1",
+   "t0": 5.597,
+   "t1": 17.723,
+   "pieces": [
+    {
+     "text": "Before the real thing, George experiments.",
+     "disp": "Before the real thing, George experiments.",
+     "t0": 5.597,
+     "t1": 8.063
+    },
+    {
+     "text": "Too wobbly.",
+     "disp": "Too wobbly.",
+     "t0": 8.763,
+     "t1": 9.647
+    },
+    {
+     "text": "Too tall.",
+     "disp": "Too tall.",
+     "t0": 10.247,
+     "t1": 11.035
+    },
+    {
+     "text": "Too tiny.",
+     "disp": "Too tiny.",
+     "t0": 11.635,
+     "t1": 12.468
+    },
+    {
+     "text": "Ten kilos of wood go into research: test stools that nobody will buy.",
+     "disp": "10 kg of wood go into research: test stools that nobody will buy.",
+     "t0": 13.168,
+     "t1": 17.723
+    }
+   ],
+   "words": [
+    [
+     "Before",
+     5.597,
+     5.973
+    ],
+    [
+     "the",
+     5.973,
+     6.208
+    ],
+    [
+     "real",
+     6.208,
+     6.49
+    ],
+    [
+     "thing,",
+     6.49,
+     6.836
+    ],
+    [
+     "George",
+     6.912,
+     7.288
+    ],
+    [
+     "experiments.",
+     7.288,
+     7.924
+    ],
+    [
+     "Too",
+     8.763,
+     9.031
+    ],
+    [
+     "wobbly.",
+     9.031,
+     9.536
+    ],
+    [
+     "Too",
+     10.247,
+     10.519
+    ],
+    [
+     "tall.",
+     10.519,
+     10.942
+    ],
+    [
+     "Too",
+     11.635,
+     11.922
+    ],
+    [
+     "tiny.",
+     11.922,
+     12.37
+    ],
+    [
+     "Ten",
+     13.168,
+     13.427
+    ],
+    [
+     "kilos",
+     13.427,
+     13.789
+    ],
+    [
+     "of",
+     13.789,
+     13.996
+    ],
+    [
+     "wood",
+     13.996,
+     14.307
+    ],
+    [
+     "go",
+     14.307,
+     14.514
+    ],
+    [
+     "into",
+     14.514,
+     14.824
+    ],
+    [
+     "research:",
+     14.824,
+     15.397
+    ],
+    [
+     "test",
+     15.523,
+     15.834
+    ],
+    [
+     "stools",
+     15.834,
+     16.248
+    ],
+    [
+     "that",
+     16.248,
+     16.558
+    ],
+    [
+     "nobody",
+     16.558,
+     16.972
+    ],
+    [
+     "will",
+     16.972,
+     17.283
+    ],
+    [
+     "buy.",
+     17.283,
+     17.643
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 19.223,
+   "t1": 25.295,
+   "pieces": [
+    {
+     "text": "Then he finds it.",
+     "disp": "Then he finds it.",
+     "t0": 19.223,
+     "t1": 20.4
+    },
+    {
+     "text": "One kilo of wood, one stool.",
+     "disp": "1 kg of wood, one stool.",
+     "t0": 21.0,
+     "t1": 22.921
+    },
+    {
+     "text": "Fifty kilos, fifty stools.",
+     "disp": "50 kg, 50 stools.",
+     "t0": 23.421,
+     "t1": 25.295
+    }
+   ],
+   "words": [
+    [
+     "Then",
+     19.223,
+     19.511
+    ],
+    [
+     "he",
+     19.511,
+     19.703
+    ],
+    [
+     "finds",
+     19.703,
+     20.039
+    ],
+    [
+     "it.",
+     20.039,
+     20.335
+    ],
+    [
+     "One",
+     21.0,
+     21.249
+    ],
+    [
+     "kilo",
+     21.249,
+     21.549
+    ],
+    [
+     "of",
+     21.549,
+     21.748
+    ],
+    [
+     "wood,",
+     21.748,
+     22.076
+    ],
+    [
+     "one",
+     22.148,
+     22.397
+    ],
+    [
+     "stool.",
+     22.397,
+     22.827
+    ],
+    [
+     "Fifty",
+     23.421,
+     23.801
+    ],
+    [
+     "kilos,",
+     23.801,
+     24.202
+    ],
+    [
+     "fifty",
+     24.29,
+     24.671
+    ],
+    [
+     "stools.",
+     24.671,
+     25.183
+    ]
+   ]
+  },
+  {
+   "id": "w1",
+   "t0": 27.095,
+   "t1": 32.071,
+   "pieces": [
+    {
+     "text": "Fifty stools, ten kilos of research, and forty kilos left for next time.",
+     "disp": "50 stools, 10 kg of research, and 40 kg left for next time.",
+     "t0": 27.095,
+     "t1": 32.071
+    }
+   ],
+   "words": [
+    [
+     "Fifty",
+     27.095,
+     27.48
+    ],
+    [
+     "stools,",
+     27.48,
+     27.931
+    ],
+    [
+     "ten",
+     28.03,
+     28.305
+    ],
+    [
+     "kilos",
+     28.305,
+     28.69
+    ],
+    [
+     "of",
+     28.69,
+     28.91
+    ],
+    [
+     "research,",
+     28.91,
+     29.451
+    ],
+    [
+     "and",
+     29.569,
+     29.844
+    ],
+    [
+     "forty",
+     29.844,
+     30.229
+    ],
+    [
+     "kilos",
+     30.229,
+     30.614
+    ],
+    [
+     "left",
+     30.614,
+     30.944
+    ],
+    [
+     "for",
+     30.944,
+     31.219
+    ],
+    [
+     "next",
+     31.219,
+     31.549
+    ],
+    [
+     "time.",
+     31.549,
+     31.977
+    ]
+   ]
+  }
+ ],
+ "end": 34.671,
+ "speed": 0.88,
+ "scene": "s08a"
+}

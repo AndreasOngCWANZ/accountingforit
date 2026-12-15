@@ -1,0 +1,459 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 3.807,
+   "pieces": [
+    {
+     "text": "Two letters arrive from the Bank of Promises.",
+     "disp": "Two letters arrive from the Bank of Promises.",
+     "t0": 1.0,
+     "t1": 3.807
+    }
+   ],
+   "words": [
+    [
+     "Two",
+     1.0,
+     1.248
+    ],
+    [
+     "letters",
+     1.248,
+     1.696
+    ],
+    [
+     "arrive",
+     1.696,
+     2.093
+    ],
+    [
+     "from",
+     2.093,
+     2.391
+    ],
+    [
+     "the",
+     2.391,
+     2.639
+    ],
+    [
+     "Bank",
+     2.639,
+     2.937
+    ],
+    [
+     "of",
+     2.937,
+     3.136
+    ],
+    [
+     "Promises.",
+     3.136,
+     3.686
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "t0": 5.407,
+   "t1": 15.893,
+   "pieces": [
+    {
+     "text": "Good news first.",
+     "disp": "Good news first.",
+     "t0": 5.407,
+     "t1": 6.592
+    },
+    {
+     "text": "June's deposit earns interest: four percent a year.",
+     "disp": "June's deposit earns interest: 4% a year.",
+     "t0": 7.092,
+     "t1": 10.526
+    },
+    {
+     "text": "This month, that is two hundred dollars.",
+     "disp": "This month, that is $200.",
+     "t0": 11.026,
+     "t1": 13.252
+    },
+    {
+     "text": "The bank adds it straight to the deposit.",
+     "disp": "The bank adds it straight to the deposit.",
+     "t0": 13.652,
+     "t1": 15.893
+    }
+   ],
+   "words": [
+    [
+     "Good",
+     5.407,
+     5.723
+    ],
+    [
+     "news",
+     5.723,
+     6.039
+    ],
+    [
+     "first.",
+     6.039,
+     6.493
+    ],
+    [
+     "June's",
+     7.092,
+     7.468
+    ],
+    [
+     "deposit",
+     7.468,
+     7.951
+    ],
+    [
+     "earns",
+     7.951,
+     8.326
+    ],
+    [
+     "interest:",
+     8.326,
+     8.92
+    ],
+    [
+     "four",
+     9.051,
+     9.373
+    ],
+    [
+     "percent",
+     9.373,
+     9.856
+    ],
+    [
+     "a",
+     9.856,
+     10.017
+    ],
+    [
+     "year.",
+     10.017,
+     10.435
+    ],
+    [
+     "This",
+     11.026,
+     11.286
+    ],
+    [
+     "month,",
+     11.286,
+     11.605
+    ],
+    [
+     "that",
+     11.675,
+     11.934
+    ],
+    [
+     "is",
+     11.934,
+     12.107
+    ],
+    [
+     "two",
+     12.107,
+     12.323
+    ],
+    [
+     "hundred",
+     12.323,
+     12.712
+    ],
+    [
+     "dollars.",
+     12.712,
+     13.155
+    ],
+    [
+     "The",
+     13.652,
+     13.866
+    ],
+    [
+     "bank",
+     13.866,
+     14.122
+    ],
+    [
+     "adds",
+     14.122,
+     14.378
+    ],
+    [
+     "it",
+     14.378,
+     14.549
+    ],
+    [
+     "straight",
+     14.549,
+     14.975
+    ],
+    [
+     "to",
+     14.975,
+     15.146
+    ],
+    [
+     "the",
+     15.146,
+     15.359
+    ],
+    [
+     "deposit.",
+     15.359,
+     15.797
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 17.493,
+   "t1": 28.483,
+   "pieces": [
+    {
+     "text": "Then the loan.",
+     "disp": "Then the loan.",
+     "t0": 17.493,
+     "t1": 18.456
+    },
+    {
+     "text": "Borrowing costs money too.",
+     "disp": "Borrowing costs money too.",
+     "t0": 18.956,
+     "t1": 20.57
+    },
+    {
+     "text": "June pays twenty eight dollars of interest.",
+     "disp": "June pays $28 of interest.",
+     "t0": 21.07,
+     "t1": 23.549
+    },
+    {
+     "text": "The loan itself stays at eleven thousand. Interest only, for now.",
+     "disp": "The loan itself stays at $11,000. Interest only, for now.",
+     "t0": 24.049,
+     "t1": 28.483
+    }
+   ],
+   "words": [
+    [
+     "Then",
+     17.493,
+     17.775
+    ],
+    [
+     "the",
+     17.775,
+     18.01
+    ],
+    [
+     "loan.",
+     18.01,
+     18.376
+    ],
+    [
+     "Borrowing",
+     18.956,
+     19.486
+    ],
+    [
+     "costs",
+     19.486,
+     19.823
+    ],
+    [
+     "money",
+     19.823,
+     20.16
+    ],
+    [
+     "too.",
+     20.16,
+     20.496
+    ],
+    [
+     "June",
+     21.07,
+     21.348
+    ],
+    [
+     "pays",
+     21.348,
+     21.626
+    ],
+    [
+     "twenty",
+     21.626,
+     21.997
+    ],
+    [
+     "eight",
+     21.997,
+     22.321
+    ],
+    [
+     "dollars",
+     22.321,
+     22.738
+    ],
+    [
+     "of",
+     22.738,
+     22.924
+    ],
+    [
+     "interest.",
+     22.924,
+     23.437
+    ],
+    [
+     "The",
+     24.049,
+     24.316
+    ],
+    [
+     "loan",
+     24.316,
+     24.637
+    ],
+    [
+     "itself",
+     24.637,
+     25.064
+    ],
+    [
+     "stays",
+     25.064,
+     25.438
+    ],
+    [
+     "at",
+     25.438,
+     25.652
+    ],
+    [
+     "eleven",
+     25.652,
+     26.079
+    ],
+    [
+     "thousand.",
+     26.079,
+     26.67
+    ],
+    [
+     "Interest",
+     26.8,
+     27.334
+    ],
+    [
+     "only,",
+     27.334,
+     27.685
+    ],
+    [
+     "for",
+     27.762,
+     28.029
+    ],
+    [
+     "now.",
+     28.029,
+     28.401
+    ]
+   ]
+  },
+  {
+   "id": "w1",
+   "t0": 30.083,
+   "t1": 34.232,
+   "pieces": [
+    {
+     "text": "Two hundred in, twenty eight out.",
+     "disp": "$200 in, $28 out.",
+     "t0": 30.083,
+     "t1": 32.141
+    },
+    {
+     "text": "And no GST on either.",
+     "disp": "And no GST on either.",
+     "t0": 32.641,
+     "t1": 34.232
+    }
+   ],
+   "words": [
+    [
+     "Two",
+     30.083,
+     30.319
+    ],
+    [
+     "hundred",
+     30.319,
+     30.745
+    ],
+    [
+     "in,",
+     30.745,
+     30.978
+    ],
+    [
+     "twenty",
+     31.029,
+     31.408
+    ],
+    [
+     "eight",
+     31.408,
+     31.739
+    ],
+    [
+     "out.",
+     31.739,
+     32.069
+    ],
+    [
+     "And",
+     32.641,
+     32.911
+    ],
+    [
+     "no",
+     32.911,
+     33.127
+    ],
+    [
+     "GST",
+     33.127,
+     33.396
+    ],
+    [
+     "on",
+     33.396,
+     33.612
+    ],
+    [
+     "either.",
+     33.612,
+     34.121
+    ]
+   ]
+  }
+ ],
+ "end": 36.832,
+ "speed": 0.88,
+ "scene": "s09a"
+}

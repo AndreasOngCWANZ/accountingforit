@@ -57,7 +57,7 @@ function blockB(bx, by) {
   INK_(line(X(56), Y(332), X(944), Y(332)), { w: 2.4, amp: 0.9, passes: 1 }, tn + 3.0, 0.3);
   const tj = wt('j1', 'journal') - 0.2;
   TXT('JOURNAL ENTRY', X(60), Y(388), 36, { f: 'KB' }, tj, 0.8);
-  TXT('day 2', X(940), Y(388), 34, { f: 'PH', align: 'right', col: INK2 }, tj + 0.9, 0.3);
+  TXT('July', X(940), Y(388), 34, { f: 'PH', align: 'right', col: INK2 }, tj + 0.9, 0.3);
   TXT('DEBIT', X(280), Y(446), 40, { f: 'KB', align: 'center' }, tj + 0.7, 0.5);
   TXT('CREDIT', X(750), Y(446), 40, { f: 'KB', align: 'center' }, tj + 1.0, 0.5);
   INK_(line(X(56), Y(466), X(944), Y(466)), { w: 2.4, amp: 0.9, passes: 1 }, tj + 1.1, 0.3);
@@ -92,7 +92,7 @@ function blockC(bx, by) {
   cardTitle(X, Y, 'INCOME STATEMENT', wt('s1', 'income'), 700);
   box(X(30), Y(120), 940, 600, ti, 0.5);
   TXT('Amazing Stools Limited', X(500), Y(186), 44, { f: 'KB', align: 'center' }, ti + 0.5, 1.0);
-  TXT('for day 2', X(500), Y(232), 36, { f: 'PH', align: 'center', col: INK2 }, ti + 1.3, 0.5);
+  TXT('for July', X(500), Y(232), 36, { f: 'PH', align: 'center', col: INK2 }, ti + 1.3, 0.5);
   INK_(line(X(56), Y(256), X(944), Y(256)), { w: 2.4, amp: 0.9, passes: 1 }, ti + 1.6, 0.3);
   const tt = wt('s1', 'training', 0);
   const tw = wt('s1', 'Wages');
@@ -142,7 +142,7 @@ function blockE(bx, by) {
   cardTitle(X, Y, 'BALANCE SHEET', tb, 640);
   box(X(30), Y(120), 940, 600, tb - 0.2, 0.5);
   TXT('Amazing Stools Limited', X(500), Y(184), 42, { f: 'KB', align: 'center' }, tb + 0.4, 1.0);
-  TXT('at the end of day 2', X(500), Y(228), 34, { f: 'PH', align: 'center', col: INK2 }, tb + 1.2, 0.5);
+  TXT('at 31 July', X(500), Y(228), 34, { f: 'PH', align: 'center', col: INK2 }, tb + 1.2, 0.5);
   const tc = wt('b1', 'transaction');
   TXT('ASSETS', X(265), Y(296), 40, { f: 'KB', align: 'center' }, tc - 0.2, 0.5);
   TXT('LIABILITIES & EQUITY', X(735), Y(296), 32, { f: 'KB', align: 'center' }, wt('b1', 'owe') - 0.4, 0.9);

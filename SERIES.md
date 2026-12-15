@@ -55,6 +55,12 @@ Audit planning (materiality, risk, sampling) is parked for a later arc. Goal for
 | Day | Theme | Content |
 |---|---|---|
 | 2 | Money out | Transactions, general ledger, trial balance, income statement, statement of changes in equity. Files: day-two/NUMBERS.md, SCRIPT.md |
-| 3 | Money back in | Selling at $20 + GST, receivables and subledger, cost of goods sold, GST collected |
+| 3 | Money back in (August) | Selling at $30 + GST ($33; Andreas 2026-12-14), receivables and subledger, cost of goods sold, GST collected |
 | 4 | Profit isn't cash | Cash flow statement beside the income statement; GST and super paid; loan repaid |
 | 5 | The cycle | Cash -> wood -> stools -> customers -> cash; month 2 at 80 stools; holiday boost needs cash |
+
+## Calendar decision (Andreas, 2026-12-14; recorded, videos not yet changed)
+- Amazing Stools Limited was set up in **June**, with a **30 June year end**. Day 1 (Episode 1) happens in June: shares issued, and that first short period is what gets audited.
+- Episode 2 is the **first month of the new financial year: July**. Episodes are monthly from now on (July, August, ...), not "Day 2, Day 3".
+- On 1 July the cash accounts start from an **opening balance** (Transaction 40,000, Deposit 60,000, share capital 100,000), not a "Shares" entry. The July journal therefore has 12 entries (the share issue belongs to June).
+- Wording to change when the clips are next regenerated: "DAY 2" title tags -> "JULY"; "for day 2" -> "for July"; "at the end of day 2" -> "at 31 July"; T-accounts "Shares" -> "Opening balance"; narration "day two/three/four" -> "July / August / September" (or "next month").

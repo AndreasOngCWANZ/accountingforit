@@ -1,0 +1,546 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 5.94,
+   "pieces": [
+    {
+     "text": "How do you buy an eleven thousand dollar machine,",
+     "disp": "How do you buy an $11,000 machine,",
+     "t0": 1.0,
+     "t1": 4.04
+    },
+    {
+     "text": "without spending a dollar?",
+     "disp": "without spending a dollar?",
+     "t0": 4.5,
+     "t1": 5.94
+    }
+   ],
+   "words": [
+    [
+     "How",
+     1.0,
+     1.16
+    ],
+    [
+     "do",
+     1.24,
+     1.28
+    ],
+    [
+     "you",
+     1.32,
+     1.48
+    ],
+    [
+     "buy",
+     1.6,
+     1.72
+    ],
+    [
+     "an",
+     1.8,
+     1.88
+    ],
+    [
+     "eleven",
+     1.96,
+     2.36
+    ],
+    [
+     "thousand",
+     2.52,
+     2.92
+    ],
+    [
+     "dollar",
+     3.0,
+     3.24
+    ],
+    [
+     "machine,",
+     3.52,
+     4.04
+    ],
+    [
+     "without",
+     4.5,
+     4.66
+    ],
+    [
+     "spending",
+     4.74,
+     5.06
+    ],
+    [
+     "a",
+     5.1,
+     5.14
+    ],
+    [
+     "dollar?",
+     5.22,
+     5.94
+    ]
+   ]
+  },
+  {
+   "id": "p1",
+   "t0": 7.56,
+   "t1": 19.46,
+   "pieces": [
+    {
+     "text": "The Universal Stool Maker.",
+     "disp": "The Universal Stool Maker.",
+     "t0": 7.56,
+     "t1": 9.48
+    },
+    {
+     "text": "Ten thousand dollars, plus one thousand dollars GST.",
+     "disp": "$10,000, plus $1,000 GST.",
+     "t0": 10.46,
+     "t1": 14.54
+    },
+    {
+     "text": "June could pay it today, but that is a big bite out of the bank.",
+     "disp": "June could pay it today, but that is a big bite out of the bank.",
+     "t0": 15.54,
+     "t1": 19.46
+    }
+   ],
+   "words": [
+    [
+     "The",
+     7.56,
+     7.72
+    ],
+    [
+     "Universal",
+     7.8,
+     8.36
+    ],
+    [
+     "Stool",
+     8.52,
+     8.76
+    ],
+    [
+     "Maker.",
+     8.84,
+     9.48
+    ],
+    [
+     "Ten",
+     10.46,
+     10.62
+    ],
+    [
+     "thousand",
+     10.78,
+     11.02
+    ],
+    [
+     "dollars,",
+     11.1,
+     11.82
+    ],
+    [
+     "plus",
+     11.98,
+     12.14
+    ],
+    [
+     "one",
+     12.3,
+     12.38
+    ],
+    [
+     "thousand",
+     12.54,
+     12.78
+    ],
+    [
+     "dollars",
+     12.86,
+     13.26
+    ],
+    [
+     "GST.",
+     13.5,
+     14.54
+    ],
+    [
+     "June",
+     15.54,
+     15.78
+    ],
+    [
+     "could",
+     15.86,
+     15.94
+    ],
+    [
+     "pay",
+     16.02,
+     16.1
+    ],
+    [
+     "it",
+     16.18,
+     16.26
+    ],
+    [
+     "today,",
+     16.34,
+     17.06
+    ],
+    [
+     "but",
+     17.22,
+     17.38
+    ],
+    [
+     "that",
+     17.46,
+     17.54
+    ],
+    [
+     "is",
+     17.62,
+     17.7
+    ],
+    [
+     "a",
+     17.82,
+     17.94
+    ],
+    [
+     "big",
+     18.02,
+     18.18
+    ],
+    [
+     "bite",
+     18.26,
+     18.5
+    ],
+    [
+     "out",
+     18.54,
+     18.58
+    ],
+    [
+     "of",
+     18.62,
+     18.66
+    ],
+    [
+     "the",
+     18.74,
+     18.82
+    ],
+    [
+     "bank.",
+     18.98,
+     19.46
+    ]
+   ]
+  },
+  {
+   "id": "l1",
+   "t0": 21.18,
+   "t1": 30.46,
+   "pieces": [
+    {
+     "text": "So she borrows instead.",
+     "disp": "So she borrows instead.",
+     "t0": 21.18,
+     "t1": 22.86
+    },
+    {
+     "text": "The Bank of Promises lends her eleven thousand dollars, at three percent a year.",
+     "disp": "The Bank of Promises lends her $11,000, at 3% a year.",
+     "t0": 23.84,
+     "t1": 28.56
+    },
+    {
+     "text": "She signs.",
+     "disp": "She signs.",
+     "t0": 29.5,
+     "t1": 30.46
+    }
+   ],
+   "words": [
+    [
+     "So",
+     21.18,
+     21.42
+    ],
+    [
+     "she",
+     21.66,
+     21.82
+    ],
+    [
+     "borrows",
+     21.9,
+     22.3
+    ],
+    [
+     "instead.",
+     22.54,
+     22.86
+    ],
+    [
+     "The",
+     23.84,
+     23.88
+    ],
+    [
+     "Bank",
+     23.92,
+     24.16
+    ],
+    [
+     "of",
+     24.2,
+     24.24
+    ],
+    [
+     "Promises",
+     24.32,
+     24.88
+    ],
+    [
+     "lends",
+     24.96,
+     25.2
+    ],
+    [
+     "her",
+     25.28,
+     25.44
+    ],
+    [
+     "eleven",
+     25.52,
+     25.92
+    ],
+    [
+     "thousand",
+     26.08,
+     26.4
+    ],
+    [
+     "dollars,",
+     26.48,
+     27.2
+    ],
+    [
+     "at",
+     27.28,
+     27.36
+    ],
+    [
+     "three",
+     27.44,
+     27.52
+    ],
+    [
+     "percent",
+     27.68,
+     28.0
+    ],
+    [
+     "a",
+     28.08,
+     28.16
+    ],
+    [
+     "year.",
+     28.24,
+     28.56
+    ],
+    [
+     "She",
+     29.5,
+     29.66
+    ],
+    [
+     "signs.",
+     29.74,
+     30.46
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "t0": 31.98,
+   "t1": 38.42,
+   "pieces": [
+    {
+     "text": "The bank pays the seller the full eleven thousand.",
+     "disp": "The bank pays the seller the full $11,000.",
+     "t0": 31.98,
+     "t1": 35.42
+    },
+    {
+     "text": "Not a dollar leaves June's account.",
+     "disp": "Not a dollar leaves June's account.",
+     "t0": 36.14,
+     "t1": 38.42
+    }
+   ],
+   "words": [
+    [
+     "The",
+     31.98,
+     32.14
+    ],
+    [
+     "bank",
+     32.26,
+     32.38
+    ],
+    [
+     "pays",
+     32.46,
+     32.7
+    ],
+    [
+     "the",
+     32.78,
+     32.86
+    ],
+    [
+     "seller",
+     32.94,
+     33.26
+    ],
+    [
+     "the",
+     33.38,
+     33.5
+    ],
+    [
+     "full",
+     33.58,
+     33.82
+    ],
+    [
+     "eleven",
+     33.9,
+     34.3
+    ],
+    [
+     "thousand.",
+     34.46,
+     35.42
+    ],
+    [
+     "Not",
+     36.14,
+     36.26
+    ],
+    [
+     "a",
+     36.34,
+     36.5
+    ],
+    [
+     "dollar",
+     36.58,
+     36.98
+    ],
+    [
+     "leaves",
+     37.14,
+     37.38
+    ],
+    [
+     "June's",
+     37.46,
+     37.7
+    ],
+    [
+     "account.",
+     37.94,
+     38.42
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "t0": 40.14,
+   "t1": 44.1,
+   "pieces": [
+    {
+     "text": "The machine is hers.",
+     "disp": "The machine is hers.",
+     "t0": 40.14,
+     "t1": 41.78
+    },
+    {
+     "text": "And so is the loan.",
+     "disp": "And so is the loan.",
+     "t0": 42.58,
+     "t1": 44.1
+    }
+   ],
+   "words": [
+    [
+     "The",
+     40.14,
+     40.3
+    ],
+    [
+     "machine",
+     40.54,
+     40.78
+    ],
+    [
+     "is",
+     40.86,
+     41.02
+    ],
+    [
+     "hers.",
+     41.06,
+     41.78
+    ],
+    [
+     "And",
+     42.58,
+     42.82
+    ],
+    [
+     "so",
+     42.98,
+     43.14
+    ],
+    [
+     "is",
+     43.18,
+     43.22
+    ],
+    [
+     "the",
+     43.3,
+     43.38
+    ],
+    [
+     "loan.",
+     43.58,
+     44.1
+    ]
+   ]
+  }
+ ],
+ "end": 46.7,
+ "speed": 1.0,
+ "scene": "s04a",
+ "voice": "elevenlabs",
+ "word_times": "measured"
+}

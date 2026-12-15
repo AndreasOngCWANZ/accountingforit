@@ -1,0 +1,1088 @@
+{
+ "lines": [
+  {
+   "id": "c1",
+   "t0": 1.4,
+   "t1": 10.235,
+   "pieces": [
+    {
+     "text": "To record it, we need two new accounts.",
+     "disp": "To record it, we need two new accounts.",
+     "t0": 1.4,
+     "t1": 3.683
+    },
+    {
+     "text": "Interest income, for money the company earns.",
+     "disp": "Interest income, for money the company earns.",
+     "t0": 4.183,
+     "t1": 7.059
+    },
+    {
+     "text": "And interest expense, for the cost of borrowing.",
+     "disp": "And interest expense, for the cost of borrowing.",
+     "t0": 7.559,
+     "t1": 10.235
+    }
+   ],
+   "words": [
+    [
+     "To",
+     1.4,
+     1.577
+    ],
+    [
+     "record",
+     1.577,
+     1.932
+    ],
+    [
+     "it,",
+     1.932,
+     2.15
+    ],
+    [
+     "we",
+     2.198,
+     2.375
+    ],
+    [
+     "need",
+     2.375,
+     2.641
+    ],
+    [
+     "two",
+     2.641,
+     2.863
+    ],
+    [
+     "new",
+     2.863,
+     3.084
+    ],
+    [
+     "accounts.",
+     3.084,
+     3.575
+    ],
+    [
+     "Interest",
+     4.183,
+     4.692
+    ],
+    [
+     "income,",
+     4.692,
+     5.109
+    ],
+    [
+     "for",
+     5.201,
+     5.456
+    ],
+    [
+     "money",
+     5.456,
+     5.812
+    ],
+    [
+     "the",
+     5.812,
+     6.066
+    ],
+    [
+     "company",
+     6.066,
+     6.525
+    ],
+    [
+     "earns.",
+     6.525,
+     6.963
+    ],
+    [
+     "And",
+     7.559,
+     7.78
+    ],
+    [
+     "interest",
+     7.78,
+     8.223
+    ],
+    [
+     "expense,",
+     8.223,
+     8.622
+    ],
+    [
+     "for",
+     8.709,
+     8.93
+    ],
+    [
+     "the",
+     8.93,
+     9.152
+    ],
+    [
+     "cost",
+     9.152,
+     9.417
+    ],
+    [
+     "of",
+     9.417,
+     9.594
+    ],
+    [
+     "borrowing.",
+     9.594,
+     10.12
+    ]
+   ]
+  },
+  {
+   "id": "j1",
+   "t0": 11.935,
+   "t1": 23.623,
+   "pieces": [
+    {
+     "text": "First, the deposit.",
+     "disp": "First, the deposit.",
+     "t0": 11.935,
+     "t1": 13.353
+    },
+    {
+     "text": "The deposit goes up two hundred, on the left.",
+     "disp": "The deposit goes up $200, on the left.",
+     "t0": 13.853,
+     "t1": 16.651
+    },
+    {
+     "text": "Interest income goes up two hundred, on the right.",
+     "disp": "Interest income goes up $200, on the right.",
+     "t0": 17.051,
+     "t1": 19.954
+    },
+    {
+     "text": "No cash moves. The money stays in the deposit.",
+     "disp": "No cash moves. The money stays in the deposit.",
+     "t0": 20.454,
+     "t1": 23.623
+    }
+   ],
+   "words": [
+    [
+     "First,",
+     11.935,
+     12.33
+    ],
+    [
+     "the",
+     12.417,
+     12.685
+    ],
+    [
+     "deposit.",
+     12.685,
+     13.233
+    ],
+    [
+     "The",
+     13.853,
+     14.093
+    ],
+    [
+     "deposit",
+     14.093,
+     14.523
+    ],
+    [
+     "goes",
+     14.523,
+     14.81
+    ],
+    [
+     "up",
+     14.81,
+     15.001
+    ],
+    [
+     "two",
+     15.001,
+     15.24
+    ],
+    [
+     "hundred,",
+     15.24,
+     15.671
+    ],
+    [
+     "on",
+     15.766,
+     15.957
+    ],
+    [
+     "the",
+     15.957,
+     16.196
+    ],
+    [
+     "left.",
+     16.196,
+     16.569
+    ],
+    [
+     "Interest",
+     17.051,
+     17.508
+    ],
+    [
+     "income",
+     17.508,
+     17.874
+    ],
+    [
+     "goes",
+     17.874,
+     18.148
+    ],
+    [
+     "up",
+     18.148,
+     18.331
+    ],
+    [
+     "two",
+     18.331,
+     18.56
+    ],
+    [
+     "hundred,",
+     18.56,
+     18.972
+    ],
+    [
+     "on",
+     19.063,
+     19.246
+    ],
+    [
+     "the",
+     19.246,
+     19.474
+    ],
+    [
+     "right.",
+     19.474,
+     19.868
+    ],
+    [
+     "No",
+     20.454,
+     20.662
+    ],
+    [
+     "cash",
+     20.662,
+     20.974
+    ],
+    [
+     "moves.",
+     20.974,
+     21.421
+    ],
+    [
+     "The",
+     21.519,
+     21.779
+    ],
+    [
+     "money",
+     21.779,
+     22.142
+    ],
+    [
+     "stays",
+     22.142,
+     22.506
+    ],
+    [
+     "in",
+     22.506,
+     22.714
+    ],
+    [
+     "the",
+     22.714,
+     22.973
+    ],
+    [
+     "deposit.",
+     22.973,
+     23.506
+    ]
+   ]
+  },
+  {
+   "id": "j2",
+   "t0": 25.323,
+   "t1": 38.861,
+   "pieces": [
+    {
+     "text": "Then the loan.",
+     "disp": "Then the loan.",
+     "t0": 25.323,
+     "t1": 26.285
+    },
+    {
+     "text": "Interest expense goes up twenty eight, on the left.",
+     "disp": "Interest expense goes up $28, on the left.",
+     "t0": 26.785,
+     "t1": 29.711
+    },
+    {
+     "text": "The transaction account goes down twenty eight, on the right.",
+     "disp": "The transaction account goes down $28, on the right.",
+     "t0": 30.111,
+     "t1": 33.461
+    },
+    {
+     "text": "That is twenty seven fifty, rounded. And there is no GST on interest.",
+     "disp": "That is $27.50, rounded. And there is no GST on interest.",
+     "t0": 33.961,
+     "t1": 38.861
+    }
+   ],
+   "words": [
+    [
+     "Then",
+     25.323,
+     25.604
+    ],
+    [
+     "the",
+     25.604,
+     25.839
+    ],
+    [
+     "loan.",
+     25.839,
+     26.205
+    ],
+    [
+     "Interest",
+     26.785,
+     27.239
+    ],
+    [
+     "expense",
+     27.239,
+     27.647
+    ],
+    [
+     "goes",
+     27.647,
+     27.919
+    ],
+    [
+     "up",
+     27.919,
+     28.101
+    ],
+    [
+     "twenty",
+     28.101,
+     28.464
+    ],
+    [
+     "eight,",
+     28.464,
+     28.798
+    ],
+    [
+     "on",
+     28.872,
+     29.053
+    ],
+    [
+     "the",
+     29.053,
+     29.28
+    ],
+    [
+     "left.",
+     29.28,
+     29.633
+    ],
+    [
+     "The",
+     30.111,
+     30.333
+    ],
+    [
+     "transaction",
+     30.333,
+     30.91
+    ],
+    [
+     "account",
+     30.91,
+     31.309
+    ],
+    [
+     "goes",
+     31.309,
+     31.575
+    ],
+    [
+     "down",
+     31.575,
+     31.841
+    ],
+    [
+     "twenty",
+     31.841,
+     32.196
+    ],
+    [
+     "eight,",
+     32.196,
+     32.524
+    ],
+    [
+     "on",
+     32.596,
+     32.773
+    ],
+    [
+     "the",
+     32.773,
+     32.995
+    ],
+    [
+     "right.",
+     32.995,
+     33.377
+    ],
+    [
+     "That",
+     33.961,
+     34.291
+    ],
+    [
+     "is",
+     34.291,
+     34.511
+    ],
+    [
+     "twenty",
+     34.511,
+     34.952
+    ],
+    [
+     "seven",
+     34.952,
+     35.337
+    ],
+    [
+     "fifty,",
+     35.337,
+     35.744
+    ],
+    [
+     "rounded.",
+     35.833,
+     36.397
+    ],
+    [
+     "And",
+     36.521,
+     36.796
+    ],
+    [
+     "there",
+     36.796,
+     37.182
+    ],
+    [
+     "is",
+     37.182,
+     37.402
+    ],
+    [
+     "no",
+     37.402,
+     37.622
+    ],
+    [
+     "GST",
+     37.622,
+     37.897
+    ],
+    [
+     "on",
+     37.897,
+     38.118
+    ],
+    [
+     "interest.",
+     38.118,
+     38.727
+    ]
+   ]
+  },
+  {
+   "id": "s1",
+   "t0": 40.761,
+   "t1": 54.026,
+   "pieces": [
+    {
+     "text": "Now the income statement.",
+     "disp": "Now the income statement.",
+     "t0": 40.761,
+     "t1": 42.266
+    },
+    {
+     "text": "For the first time, there is income: two hundred.",
+     "disp": "For the first time, there is income: $200.",
+     "t0": 42.766,
+     "t1": 45.562
+    },
+    {
+     "text": "Expenses grow to nine hundred and ninety eight.",
+     "disp": "Expenses grow to $998.",
+     "t0": 46.062,
+     "t1": 48.778
+    },
+    {
+     "text": "So the loss shrinks, from nine hundred and seventy to seven hundred and ninety eight.",
+     "disp": "So the loss shrinks, from $970 to $798.",
+     "t0": 49.278,
+     "t1": 54.026
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     40.761,
+     40.993
+    ],
+    [
+     "the",
+     40.993,
+     41.224
+    ],
+    [
+     "income",
+     41.224,
+     41.595
+    ],
+    [
+     "statement.",
+     41.595,
+     42.146
+    ],
+    [
+     "For",
+     42.766,
+     42.981
+    ],
+    [
+     "the",
+     42.981,
+     43.196
+    ],
+    [
+     "first",
+     43.196,
+     43.497
+    ],
+    [
+     "time,",
+     43.497,
+     43.78
+    ],
+    [
+     "there",
+     43.842,
+     44.143
+    ],
+    [
+     "is",
+     44.143,
+     44.315
+    ],
+    [
+     "income:",
+     44.315,
+     44.72
+    ],
+    [
+     "two",
+     44.809,
+     45.024
+    ],
+    [
+     "hundred.",
+     45.024,
+     45.465
+    ],
+    [
+     "Expenses",
+     46.062,
+     46.526
+    ],
+    [
+     "grow",
+     46.526,
+     46.805
+    ],
+    [
+     "to",
+     46.805,
+     46.99
+    ],
+    [
+     "nine",
+     46.99,
+     47.269
+    ],
+    [
+     "hundred",
+     47.269,
+     47.687
+    ],
+    [
+     "and",
+     47.687,
+     47.919
+    ],
+    [
+     "ninety",
+     47.919,
+     48.291
+    ],
+    [
+     "eight.",
+     48.291,
+     48.69
+    ],
+    [
+     "So",
+     49.278,
+     49.46
+    ],
+    [
+     "the",
+     49.46,
+     49.687
+    ],
+    [
+     "loss",
+     49.687,
+     49.96
+    ],
+    [
+     "shrinks,",
+     49.96,
+     50.37
+    ],
+    [
+     "from",
+     50.459,
+     50.732
+    ],
+    [
+     "nine",
+     50.732,
+     51.005
+    ],
+    [
+     "hundred",
+     51.005,
+     51.414
+    ],
+    [
+     "and",
+     51.414,
+     51.641
+    ],
+    [
+     "seventy",
+     51.641,
+     52.05
+    ],
+    [
+     "to",
+     52.05,
+     52.231
+    ],
+    [
+     "seven",
+     52.231,
+     52.549
+    ],
+    [
+     "hundred",
+     52.549,
+     52.958
+    ],
+    [
+     "and",
+     52.958,
+     53.185
+    ],
+    [
+     "ninety",
+     53.185,
+     53.549
+    ],
+    [
+     "eight.",
+     53.549,
+     53.94
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "t0": 55.926,
+   "t1": 80.278,
+   "pieces": [
+    {
+     "text": "Now the balance sheet.",
+     "disp": "Now the balance sheet.",
+     "t0": 55.926,
+     "t1": 57.176
+    },
+    {
+     "text": "The transaction account falls to thirty eight thousand, nine hundred and twenty two.",
+     "disp": "The transaction account falls to $38,922.",
+     "t0": 57.676,
+     "t1": 62.608
+    },
+    {
+     "text": "The deposit grows to sixty thousand, two hundred.",
+     "disp": "The deposit grows to $60,200.",
+     "t0": 63.108,
+     "t1": 66.172
+    },
+    {
+     "text": "Equity rises to ninety nine thousand, two hundred and two.",
+     "disp": "Equity rises to $99,202.",
+     "t0": 66.672,
+     "t1": 70.234
+    },
+    {
+     "text": "Both sides agree: one hundred and ten thousand, two hundred and sixty two.",
+     "disp": "Both sides agree: $110,262.",
+     "t0": 70.734,
+     "t1": 75.551
+    },
+    {
+     "text": "One more thing wears down quietly: the machine. That's next.",
+     "disp": "One more thing wears down quietly: the machine. That's next.",
+     "t0": 76.351,
+     "t1": 80.278
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     55.926,
+     56.138
+    ],
+    [
+     "the",
+     56.138,
+     56.35
+    ],
+    [
+     "balance",
+     56.35,
+     56.731
+    ],
+    [
+     "sheet.",
+     56.731,
+     57.096
+    ],
+    [
+     "The",
+     57.676,
+     57.919
+    ],
+    [
+     "transaction",
+     57.919,
+     58.55
+    ],
+    [
+     "account",
+     58.55,
+     58.988
+    ],
+    [
+     "falls",
+     58.988,
+     59.328
+    ],
+    [
+     "to",
+     59.328,
+     59.522
+    ],
+    [
+     "thirty",
+     59.522,
+     59.911
+    ],
+    [
+     "eight",
+     59.911,
+     60.251
+    ],
+    [
+     "thousand,",
+     60.251,
+     60.73
+    ],
+    [
+     "nine",
+     60.835,
+     61.126
+    ],
+    [
+     "hundred",
+     61.126,
+     61.564
+    ],
+    [
+     "and",
+     61.564,
+     61.807
+    ],
+    [
+     "twenty",
+     61.807,
+     62.195
+    ],
+    [
+     "two.",
+     62.195,
+     62.534
+    ],
+    [
+     "The",
+     63.108,
+     63.358
+    ],
+    [
+     "deposit",
+     63.358,
+     63.806
+    ],
+    [
+     "grows",
+     63.806,
+     64.155
+    ],
+    [
+     "to",
+     64.155,
+     64.354
+    ],
+    [
+     "sixty",
+     64.354,
+     64.703
+    ],
+    [
+     "thousand,",
+     64.703,
+     65.193
+    ],
+    [
+     "two",
+     65.3,
+     65.549
+    ],
+    [
+     "hundred.",
+     65.549,
+     66.06
+    ],
+    [
+     "Equity",
+     66.672,
+     67.065
+    ],
+    [
+     "rises",
+     67.065,
+     67.409
+    ],
+    [
+     "to",
+     67.409,
+     67.605
+    ],
+    [
+     "ninety",
+     67.605,
+     67.999
+    ],
+    [
+     "nine",
+     67.999,
+     68.293
+    ],
+    [
+     "thousand,",
+     68.293,
+     68.777
+    ],
+    [
+     "two",
+     68.883,
+     69.129
+    ],
+    [
+     "hundred",
+     69.129,
+     69.571
+    ],
+    [
+     "and",
+     69.571,
+     69.816
+    ],
+    [
+     "two.",
+     69.816,
+     70.159
+    ],
+    [
+     "Both",
+     70.734,
+     71.041
+    ],
+    [
+     "sides",
+     71.041,
+     71.4
+    ],
+    [
+     "agree:",
+     71.4,
+     71.841
+    ],
+    [
+     "one",
+     71.938,
+     72.194
+    ],
+    [
+     "hundred",
+     72.194,
+     72.656
+    ],
+    [
+     "and",
+     72.656,
+     72.912
+    ],
+    [
+     "ten",
+     72.912,
+     73.168
+    ],
+    [
+     "thousand,",
+     73.168,
+     73.672
+    ],
+    [
+     "two",
+     73.783,
+     74.039
+    ],
+    [
+     "hundred",
+     74.039,
+     74.5
+    ],
+    [
+     "and",
+     74.5,
+     74.757
+    ],
+    [
+     "sixty",
+     74.757,
+     75.115
+    ],
+    [
+     "two.",
+     75.115,
+     75.473
+    ],
+    [
+     "One",
+     76.351,
+     76.604
+    ],
+    [
+     "more",
+     76.604,
+     76.908
+    ],
+    [
+     "thing",
+     76.908,
+     77.263
+    ],
+    [
+     "wears",
+     77.263,
+     77.618
+    ],
+    [
+     "down",
+     77.618,
+     77.922
+    ],
+    [
+     "quietly:",
+     77.922,
+     78.441
+    ],
+    [
+     "the",
+     78.555,
+     78.809
+    ],
+    [
+     "machine.",
+     78.809,
+     79.328
+    ],
+    [
+     "That's",
+     79.442,
+     79.797
+    ],
+    [
+     "next.",
+     79.797,
+     80.192
+    ]
+   ]
+  }
+ ],
+ "end": 82.878,
+ "speed": 0.88,
+ "scene": "s09b"
+}

@@ -1,0 +1,406 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 5.48,
+   "pieces": [
+    {
+     "text": "Apparently, you need more than wood to make a stool.",
+     "disp": "Apparently, you need more than wood to make a stool.",
+     "t0": 1.0,
+     "t1": 3.738
+    },
+    {
+     "text": "Let's go shopping.",
+     "disp": "Let's go shopping.",
+     "t0": 4.238,
+     "t1": 5.48
+    }
+   ],
+   "words": [
+    [
+     "Apparently,",
+     1.0,
+     1.473
+    ],
+    [
+     "you",
+     1.576,
+     1.782
+    ],
+    [
+     "need",
+     1.782,
+     2.029
+    ],
+    [
+     "more",
+     2.029,
+     2.276
+    ],
+    [
+     "than",
+     2.276,
+     2.523
+    ],
+    [
+     "wood",
+     2.523,
+     2.77
+    ],
+    [
+     "to",
+     2.77,
+     2.935
+    ],
+    [
+     "make",
+     2.935,
+     3.182
+    ],
+    [
+     "a",
+     3.182,
+     3.306
+    ],
+    [
+     "stool.",
+     3.306,
+     3.66
+    ],
+    [
+     "Let's",
+     4.238,
+     4.555
+    ],
+    [
+     "go",
+     4.555,
+     4.767
+    ],
+    [
+     "shopping.",
+     4.767,
+     5.352
+    ]
+   ]
+  },
+  {
+   "id": "s1",
+   "t0": 7.18,
+   "t1": 15.062,
+   "pieces": [
+    {
+     "text": "At DIY King, June and George pick up glue, sandpaper and screws.",
+     "disp": "At DIY King, June and George pick up glue, sandpaper and screws.",
+     "t0": 7.18,
+     "t1": 11.961
+    },
+    {
+     "text": "Ten dollars, plus one dollar GST.",
+     "disp": "$10, plus $1 GST.",
+     "t0": 12.461,
+     "t1": 15.062
+    }
+   ],
+   "words": [
+    [
+     "At",
+     7.18,
+     7.415
+    ],
+    [
+     "DIY",
+     7.415,
+     7.708
+    ],
+    [
+     "King,",
+     7.708,
+     8.093
+    ],
+    [
+     "June",
+     8.177,
+     8.529
+    ],
+    [
+     "and",
+     8.529,
+     8.823
+    ],
+    [
+     "George",
+     8.823,
+     9.292
+    ],
+    [
+     "pick",
+     9.292,
+     9.644
+    ],
+    [
+     "up",
+     9.644,
+     9.878
+    ],
+    [
+     "glue,",
+     9.878,
+     10.263
+    ],
+    [
+     "sandpaper",
+     10.348,
+     10.993
+    ],
+    [
+     "and",
+     10.993,
+     11.286
+    ],
+    [
+     "screws.",
+     11.286,
+     11.839
+    ],
+    [
+     "Ten",
+     12.461,
+     12.76
+    ],
+    [
+     "dollars,",
+     12.76,
+     13.299
+    ],
+    [
+     "plus",
+     13.418,
+     13.776
+    ],
+    [
+     "one",
+     13.776,
+     14.075
+    ],
+    [
+     "dollar",
+     14.075,
+     14.554
+    ],
+    [
+     "GST.",
+     14.554,
+     14.97
+    ]
+   ]
+  },
+  {
+   "id": "z1",
+   "t0": 16.662,
+   "t1": 24.507,
+   "pieces": [
+    {
+     "text": "And on the way out... don't forget the snags!",
+     "disp": "And on the way out... don't forget the snags!",
+     "t0": 16.662,
+     "t1": 19.268
+    },
+    {
+     "text": "June buys two sausages at King's Sizzling Sausage, with her own money.",
+     "disp": "June buys two sausages at King's Sizzling Sausage, with her own money.",
+     "t0": 19.768,
+     "t1": 24.507
+    }
+   ],
+   "words": [
+    [
+     "And",
+     16.662,
+     16.89
+    ],
+    [
+     "on",
+     16.89,
+     17.073
+    ],
+    [
+     "the",
+     17.073,
+     17.302
+    ],
+    [
+     "way",
+     17.302,
+     17.53
+    ],
+    [
+     "out...",
+     17.53,
+     17.849
+    ],
+    [
+     "don't",
+     17.919,
+     18.193
+    ],
+    [
+     "forget",
+     18.193,
+     18.559
+    ],
+    [
+     "the",
+     18.559,
+     18.788
+    ],
+    [
+     "snags!",
+     18.788,
+     19.181
+    ],
+    [
+     "June",
+     19.768,
+     20.1
+    ],
+    [
+     "buys",
+     20.1,
+     20.433
+    ],
+    [
+     "two",
+     20.433,
+     20.71
+    ],
+    [
+     "sausages",
+     20.71,
+     21.264
+    ],
+    [
+     "at",
+     21.264,
+     21.486
+    ],
+    [
+     "King's",
+     21.486,
+     21.874
+    ],
+    [
+     "Sizzling",
+     21.874,
+     22.428
+    ],
+    [
+     "Sausage,",
+     22.428,
+     22.928
+    ],
+    [
+     "with",
+     23.038,
+     23.37
+    ],
+    [
+     "her",
+     23.37,
+     23.648
+    ],
+    [
+     "own",
+     23.648,
+     23.925
+    ],
+    [
+     "money.",
+     23.925,
+     24.402
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "t0": 26.107,
+   "t1": 30.604,
+   "pieces": [
+    {
+     "text": "Wood, a machine, power, and glue.",
+     "disp": "Wood, a machine, power, and glue.",
+     "t0": 26.107,
+     "t1": 28.289
+    },
+    {
+     "text": "George has everything he needs.",
+     "disp": "George has everything he needs.",
+     "t0": 28.689,
+     "t1": 30.604
+    }
+   ],
+   "words": [
+    [
+     "Wood,",
+     26.107,
+     26.421
+    ],
+    [
+     "a",
+     26.49,
+     26.634
+    ],
+    [
+     "machine,",
+     26.634,
+     27.067
+    ],
+    [
+     "power,",
+     27.162,
+     27.516
+    ],
+    [
+     "and",
+     27.594,
+     27.834
+    ],
+    [
+     "glue.",
+     27.834,
+     28.207
+    ],
+    [
+     "George",
+     28.689,
+     29.077
+    ],
+    [
+     "has",
+     29.077,
+     29.319
+    ],
+    [
+     "everything",
+     29.319,
+     29.901
+    ],
+    [
+     "he",
+     29.901,
+     30.095
+    ],
+    [
+     "needs.",
+     30.095,
+     30.512
+    ]
+   ]
+  }
+ ],
+ "end": 33.204,
+ "speed": 0.88,
+ "scene": "s07a"
+}

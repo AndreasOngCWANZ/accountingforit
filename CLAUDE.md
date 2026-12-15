@@ -11,16 +11,16 @@ Keep user and project details out of any outside request. Confirm before anythin
 | `SERIES.md` | Series bible: company, episode map, revised arc. Update it when a decision is made. |
 | `debit-credit/` | Episode 0, Debit and Credit (done). |
 | `day-one/` | Episode 1, Day one (done, `day-one.mp4`, about 230 s). The reference build for everything below. |
-| `day-two/` | Episode 2, The first stool. `NUMBERS.md` (all figures), `SCRIPT.md` (scene list and status). Built scene by scene: scenes 1 and 2 (2A story, 2B books) approved, clips in `day-two/out/`. The dwarf carpenter (cap, ginger beard, apron, hammer) is the `carpenter` outfit in `day-two/toon/engine/people.js`. |
+| `day-two/` | Episode 2, The first stool. `NUMBERS.md` (all figures), `SCRIPT.md` (scene list and status). Built scene by scene: scenes 1 and 2 (2A story, 2B books) approved, clips in `day-two/out/`. The dwarf carpenter **George** (cap, ginger beard, apron, hammer) is the `carpenter` outfit in `day-two/toon/engine/people.js`; the wood supplier is **Tom's Timber**, run by June's uncle Tom (`TOM` in `day-two/toon/film.js`). |
 | `bright-rovers-opening/`, `bright-rovers-closing/` | The channel's **opening** and **closing** scenes (see "Final assembly"). Do not edit or re-render them; only use the finished `.mp4`. `logo.webp`, `opening-scene-mockup.html` and the loose `bright-rovers-opening*.mp4` copies are working files for those scenes. |
 
 Film library: `C:\Users\andreas.ong\lemo-opuscar` (`$LIB`), used through the `lemo-opuscar` skill. Read `$LIB/AGENTS.md` and `$LIB/DIRECTOR.md` (section 11 lists the deliverables) before building.
 
 ## The story and cast (fixed)
 
-- Company: **Amazing Stools Limited**. Founder: **June** (girl). Auditor: a man with glasses and a suit. Bank: **Bank of Promises**. Everyone and everything is fictional.
+- Company: **Amazing Stools Limited**. Founder: **June** (girl). Auditor: a man with glasses and a suit. Bank: **Bank of Promises**. Carpenter: **George**. Wood supplier: **Tom's Timber** (June's uncle Tom). Everyone and everything is fictional.
 - Day 1 facts: $100,000 raised; $40,000 in a transaction account (account 1010) and $60,000 in a **3-month deposit** (1020); share capital 3000.
-- Price of a stool: **$20 plus GST** ($22 on the shelf).
+- Price of a stool: **$30 plus GST** ($33 on the shelf) from August, the first sales month (Andreas, 2026-12-14; was $20 + GST). Do not show a price in the July scenes.
 
 ## Series arc ("Follow the money")
 
@@ -33,12 +33,12 @@ Day 2 money out (journal, general ledger, trial balance, income statement, state
 - GST 10% on purchases, except wages and interest. GST paid is an asset ("GST receivable").
 - Super 12% of wages, accrued as a liability (super payable). No PAYG withholding (simplified).
 - Wages $500 a month, training $150 one-off (expense, not an asset), rent $200, electricity $40, workshop supplies $10 (DIY King), all plus GST where it applies.
-- Machine "Amazing Stool Making Machine": $10,000 plus $1,000 GST, funded by a $10,000 loan at 3% (interest $25 a month). Capitalised, depreciated straight line over 5 years ($167 a month, from the month it is used).
+- Machine "Universal Stool Maker": $10,000 plus $1,000 GST, all funded by an $11,000 bank loan at 3% paid straight to the seller (no cash leaves; interest $27.50 a month, shown as $28 unless the user says otherwise). Capitalised, depreciated straight line over 5 years ($167 a month, from the month it is used).
 - Deposit earns 4% a year, **capitalised monthly** into the deposit account (interest income, no GST).
 - Wood: 1 tonne contract, $1 a kg, delivered 100 kg a month, paid $100 plus $10 GST per delivery. The undelivered balance is a **commitment (a note), not a liability**.
-- Inventory has two accounts: **Raw materials** and **Finished goods**. Production is Debit Finished goods, Credit Raw materials. Only wood moves into stool cost (labour and overheads stay as expenses; flagged as a simplification). Wasted wood is an expense.
-- Month 1 (Day 2): 50 stools, 1 kg each; 10 kg wasted, 50 used, 40 left. Month 2: 80 stools; wood stock builds (fine, for the holiday boost).
-- The deposit counts as cash because it is 3 months. Net loss on Day 2 is (962); balance sheet totals 109,098. Full figures in `day-two/NUMBERS.md`.
+- Inventory has two accounts: **Raw materials** and **Finished goods**. Production is Debit Finished goods, Credit Raw materials. Only wood moves into stool cost (labour and overheads stay as expenses; flagged as a simplification). Wood used in test stools is an expense, **R&D expenses** (6060; user's name, Day 2 scene 8): research is always expensed.
+- Month 1 (Day 2): 50 stools, 1 kg each; 10 kg in R&D test stools, 50 used, 40 left. Month 2: 80 stools; wood stock builds (fine, for the holiday boost).
+- The deposit counts as cash because it is 3 months. Net loss on Day 2 is (965); balance sheet totals 110,095. Full figures in `day-two/NUMBERS.md`.
 - Statements must reconcile and be shown reconciling: loss -> equity, closing cash = balance sheet cash, loss -> operating cash, trial balance debits = credits.
 - Open wording checks: "true and fair view" is UK/AU; bank confirmation is stronger evidence than a client-supplied statement; "GST" and "super" are Australian terms.
 
@@ -68,14 +68,19 @@ Day 2 money out (journal, general ledger, trial balance, income statement, state
 
 ## Voice over
 
+**Narrator voice decision (user, 2026-12-12): Kokoro `af_heart` (American female, `en-us`, speed 0.88) from Day 2 scene 4 onward**, chosen for a more conversational feel. `tools/build_scene.py` uses it by default (`VOICE=bm_george` gives the old voice). Day 2 scenes 1 to 3 were re-voiced with af_heart on 2026-12-12 (user's request), so all of Day 2 has one narrator; Day 1 is still `bm_george`. `day-two/tools/scene_any.sh s01 ...` voices, renders and muxes any Day 2 scene on any machine. ElevenLabs "Johnny" was tried and dropped when the credits ran out (takes kept in `day-two/voice/el_s04/`). `build_scene.py` finds the library and project by itself, so it runs on any machine with `setup.sh deps voice`. The `bm_george` notes below describe the earlier episodes.
+
 - **Engine:** Kokoro TTS via `core/tts/tts.py`, voice **`bm_george`**, language **`en-gb`** (British male), built with `python tools/build_voice.py 0.88` (speed **0.88**: the user wants the pace slow, "not too fast"). Use the library's `.venv` Python.
 - The script lives in `tools/spec.py` as lines (a1.. for act 1, p1.. for the page, b1.. for act 3) with a lead-in pause before each; `build_voice.py` writes `voice/voice.wav` and `timeline.json` with line starts and estimated word times. Pictures key off those words.
 - Lead-in pauses are tuned by hand (for example a long lead so a poster title can finish drawing before a wipe).
 - Subtitles come from the same timeline (`make_srt.py` -> `subtitles_en.srt`) and are also burned in as washi-slip captions on the page.
 - **Not verified by speech-to-text** (Whisper cannot be downloaded here), so word timing is an estimate. Always say so, and do a listening check when possible.
-- **Background music (series standard from Day 2, approved 2026-12-15):** `tools/score.py`. Day One's groove (84 bpm, D major, D-Bm-Em-A): jazz combo under story scenes, marimba with pizzicato, kalimba and glock under page scenes. Page music 10 dB below story music; high pitches tamed (high layers an octave down, bright overtones off, page low-passed at 2.5 kHz, all at 6 kHz). Ducks 8 dB under speech; story music about 15 dB and page music about 31 dB below the narration while it speaks. Andreas found the page's high pitches annoying and the slow ambient "study" bed "not right": keep this sound.
-- Day One mix (for reference): voice 0 dB, music -8, foley -11, final -14 LUFS. Sound is synthesised (`core/audio/sfx.py`, `sampler.py`, `tools/mix.py`), with silence before key moments such as the green tick stamp. No third-party recordings.
-- Narration style: short plain sentences for engineers, one idea per line, numbers spelled the way they are heard, same British voice every episode.
+- Mix: voice 0 dB, music -8, foley -11, final -14 LUFS. Sound is synthesised (`core/audio/sfx.py`, `sampler.py`, `tools/mix.py`), with silence before key moments such as the green tick stamp. No third-party recordings.
+- Narration style: short plain sentences for engineers, one idea per line, numbers spelled the way they are heard, one narrator (af_heart) from Day 2 scene 4 on.
+
+## Story and script craft
+
+Use the **story-craft-studio** skill whenever we write or revise a script, a scene's story or narration (user's request). It is installed per machine in `.claude/skills/story-craft-studio/` and kept out of git, because it holds licensed Pip Decks text for personal use and this repo is public. Andreas keeps the `.skill` package.
 
 ## Final assembly (once an episode is finalised)
 
@@ -117,4 +122,4 @@ Order: opening, main (faded), closing, credits (3 s). Notes:
 - Hold the poster and final title long enough that the end wipe does not cut them off.
 
 ## Per-scene build (Day 2 onward)
-Each scene is built and validated on its own: `sh day-two/tools/scene.sh s01` voices the scene (`tools/spec.py`, `build_scene.py`), renders `toon/` with `scene=s01`, and muxes `out/s01.mp4` (about -14 LUFS, ends with the 2 s gap). No music per scene; music (`tools/score.py`) and the final join (with the opening, closing, fades and credits) come at the end.
+Each scene is built and validated on its own: `sh day-two/tools/scene.sh s01` voices the scene (`tools/spec.py`, `build_scene.py`), renders `toon/` with `scene=s01`, and muxes `out/s01.mp4` (about -14 LUFS, ends with the 2 s gap). No music per scene; music and the final join (with the opening, closing, fades and credits) come at the end.
