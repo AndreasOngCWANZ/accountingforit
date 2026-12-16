@@ -76,7 +76,7 @@ Margin: about 6.5 minutes. Cap each B clip at 2:15 so the margin holds if the vo
 5. **Phones:** $400 each before GST, 3 years straight line, $22 a month from August. OK?
 6. **The deposit interest ($201)** has no invoice, so it sits in June's worksheet (scene 8), not in the recap quiz. OK?
 
-## Part 1 build (2026-12-16, awaiting Andreas's review)
+## Part 1 build (2026-12-16): LOCKED, approved by Andreas 2026-12-16 (v2 cut, 5:37). Do not regenerate scenes 1 to 3.
 
 Andreas: "let's generate the video for part 1" (the bills recap, scenes 1 to 3). Clip ids `a01`, `a02a`, `a02b`, `a03a`, `a03b`, `a03c` (the `a` prefix keeps them apart from July's ids in the copied toon code). Delivered as `scene01`, `scene02a`, `scene02b`, `scene03a`, `scene03b`, `scene03c`.
 
