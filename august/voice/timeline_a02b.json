@@ -1,0 +1,1234 @@
+{
+ "lines": [
+  {
+   "id": "i0",
+   "t0": 1.2,
+   "t1": 9.881,
+   "pieces": [
+    {
+     "text": "Time for a quiz.",
+     "disp": "Time for a quiz.",
+     "t0": 1.2,
+     "t1": 2.34
+    },
+    {
+     "text": "On the left, an invoice.",
+     "disp": "On the left, an invoice.",
+     "t0": 2.84,
+     "t1": 4.314
+    },
+    {
+     "text": "On the right, our chart of accounts.",
+     "disp": "On the right, our chart of accounts.",
+     "t0": 4.714,
+     "t1": 6.654
+    },
+    {
+     "text": "Which accounts go up or down, and on which side?",
+     "disp": "Which accounts go up or down, and on which side?",
+     "t0": 7.154,
+     "t1": 9.881
+    }
+   ],
+   "words": [
+    [
+     "Time",
+     1.2,
+     1.491
+    ],
+    [
+     "for",
+     1.491,
+     1.734
+    ],
+    [
+     "a",
+     1.734,
+     1.879
+    ],
+    [
+     "quiz.",
+     1.879,
+     2.257
+    ],
+    [
+     "On",
+     2.84,
+     3.016
+    ],
+    [
+     "the",
+     3.016,
+     3.236
+    ],
+    [
+     "left,",
+     3.236,
+     3.525
+    ],
+    [
+     "an",
+     3.588,
+     3.764
+    ],
+    [
+     "invoice.",
+     3.764,
+     4.215
+    ],
+    [
+     "On",
+     4.714,
+     4.878
+    ],
+    [
+     "the",
+     4.878,
+     5.082
+    ],
+    [
+     "right,",
+     5.082,
+     5.383
+    ],
+    [
+     "our",
+     5.449,
+     5.653
+    ],
+    [
+     "chart",
+     5.653,
+     5.939
+    ],
+    [
+     "of",
+     5.939,
+     6.103
+    ],
+    [
+     "accounts.",
+     6.103,
+     6.555
+    ],
+    [
+     "Which",
+     7.154,
+     7.459
+    ],
+    [
+     "accounts",
+     7.459,
+     7.896
+    ],
+    [
+     "go",
+     7.896,
+     8.07
+    ],
+    [
+     "up",
+     8.07,
+     8.245
+    ],
+    [
+     "or",
+     8.245,
+     8.419
+    ],
+    [
+     "down,",
+     8.419,
+     8.706
+    ],
+    [
+     "and",
+     8.769,
+     8.987
+    ],
+    [
+     "on",
+     8.987,
+     9.161
+    ],
+    [
+     "which",
+     9.161,
+     9.467
+    ],
+    [
+     "side?",
+     9.467,
+     9.807
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "t0": 11.481,
+   "t1": 21.658,
+   "pieces": [
+    {
+     "text": "Invoice one, from the Bank of Promises.",
+     "disp": "Invoice one, from the Bank of Promises.",
+     "t0": 11.481,
+     "t1": 14.037
+    },
+    {
+     "text": "Loan interest, twenty eight dollars. Interest has no GST.",
+     "disp": "Loan interest, $28. Interest has no GST.",
+     "t0": 14.437,
+     "t1": 18.756
+    },
+    {
+     "text": "So, how should we process this invoice?",
+     "disp": "So, how should we process this invoice?",
+     "t0": 19.356,
+     "t1": 21.658
+    }
+   ],
+   "words": [
+    [
+     "Invoice",
+     11.481,
+     11.937
+    ],
+    [
+     "one,",
+     11.937,
+     12.227
+    ],
+    [
+     "from",
+     12.291,
+     12.595
+    ],
+    [
+     "the",
+     12.595,
+     12.848
+    ],
+    [
+     "Bank",
+     12.848,
+     13.151
+    ],
+    [
+     "of",
+     13.151,
+     13.354
+    ],
+    [
+     "Promises.",
+     13.354,
+     13.914
+    ],
+    [
+     "Loan",
+     14.437,
+     14.792
+    ],
+    [
+     "interest,",
+     14.792,
+     15.374
+    ],
+    [
+     "twenty",
+     15.502,
+     15.975
+    ],
+    [
+     "eight",
+     15.975,
+     16.389
+    ],
+    [
+     "dollars.",
+     16.389,
+     16.996
+    ],
+    [
+     "Interest",
+     17.129,
+     17.721
+    ],
+    [
+     "has",
+     17.721,
+     18.016
+    ],
+    [
+     "no",
+     18.016,
+     18.253
+    ],
+    [
+     "GST.",
+     18.253,
+     18.665
+    ],
+    [
+     "So,",
+     19.356,
+     19.58
+    ],
+    [
+     "how",
+     19.629,
+     19.857
+    ],
+    [
+     "should",
+     19.857,
+     20.222
+    ],
+    [
+     "we",
+     20.222,
+     20.404
+    ],
+    [
+     "process",
+     20.404,
+     20.814
+    ],
+    [
+     "this",
+     20.814,
+     21.088
+    ],
+    [
+     "invoice?",
+     21.088,
+     21.555
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "t0": 24.558,
+   "t1": 31.399,
+   "pieces": [
+    {
+     "text": "Interest expense goes up twenty eight. A debit.",
+     "disp": "Interest expense goes up $28. A debit.",
+     "t0": 24.558,
+     "t1": 27.549
+    },
+    {
+     "text": "The transaction account goes down twenty eight. A credit.",
+     "disp": "The transaction account goes down $28. A credit.",
+     "t0": 27.949,
+     "t1": 31.399
+    }
+   ],
+   "words": [
+    [
+     "Interest",
+     24.558,
+     25.048
+    ],
+    [
+     "expense",
+     25.048,
+     25.489
+    ],
+    [
+     "goes",
+     25.489,
+     25.784
+    ],
+    [
+     "up",
+     25.784,
+     25.98
+    ],
+    [
+     "twenty",
+     25.98,
+     26.372
+    ],
+    [
+     "eight.",
+     26.372,
+     26.794
+    ],
+    [
+     "A",
+     26.887,
+     27.034
+    ],
+    [
+     "debit.",
+     27.034,
+     27.456
+    ],
+    [
+     "The",
+     27.949,
+     28.189
+    ],
+    [
+     "transaction",
+     28.189,
+     28.811
+    ],
+    [
+     "account",
+     28.811,
+     29.243
+    ],
+    [
+     "goes",
+     29.243,
+     29.53
+    ],
+    [
+     "down",
+     29.53,
+     29.818
+    ],
+    [
+     "twenty",
+     29.818,
+     30.201
+    ],
+    [
+     "eight.",
+     30.201,
+     30.613
+    ],
+    [
+     "A",
+     30.704,
+     30.848
+    ],
+    [
+     "credit.",
+     30.848,
+     31.3
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "t0": 33.199,
+   "t1": 42.659,
+   "pieces": [
+    {
+     "text": "Invoice two, from Mrs Lee.",
+     "disp": "Invoice two, from Mrs Lee.",
+     "t0": 33.199,
+     "t1": 35.052
+    },
+    {
+     "text": "Rent for August, two hundred dollars, plus twenty dollars GST.",
+     "disp": "Rent for August, $200, plus $20 GST.",
+     "t0": 35.452,
+     "t1": 39.758
+    },
+    {
+     "text": "So, how should we process this invoice?",
+     "disp": "So, how should we process this invoice?",
+     "t0": 40.358,
+     "t1": 42.659
+    }
+   ],
+   "words": [
+    [
+     "Invoice",
+     33.199,
+     33.669
+    ],
+    [
+     "two,",
+     33.669,
+     33.968
+    ],
+    [
+     "from",
+     34.034,
+     34.347
+    ],
+    [
+     "Mrs",
+     34.347,
+     34.608
+    ],
+    [
+     "Lee.",
+     34.608,
+     34.972
+    ],
+    [
+     "Rent",
+     35.452,
+     35.785
+    ],
+    [
+     "for",
+     35.785,
+     36.063
+    ],
+    [
+     "August,",
+     36.063,
+     36.519
+    ],
+    [
+     "two",
+     36.619,
+     36.896
+    ],
+    [
+     "hundred",
+     36.896,
+     37.396
+    ],
+    [
+     "dollars,",
+     37.396,
+     37.898
+    ],
+    [
+     "plus",
+     38.008,
+     38.341
+    ],
+    [
+     "twenty",
+     38.341,
+     38.785
+    ],
+    [
+     "dollars",
+     38.785,
+     39.285
+    ],
+    [
+     "GST.",
+     39.285,
+     39.673
+    ],
+    [
+     "So,",
+     40.358,
+     40.582
+    ],
+    [
+     "how",
+     40.631,
+     40.859
+    ],
+    [
+     "should",
+     40.859,
+     41.224
+    ],
+    [
+     "we",
+     41.224,
+     41.406
+    ],
+    [
+     "process",
+     41.406,
+     41.816
+    ],
+    [
+     "this",
+     41.816,
+     42.09
+    ],
+    [
+     "invoice?",
+     42.09,
+     42.557
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 45.559,
+   "t1": 55.962,
+   "pieces": [
+    {
+     "text": "Rent goes up two hundred. A debit.",
+     "disp": "Rent goes up $200. A debit.",
+     "t0": 45.559,
+     "t1": 47.759
+    },
+    {
+     "text": "GST receivable goes up twenty. A debit too.",
+     "disp": "GST receivable goes up $20. A debit too.",
+     "t0": 48.059,
+     "t1": 51.446
+    },
+    {
+     "text": "The transaction account goes down two hundred and twenty. A credit.",
+     "disp": "The transaction account goes down $220. A credit.",
+     "t0": 51.846,
+     "t1": 55.962
+    }
+   ],
+   "words": [
+    [
+     "Rent",
+     45.559,
+     45.84
+    ],
+    [
+     "goes",
+     45.84,
+     46.121
+    ],
+    [
+     "up",
+     46.121,
+     46.308
+    ],
+    [
+     "two",
+     46.308,
+     46.542
+    ],
+    [
+     "hundred.",
+     46.542,
+     47.022
+    ],
+    [
+     "A",
+     47.127,
+     47.268
+    ],
+    [
+     "debit.",
+     47.268,
+     47.671
+    ],
+    [
+     "GST",
+     48.059,
+     48.356
+    ],
+    [
+     "receivable",
+     48.356,
+     49.069
+    ],
+    [
+     "goes",
+     49.069,
+     49.426
+    ],
+    [
+     "up",
+     49.426,
+     49.663
+    ],
+    [
+     "twenty.",
+     49.663,
+     50.224
+    ],
+    [
+     "A",
+     50.347,
+     50.525
+    ],
+    [
+     "debit",
+     50.525,
+     50.941
+    ],
+    [
+     "too.",
+     50.941,
+     51.355
+    ],
+    [
+     "The",
+     51.846,
+     52.091
+    ],
+    [
+     "transaction",
+     52.091,
+     52.728
+    ],
+    [
+     "account",
+     52.728,
+     53.169
+    ],
+    [
+     "goes",
+     53.169,
+     53.463
+    ],
+    [
+     "down",
+     53.463,
+     53.757
+    ],
+    [
+     "two",
+     53.757,
+     54.002
+    ],
+    [
+     "hundred",
+     54.002,
+     54.443
+    ],
+    [
+     "and",
+     54.443,
+     54.688
+    ],
+    [
+     "twenty.",
+     54.688,
+     55.15
+    ],
+    [
+     "A",
+     55.252,
+     55.399
+    ],
+    [
+     "credit.",
+     55.399,
+     55.861
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "t0": 57.762,
+   "t1": 70.554,
+   "pieces": [
+    {
+     "text": "Invoice three, from Tom's Timber.",
+     "disp": "Invoice three, from Tom's Timber.",
+     "t0": 57.762,
+     "t1": 59.857
+    },
+    {
+     "text": "One hundred kilos of wood, one hundred dollars, plus ten dollars GST.",
+     "disp": "100 kg of wood, $100, plus $10 GST.",
+     "t0": 60.257,
+     "t1": 65.263
+    },
+    {
+     "text": "So, how should we process this invoice?",
+     "disp": "So, how should we process this invoice?",
+     "t0": 65.863,
+     "t1": 68.165
+    },
+    {
+     "text": "Careful. Is the wood an expense?",
+     "disp": "Careful. Is the wood an expense?",
+     "t0": 68.665,
+     "t1": 70.554
+    }
+   ],
+   "words": [
+    [
+     "Invoice",
+     57.762,
+     58.217
+    ],
+    [
+     "three,",
+     58.217,
+     58.589
+    ],
+    [
+     "from",
+     58.671,
+     58.973
+    ],
+    [
+     "Tom's",
+     58.973,
+     59.276
+    ],
+    [
+     "Timber.",
+     59.276,
+     59.752
+    ],
+    [
+     "One",
+     60.257,
+     60.546
+    ],
+    [
+     "hundred",
+     60.546,
+     61.067
+    ],
+    [
+     "kilos",
+     61.067,
+     61.472
+    ],
+    [
+     "of",
+     61.472,
+     61.704
+    ],
+    [
+     "wood,",
+     61.704,
+     62.083
+    ],
+    [
+     "one",
+     62.167,
+     62.456
+    ],
+    [
+     "hundred",
+     62.456,
+     62.977
+    ],
+    [
+     "dollars,",
+     62.977,
+     63.499
+    ],
+    [
+     "plus",
+     63.614,
+     63.961
+    ],
+    [
+     "ten",
+     63.961,
+     64.25
+    ],
+    [
+     "dollars",
+     64.25,
+     64.771
+    ],
+    [
+     "GST.",
+     64.771,
+     65.175
+    ],
+    [
+     "So,",
+     65.863,
+     66.088
+    ],
+    [
+     "how",
+     66.137,
+     66.365
+    ],
+    [
+     "should",
+     66.365,
+     66.729
+    ],
+    [
+     "we",
+     66.729,
+     66.912
+    ],
+    [
+     "process",
+     66.912,
+     67.322
+    ],
+    [
+     "this",
+     67.322,
+     67.595
+    ],
+    [
+     "invoice?",
+     67.595,
+     68.063
+    ],
+    [
+     "Careful.",
+     68.665,
+     69.105
+    ],
+    [
+     "Is",
+     69.202,
+     69.373
+    ],
+    [
+     "the",
+     69.373,
+     69.588
+    ],
+    [
+     "wood",
+     69.588,
+     69.845
+    ],
+    [
+     "an",
+     69.845,
+     70.017
+    ],
+    [
+     "expense?",
+     70.017,
+     70.457
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 73.454,
+   "t1": 89.36,
+   "pieces": [
+    {
+     "text": "Not yet. Raw materials, an asset, goes up one hundred. A debit.",
+     "disp": "Not yet. Raw materials, an asset, goes up $100. A debit.",
+     "t0": 73.454,
+     "t1": 77.769
+    },
+    {
+     "text": "GST receivable goes up ten.",
+     "disp": "GST receivable goes up $10.",
+     "t0": 78.069,
+     "t1": 80.297
+    },
+    {
+     "text": "The transaction account goes down one hundred and ten. A credit.",
+     "disp": "The transaction account goes down $110. A credit.",
+     "t0": 80.597,
+     "t1": 84.538
+    },
+    {
+     "text": "The wood stays an asset until it becomes stools, and the stools are sold.",
+     "disp": "The wood stays an asset until it becomes stools, and the stools are sold.",
+     "t0": 85.038,
+     "t1": 89.36
+    }
+   ],
+   "words": [
+    [
+     "Not",
+     73.454,
+     73.706
+    ],
+    [
+     "yet.",
+     73.706,
+     74.058
+    ],
+    [
+     "Raw",
+     74.135,
+     74.387
+    ],
+    [
+     "materials,",
+     74.387,
+     74.926
+    ],
+    [
+     "an",
+     75.044,
+     75.246
+    ],
+    [
+     "asset,",
+     75.246,
+     75.618
+    ],
+    [
+     "goes",
+     75.7,
+     76.003
+    ],
+    [
+     "up",
+     76.003,
+     76.205
+    ],
+    [
+     "one",
+     76.205,
+     76.457
+    ],
+    [
+     "hundred.",
+     76.457,
+     76.974
+    ],
+    [
+     "A",
+     77.088,
+     77.239
+    ],
+    [
+     "debit.",
+     77.239,
+     77.674
+    ],
+    [
+     "GST",
+     78.069,
+     78.383
+    ],
+    [
+     "receivable",
+     78.383,
+     79.136
+    ],
+    [
+     "goes",
+     79.136,
+     79.513
+    ],
+    [
+     "up",
+     79.513,
+     79.764
+    ],
+    [
+     "ten.",
+     79.764,
+     80.201
+    ],
+    [
+     "The",
+     80.597,
+     80.84
+    ],
+    [
+     "transaction",
+     80.84,
+     81.473
+    ],
+    [
+     "account",
+     81.473,
+     81.911
+    ],
+    [
+     "goes",
+     81.911,
+     82.202
+    ],
+    [
+     "down",
+     82.202,
+     82.494
+    ],
+    [
+     "one",
+     82.494,
+     82.738
+    ],
+    [
+     "hundred",
+     82.738,
+     83.176
+    ],
+    [
+     "and",
+     83.176,
+     83.419
+    ],
+    [
+     "ten.",
+     83.419,
+     83.758
+    ],
+    [
+     "A",
+     83.832,
+     83.978
+    ],
+    [
+     "credit.",
+     83.978,
+     84.437
+    ],
+    [
+     "The",
+     85.038,
+     85.274
+    ],
+    [
+     "wood",
+     85.274,
+     85.557
+    ],
+    [
+     "stays",
+     85.557,
+     85.888
+    ],
+    [
+     "an",
+     85.888,
+     86.077
+    ],
+    [
+     "asset",
+     86.077,
+     86.408
+    ],
+    [
+     "until",
+     86.408,
+     86.738
+    ],
+    [
+     "it",
+     86.738,
+     86.927
+    ],
+    [
+     "becomes",
+     86.927,
+     87.352
+    ],
+    [
+     "stools,",
+     87.352,
+     87.74
+    ],
+    [
+     "and",
+     87.825,
+     88.061
+    ],
+    [
+     "the",
+     88.061,
+     88.297
+    ],
+    [
+     "stools",
+     88.297,
+     88.675
+    ],
+    [
+     "are",
+     88.675,
+     88.911
+    ],
+    [
+     "sold.",
+     88.911,
+     89.279
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 91.16,
+   "t1": 96.061,
+   "pieces": [
+    {
+     "text": "Three bills. Three hundred and fifty eight dollars out.",
+     "disp": "Three bills. $358 out.",
+     "t0": 91.16,
+     "t1": 94.351
+    },
+    {
+     "text": "Two more are on the way.",
+     "disp": "Two more are on the way.",
+     "t0": 94.751,
+     "t1": 96.061
+    }
+   ],
+   "words": [
+    [
+     "Three",
+     91.16,
+     91.479
+    ],
+    [
+     "bills.",
+     91.479,
+     91.872
+    ],
+    [
+     "Three",
+     91.958,
+     92.277
+    ],
+    [
+     "hundred",
+     92.277,
+     92.687
+    ],
+    [
+     "and",
+     92.687,
+     92.915
+    ],
+    [
+     "fifty",
+     92.915,
+     93.234
+    ],
+    [
+     "eight",
+     93.234,
+     93.553
+    ],
+    [
+     "dollars",
+     93.553,
+     93.964
+    ],
+    [
+     "out.",
+     93.964,
+     94.281
+    ],
+    [
+     "Two",
+     94.751,
+     94.946
+    ],
+    [
+     "more",
+     94.946,
+     95.181
+    ],
+    [
+     "are",
+     95.181,
+     95.377
+    ],
+    [
+     "on",
+     95.377,
+     95.533
+    ],
+    [
+     "the",
+     95.533,
+     95.729
+    ],
+    [
+     "way.",
+     95.729,
+     96.001
+    ]
+   ]
+  }
+ ],
+ "end": 98.661,
+ "speed": 0.88,
+ "scene": "a02b"
+}

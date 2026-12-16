@@ -75,3 +75,14 @@ Margin: about 6.5 minutes. Cap each B clip at 2:15 so the margin holds if the vo
 4. **Shipping price:** the plan uses your $0.50 a stool ($30 + $3 GST). At $2 a stool, shipping is $120 and August's profit $101.
 5. **Phones:** $400 each before GST, 3 years straight line, $22 a month from August. OK?
 6. **The deposit interest ($201)** has no invoice, so it sits in June's worksheet (scene 8), not in the recap quiz. OK?
+
+## Part 1 build (2026-12-16, awaiting Andreas's review)
+
+Andreas: "let's generate the video for part 1" (the bills recap, scenes 1 to 3). Clip ids `a01`, `a02a`, `a02b`, `a03a`, `a03b`, `a03c` (the `a` prefix keeps them apart from July's ids in the copied toon code). Delivered as `scene01`, `scene02a`, `scene02b`, `scene03a`, `scene03b`, `scene03c`.
+
+- Narration in `tools/spec.py` (af_heart, 0.88; word times estimated, not checked by speech-to-text).
+- Toon scenes appended to `toon/film.js` (`sceneA01`, `sceneA02a`, `sceneA03a`, `sceneA03c`); quiz pages share `page/quiz.js` (config in `page/film_a02b.js`, `film_a03b.js`): invoice left, chart of accounts right, "So, how should we process this invoice?", a "Pause the video" card held through about 2 s of silence (`PAUSE` lead in spec.py), then the journal entry laid over the invoice while the used accounts light up with Dr or Cr.
+- Scene 3 ends with a short toon clip (`a03c`): "If you got them all right, congratulations!" with confetti, then "Who is going to sell them?" over the 50 stools (opens scene 4).
+- Choices made for part 1: electricity is read as Sparky Power billing a month behind ("it is for July's power", booked when paid); scene 3B's recap names the debit/credit pattern (expense up = debit, cash down = credit) as a first step toward Andreas's increase/decrease note.
+- Whole-flow zoom-outs are left out after the quiz pages for now: a quiz page is five separate cards, so a zoom-out would be too small to read. To confirm with Andreas.
+- Build: `$LIB/.venv/bin/python tools/build_scene.py <id> 0.88` per scene for voice, `sh tools/render.sh <ids>` for pictures (ffmpeg 7+ on PATH), `sh tools/contact.sh <id> <step>` for contact sheets, `assembly/review_cut.sh` for the 720p review cut with music.
