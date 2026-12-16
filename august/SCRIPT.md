@@ -86,3 +86,10 @@ Andreas: "let's generate the video for part 1" (the bills recap, scenes 1 to 3).
 - Choices made for part 1: electricity is read as Sparky Power billing a month behind ("it is for July's power", booked when paid); scene 3B's recap names the debit/credit pattern (expense up = debit, cash down = credit) as a first step toward Andreas's increase/decrease note.
 - Whole-flow zoom-outs are left out after the quiz pages for now: a quiz page is five separate cards, so a zoom-out would be too small to read. To confirm with Andreas.
 - Build: `$LIB/.venv/bin/python tools/build_scene.py <id> 0.88` per scene for voice, `sh tools/render.sh <ids>` for pictures (ffmpeg 7+ on PATH), `sh tools/contact.sh <id> <step>` for contact sheets, `assembly/review_cut.sh` for the 720p review cut with music.
+
+## Quiz rules for every August quiz (Andreas, 2026-12-16, after watching part 1)
+
+1. **Quiz title page:** hold long enough to read every line (about 4 s after the last line is written) before the camera moves.
+2. **"Pause the video" card:** 3 seconds of silence, with a 3, 2, 1 countdown in the banner (`PAUSE` in `tools/spec.py`).
+3. **Gap between invoices:** hold the finished entry for 3 seconds before the next invoice (`GAPQ`).
+4. **Answer in two steps.** First "What changed?": each changed account lights up in the chart of accounts with its amount and an arrow on the right, green up or red down (`c*` lines). Then the debit/credit talk and the journal entry, with Dr or Cr circled beside each account (`a*` lines). A liability going up shows a green arrow and is a credit.

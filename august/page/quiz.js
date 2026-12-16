@@ -51,6 +51,20 @@ function invoiceCard(X, Y, B) {
   numRight(B.total, X(680), Y(yt + 20), 50, tl + B.lines.length * 0.5 + 0.4, { d: 0.5 });
   if (B.stamp) { const ts = at(B.stamp[1]); TXT(B.stamp[0], X(390), Y(800), 40, { f: 'KB', align: 'center', col: INK2, rot: -0.04 }, ts, 0.6); MST(ell(X(390), Y(786), 240, 40, 0, TAU * 1.04, 60), { w: 5, col: YELD, amp: 1.4 }, ts + 0.5, 0.4); }
 }
+const UPC = 'rgba(46,160,70,0.9)', DNC = 'rgba(214,52,40,0.9)';
+function changeMarks(X, Y, B) {   // "What changed?": the account lights up, with its amount and a green up or red down arrow
+  B.entries.forEach(e => {
+    const tc = at(e.chg_at), ry = rowY(e.code), up = e.up;
+    const hp = [[X(975), Y(ry - 32)], [X(1655), Y(ry - 32)], [X(1655), Y(ry + 10)], [X(975), Y(ry + 10)]];
+    MRK([hp], { col: YEL, w: 16 }, tc - 0.1, 0.4);
+    TXT((up ? '+' : '-') + e.amt, X(1590), Y(ry), 34, { f: 'KB', align: 'right', col: up ? '#1f7a35' : '#b3281e' }, tc + 0.2, 0.35);
+    const ax = X(1625), ay = Y(ry - 11), s = 17;
+    const pts = up ? [[ax, ay - s - 4], [ax + s, ay], [ax + 6, ay], [ax + 6, ay + s + 2], [ax - 6, ay + s + 2], [ax - 6, ay], [ax - s, ay]]
+                   : [[ax, ay + s + 4], [ax + s, ay], [ax + 6, ay], [ax + 6, ay - s - 2], [ax - 6, ay - s - 2], [ax - 6, ay], [ax - s, ay]];
+    FILL(pts, tc + 0.3); MRK([pts], { col: up ? UPC : DNC, w: 10, edge: false, op: 'source-over' }, tc + 0.35, 0.2);
+    INK_(pts, { closed: true, w: 2.4, amp: 0.4, passes: 1 }, tc + 0.3, 0.2);
+  });
+}
 function journalCard(X, Y, B) {   // a fresh card laid over the invoice: account | debit | credit
   const ta = ls(B.a) - 0.2, card = rrect(X(80), Y(196), 800, 700, 18);
   FILL(card, ta); dropShadow(card, 9, 10, ta + 0.2); INK_(card, { closed: true, w: 3.2, amp: 1.6 }, ta, 0.35);
@@ -64,9 +78,9 @@ function journalCard(X, Y, B) {   // a fresh card laid over the invoice: account
     const y = 372 + i * 56, te = at(e.at), dr = e.side === 'D';
     TXT(e.code + ' ' + e.name, X(dr ? 110 : 160), Y(y), 34, { f: 'PH' }, te, 0.6);
     numRight(e.amt, X(dr ? 700 : 850), Y(y), 40, te + 0.4, { d: 0.4 });
-    const ry = rowY(e.code), hp = [[X(975), Y(ry - 32)], [X(1730), Y(ry - 32)], [X(1730), Y(ry + 10)], [X(975), Y(ry + 10)]];
-    MRK([hp], { col: YEL, w: 16 }, te + 0.1, 0.4);
-    TXT(dr ? 'Dr' : 'Cr', X(1700), Y(ry), 28, { f: 'KB', align: 'right', col: INK2 }, te + 0.4, 0.25);
+    const ry = rowY(e.code);
+    TXT(dr ? 'Dr' : 'Cr', X(1735), Y(ry), 30, { f: 'KB', align: 'right' }, te + 0.2, 0.25);
+    MST(ell(X(1712), Y(ry - 10), 30, 22, 0, TAU * 1.05, 30), { w: 4, col: YELD, amp: 1 }, te + 0.4, 0.3);
   });
   const tb = at(B.bal_at), yb = 372 + B.entries.length * 56;
   INK_(line(X(100), Y(yb - 30), X(860), Y(yb - 30)), { w: 2.2, amp: 0.9, passes: 1 }, tb - 0.3, 0.3);
@@ -102,6 +116,7 @@ function buildPage() {
     const X = x => BX(i) + x, Y = y => y;
     accountsCard(X, Y, at(B.acc_at), i > 0);
     invoiceCard(X, Y, B);
+    changeMarks(X, Y, B);
     journalCard(X, Y, B);
   });
   if (Q.recap) recapCard(Q.blocks.length);
@@ -109,15 +124,19 @@ function buildPage() {
 // "Pause the video" card in screen space, held through the silence before each answer
 function pauseCard(t) {
   for (const B of Q.blocks) {
-    const a = le(B.q) + 0.25, b = ls(B.a) - 0.15; if (t < a || t > b) continue;
+    const a = le(B.q) + 0.25, b = ls(B.c) - 0.2; if (t < a || t > b) continue;
     const k = clamp(Math.min((t - a) / 0.25, (b - t) / 0.25)), pulse = 1 + 0.03 * Math.sin((t - a) * 6);
     ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = k; ctx.translate(W / 2, H - 78); ctx.scale(pulse, pulse);
-    const w = 560, h = 92;
+    const w = 640, h = 92;
     ctx.fillStyle = 'rgba(80,80,92,0.14)'; ctx.fill(pathOf(rrect(-w / 2 + 5, -h / 2 + 6, w, h, 14)));
     ctx.fillStyle = rgba(PL.acc, 0.95); ctx.fill(pathOf(rrect(-w / 2, -h / 2, w, h, 14)));
     ctx.strokeStyle = INK; ctx.lineWidth = 4; ctx.stroke(pathOf(rrect(-w / 2, -h / 2, w, h, 14)));
     ctx.fillStyle = INK; ctx.fillRect(-w / 2 + 40, -24, 14, 48); ctx.fillRect(-w / 2 + 64, -24, 14, 48);
-    ctx.font = '52px KB'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('Pause the video', 30, 4);
+    ctx.font = '52px KB'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('Pause the video', 0, 4);
+    const n = Math.max(1, Math.min(3, Math.ceil(b - t - 1e-6))), fr = (b - t) - (n - 1);   // 3, 2, 1
+    ctx.fillStyle = PAPER; ctx.beginPath(); ctx.arc(w / 2 - 52, 0, 34, 0, TAU); ctx.fill(); ctx.lineWidth = 4; ctx.stroke();
+    ctx.strokeStyle = rgba(PL.accS, 0.9); ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(w / 2 - 52, 0, 26, -Math.PI / 2, -Math.PI / 2 + TAU * clamp(fr)); ctx.stroke();
+    ctx.fillStyle = INK; ctx.font = '46px KB'; ctx.fillText(String(n), w / 2 - 52, 4);
     ctx.restore();
   }
 }

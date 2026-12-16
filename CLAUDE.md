@@ -40,6 +40,8 @@ Film library: Lemo-Opuscar, cloned by the `lemo-opuscar` skill to `~/lemo-opusca
 
 July money out (journal, general ledger, trial balance, income statement, balance sheet, changes in equity, a first look at the cash flow statement) -> August money back in (sales, receivables, cost of goods sold, GST collected) -> later months: profit is not cash (full **cash flow statement**, GST and super paid, loan repaid), then the cycle (80 stools a month, the holiday boost needs cash).
 
+**Quiz scenes** (August onward, Andreas 2026-12-16): readable quiz title hold, a 3 s "Pause the video" card with a 3-2-1 countdown, 3 s between invoices, and every answer shows "what changed" first (account, amount, green up or red down arrow) before the debit/credit talk. Details in `august/SCRIPT.md`.
+
 For August, explore **debit/credit and increase/decrease** further: for assets on the balance sheet, debit = increase and credit = decrease; on the income statement, debit = decrease in profit and credit = increase.
 
 **Parked on purpose:** audit planning (materiality, risk, assertions, sampling) and subledgers. Do not bring them back until the user asks. Audit episodes, when they come, are separate from the monthly episodes.
