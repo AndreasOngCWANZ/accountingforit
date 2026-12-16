@@ -7,12 +7,12 @@ NAMES = {
  "1010":"Bank - transaction","1020":"Bank - deposit","1300":"GST receivable",
  "1400":"Raw materials","1410":"Finished goods","1600":"Machinery","1610":"Accum. depreciation - machinery",
  "1620":"Telephones","1630":"Accum. depreciation - telephones",
- "2100":"GST payable","2200":"Super payable","2300":"Bank loan","3000":"Share capital",
+ "2100":"GST payable","2400":"Accrued expenses","2200":"Super payable","2300":"Bank loan","3000":"Share capital",
  "3200":"Accumulated losses (July)",
  "4000":"Sales","4100":"Interest income","5000":"Cost of goods sold",
  "6000":"Wages","6010":"Super expense","6020":"Training","6030":"Rent","6040":"Electricity",
  "6050":"Workshop supplies","6060":"R&D expenses","6070":"Interest expense","6080":"Depreciation",
- "6090":"Office furniture (under $300)","6100":"Shipping",
+ "6090":"Office furniture (under $300)","6100":"Shipping","6110":"Sales bonus",
 }
 # Opening balances at 1 August = July closing (debit +, credit -). July P&L closed into 3200 for the BS;
 # the YTD income statement adds July's figures from NUMBERS (July) below.
@@ -38,6 +38,8 @@ J = [  # (no, scene, event, [(acct, debit+/credit-)])
  (15,"8","Depreciation, machine 10,000 / 60",[("6080",167),("1610",-167)]),
  (16,"8","Depreciation, phones 800 / 36 = 22.22",[("6080",22),("1630",-22)]),
  (17,"8","Cost of goods sold by stock count: 50 + 95 - 84",[("5000",61),("1410",-61)]),
+ (18,"8","Sue's bonus accrued: 5% x 1,800 (paid in September)",[("6110",90),("2400",-90)]),
+ (19,"8","Super on the bonus: 12% x 90 = 10.80, shown as 11 (owed)",[("6010",11),("2200",-11)]),
 ]
 for n,_,e,lines in J:
     assert sum(D(str(a)) for _,a in lines)==0, (n,e)
@@ -68,7 +70,7 @@ for lab,s in (("AUGUST",s_aug),("YEAR TO DATE",s_ytd)):
     sales,cg,gp,ii,ex,np=s
     print(f"\nIS {lab}: sales {sales} cogs ({cg}) GP {gp} interest income {ii} expenses {sum(ex.values())} result {np}")
     print("   ", {NAMES[k]:v for k,v in ex.items()})
-assert s_aug[5]==292 and s_ytd[5]==-673 and D(-965)+292==-673
+assert s_aug[5]==191 and s_ytd[5]==-774 and D(-965)+191==-774
 
 # Trial balance at 31 August (P&L accounts hold YTD; July result shown as P&L, so drop 3200)
 tb = {k:v for k,v in bal.items() if k[0] in "123" and k!="3200"}
@@ -81,14 +83,16 @@ for k in sorted(tb): print(f"   {k} {NAMES[k]:34} {tb[k]:>12}")
 cash=bal["1010"]+bal["1020"]
 assets={"Cash (1010+1020)":cash,"GST receivable":bal["1300"],"Raw materials":bal["1400"],"Finished goods":bal["1410"],
         "Machinery net":bal["1600"]+bal["1610"],"Telephones net":bal["1620"]+bal["1630"]}
-liabs={"GST payable":-bal["2100"],"Super payable":-bal["2200"],"Bank loan":-bal["2300"]}
+liabs={"GST payable":-bal["2100"],"Accrued expenses":-bal["2400"],"Super payable":-bal["2200"],"Bank loan":-bal["2300"]}
 eq={"Share capital":-bal["3000"],"Accumulated losses YTD":s_ytd[5]}
 A=sum(assets.values()); L=sum(liabs.values()); E=sum(eq.values())
 print(f"\nBS 31 Aug: assets {A} {assets}\n   liabilities {L} {liabs}\n   equity {E} {eq}\n   L+E {L+E}")
 assert A==L+E==110663
+mv={k:bal[k]-D(OPEN.get(k,0)) for k in bal}
+print("BS movement in August (debit +):",{NAMES[k]:v for k,v in mv.items() if v and k[0] in "123"})
 print(f"\nCash 31 Jul 99122 -> 31 Aug {cash} (change {cash-99122}); transaction {bal['1010']}, deposit {bal['1020']}")
 # why profit and cash moved apart (preview only; full cash flow statement later)
-bridge = s_aug[5] + 189 + 96 + 180 - (bal["1300"]-1050) - 800 - ((bal["1400"]+bal["1410"])-90)
+bridge = s_aug[5] + 189 + 107 + 90 + 180 - (bal["1300"]-1050) - 800 - ((bal["1400"]+bal["1410"])-90)
 print("profit-to-cash bridge", bridge); assert bridge==cash-99122
 print("Net GST position (receivable - payable):", bal["1300"]+bal["2100"])
 print("All checks pass.")
