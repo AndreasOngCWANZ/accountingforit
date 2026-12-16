@@ -73,6 +73,23 @@ For August, explore **debit/credit and increase/decrease** further: for assets o
 
 Use the **story-craft-studio** skill whenever we write or revise a script, a scene's story, narration or YouTube text (user's request). It is installed per machine in `.claude/skills/story-craft-studio/` and **kept out of git** (it is in `.gitignore`), because it holds licensed Pip Decks text for personal use and this repo is public. Andreas keeps the `.skill` package; re-install it from his upload on each machine. Never quote deck text in commits.
 
+### Hook rules (Andreas, 2026-12-16: "desire hook" and "dopamine loop")
+
+Every episode and every scene must pass these four rules:
+
+1. **Someone to root for, what they could lose, and how much time they have.** June and Amazing Stools; the stake is the cash; the clock is the month-end review (at 31 August, and so on).
+2. **Make them wonder what happens next.** Each scene leaves a question the viewer wants answered.
+3. **A real detail that changes what they expect.** Take it from the month's `NUMBERS.md`, never invented; for example profit and cash moving opposite ways.
+4. **As soon as one question is answered, open the next.** Each scene answers the question the last scene opened and opens one for the next.
+
+How they work with the story skill: the four rules are the **pass/fail test**; the story skill is the **toolbox** for passing it, and its own checks (show it on screen, one peak and a deliberate end, few ideas at once, facts grounded) still apply. They overlap with the skill's stakes and tension tactics (rule 1), its hooks and mysteries (rule 2), its one vivid true detail and data stories (rule 3) and its open loops and re-hooks for longer video (rule 4). Where they pull apart:
+- **Correct numbers and a clear lesson win over a hook.** A reveal must be true to `NUMBERS.md` and teach the scene's one idea.
+- **Close every question you open, and do not stack teasers.** Rule 4 means one honest next question per scene, paid off soon, not a cliffhanger every line.
+- **The hook rules decide the shape of the story** (what each scene opens and closes); the skill decides how each scene is told.
+- The skill's sales-shorts hook method shares the name "desire hook" but is for selling; do not use it for episodes.
+
+How to use both when scripting a month: after the numbers are locked, write a one-page **hook sheet** for the episode (who to root for, the stake, the clock, the two or three true reveals from `NUMBERS.md`, and a question chain: for each scene, the question it answers and the one it opens). Then script each scene with the story skill and check it against the four rules. Keep the whole episode **under 30 minutes including opening and closing** (from August).
+
 ## The chosen video method: Lemo-Opuscar (do not switch styles)
 
 - **Always use the `lemo-opuscar` skill** (Skill tool) for any film work. It clones or updates the library to `~/lemo-opuscar` and prints `LIB=`. Run `setup.sh deps` early and `setup.sh deps voice` for narration. Tools run as `cd "$LIB" && node core/render/...` with absolute project paths. Everything below runs in the cloud container; `mux.sh` needs ffmpeg 7 or later on PATH (imageio-ffmpeg works).
@@ -129,10 +146,11 @@ Order: **opening (17 s) -> neon "made with Claude" card (9.5 s) -> the episode (
 - [ ] Read this file, `SERIES.md` and the project memory; carry forward decisions (voice, price, calendar).
 - [ ] `NUMBERS.md` for the whole month: assumptions, journal, trial balance, statements; every total checked.
 - [ ] Scene list in `SCRIPT.md` (one idea per scene, title cards, a flow shot after each books scene).
+- [ ] Hook sheet in `SCRIPT.md`: who to root for, the stake, the clock, the true reveals, and the question chain scene by scene (hook rules above). Runtime under 30 minutes in total.
 - [ ] Andreas signs off the numbers and scene list. Start `CREDITS.txt`.
 
 **Build (per scene)**
-- [ ] Bullet script with the story skill; Andreas's steer; then build A and B.
+- [ ] Bullet script with the story skill; check it against the four hook rules (answers the last question, opens the next, any reveal true to `NUMBERS.md`); Andreas's steer; then build A and B.
 - [ ] Contact sheet: overlapping or cut-off text, hands or stamps over numbers, headless characters.
 - [ ] Clips to `/mnt/project-files/<episode>/`; code only to GitHub.
 - [ ] Every 3-4 scenes: a 720p combined cut Andreas can watch on his phone.
