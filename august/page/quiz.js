@@ -54,7 +54,7 @@ function invoiceCard(X, Y, B) {
 const UPC = 'rgba(46,160,70,0.9)', DNC = 'rgba(214,52,40,0.9)';
 function changeMarks(X, Y, B) {   // "What changed?": the account lights up, with its amount and a green up or red down arrow
   B.entries.forEach(e => {
-    const tc = at(e.chg_at), ry = rowY(e.code), up = e.up;
+    const tc = at(e.chg_at || e.at) + (e.chg_at ? 0 : 0.15), ry = rowY(e.code), up = e.up;
     const hp = [[X(975), Y(ry - 32)], [X(1655), Y(ry - 32)], [X(1655), Y(ry + 10)], [X(975), Y(ry + 10)]];
     MRK([hp], { col: YEL, w: 16 }, tc - 0.1, 0.4);
     TXT((up ? '+' : '-') + e.amt, X(1590), Y(ry), 34, { f: 'KB', align: 'right', col: up ? '#1f7a35' : '#b3281e' }, tc + 0.2, 0.35);
@@ -116,7 +116,7 @@ function buildPage() {
     const X = x => BX(i) + x, Y = y => y;
     accountsCard(X, Y, at(B.acc_at), i > 0);
     invoiceCard(X, Y, B);
-    if (!PLAIN) changeMarks(X, Y, B);
+    changeMarks(X, Y, B);
     journalCard(X, Y, B);
   });
   if (Q.recap) recapCard(Q.blocks.length);

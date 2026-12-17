@@ -101,3 +101,4 @@ Andreas: "proceed with part 2" and the name is now **Sue Perdeal**. Scene 4, cli
 
 ## Change (Andreas, 2026-12-17): no more quizzes
 "No need for quiz anymore. Just show the journal allocations as per normal." From part 2 on, books scenes show the paper and its journal entry directly: no "Quiz time" card, no "Pause the video" banner, no "What changed?" step. Part 1 stays locked as approved. `page/quiz.js` has a `plain: true` mode for this (`page/film_a04b.js`). June pays Sue's $300, then hands her a bonus card (5% of her sales this month, nothing to book yet).
+Plain scenes keep the arrows (Andreas, 2026-12-17: "showing the numbers and the up down arrow will be good, similar to the one in the quiz"): as each journal line appears, its account lights up in the chart with the amount and a green up or red down arrow, plus the Dr/Cr circle.
