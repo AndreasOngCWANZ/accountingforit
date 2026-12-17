@@ -17,7 +17,7 @@ let FROM = 0, TO = 0;
 const Q = window.QUIZ, BW = 2000, PLAIN = !!Q.plain;   // plain: no quiz (no intro card, no pause card, no 'what changed' step), just the paper and its journal entry
 const BX = i => i * BW;
 function numRight(s, x, y, size, t, o = {}) { return TXT(s, x, y, size, { f: 'KB', align: 'right', ...o }, t, o.d); }
-const ACCTS = [['ASSETS'], ['1010', 'Transaction account'], ['1020', 'Deposit'], ['1300', 'GST receivable'], ['1400', 'Raw materials'], ['1600', 'Machinery'],
+const ACCTS = Q.accts || [['ASSETS'], ['1010', 'Transaction account'], ['1020', 'Deposit'], ['1300', 'GST receivable'], ['1400', 'Raw materials'], ['1600', 'Machinery'],
   ['LIABILITIES'], ['2200', 'Super payable'], ['2300', 'Bank loan'],
   ['EXPENSES'], ['6000', 'Wages'], ['6010', 'Super expense'], ['6030', 'Rent'], ['6040', 'Electricity'], ['6070', 'Interest expense']];
 const ROW0 = 236, ROWH = 44;
