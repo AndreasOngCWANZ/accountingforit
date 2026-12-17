@@ -101,7 +101,14 @@ function introCard() {
 function recapCard(i) {
   const R = Q.recap, X = x => BX(i) + x, Y = y => y, t0 = ls(R.id) - 0.2;
   ribbon(X(900), Y(110), 640, 70, R.title, 44, t0, { d: 0.4, td: 0.7 });
-  box(X(300), Y(150), 1200, 120 + R.rows.length * 70 + 120, t0 + 0.1, 0.4);
+  box(X(300), Y(150), 1200, 120 + R.rows.length * 70 + 120 + (R.cols ? 60 : 0), t0 + 0.1, 0.4);
+  if (R.cols) {   // a table: label | column 1 | column 2, with a header row
+    R.cols.forEach(([h, an], c) => TXT(h, X(c ? 1460 : 1120), Y(240), 40, { f: 'KB', align: 'right', col: INK2 }, at(an) + 0.3 + c * 0.2, 0.4));
+    INK_(line(X(330), Y(262), X(1470), Y(262)), { w: 2.4, amp: 0.9, passes: 1 }, at(R.cols[0][1]) + 0.6, 0.3);
+    R.rows.forEach(([a, b, c, an], k) => { const y = 320 + k * 66, tt = at(an); TXT(a, X(340), Y(y), 44, { f: 'PH' }, tt, 0.5); TXT(b, X(1120), Y(y), 44, { f: 'KB', align: 'right', col: b === 'Debit' ? '#1f5fa8' : '#b3281e' }, tt + 0.3, 0.4); TXT(c, X(1460), Y(y), 44, { f: 'KB', align: 'right', col: c === 'Debit' ? '#1f5fa8' : '#b3281e' }, tt + 0.5, 0.4); });
+    if (R.last) { const tt = at(R.last[1]), y = 320 + R.rows.length * 66 + 40; TXT(R.last[0], X(900), Y(y), 44, { f: 'KB', align: 'center' }, tt, 0.9); MST(bez([X(560), Y(y + 14)], [X(760), Y(y + 20)], [X(1040), Y(y + 8)], [X(1240), Y(y + 16)]), { w: 20, col: YEL, amp: 1.2 }, tt + 0.8, 0.4); }
+    return;
+  }
   R.rows.forEach(([a, b, an, strong], k) => {
     const y = 240 + k * 70, tt = at(an);
     TXT(a, X(340), Y(y), strong ? 46 : 42, { f: strong ? 'KB' : 'PH' }, tt, 0.6);

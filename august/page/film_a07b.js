@@ -15,7 +15,8 @@ window.QUIZ = {
       entries: [{ code: '6100', name: 'Shipping', side: 'D', amt: '30', up: 1, at: ['a2', 'Shipping'] }, { code: '1300', name: 'GST receivable', side: 'D', amt: '3', up: 1, at: ['a2', 'GST'] }, { code: '1010', name: 'Transaction account', side: 'C', amt: '33', up: 0, at: ['a2', 'transaction'] }],
       tot: '33', bal_at: ['a2', 'credit'], cash: ['38,528.50', '38,495.50'] },
   ],
-  recap: { id: 'r1', title: 'DEBIT / CREDIT COMPASS', rows: [['Balance sheet: asset up', 'DEBIT', ['r1', 'going']], ['Balance sheet: asset down', 'CREDIT', ['r1', 'down']], ['Income statement: credit', 'profit up (sales)', ['r1', 'raises']], ['Income statement: debit', 'profit down (shipping)', ['r1', 'lowers']], ['Sales in August', '$1,800', ['r1', 'one'], true]],
-    last: ['What did those 60 stools cost us?', ['r1', 'cost']] },
+  recap: { id: 'r1', title: 'DEBIT / CREDIT COMPASS', cols: [['Increase', ['r1', 'Here']], ['Decrease', ['r1', 'Here']]],
+    rows: [['Assets', 'Debit', 'Credit', ['r1', 'Assets']], ['Liabilities', 'Credit', 'Debit', ['r1', 'Liabilities']], ['Equity', 'Credit', 'Debit', ['r1', 'equity']], ['Income (sales)', 'Credit', 'Debit', ['r1', 'Income']], ['Expenses', 'Debit', 'Credit', ['r1', 'Expenses']]],
+    last: ['This way, our accounts always balance', ['r1', 'balance']] },
 };
 document.write('<script src="quiz.js"><\/script>');

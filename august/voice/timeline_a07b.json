@@ -612,315 +612,376 @@
   {
    "id": "r1",
    "t0": 54.791,
-   "t1": 74.629,
+   "t1": 77.658,
    "pieces": [
     {
-     "text": "Here is the compass.",
-     "disp": "Here is the compass.",
+     "text": "Here is the compass. Five kinds of account.",
+     "disp": "Here is the compass. Five kinds of account.",
      "t0": 54.791,
-     "t1": 56.019
+     "t1": 57.553
     },
     {
-     "text": "On the balance sheet, an asset going up is a debit.",
-     "disp": "On the balance sheet, an asset going up is a debit.",
-     "t0": 56.519,
-     "t1": 59.597
+     "text": "Assets go up with a debit, and down with a credit.",
+     "disp": "Assets go up with a debit, and down with a credit.",
+     "t0": 58.053,
+     "t1": 60.926
     },
     {
-     "text": "An asset going down is a credit.",
-     "disp": "An asset going down is a credit.",
-     "t0": 59.897,
-     "t1": 61.985
+     "text": "Liabilities and equity work the other way: up with a credit, down with a debit.",
+     "disp": "Liabilities and equity work the other way: up with a credit, down with a debit.",
+     "t0": 61.326,
+     "t1": 66.283
     },
     {
-     "text": "On the income statement, a credit raises profit, like sales.",
-     "disp": "On the income statement, a credit raises profit, like sales.",
-     "t0": 62.485,
-     "t1": 66.313
+     "text": "Income goes up with a credit, like sales.",
+     "disp": "Income goes up with a credit, like sales.",
+     "t0": 66.683,
+     "t1": 69.12
     },
     {
-     "text": "A debit lowers profit, like shipping.",
-     "disp": "A debit lowers profit, like shipping.",
-     "t0": 66.613,
-     "t1": 68.949
+     "text": "Expenses go up with a debit, like shipping.",
+     "disp": "Expenses go up with a debit, like shipping.",
+     "t0": 69.42,
+     "t1": 71.911
     },
     {
-     "text": "Sales of one thousand eight hundred dollars. But what did those sixty stools cost us?",
-     "disp": "Sales of $1,800. But what did those 60 stools cost us?",
-     "t0": 69.549,
-     "t1": 74.629
+     "text": "This way, our accounts always balance.",
+     "disp": "This way, our accounts always balance.",
+     "t0": 72.411,
+     "t1": 74.715
+    },
+    {
+     "text": "But what did those sixty stools cost us?",
+     "disp": "But what did those 60 stools cost us?",
+     "t0": 75.415,
+     "t1": 77.658
     }
    ],
    "words": [
     [
      "Here",
      54.791,
-     55.059
+     55.081
     ],
     [
      "is",
-     55.059,
-     55.237
+     55.081,
+     55.275
     ],
     [
      "the",
-     55.237,
-     55.461
+     55.275,
+     55.517
     ],
     [
      "compass.",
-     55.461,
-     55.919
+     55.517,
+     56.014
     ],
     [
-     "On",
-     56.519,
-     56.705
+     "Five",
+     56.123,
+     56.414
     ],
     [
-     "the",
-     56.705,
-     56.936
-    ],
-    [
-     "balance",
-     56.936,
-     57.353
-    ],
-    [
-     "sheet,",
-     57.353,
-     57.694
-    ],
-    [
-     "an",
-     57.769,
-     57.954
-    ],
-    [
-     "asset",
-     57.954,
-     58.278
-    ],
-    [
-     "going",
-     58.278,
-     58.602
-    ],
-    [
-     "up",
-     58.602,
-     58.787
-    ],
-    [
-     "is",
-     58.787,
-     58.973
-    ],
-    [
-     "a",
-     58.973,
-     59.111
-    ],
-    [
-     "debit.",
-     59.111,
-     59.51
-    ],
-    [
-     "An",
-     59.897,
-     60.094
-    ],
-    [
-     "asset",
-     60.094,
-     60.438
-    ],
-    [
-     "going",
-     60.438,
-     60.782
-    ],
-    [
-     "down",
-     60.782,
-     61.076
-    ],
-    [
-     "is",
-     61.076,
-     61.273
-    ],
-    [
-     "a",
-     61.273,
-     61.42
-    ],
-    [
-     "credit.",
-     61.42,
-     61.884
-    ],
-    [
-     "On",
-     62.485,
-     62.688
-    ],
-    [
-     "the",
-     62.688,
-     62.942
-    ],
-    [
-     "income",
-     62.942,
-     63.347
-    ],
-    [
-     "statement,",
-     63.347,
-     63.888
-    ],
-    [
-     "a",
-     64.006,
-     64.158
-    ],
-    [
-     "credit",
-     64.158,
-     64.564
-    ],
-    [
-     "raises",
-     64.564,
-     64.97
-    ],
-    [
-     "profit,",
-     64.97,
-     65.385
-    ],
-    [
-     "like",
-     65.477,
-     65.781
-    ],
-    [
-     "sales.",
-     65.781,
-     66.217
-    ],
-    [
-     "A",
-     66.613,
-     66.761
-    ],
-    [
-     "debit",
-     66.761,
-     67.105
-    ],
-    [
-     "lowers",
-     67.105,
-     67.498
-    ],
-    [
-     "profit,",
-     67.498,
-     67.902
-    ],
-    [
-     "like",
-     67.99,
-     68.285
-    ],
-    [
-     "shipping.",
-     68.285,
-     68.83
-    ],
-    [
-     "Sales",
-     69.549,
-     69.885
+     "kinds",
+     56.414,
+     56.753
     ],
     [
      "of",
-     69.885,
-     70.076
+     56.753,
+     56.947
     ],
     [
-     "one",
-     70.076,
-     70.316
+     "account.",
+     56.947,
+     57.444
     ],
     [
-     "thousand",
-     70.316,
-     70.795
+     "Assets",
+     58.053,
+     58.404
     ],
     [
-     "eight",
-     70.795,
-     71.131
+     "go",
+     58.404,
+     58.579
     ],
     [
-     "hundred",
-     71.131,
-     71.562
+     "up",
+     58.579,
+     58.755
     ],
     [
-     "dollars.",
-     71.562,
-     72.053
+     "with",
+     58.755,
+     59.018
+    ],
+    [
+     "a",
+     59.018,
+     59.149
+    ],
+    [
+     "debit,",
+     59.149,
+     59.473
+    ],
+    [
+     "and",
+     59.544,
+     59.764
+    ],
+    [
+     "down",
+     59.764,
+     60.027
+    ],
+    [
+     "with",
+     60.027,
+     60.29
+    ],
+    [
+     "a",
+     60.29,
+     60.422
+    ],
+    [
+     "credit.",
+     60.422,
+     60.835
+    ],
+    [
+     "Liabilities",
+     61.326,
+     61.964
+    ],
+    [
+     "and",
+     61.964,
+     62.21
+    ],
+    [
+     "equity",
+     62.21,
+     62.602
+    ],
+    [
+     "work",
+     62.602,
+     62.897
+    ],
+    [
+     "the",
+     62.897,
+     63.142
+    ],
+    [
+     "other",
+     63.142,
+     63.486
+    ],
+    [
+     "way:",
+     63.486,
+     63.828
+    ],
+    [
+     "up",
+     63.903,
+     64.099
+    ],
+    [
+     "with",
+     64.099,
+     64.394
+    ],
+    [
+     "a",
+     64.394,
+     64.541
+    ],
+    [
+     "credit,",
+     64.541,
+     64.943
+    ],
+    [
+     "down",
+     65.032,
+     65.326
+    ],
+    [
+     "with",
+     65.326,
+     65.621
+    ],
+    [
+     "a",
+     65.621,
+     65.768
+    ],
+    [
+     "debit.",
+     65.768,
+     66.191
+    ],
+    [
+     "Income",
+     66.683,
+     67.048
+    ],
+    [
+     "goes",
+     67.048,
+     67.321
+    ],
+    [
+     "up",
+     67.321,
+     67.503
+    ],
+    [
+     "with",
+     67.503,
+     67.776
+    ],
+    [
+     "a",
+     67.776,
+     67.913
+    ],
+    [
+     "credit,",
+     67.913,
+     68.287
+    ],
+    [
+     "like",
+     68.369,
+     68.642
+    ],
+    [
+     "sales.",
+     68.642,
+     69.034
+    ],
+    [
+     "Expenses",
+     69.42,
+     69.869
+    ],
+    [
+     "go",
+     69.869,
+     70.048
+    ],
+    [
+     "up",
+     70.048,
+     70.228
+    ],
+    [
+     "with",
+     70.228,
+     70.497
+    ],
+    [
+     "a",
+     70.497,
+     70.632
+    ],
+    [
+     "debit,",
+     70.632,
+     70.963
+    ],
+    [
+     "like",
+     71.036,
+     71.305
+    ],
+    [
+     "shipping.",
+     71.305,
+     71.802
+    ],
+    [
+     "This",
+     72.411,
+     72.696
+    ],
+    [
+     "way,",
+     72.696,
+     72.968
+    ],
+    [
+     "our",
+     73.028,
+     73.266
+    ],
+    [
+     "accounts",
+     73.266,
+     73.741
+    ],
+    [
+     "always",
+     73.741,
+     74.121
+    ],
+    [
+     "balance.",
+     74.121,
+     74.608
     ],
     [
      "But",
-     72.161,
-     72.401
+     75.415,
+     75.632
     ],
     [
      "what",
-     72.401,
-     72.688
+     75.632,
+     75.894
     ],
     [
      "did",
-     72.688,
-     72.928
+     75.894,
+     76.111
     ],
     [
      "those",
-     72.928,
-     73.264
+     76.111,
+     76.416
     ],
     [
      "sixty",
-     73.264,
-     73.599
+     76.416,
+     76.721
     ],
     [
      "stools",
-     73.599,
-     73.982
+     76.721,
+     77.07
     ],
     [
      "cost",
-     73.982,
-     74.27
+     77.07,
+     77.331
     ],
     [
      "us?",
-     74.27,
-     74.565
+     77.331,
+     77.599
     ]
    ]
   }
  ],
- "end": 77.229,
+ "end": 80.258,
  "speed": 0.88,
  "scene": "a07b"
 }
