@@ -1776,8 +1776,80 @@ function sceneA06a(ctx, t) {
   blockCut(ctx, t, cut1); blockCut(ctx, t, cut2);
 }
 
+// ---------------- a07a: Sue's three orders, boxing, the Postal Service van, payment on delivery
+function orderForm(ctx, x, y, k, store, col, seed, rot = 0) {
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(k, k);
+  shape(ctx, rect(-130, -170, 260, 340), { fill: PAL.white, line: 4.5, seed, grain: 0.2 });
+  shape(ctx, rect(-130, -170, 260, 70), { fill: col, line: 0, seed: seed + 1, grain: 0.3 });
+  text(ctx, store, 0, -122, { font: '40px Slab', fill: PAL.white, align: 'center', maxW: 230 });
+  text(ctx, 'ORDER', 0, -50, { font: '600 28px Jost', fill: PAL.ink, align: 'center', track: 6 });
+  text(ctx, '20', 0, 40, { font: '96px Slab', fill: PAL.ink, align: 'center' });
+  text(ctx, 'stools', 0, 84, { font: '600 30px Jost', fill: PAL.coralD, align: 'center' });
+  for (let i = 0; i < 2; i++) ink(ctx, [[-100, 116 + i * 22], [100 - i * 40, 116 + i * 22]], 2.4, { seed: seed + 2 + i, color: PAL.blueD, taper: false });
+  ctx.restore();
+}
+function stoolBox(ctx, x, y, s, seed) { ctx.save(); ctx.translate(x, y); ctx.scale(s, s); shape(ctx, rect(-50, -70, 100, 70), { fill: PAL.kraft, line: 3.6, seed, grain: 0.4 }); ink(ctx, [[-50, -48], [50, -48]], 6, { seed: seed + 1, color: PAL.mustardD, taper: false }); stool(ctx, 0, -22, 0.12, 0, false); ctx.restore(); }
+function postVan(ctx, x, y, t, moving, boxes) {   // a box van facing left; x = front
+  const r = moving ? t * 9 : 0;
+  shape(ctx, rrect(x + 170, y - 380, 560, 300, 16), { fill: PAL.white, line: 5, seed: 3950, grain: 0.3, shade: [{ pts: [[x + 620, y - 380], [x + 730, y - 380], [x + 730, y - 80], [x + 620, y - 80]], color: PAL.paperDD, alpha: 0.6 }] });
+  shape(ctx, rect(x + 170, y - 230, 560, 40), { fill: PAL.teal, line: 0, seed: 3951, grain: 0.3 });
+  text(ctx, 'POSTAL SERVICE', x + 450, y - 270, { font: '46px Slab', fill: PAL.tealD, align: 'center', maxW: 500 });
+  shape(ctx, rrect(x, y - 300, 190, 220, 24), { fill: PAL.mustard, line: 5, seed: 3952, grain: 0.35, shade: [{ pts: [[x + 120, y - 300], [x + 190, y - 300], [x + 190, y - 80], [x + 120, y - 80]], color: PAL.mustardD, alpha: 0.5 }] });
+  shape(ctx, rrect(x + 22, y - 276, 100, 90, 12), { fill: SKY, line: 4, seed: 3953, grain: 0.2 });
+  shape(ctx, rrect(x, y - 96, 740, 22, 6), { fill: PAL.ink, line: 0, off: [0, 0], grain: 0 });
+  [x + 90, x + 600].forEach((wx, i) => { shape(ctx, ellipse(wx, y - 30, 40, 40, 20), { fill: PAL.ink, line: 0, off: [0, 0], grain: 0 }); shape(ctx, ellipse(wx, y - 30, 16, 16, 12), { fill: PAL.chrome, line: 0, off: [0, 0], grain: 0 }); ink(ctx, [[wx, y - 30], [wx + Math.cos(r) * 28, y - 30 + Math.sin(r) * 28]], 4, { seed: 3954 + i, color: PAL.white, taper: false }); });
+}
+function sceneA07a(ctx, t) {
+  const tO = ls('o1'), tP = ls('p1'), tC = ls('c1'), tEnd = TL.end;
+  const cut1 = tO - 0.9, cut2 = tP - 0.8, cut3 = tC - 0.8;
+  if (t < cut1 + 0.45) titleCard(ctx, t, "Sue's three orders", 'THE FIRST SALES', 'AUG');
+  else if (t < cut2 + 0.45) {
+    const tBack = wt('o1', 'back'), t1 = wt('o1', 'Mart'), t2 = wt('o1', 'Kay'), t3 = wt('o1', 'Man');
+    ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.04, seg(t, cut1, cut2)) });
+    room(ctx, t, { stool: false });
+    const walk = eio(seg(t, cut1 + 0.3, tBack + 0.4)), su = { ...SUE, x: lerp(2100, 1660, walk), dir: -1 }, j = { ...JUNE, x: 330, dir: 1 };
+    person(ctx, j, t, { face: t > t1 ? 'happy' : 'neutral', look: [4, 0] });
+    person(ctx, su, t, { face: 'happy', look: [-4, 0], armB: SUE_B, handB: 'grip', prop: PENG, armF: t > t1 - 0.4 ? ik(su, 'F', 1500, 600) : REST_F, handF: 'open' });
+    const kk = (a) => back(seg(t, a - 0.2, a + 0.4), 1.4);
+    orderForm(ctx, 760, 480, kk(t1), 'O MART', PAL.coral, 3960, -0.05);
+    orderForm(ctx, 1050, 470, kk(t2), 'KAY MART', PAL.blue, 3965, 0.03);
+    orderForm(ctx, 1340, 480, kk(t3), 'MAN SHOP', PAL.avocadoD, 3970, -0.02);
+    ctx.restore();
+  } else if (t < cut3 + 0.45) {
+    const tBox = wt('p1', 'box'), tV = wt('p1', 'van'), tA = wt('p1', 'away');
+    const arrive = eio(seg(t, tBox + 0.6, tV - 0.1)), leave = eio(seg(t, tA - 0.2, tA + 1.6));
+    const vx = lerp(2100, 1000, arrive) - leave * 1500, loaded = t > tV + 0.4;
+    ctx.save(); camT(ctx, { x: 980, y: 470, z: 1.06 });
+    building(ctx, t, { sign: 1 });
+    postVan(ctx, vx, FY + 4, t, (arrive > 0 && arrive < 1) || leave > 0, loaded);
+    // the pile of boxes on the footpath, shrinking as the van is loaded
+    const nb = loaded ? 0 : Math.min(12, Math.floor(12 * seg(t, tBox - 0.3, tBox + 1.4)));
+    for (let i = 0; i < nb; i++) stoolBox(ctx, 740 + (i % 4) * 100, FY - Math.floor(i / 4) * 70, 1.0, 3980 + i);
+    const j = { ...JUNE, x: 560, dir: 1 }, su = { ...SUE, x: 1180, dir: -1 };
+    if (leave <= 0.1) { person(ctx, j, t, { face: 'happy', look: [4, 0] }); }
+    if (vx > 1100 || leave > 0) person(ctx, su, t, { face: 'happy', look: [-4, 0], armB: SUE_B, handB: 'grip', prop: PENG });
+    if (leave > 0.1) person(ctx, j, t, { face: 'happy', look: [-2, 0], armF: ik(j, 'F', 700, 420), handF: 'open' });
+    tag(ctx, 1500, 180, back(seg(t, tBox - 0.1, tBox + 0.5), 1.6), '60 stools', '3 x 20, boxed', { w: 340, seed: 3995, rot: 0.03, fill: PAL.mustardL });
+    ctx.restore();
+  } else {
+    const tPay = wt('c1', 'pay'), tSix = wt('c1', 'Sixty'), tCome = wt('c1', 'comes');
+    ctx.save(); camT(ctx, { x: lerp(960, 990, seg(t, cut3, tEnd)), y: 540, z: 1.04 });
+    room(ctx, t, { stool: false });
+    const j = { ...JUNE, x: 420, dir: 1 }, su = { ...SUE, x: 1500, dir: -1 };
+    person(ctx, j, t, { face: t > tCome ? 'happy' : 'focus', look: [4, 0], armF: t > tPay - 0.4 ? ik(j, 'F', 560, 640) : REST_F, handF: 'grip' });
+    person(ctx, su, t, { face: 'happy', look: [-4, 0], armB: SUE_B, handB: 'grip', prop: PENG });
+    bankCard(ctx, 640, 600, back(seg(t, tPay - 0.4, tPay + 0.2), 1.4), -0.06, t > tCome + 0.4 ? '$38,528.50' : '$36,548.50');
+    tag(ctx, 1000, 360, back(seg(t, tSix - 0.1, tSix + 0.5), 1.6), '60 x $30', '= $1,800 + $180 GST', { w: 400, seed: 3996, rot: -0.03 });
+    badge(ctx, 1080, 640, back(seg(t, tCome + 0.3, tCome + 1.0), 1.8), '+$1,980', { r: 130, size: 56, dy: 18, seed: 3997 });
+    if (t > tCome) sparkles(ctx, t, 1080, 640, tCome + 0.3, 8, 170);
+    ctx.restore();
+    cover(ctx, t, tEnd - 1.6);
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
+}
+
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);
