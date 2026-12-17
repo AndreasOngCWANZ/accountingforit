@@ -114,10 +114,18 @@ Scene 6, George's August run. `a06a` (toon): 40 kg left from July + 100 kg deliv
 ## Notes for scenes 8 and 9 (Andreas, 2026-12-17)
 
 - **Financials:** both the balance sheet and the income statement use monthly columns **July, August, Total**. On the income statement, Total = year to date (July (965) + August 191 = (774)). This replaces "August + year to date".
-- **Depreciation:** in June's worksheet, show the movement as a proper table so viewers get used to the format:
+- **Depreciation:** in June's worksheet, show it as a property, plant and equipment note (Andreas, 2026-12-17, like a published PPE note): cost and accumulated depreciation each roll from opening balance, through the movements, to closing balance; one column per asset class and a total. The charge equals the depreciation expense on the income statement (189).
 
-| Asset | Cost | Accum. depr. 1 Aug | August charge | Accum. depr. 31 Aug | Net book value |
-|---|---|---|---|---|---|
-| Machinery | 10,000 | 167 | 167 | 334 | 9,666 |
-| Telephones | 800 | 0 | 22 | 22 | 778 |
-| Total | 10,800 | 167 | 189 | 356 | 10,444 |
+| | Machinery | Telephones | Total |
+|---|---|---|---|
+| **Cost** | | | |
+| At 1 August | 10,000 | - | 10,000 |
+| Additions | - | 800 | 800 |
+| **At 31 August** | **10,000** | **800** | **10,800** |
+| **Accumulated depreciation** | | | |
+| At 1 August | 167 | - | 167 |
+| Depreciation charge for the month | 167 | 22 | 189 |
+| **At 31 August** | **334** | **22** | **356** |
+| **Net book value** | | | |
+| At 1 August | 9,833 | - | 9,833 |
+| **At 31 August** | **9,666** | **778** | **10,444** |
