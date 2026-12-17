@@ -1729,8 +1729,55 @@ function sceneA05a(ctx, t) {
   blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
 }
 
+// ---------------- a06a: George's August run (140 kg in, 90 stools, 5 kg offcuts, 45 kg left)
+function sceneA06a(ctx, t) {
+  const tW = ls('w1'), tR = ls('r1'), tEnd = TL.end, cut1 = tW - 0.9;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, "George's August run", 'MAKING STOOLS', 'AUG'); blockCut(ctx, t, cut1); return; }
+  const tShelf = wt('r1', 'shelf'), cut2 = tShelf - 0.9;
+  if (t < cut2 + 0.45) {
+    const tFo = wt('w1', 'forty'), tDel = wt('w1', 'delivery'), tAll = wt('w1', 'all'), tM = ls('m1'), tN = wt('m1', 'Ninety'), tO = wt('m1', 'offcuts'), tU = wt('r1', 'used'), tL = wt('r1', 'left');
+    const run = t > tM && t < tR + 0.3;
+    ctx.save(); camT(ctx, { x: lerp(960, 980, seg(t, cut1, cut2)), y: 540, z: 1.0 });
+    room(ctx, t, { stool: false });
+    belt(ctx, t, 100, 760, 826, run, 710); belt(ctx, t, 1160, 1840, 826, run, 730);
+    // the pallet: 2 layers (40 kg) + 3 delivered (100 kg) = 5, down to 2 again (45 kg) by the end of the run
+    const add = Math.floor(3 * clamp(seg(t, tDel - 0.2, tDel + 0.9) * 1.0001));
+    const used = Math.floor(3 * eio(seg(t, tM + 0.4, tU)));
+    const layers = 2 + add - used;
+    for (let i = 0; i < layers; i++) shape(ctx, rrect(150 + (i % 2) * 10, FY - 34 * (i + 1), 260, 34, 6), { fill: i % 2 ? PAL.kraftL : PAL.kraft, line: 3.4, seed: 1081 + i, grain: 0.4 });
+    if (run) for (let i = 0; i < 3; i++) { const x = 440 + ((t - tM) * 150 + i * 110) % 320; plank(ctx, x, 824, 750 + i * 4); }
+    machine(ctx, t, run, { press: false });
+    // stools ride out; the counter ticks to 90
+    const n = Math.min(90, Math.floor(90 * eio(seg(t, tM + 0.3, tO + 0.4))));
+    if (run) for (let i = 0; i < 3; i++) { const u = ((t - tM) * 0.5 + i / 3) % 1; stool(ctx, lerp(1180, 1820, u), 822, 0.42, t, false); }
+    if (n > 0) badge(ctx, 1640, 500, 1, String(n), { r: 110, size: 72, dy: 4, sub: 'new stools', seed: 3900 });
+    if (n === 90 && t < tO + 2) sparkles(ctx, t, 1640, 500, tO, 8, 160);
+    // the offcut pile under the machine's outfeed
+    const ko = back(seg(t, tO - 0.2, tO + 0.4), 1.6);
+    if (ko > 0) { ctx.save(); ctx.translate(1240, FY); ctx.scale(ko, ko); shape(ctx, spline([[-70, 0], [-40, -34], [0, -46], [40, -30], [70, 0]], true, 5), { fill: PAL.kraftL, line: 3.4, seed: 3901, grain: 0.6 }); for (let i = 0; i < 5; i++) shape(ctx, rrect(-50 + i * 22, -40 + (i % 2) * 10, 26, 8, 2), { fill: PAL.kraft, line: 2, seed: 3902 + i, grain: 0.3 }); ctx.restore(); }
+    tag(ctx, 1275, 690, ko, '5 kg', 'offcuts', { w: 200, seed: 3908, rot: 0.04 });
+    const g = { ...GEORGE, x: 520, dir: 1 }, k = Math.sin(t * 5);
+    person(ctx, g, t, { face: 'happy', look: [4, 0], armF: run ? ik(g, 'F', 600 + 30 * (k > 0), 790) : REST_F, armB: { a1: 2.25, a2: -1.45 }, handB: 'grip', prop: { kind: 'hammer', hand: 'B', rot: -0.4 } });
+    const kk = (a) => back(seg(t, a - 0.1, a + 0.5), 1.6);
+    const wtag = t < tDel - 0.2 ? ['40 kg', 'left from July'] : t < tAll - 0.2 ? ['+ 100 kg', 'August delivery'] : t < tL - 0.3 ? ['140 kg', 'in all'] : ['45 kg', 'left'];
+    tag(ctx, 280, 640, kk(tFo), wtag[0], wtag[1], { w: 280, seed: 3909, rot: 0.04, fill: t > tAll - 0.2 && t < tL - 0.3 ? PAL.mustardL : PAL.white });
+    tag(ctx, 960, 150, kk(tU), '95 kg used', '90 in stools + 5 offcuts', { w: 400, seed: 3910, rot: -0.03 });
+    ctx.restore();
+  } else {
+    ctx.save(); camT(ctx, { x: lerp(1080, 1110, seg(t, cut2, tEnd)), y: 560, z: lerp(1.08, 1.12, seg(t, cut2, tEnd)) });
+    room(ctx, t, { stool: false });
+    stoolRack(ctx, 1420, FY - 10, 1, t);
+    tag(ctx, 1420, FY - 480, back(seg(t, tShelf - 0.2, tShelf + 0.4), 1.6), '140 stools', '50 July + 90 August', { w: 380, seed: 3920, rot: 0.04, fill: PAL.mustardL });
+    const g = { ...GEORGE, x: 800, dir: 1 };
+    person(ctx, g, t, { face: 'happy', look: [4, -2], armF: ik(g, 'F', 1000, 560, 1), handF: 'point' });
+    ctx.restore();
+    cover(ctx, t, tEnd - 1.6);
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2);
+}
+
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);

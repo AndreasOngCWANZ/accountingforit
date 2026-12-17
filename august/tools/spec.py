@@ -174,6 +174,33 @@ SCENES = {
                ("June will book August's share at month end.", .6, "June will book August's share at month end."),
                ("Meanwhile, in the workshop: has George made enough stools for Sue to sell?", 0, None)]),
  ],
+ 'a06a': [
+  ("t1", 1.0, [("Meanwhile, in the workshop.", 0, None)]),
+  ("w1", 1.7, [("George has forty kilos of wood left from July.", .4, "George has 40 kg of wood left from July."),
+               ("Plus August's delivery, one hundred kilos.", .4, "Plus August's delivery, 100 kg."),
+               ("One hundred and forty kilos in all.", 0, "140 kg in all.")]),
+  ("m1", 1.5, [("The machine runs all month.", .4, None),
+               ("Ninety new stools.", .5, "90 new stools."),
+               ("And five kilos end up as offcuts and sawdust.", 0, "And 5 kg end up as offcuts and sawdust.")]),
+  ("r1", 1.5, [("Ninety five kilos used. Forty five kilos left on the pallet.", .5, "95 kg used. 45 kg left on the pallet."),
+               ("And the shelf now holds one hundred and forty stools.", 0, "And the shelf now holds 140 stools.")]),
+ ],
+ 'a06b': [
+  ("q1", 1.2, [("George's production sheet.", .4, None),
+               ("Ninety kilos of wood went into ninety stools.", .4, "90 kg of wood went into 90 stools."),
+               ("Five kilos became offcuts.", .4, "5 kg became offcuts."),
+               ("All ninety five kilos are part of the cost of the stools.", 0, "All 95 kg are part of the cost of the stools.")]),
+  ("a1", 1.2, [("Finished goods, an asset, go up: a debit.", .3, None),
+               ("Raw materials, also an asset, go down: a credit.", .4, None),
+               ("Wood became stools. No cash moved, and no expense yet.", 0, None)]),
+  ("r1", 4.5, [("So what does one stool cost?", .5, None),
+               ("A July stool cost one dollar.", .4, "A July stool cost $1."),
+               ("An August stool costs ninety five dollars over ninety stools: about one dollar and six cents.", .4, "An August stool costs $95 over 90 stools: about $1.06."),
+               ("The offcuts make each stool a little dearer.", .5, None),
+               ("Raw materials are down to forty five dollars.", .3, "Raw materials are down to $45."),
+               ("Finished goods are up to one hundred and forty five dollars.", .5, "Finished goods are up to $145."),
+               ("One hundred and forty stools on the shelf. Can Sue sell them?", 0, "140 stools on the shelf. Can Sue sell them?")]),
+ ],
 }
 GAPS = {}
 SFX = {'a02a': [('kaching', 'p1', 'pays', 0.05)], 'a03a': [('kaching', 'w1', 'george', 0.05)], 'a04a': [('kaching', 'h1', 'three', 0.05)], 'a05a': [('kaching', 'p1', 'pays', 0.05)]}
