@@ -1,0 +1,545 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 3.358,
+   "pieces": [
+    {
+     "text": "The thirty first of August. Evening.",
+     "disp": "31 August. Evening.",
+     "t0": 1.0,
+     "t1": 3.358
+    }
+   ],
+   "words": [
+    [
+     "The",
+     1.0,
+     1.246
+    ],
+    [
+     "thirty",
+     1.246,
+     1.639
+    ],
+    [
+     "first",
+     1.639,
+     1.982
+    ],
+    [
+     "of",
+     1.982,
+     2.179
+    ],
+    [
+     "August.",
+     2.179,
+     2.642
+    ],
+    [
+     "Evening.",
+     2.744,
+     3.247
+    ]
+   ]
+  },
+  {
+   "id": "w1",
+   "t0": 4.958,
+   "t1": 10.78,
+   "pieces": [
+    {
+     "text": "June opens her worksheet. No invoices tonight.",
+     "disp": "June opens her worksheet. No invoices tonight.",
+     "t0": 4.958,
+     "t1": 8.195
+    },
+    {
+     "text": "Just four things the bills don't tell her.",
+     "disp": "Just four things the bills don't tell her.",
+     "t0": 8.695,
+     "t1": 10.78
+    }
+   ],
+   "words": [
+    [
+     "June",
+     4.958,
+     5.287
+    ],
+    [
+     "opens",
+     5.287,
+     5.671
+    ],
+    [
+     "her",
+     5.671,
+     5.945
+    ],
+    [
+     "worksheet.",
+     5.945,
+     6.598
+    ],
+    [
+     "No",
+     6.741,
+     6.96
+    ],
+    [
+     "invoices",
+     6.96,
+     7.509
+    ],
+    [
+     "tonight.",
+     7.509,
+     8.071
+    ],
+    [
+     "Just",
+     8.695,
+     8.933
+    ],
+    [
+     "four",
+     8.933,
+     9.171
+    ],
+    [
+     "things",
+     9.171,
+     9.489
+    ],
+    [
+     "the",
+     9.489,
+     9.688
+    ],
+    [
+     "bills",
+     9.688,
+     9.966
+    ],
+    [
+     "don't",
+     9.966,
+     10.204
+    ],
+    [
+     "tell",
+     10.204,
+     10.442
+    ],
+    [
+     "her.",
+     10.442,
+     10.719
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "t0": 12.18,
+   "t1": 16.154,
+   "pieces": [
+    {
+     "text": "The bank statement: the deposit earned two hundred and one dollars.",
+     "disp": "The bank statement: the deposit earned $201.",
+     "t0": 12.18,
+     "t1": 16.154
+    }
+   ],
+   "words": [
+    [
+     "The",
+     12.18,
+     12.416
+    ],
+    [
+     "bank",
+     12.416,
+     12.7
+    ],
+    [
+     "statement:",
+     12.7,
+     13.263
+    ],
+    [
+     "the",
+     13.386,
+     13.623
+    ],
+    [
+     "deposit",
+     13.623,
+     14.049
+    ],
+    [
+     "earned",
+     14.049,
+     14.427
+    ],
+    [
+     "two",
+     14.427,
+     14.663
+    ],
+    [
+     "hundred",
+     14.663,
+     15.089
+    ],
+    [
+     "and",
+     15.089,
+     15.326
+    ],
+    [
+     "one",
+     15.326,
+     15.562
+    ],
+    [
+     "dollars.",
+     15.562,
+     16.047
+    ]
+   ]
+  },
+  {
+   "id": "m1",
+   "t0": 17.554,
+   "t1": 19.998,
+   "pieces": [
+    {
+     "text": "The machine and the phones are one month older.",
+     "disp": "The machine and the phones are one month older.",
+     "t0": 17.554,
+     "t1": 19.998
+    }
+   ],
+   "words": [
+    [
+     "The",
+     17.554,
+     17.759
+    ],
+    [
+     "machine",
+     17.759,
+     18.129
+    ],
+    [
+     "and",
+     18.129,
+     18.334
+    ],
+    [
+     "the",
+     18.334,
+     18.539
+    ],
+    [
+     "phones",
+     18.539,
+     18.868
+    ],
+    [
+     "are",
+     18.868,
+     19.073
+    ],
+    [
+     "one",
+     19.073,
+     19.279
+    ],
+    [
+     "month",
+     19.279,
+     19.566
+    ],
+    [
+     "older.",
+     19.566,
+     19.92
+    ]
+   ]
+  },
+  {
+   "id": "s1",
+   "t0": 21.398,
+   "t1": 27.8,
+   "pieces": [
+    {
+     "text": "George counts the shelf: eighty stools left.",
+     "disp": "George counts the shelf: 80 stools left.",
+     "t0": 21.398,
+     "t1": 24.252
+    },
+    {
+     "text": "And forty five kilos of wood, just as the books say.",
+     "disp": "And 45 kg of wood, just as the books say.",
+     "t0": 24.652,
+     "t1": 27.8
+    }
+   ],
+   "words": [
+    [
+     "George",
+     21.398,
+     21.798
+    ],
+    [
+     "counts",
+     21.798,
+     22.199
+    ],
+    [
+     "the",
+     22.199,
+     22.449
+    ],
+    [
+     "shelf:",
+     22.449,
+     22.88
+    ],
+    [
+     "eighty",
+     22.975,
+     23.376
+    ],
+    [
+     "stools",
+     23.376,
+     23.776
+    ],
+    [
+     "left.",
+     23.776,
+     24.166
+    ],
+    [
+     "And",
+     24.652,
+     24.885
+    ],
+    [
+     "forty",
+     24.885,
+     25.212
+    ],
+    [
+     "five",
+     25.212,
+     25.491
+    ],
+    [
+     "kilos",
+     25.491,
+     25.818
+    ],
+    [
+     "of",
+     25.818,
+     26.005
+    ],
+    [
+     "wood,",
+     26.005,
+     26.31
+    ],
+    [
+     "just",
+     26.378,
+     26.658
+    ],
+    [
+     "as",
+     26.658,
+     26.844
+    ],
+    [
+     "the",
+     26.844,
+     27.077
+    ],
+    [
+     "books",
+     27.077,
+     27.404
+    ],
+    [
+     "say.",
+     27.404,
+     27.729
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "t0": 29.2,
+   "t1": 36.669,
+   "pieces": [
+    {
+     "text": "June taps her calculator. Five percent of one thousand eight hundred.",
+     "disp": "June taps her calculator. 5% of $1,800.",
+     "t0": 29.2,
+     "t1": 33.459
+    },
+    {
+     "text": "Ninety dollars for Sue, paid in September.",
+     "disp": "$90 for Sue, paid in September.",
+     "t0": 33.959,
+     "t1": 36.669
+    }
+   ],
+   "words": [
+    [
+     "June",
+     29.2,
+     29.497
+    ],
+    [
+     "taps",
+     29.497,
+     29.794
+    ],
+    [
+     "her",
+     29.794,
+     30.042
+    ],
+    [
+     "calculator.",
+     30.042,
+     30.671
+    ],
+    [
+     "Five",
+     30.81,
+     31.107
+    ],
+    [
+     "percent",
+     31.107,
+     31.552
+    ],
+    [
+     "of",
+     31.552,
+     31.75
+    ],
+    [
+     "one",
+     31.75,
+     31.998
+    ],
+    [
+     "thousand",
+     31.998,
+     32.493
+    ],
+    [
+     "eight",
+     32.493,
+     32.84
+    ],
+    [
+     "hundred.",
+     32.84,
+     33.347
+    ],
+    [
+     "Ninety",
+     33.959,
+     34.364
+    ],
+    [
+     "dollars",
+     34.364,
+     34.82
+    ],
+    [
+     "for",
+     34.82,
+     35.073
+    ],
+    [
+     "Sue,",
+     35.073,
+     35.364
+    ],
+    [
+     "paid",
+     35.428,
+     35.732
+    ],
+    [
+     "in",
+     35.732,
+     35.934
+    ],
+    [
+     "September.",
+     35.934,
+     36.536
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "t0": 38.069,
+   "t1": 39.973,
+   "pieces": [
+    {
+     "text": "Four numbers. Where do they go?",
+     "disp": "Four numbers. Where do they go?",
+     "t0": 38.069,
+     "t1": 39.973
+    }
+   ],
+   "words": [
+    [
+     "Four",
+     38.069,
+     38.334
+    ],
+    [
+     "numbers.",
+     38.334,
+     38.788
+    ],
+    [
+     "Where",
+     38.888,
+     39.198
+    ],
+    [
+     "do",
+     39.198,
+     39.375
+    ],
+    [
+     "they",
+     39.375,
+     39.641
+    ],
+    [
+     "go?",
+     39.641,
+     39.913
+    ]
+   ]
+  }
+ ],
+ "end": 42.573,
+ "speed": 0.88,
+ "scene": "a08a"
+}

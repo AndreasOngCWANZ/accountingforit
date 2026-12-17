@@ -117,10 +117,28 @@ function recapCard(i) {
   });
   if (R.last) { const tt = at(R.last[1]), y = 240 + R.rows.length * 70 + 40; TXT(R.last[0], X(900), Y(y), 44, { f: 'KB', align: 'center' }, tt, 0.9); MST(bez([X(560), Y(y + 14)], [X(760), Y(y + 20)], [X(1040), Y(y + 8)], [X(1240), Y(y + 16)]), { w: 20, col: YEL, amp: 1.2 }, tt + 0.8, 0.4); }
 }
+function tableCard(X, Y, B) {   // a note table (e.g. property, plant and equipment): label | columns, with section headers and totals
+  const Y0 = Y, dy = B.dy || 0; Y = y => Y0(y + dy);
+  const t0 = at(B.title_at || B.q), cx = B.cx || [1060, 1330, 1600];
+  ribbon(X(900), Y(110), 760, 70, B.title, 44, t0, { d: 0.4, td: 0.7 });
+  box(X(140), Y(150), 1540, 110 + B.rows.length * 52 + 30, t0 + 0.1, 0.4);
+  B.cols.forEach((h, c) => TXT(h, X(cx[c]), Y(222), 36, { f: 'KB', align: 'right', col: INK2 }, t0 + 0.6 + c * 0.2, 0.4));
+  INK_(line(X(180), Y(240), X(1640), Y(240)), { w: 2.4, amp: 0.9, passes: 1 }, t0 + 1.2, 0.3);
+  B.rows.forEach((r, k) => {
+    const [lab, a, b, c, an, st] = r, y = 296 + k * 52, tt = at(an);
+    if (st === 'h') { TXT(lab, X(180), Y(y), 32, { f: 'KB', col: INK2 }, tt, 0.4); return; }
+    if (st === 'hl') MRK([[[X(190), Y(y - 34)], [X(1630), Y(y - 34)], [X(1630), Y(y + 10)], [X(190), Y(y + 10)]]], { col: YEL, w: 16 }, tt - 0.1, 0.5);
+    if (st === 'b') INK_(line(X(820), Y(y - 38), X(1640), Y(y - 38)), { w: 2.2, amp: 0.8, passes: 1 }, tt - 0.2, 0.3);
+    TXT(lab, X(210), Y(y), 34, { f: st === 'b' ? 'KB' : 'PH' }, tt, 0.4);
+    [a, b, c].slice(0, B.cols.length).forEach((v, j) => numRight(v, X(cx[j]), Y(y), st === 'b' ? 38 : 36, tt + 0.2 + j * 0.15, { d: 0.35 }));
+  });
+  if (B.last) { const tt = at(B.last[1]), y = 296 + B.rows.length * 52 + 70; TXT(B.last[0], X(910), Y(y), 36, { f: 'KB', align: 'center' }, tt, 0.8); }
+}
 function buildPage() {
   if (!PLAIN) introCard();
   Q.blocks.forEach((B, i) => {
     const X = x => BX(i) + x, Y = y => y;
+    if (B.table) { tableCard(X, Y, B); return; }
     accountsCard(X, Y, at(B.acc_at), i > 0);
     invoiceCard(X, Y, B);
     changeMarks(X, Y, B);
@@ -153,10 +171,10 @@ function camKeys() {
   const K = [[0, (PLAIN ? 0 : -BW) + 900, 515, PLAIN ? 1.02 : 1.0]];
   Q.blocks.forEach((B, i) => {
     const cx = BX(i) + 900, tq = i === 0 ? at(Q.enter_at) : ls(B.q) - 1.2;
-    if (PLAIN && i === 0) { K.push([le(B.a) + 0.5, cx, 515, 1.03]); return; }
+    if (PLAIN && i === 0) { K.push([le(B.a || B.q) + 0.5, cx, 515, 1.03]); return; }
     K.push([tq - 0.6, (i === 0 ? -BW : BX(i - 1)) + 900, 515, i === 0 ? 1.02 : 1.0]);
     K.push([tq + 0.4, cx, 515, 1.0, 'whip']);
-    K.push([le(B.a) + 0.5, cx, 515, 1.03]);
+    K.push([le(B.a || B.q) + 0.5, cx, 515, 1.03]);
   });
   if (Q.recap) {
     const n = Q.blocks.length, tr = ls(Q.recap.id);

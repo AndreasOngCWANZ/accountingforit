@@ -1882,7 +1882,57 @@ function sceneA07a(ctx, t) {
 }
 
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a };
+// ---------------- a08a: 31 August, evening: June's month-end worksheet, four things the bills don't tell her
+function calcPad(ctx, x, y, k, disp) {   // a pocket calculator
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+  shape(ctx, rrect(-80, -120, 160, 240, 18), { fill: PAL.ink, line: 4, seed: 4100, grain: 0.2 });
+  shape(ctx, rrect(-62, -102, 124, 54, 8), { fill: '#CDEBD1', line: 3, seed: 4101, grain: 0.1 });
+  text(ctx, disp, 54, -62, { font: '40px Slab', fill: PAL.ink, align: 'right', maxW: 110 });
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 3; c++) shape(ctx, rrect(-58 + c * 42, -32 + r * 36, 32, 26, 6), { fill: c === 2 && r === 3 ? PAL.coral : PAL.white, line: 2, seed: 4110 + r * 3 + c, grain: 0 });
+  ctx.restore();
+}
+function worksheet(ctx, x, y, k, n) {   // June's worksheet on the table: n lines filled in
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(-0.05); ctx.scale(k, k);
+  shape(ctx, rect(-150, -100, 300, 200), { fill: PAL.white, line: 4, seed: 4120, grain: 0.15 });
+  text(ctx, 'WORKSHEET', 0, -64, { font: '600 26px Jost', fill: PAL.ink, align: 'center', track: 3 });
+  for (let i = 0; i < 4; i++) { ink(ctx, [[-120, -30 + i * 34], [120, -30 + i * 34]], 2, { seed: 4121 + i, taper: false, color: PAL.blueL }); if (i < n) { text(ctx, String(i + 1), -112, -36 + i * 34, { font: '600 22px Jost', fill: PAL.coralD }); ink(ctx, [[-90, -40 + i * 34], [60 - i * 20, -40 + i * 34]], 3, { seed: 4130 + i, taper: false }); } }
+  ctx.restore();
+}
+function sceneA08a(ctx, t) {
+  const tW = ls('w1'), tEnd = TL.end, cut1 = tW - 0.9;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, "June's worksheet", 'MONTH END, 31 AUGUST', 'AUG'); blockCut(ctx, t, cut1); return; }
+  const tB = ls('b1'), tM = ls('m1'), tS = ls('s1'), tWd = wt('s1', 'forty'), tC = ls('c1'), tN = wt('c1', 'Ninety'), tE = ls('e1'), tQ = wt('e1', 'Where'), tFour = wt('w1', 'four');
+  ctx.save(); camT(ctx, { x: lerp(940, 980, seg(t, cut1, tEnd)), y: 540, z: lerp(1.0, 1.04, seg(t, cut1, tEnd)) });
+  room(ctx, t, { stool: false });
+  table(ctx, 120, 820, 700);
+  const n = (t > tB) + (t > tM) + (t > tS) + (t > tC);
+  worksheet(ctx, 470, 640, back(seg(t, cut1 + 0.6, cut1 + 1.2), 1.4), n);
+  folder(ctx, 230, 650, 0.45, 'SUPPORTING DOCUMENTS');
+  const j = { ...JUNE, x: 700, dir: -1 };
+  person(ctx, j, t, { face: t > tQ ? 'focus' : 'happy', look: t > tB - 0.2 ? [5, -2] : [-4, 3], armF: t > tC - 0.2 && t < tE ? ik(j, 'F', 560, 640) : REST_F, handF: 'point' });
+  // the four things, in a 2 x 2 grid, each numbered
+  const kk = a => back(seg(t, a - 0.1, a + 0.5), 1.5);
+  const cells = [[1020, 380], [1480, 380], [1020, 720], [1480, 720]];
+  const ks = [kk(tB), kk(tM), kk(tS), kk(tC)];
+  cells.forEach(([x, y], i) => {
+    const k = ks[i]; if (k <= 0) return;
+    ctx.save(); ctx.translate(x, y); ctx.rotate([-0.03, 0.02, 0.025, -0.02][i]); ctx.scale(k, k);
+    shape(ctx, rrect(-210, -150, 420, 300, 22), { fill: i === 3 ? PAL.mustardL : PAL.white, line: 5, seed: 4160 + i, grain: 0.2 });
+    if (i === 0) { drawStatement(ctx, -110, 10, 0.3, { rot: -0.06, detail: 0 }); text(ctx, '+$201', 85, 0, { font: '64px Slab', fill: GREEND, align: 'center', maxW: 220 }); text(ctx, 'deposit interest', 85, 50, { font: '600 28px Jost', fill: PAL.ink, align: 'center', maxW: 220 }); }
+    if (i === 1) { deskPhone(ctx, -130, 20, 1.3, -0.1); text(ctx, '1 month', 60, -10, { font: '58px Slab', fill: PAL.ink, align: 'center', maxW: 260 }); text(ctx, 'older', 60, 50, { font: '58px Slab', fill: PAL.ink, align: 'center' }); text(ctx, 'machine and phones', 0, 120, { font: '600 26px Jost', fill: PAL.inkSoft, align: 'center', maxW: 380 }); }
+    if (i === 2) { stoolRack(ctx, -95, 115, 0.3, t); text(ctx, '80 stools', 95, -30, { font: '52px Slab', fill: PAL.ink, align: 'center', maxW: 210 }); if (t > tWd - 0.2) text(ctx, '45 kg wood', 95, 40, { font: '600 34px Jost', fill: PAL.ink, align: 'center', maxW: 210 }); text(ctx, "George's count", 95, 110, { font: '600 26px Jost', fill: PAL.inkSoft, align: 'center', maxW: 210 }); }
+    if (i === 3) { calcPad(ctx, -115, 10, 0.95, t > tN - 0.3 ? '90' : '1800'); text(ctx, '$90', 90, -10, { font: '72px Slab', fill: PAL.coralD, align: 'center' }); text(ctx, "Sue's bonus", 90, 50, { font: '600 30px Jost', fill: PAL.ink, align: 'center', maxW: 220 }); text(ctx, 'paid in Sept.', 90, 100, { font: '600 26px Jost', fill: PAL.inkSoft, align: 'center', maxW: 220 }); }
+    ctx.restore();
+    badge(ctx, x - 200, y - 140, k * 0.55, String(i + 1), { r: 50, size: 52, dy: 3, seed: 4150 + i });
+  });
+  if (t > tFour - 0.2 && t < tB - 0.2) tag(ctx, 1340, 560, back(seg(t, tFour - 0.2, tFour + 0.4), 1.6), '4 things', "the bills don't tell", { w: 380, size: 52, seed: 4155, rot: -0.03, fill: PAL.mustardL });
+  if (t > tQ) { const kq = back(seg(t, tQ - 0.1, tQ + 0.5), 2.2); ctx.save(); ctx.translate(1250, 520 + Math.sin(t * 3) * 8); ctx.rotate(0.12); ctx.scale(kq, kq); text(ctx, '?', 0, 60, { font: '700 220px Oleo', fill: PAL.coral, plate: PAL.ink, off: [6, 6], align: 'center' }); ctx.restore(); }
+  ctx.restore();
+  ctx.fillStyle = 'rgba(40,40,90,0.14)'; ctx.fillRect(0, 0, W, H);   // evening
+  cover(ctx, t, tEnd - 1.6);
+}
+
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);
