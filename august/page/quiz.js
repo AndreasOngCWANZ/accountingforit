@@ -14,7 +14,7 @@ const le = id => TL.lines.find(l => l.id === id).t1;
 const pc = (id, i) => TL.lines.find(l => l.id === id).pieces[i].t0;
 const at = a => typeof a === 'number' ? a : Array.isArray(a) ? (a.length === 2 && typeof a[1] === 'number' ? pc(a[0], a[1]) : wt(a[0], a[1], a[2] || 0)) : ls(a);
 let FROM = 0, TO = 0;
-const Q = window.QUIZ, BW = 2000;
+const Q = window.QUIZ, BW = 2000, PLAIN = !!Q.plain;   // plain: no quiz (no intro card, no pause card, no 'what changed' step), just the paper and its journal entry
 const BX = i => i * BW;
 function numRight(s, x, y, size, t, o = {}) { return TXT(s, x, y, size, { f: 'KB', align: 'right', ...o }, t, o.d); }
 const ACCTS = [['ASSETS'], ['1010', 'Transaction account'], ['1020', 'Deposit'], ['1300', 'GST receivable'], ['1400', 'Raw materials'], ['1600', 'Machinery'],
@@ -111,18 +111,19 @@ function recapCard(i) {
   if (R.last) { const tt = at(R.last[1]), y = 240 + R.rows.length * 70 + 40; TXT(R.last[0], X(900), Y(y), 44, { f: 'KB', align: 'center' }, tt, 0.9); MST(bez([X(560), Y(y + 14)], [X(760), Y(y + 20)], [X(1040), Y(y + 8)], [X(1240), Y(y + 16)]), { w: 20, col: YEL, amp: 1.2 }, tt + 0.8, 0.4); }
 }
 function buildPage() {
-  introCard();
+  if (!PLAIN) introCard();
   Q.blocks.forEach((B, i) => {
     const X = x => BX(i) + x, Y = y => y;
     accountsCard(X, Y, at(B.acc_at), i > 0);
     invoiceCard(X, Y, B);
-    changeMarks(X, Y, B);
+    if (!PLAIN) changeMarks(X, Y, B);
     journalCard(X, Y, B);
   });
   if (Q.recap) recapCard(Q.blocks.length);
 }
 // "Pause the video" card in screen space, held through the silence before each answer
 function pauseCard(t) {
+  if (PLAIN) return;
   for (const B of Q.blocks) {
     const a = le(B.q) + 0.25, b = ls(B.c) - 0.2; if (t < a || t > b) continue;
     const k = clamp(Math.min((t - a) / 0.25, (b - t) / 0.25)), pulse = 1 + 0.03 * Math.sin((t - a) * 6);
@@ -142,9 +143,10 @@ function pauseCard(t) {
 }
 // ---------- camera ----------
 function camKeys() {
-  const K = [[0, -BW + 900, 515, 1.0]];
+  const K = [[0, (PLAIN ? 0 : -BW) + 900, 515, PLAIN ? 1.02 : 1.0]];
   Q.blocks.forEach((B, i) => {
     const cx = BX(i) + 900, tq = i === 0 ? at(Q.enter_at) : ls(B.q) - 1.2;
+    if (PLAIN && i === 0) { K.push([le(B.a) + 0.5, cx, 515, 1.03]); return; }
     K.push([tq - 0.6, (i === 0 ? -BW : BX(i - 1)) + 900, 515, i === 0 ? 1.02 : 1.0]);
     K.push([tq + 0.4, cx, 515, 1.0, 'whip']);
     K.push([le(B.a) + 0.5, cx, 515, 1.03]);
