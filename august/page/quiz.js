@@ -130,9 +130,9 @@ function buildPage() {
 }
 // "Pause the video" card in screen space, held through the silence before each answer
 function pauseCard(t) {
-  if (PLAIN) return;
   for (const B of Q.blocks) {
-    const a = le(B.q) + 0.25, b = ls(B.c) - 0.2; if (t < a || t > b) continue;
+    if (PLAIN && !B.ask) continue;
+    const a = le(B.q) + 0.25, b = ls(PLAIN ? B.a : B.c) - 0.2; if (t < a || t > b) continue;
     const k = clamp(Math.min((t - a) / 0.25, (b - t) / 0.25)), pulse = 1 + 0.03 * Math.sin((t - a) * 6);
     ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = k; ctx.translate(W / 2, H - 78); ctx.scale(pulse, pulse);
     const w = 640, h = 92;
@@ -140,7 +140,7 @@ function pauseCard(t) {
     ctx.fillStyle = rgba(PL.acc, 0.95); ctx.fill(pathOf(rrect(-w / 2, -h / 2, w, h, 14)));
     ctx.strokeStyle = INK; ctx.lineWidth = 4; ctx.stroke(pathOf(rrect(-w / 2, -h / 2, w, h, 14)));
     ctx.fillStyle = INK; ctx.fillRect(-w / 2 + 40, -24, 14, 48); ctx.fillRect(-w / 2 + 64, -24, 14, 48);
-    ctx.font = '52px KB'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('Pause the video', 0, 4);
+    ctx.font = '52px KB'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(PLAIN ? 'Where will it go?' : 'Pause the video', 0, 4);
     const n = Math.max(1, Math.min(3, Math.ceil(b - t - 1e-6))), fr = (b - t) - (n - 1);   // 3, 2, 1
     ctx.fillStyle = PAPER; ctx.beginPath(); ctx.arc(w / 2 - 52, 0, 34, 0, TAU); ctx.fill(); ctx.lineWidth = 4; ctx.stroke();
     ctx.strokeStyle = rgba(PL.accS, 0.9); ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(w / 2 - 52, 0, 26, -Math.PI / 2, -Math.PI / 2 + TAU * clamp(fr)); ctx.stroke();

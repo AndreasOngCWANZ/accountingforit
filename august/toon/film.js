@@ -1387,6 +1387,39 @@ function taxBill(ctx, x, y, k, o) {   // bill() with its own stamp word
   if (o.stampK > 0 && k > 0) { const ks = back(clamp(o.stampK), 2.2); ctx.save(); ctx.translate(x, y + 165 * k); ctx.rotate((o.rot ?? 0.04) - 0.12); ctx.scale(ks * k, ks * k); shape(ctx, rrect(-140, -40, 280, 80, 12), { line: 6, seed: 3200, grain: 0, lineColor: o.stampCol ?? PAL.coral }); text(ctx, o.stampText, 0, 18, { font: '46px Slab', fill: o.stampCol ?? PAL.coral, align: 'center', maxW: 260 }); ctx.restore(); }
 }
 
+// ---------------- a00: cold open (31 August: profit up, cash down)
+function bankBal(ctx, x, y, k, amt, red) {   // the bank balance, counting down
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(0.03); ctx.scale(k, k);
+  shape(ctx, rrect(-300, -150, 600, 300, 26), { fill: PAL.white, line: 5, seed: 3990, grain: 0.2 });
+  shape(ctx, rrect(-282, -132, 564, 62, 16), { fill: PAL.blue, line: 0, seed: 3991, grain: 0.3 });
+  text(ctx, 'CASH IN THE BANK', 0, -88, { font: '600 32px Jost', fill: PAL.white, align: 'center', track: 4, maxW: 520 });
+  const s = '$' + amt.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  text(ctx, s, 0, 30, { font: '86px Slab', fill: red > 0.5 ? PAL.coralD : PAL.ink, align: 'center', maxW: 540 });
+  if (red > 0) { ctx.save(); ctx.globalAlpha *= clamp(red); text(ctx, 'down $225.50 since 31 July', 0, 112, { font: '600 34px Jost', fill: PAL.coralD, align: 'center', maxW: 540 }); ctx.restore(); }
+  ctx.restore();
+}
+function sceneA00(ctx, t) {
+  const t31 = wt('o1', 'thirty'), tPr = wt('o1', 'profit'), tB = wt('o2', 'bank'), tC = wt('o2', 'Cash'), tH = wt('o2', 'How'), t3 = ls('o3'), tEnd = TL.end;
+  ctx.save(); camT(ctx, { x: lerp(960, 980, seg(t, 0, tEnd)), y: 540, z: lerp(1.0, 1.06, seg(t, 0, tEnd)) });
+  room(ctx, t, { stool: false });
+  calendar(ctx, 250, 330, back(seg(t, 0.1, 0.7), 1.4), seg(t, t31, t31 + 0.8));
+  const j = { ...JUNE, x: 560, dir: 1 }, shock = t > tC + 0.3;
+  person(ctx, j, t, { face: shock ? 'wow' : 'happy', look: t > tB - 0.2 ? [5, -2] : [4, -4], armF: t > tPr - 0.2 && t < tB ? ik(j, 'F', 800, 430, 1) : REST_F, handF: 'point' });
+  // profit: a green result card
+  const kp = back(seg(t, tPr - 0.1, tPr + 0.5), 1.6);
+  resultCard(ctx, 1000, 440, kp, 'PROFIT $191', 'in August', { seed: 3992, rot: -0.04, fill: '#CDEBD1', w: 440, size: 62 });
+  if (t > tPr + 0.3 && t < tB) confetti(ctx, t, tPr + 0.3, 30);
+  // cash: the bank balance counts down
+  const kb = back(seg(t, tB - 0.1, tB + 0.5), 1.4), cnt = eio(seg(t, tC - 0.2, tC + 1.2));
+  bankBal(ctx, 1420, 660, kb, lerp(99122, 98896.5, cnt), seg(t, tC + 0.9, tC + 1.3));
+  if (t > tC + 0.9) { const ka = back(seg(t, tC + 0.9, tC + 1.4), 1.6); ctx.save(); ctx.translate(1790, 660); ctx.scale(ka, ka); arrow(ctx, [0, -90], [0, 90], { w: 12, head: 46, bend: 0, color: PAL.ink, fill: PAL.coral, seed: 3994 }); ctx.restore(); }
+  // profit up, cash down: the big question mark
+  if (t > tH) { const kq = back(seg(t, tH - 0.1, tH + 0.5), 2.2); ctx.save(); ctx.translate(1300, 300 + Math.sin(t * 3) * 8); ctx.rotate(0.12); ctx.scale(kq, kq); text(ctx, '?', 0, 60, { font: '700 200px Oleo', fill: PAL.coral, plate: PAL.ink, off: [6, 6], align: 'center' }); ctx.restore(); }
+  tag(ctx, 920, 830, back(seg(t, t3 - 0.1, t3 + 0.5), 1.6), 'Follow the money', 'one bill at a time', { w: 420, size: 46, seed: 3993, rot: -0.03, fill: PAL.mustardL });
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+}
+
 // ---------------- a01: August begins
 function sceneA01(ctx, t) {
   const tJ = wt('o1', 'July'), tF = wt('o1', 'Fifty'), t2 = ls('o2'), t31 = wt('o2', 'thirty'), tP = wt('o2', 'profit'), t3 = ls('o3'), tEnd = TL.end;
@@ -1849,7 +1882,7 @@ function sceneA07a(ctx, t) {
 }
 
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);

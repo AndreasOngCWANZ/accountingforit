@@ -2,7 +2,7 @@
 window.QUIZ = {
   plain: true, enter_at: 'q6',
   blocks: [
-    { q: 'q6', a: 'a6', title: 'AUGUST PAY', kind: 'PAYSLIP', title_at: ['q6', 'Sue'], acc_at: ['q6', 'Sue'], from_at: ['q6', 'first'], from: 'Amazing Stools Ltd', to: 'Sue Perdeal, sales', lines_at: ['q6', 1],
+    { q: 'q6', a: 'a6', ask: true, title: 'AUGUST PAY', kind: 'PAYSLIP', title_at: ['q6', 'Sue'], acc_at: ['q6', 'Sue'], from_at: ['q6', 'first'], from: 'Amazing Stools Ltd', to: 'Sue Perdeal, sales', lines_at: ['q6', 1],
       lines: [['Wages, August', '300.00'], ['Super 12%, owed', '36.00']], totalLabel: 'Paid now', total: '$300.00', stamp: ['Bonus: see 31 Aug', ['q6', 'owed']],
       entries: [{ code: '6000', name: 'Wages', side: 'D', amt: '300', up: 1, at: ['a6', 'Wages'] }, { code: '1010', name: 'Transaction account', side: 'C', amt: '300', up: 0, at: ['a6', 'transaction'] },
                 { code: '6010', name: 'Super expense', side: 'D', amt: '36', up: 1, at: ['a6', 'super'] }, { code: '2200', name: 'Super payable', side: 'C', amt: '36', up: 1, at: ['a6', 'Super', 1] }],
