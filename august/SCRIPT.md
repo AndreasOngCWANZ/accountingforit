@@ -110,3 +110,14 @@ Scene 5, Allen Key Office Stuff. `a05a` (toon): June takes Sue shopping; the sto
 ## Part 4 build (2026-12-17, awaiting Andreas's review)
 
 Scene 6, George's August run. `a06a` (toon): 40 kg left from July + 100 kg delivered = 140 kg on the pallet; the machine runs, counter to 90 new stools; 5 kg of offcuts; "95 kg used, 45 kg left"; then the shelf with 140 stools (50 July + 90 August). `a06b` (plain journal with arrows): George's production sheet, 90 kg into 90 stools + 5 kg offcuts = 95 kg = $95; Dr Finished goods 95 / Cr Raw materials 95, "asset to asset: no expense yet"; card "WHAT DOES A STOOL COST?": July $1.00, August $95/90 = $1.06, raw materials $140 -> $45, finished goods $50 -> $145, 140 stools on the shelf; ends "Can Sue sell them?". Delivered as `scene06a`, `scene06b`, `august-part4-720p.mp4`.
+
+## Notes for scenes 8 and 9 (Andreas, 2026-12-17)
+
+- **Financials:** both the balance sheet and the income statement use monthly columns **July, August, Total**. On the income statement, Total = year to date (July (965) + August 191 = (774)). This replaces "August + year to date".
+- **Depreciation:** in June's worksheet, show the movement as a proper table so viewers get used to the format:
+
+| Asset | Cost | Accum. depr. 1 Aug | August charge | Accum. depr. 31 Aug | Net book value |
+|---|---|---|---|---|---|
+| Machinery | 10,000 | 167 | 167 | 334 | 9,666 |
+| Telephones | 800 | 0 | 22 | 22 | 778 |
+| Total | 10,800 | 167 | 189 | 356 | 10,444 |
