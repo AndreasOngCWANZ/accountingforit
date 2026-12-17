@@ -1540,8 +1540,99 @@ function sceneA03c(ctx, t) {
   blockCut(ctx, t, cut);
 }
 
+// ---------------- a04a: hiring Sue Perdeal
+const SUE = { x: 1180, y: FY + 4, s: 0.97, dir: -1, view: 'q', outfit: OUTFITS.sue };
+const SUE_B = { a1: 2.25, a2: -1.45 };   // back arm bent up, the penguin tucked in it
+const PENG = { kind: 'penguin', hand: 'B', dx: 0, dy: -34, rot: 0.1, s: 0.9 };
+function salesSign(ctx, t, T) {   // local origin = centre of the board
+  ctx.save();
+  ink(ctx, [[-40, 300], [-40, 520]], 22, { seed: 3600, taper: false, color: PAL.brown }); ink(ctx, [[40, 300], [40, 520]], 22, { seed: 3601, taper: false, color: PAL.brown });
+  shape(ctx, rrect(-300, -330, 600, 660, 26), { fill: PAL.kraftL, line: 6, seed: 3602, grain: 0.4, breaks: 0.15 });
+  shape(ctx, rrect(-276, -306, 552, 140, 18), { fill: PAL.coral, line: 4, seed: 3603, grain: 0.3 });
+  text(ctx, 'VACANCY', 0, -206, { font: '104px Slab', fill: PAL.white, plate: PAL.coralD, off: [5, 5], align: 'center', maxW: 500 });
+  const a = (t0) => back(seg(t, t0, t0 + 0.5), 1.5);
+  let k = a(T.title); if (k > 0) { ctx.save(); ctx.translate(0, -100); ctx.scale(k, k); text(ctx, 'MASTER', 0, 0, { font: '62px Slab', fill: PAL.ink, align: 'center', maxW: 520 }); text(ctx, 'STOOL SALES', 0, 58, { font: '62px Slab', fill: PAL.ink, align: 'center', maxW: 520 }); ctx.restore(); }
+  k = a(T.pay); if (k > 0) { ctx.save(); ctx.translate(0, 48); ctx.scale(k, k); text(ctx, '$300 a month', 0, 20, { font: '700 54px Oleo', fill: PAL.coralD, align: 'center', maxW: 520 }); ctx.restore(); }
+  k = a(T.sup); if (k > 0) { ctx.save(); ctx.translate(0, 118); ctx.scale(k, k); text(ctx, '+ super', 0, 20, { font: '600 40px Jost', fill: PAL.ink, align: 'center', maxW: 520 }); ctx.restore(); }
+  k = a(T.bonus); if (k > 0) {
+    ctx.save(); ctx.translate(0, 236); ctx.rotate(-0.03); ctx.scale(k, k);
+    shape(ctx, rrect(-250, -50, 500, 100, 22), { fill: PAL.mustard, line: 4.5, seed: 3604, grain: 0.3 });
+    text(ctx, '+ 5% of sales', 0, 18, { font: '700 54px Oleo', fill: PAL.ink, align: 'center', maxW: 460 });
+    ctx.restore();
+  }
+  ctx.restore();
+}
+function sceneA04a(ctx, t) {
+  const tV = ls('v1'), tS = ls('s1'), tEnd = TL.end;
+  const cut1 = tV - 0.9, cut2 = tS - 0.8;
+  if (t < cut1 + 0.45) titleCard(ctx, t, 'Master Stool Sales', 'WANTED: A SALESPERSON', 'AUG');
+  else if (t < cut2 + 0.45) {
+    const T = { title: wt('v1', 'Master'), pay: wt('v1', 'Three'), sup: wt('v1', 'super'), bonus: wt('v1', 'bonus') };
+    ctx.save(); camT(ctx, { x: lerp(1000, 1320, eio(seg(t, tV, tV + 2.2))), y: lerp(540, 520, eio(seg(t, tV, tV + 2.2))), z: lerp(1.0, 1.2, eio(seg(t, tV, tV + 2.2))) });
+    building(ctx, t, { sign: 1 });
+    person(ctx, { ...JUNE, x: 1040, s: 1.0 }, t, { face: 'happy', look: [4, 0], armF: ik({ ...JUNE, x: 1040 }, 'F', 1180, 520 + wig(t) * 60, 1), handF: 'point' });
+    const k = back(seg(t, tV + 0.2, tV + 0.9), 1.3);
+    ctx.save(); ctx.translate(1500, 520); ctx.scale(k, k); salesSign(ctx, t, T); ctx.restore();
+    ctx.restore();
+  } else {
+    const tW = wt('s1', 'walks'), tHo = wt('s1', 'houses'), tPe = wt('s1', 'penguin');
+    const tShake = wt('h1', 'shakes'), tFirst = wt('h1', 'first'), tPay = wt('h1', 'three');
+    const walk = seg(t, cut2 + 0.2, tW + 1.6), bob = walk > 0 && walk < 1 ? Math.abs(Math.sin(t * 9)) * 7 : 0;
+    ctx.save(); camT(ctx, { x: lerp(1000, 960, seg(t, cut2, tEnd)), y: 540, z: 1.12 });
+    building(ctx, t, { sign: 1 });
+    const j = { ...JUNE, x: 760, s: 1.0 }, su = { ...SUE, x: lerp(1750, 1010, eio(walk)), y: FY + 4 - bob };
+    const hs = seg(t, tShake - 0.1, tShake + 0.5), hand = [885, 640 + Math.sin(t * 14) * 8 * (hs > 0.9 && t < tShake + 1.6 ? 1 : 0)];
+    const jF = hs > 0 ? mix(REST_F, ik(j, 'F', hand[0], hand[1]), eo(hs)) : REST_F;
+    const sF = hs > 0 ? mix(REST_F, ik(su, 'F', hand[0] + 6, hand[1]), eo(hs)) : REST_F;
+    const give = seg(t, tPay - 0.2, tPay + 0.9);
+    const jB = mix(REST_B, give > 0 ? mix(ik(j, 'B', 880, 700), ik(j, 'B', 960, 690), eo(give)) : ik(j, 'B', 840, 700), eo(seg(t, tFirst, tPay - 0.3)));
+    person(ctx, j, t, { face: 'happy', armF: jF, armB: jB, handF: hs > 0.5 ? 'grip' : 'open', handB: 'flat', look: [4, 0] });
+    person(ctx, su, t, { face: t > tPe - 0.3 && t < tPe + 1.2 ? 'wink' : 'happy', armF: sF, armB: SUE_B, handB: 'grip', prop: PENG, handF: hs > 0.5 ? 'grip' : 'open', look: [-4, 0] });
+    if (t > tPe - 0.2 && t < tPe + 1.6) sparkles(ctx, t, su.x + 40, su.y - 470, tPe - 0.1, 6, 90);
+    tag(ctx, 1500, 300, back(seg(t, tW - 0.1, tW + 0.5), 1.6) * (1 - seg(t, tShake - 0.4, tShake)), 'Sue Perdeal', 'used to sell houses', { w: 360, seed: 3610, rot: 0.04, fill: PAL.mustardL });
+    tag(ctx, 1500, 300, back(seg(t, tFirst - 0.1, tFirst + 0.5), 1.6), 'Starts 1 August', 'sales', { w: 360, seed: 3611, rot: -0.03 });
+    if (t > tFirst) notes(ctx, lerp(840, 1010, eo(give)), lerp(690, 680, eo(give)) - 14, -0.12, 0.8);
+    badge(ctx, 1500, 560, back(seg(t, tPay + 0.5, tPay + 1.2), 1.8), '$300', { r: 110, size: 70, dy: 4, sub: 'first pay', seed: 3612 });
+    ctx.restore();
+    cover(ctx, t, tEnd - 1.6);
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2);
+}
+
+// ---------------- a04c: Sue is ready, but has no desk, chair or phone
+function ghost(ctx, pts, k) {   // a dashed outline where something is missing
+  if (k <= 0) return; ctx.save(); ctx.globalAlpha *= clamp(k * 1.5);
+  ctx.beginPath(); pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
+  const closed = pts.length > 2 && pts[0][0] === pts[pts.length - 1][0] && pts[0][1] === pts[pts.length - 1][1];
+  if (closed) { ctx.fillStyle = 'rgba(255,255,255,0.35)'; ctx.fill(); }
+  ctx.setLineDash([22, 14]); ctx.lineDashOffset = -k * 36; ctx.lineWidth = 6; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = PAL.ink; ctx.stroke(); ctx.restore();
+}
+function sceneA04c(ctx, t) {
+  const tR = wt('c1', 'ready'), tSit = wt('c1', 'sit'), tD = wt('c2', 'desk'), tC = wt('c2', 'chair'), tP = wt('c2', 'phone'), tE = wt('c2', 'expenses'), tEnd = TL.end;
+  ctx.save(); camT(ctx, { x: lerp(960, 990, seg(t, 0, tEnd)), y: 560, z: lerp(1.04, 1.1, seg(t, 0, tEnd)) });
+  room(ctx, t, { stool: false });
+  const su = { ...SUE, x: 1480, dir: -1 };
+  person(ctx, su, t, { face: t > tSit - 0.2 ? 'wow' : 'happy', look: t > tSit - 0.2 ? [-5, 2] : [-3, 0], armB: SUE_B, handB: 'grip', prop: PENG });
+  tag(ctx, 1180, 330, back(seg(t, tR - 0.2, tR + 0.4), 1.6) * (1 - seg(t, tD - 0.6, tD - 0.2)), 'Ready to sell', '', { w: 340, seed: 3700, rot: 0.04, fill: PAL.mustardL });
+  // the empty corner: dashed outlines where a desk, a chair and a phone should be
+  const kd = seg(t, tD - 0.2, tD + 0.6), kc = seg(t, tC - 0.2, tC + 0.6), kp = seg(t, tP - 0.2, tP + 0.5);
+  ghost(ctx, [[560, 700], [1060, 700], [1060, 736], [560, 736], [560, 700]], kd);
+  ghost(ctx, [[600, 736], [600, FY]], kd); ghost(ctx, [[1020, 736], [1020, FY]], kd);
+  ghost(ctx, [[1130, 760], [1250, 760], [1250, 790], [1130, 790], [1130, 760]], kc);
+  ghost(ctx, [[1140, 760], [1140, 600], [1170, 600], [1170, 760]], kc); ghost(ctx, [[1140, 790], [1140, FY]], kc); ghost(ctx, [[1240, 790], [1240, FY]], kc);
+  ghost(ctx, [[730, 698], [730, 610], [800, 610], [800, 698]], kp);
+  const kk = (a) => back(seg(t, a - 0.1, a + 0.5), 1.6);
+  tag(ctx, 810, 820, kk(tD), 'no desk', '', { w: 220, size: 40, seed: 3701, rot: -0.04 });
+  tag(ctx, 1190, 520, kk(tC), 'no chair', '', { w: 220, size: 40, seed: 3702, rot: 0.05 });
+  tag(ctx, 780, 560, kk(tP), 'no phone', '', { w: 220, size: 40, seed: 3703, rot: -0.06 });
+  const kq = back(seg(t, tE - 0.2, tE + 0.4), 2.2);
+  if (kq > 0) { ctx.save(); ctx.translate(960, 330 + Math.sin(t * 3) * 8); ctx.rotate(-0.08); ctx.scale(kq, kq); tag(ctx, 0, 0, 1, 'Expenses?', '', { w: 400, size: 60, seed: 3704, rot: 0, fill: PAL.mustardL }); text(ctx, '?', 260, 60, { font: '700 200px Oleo', fill: PAL.coral, plate: PAL.ink, off: [6, 6], align: 'center' }); ctx.restore(); }
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+}
+
 // ================================================================ the frame
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c };
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);

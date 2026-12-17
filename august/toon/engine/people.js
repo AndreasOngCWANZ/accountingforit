@@ -9,6 +9,7 @@ export const OUTFITS = {
   auditor: { top: '#6B7380', topD: '#4C5360', legs: '#565E6B', legsD: '#3E4551', belt: '#3E4551', skin: '#E9B98F', hairC: '#2E2A2A', band: false, hairStyle: 'short', neck: 'suit', tie: PAL.coral, glasses: true },
   carpenter: { top: '#EADBB8', topD: '#C9B58E', legs: '#44587E', legsD: '#33425F', belt: '#5A3A1E', skin: '#F0B58F', hairC: '#B8581E', band: false, hairStyle: 'short', neck: 'turtle', beard: '#B8581E', cap: '#B07A3E', capD: '#8A5A2A', apron: '#A0612A', apronD: '#7A4519', sx: 1.2 },
   investorA: { top: PAL.plum, topD: '#4F3350', legs: '#4F3350', legsD: '#3C2640', belt: PAL.mustardL, skin: '#D9A07A', hairC: '#1F1A1A', band: false, hairStyle: 'short', neck: 'suit', tie: PAL.mustard },
+  sue: { top: '#2E4A7A', topD: '#22385E', legs: '#E8B896', legsD: '#D39E7C', belt: '#22385E', skin: '#F2C7A0', hairC: '#E2B04A', band: false, hairStyle: 'bob', neck: 'suit', tie: null, skirt: '#22385E', skirtD: '#1A2B4A' },
   investorB: { top: PAL.avocado, topD: PAL.avocadoD, legs: '#5E6430', legsD: '#474B22', belt: PAL.kraft, skin: '#F2C7A0', hairC: '#6B4A32', band: false, hairStyle: 'bob', neck: 'turtle' },
 };
 let OUTFIT = OUTFITS.june;
@@ -97,6 +98,7 @@ export function drawPerson(ctx, pose, t = 0) {
     const fx = ax, sh = front ? ellipse(fx, -7, 17, 8, 16) : spline([[fx - 16, -12], [fx + 6, -15], [fx + 28, -6], [fx + 24, 0], [fx - 16, 0]], true, 4);
     shape(ctx, sh, { fill: PAL.ink, line: 0, off: [0, 0], grain: 0 });
   });
+  if (OUTFIT.skirt && !pose.sit && !pose.kneel) shape(ctx, [[-48, -300], [48, -300], [62, -168], [-62, -168]], { fill: OUTFIT.skirt, line: 4, seed: 48, grain: 0.3, breaks: 0.15, shade: front ? null : [{ pts: [[20, -300], [70, -300], [70, -160], [26, -160]], color: OUTFIT.skirtD, alpha: 0.6 }] });
   // sweater (turtleneck), tucked with a thin belt
   const torso = spline([[-52, -380], [-40, -398], [40, -398], [52, -380], [44, -310], [46, -282], [-44, -282], [-46, -310]], true, 6);
   shape(ctx, torso, { fill: OUTFIT.top, line: 4.2, seed: 50, grain: 0.35, breaks: 0.2,
@@ -138,7 +140,7 @@ function neckwear(ctx, view) {
   shape(ctx, rrect(-14, -428, 30, 40, 8), { fill: OUTFIT.skin, line: 0, seed: 52, grain: 0.1 });
   if (view === 'back') return;
   shape(ctx, [[-22, -400], [24, -400], [4, -330]], { fill: PAL.white, line: 3, seed: 54, grain: 0.1, breaks: 0.1 });
-  shape(ctx, [[-8, -396], [10, -396], [14, -352], [2, -332], [-10, -352]], { fill: OUTFIT.tie, line: 2.8, seed: 55, grain: 0.2, breaks: 0.1 });
+  if (OUTFIT.tie) shape(ctx, [[-8, -396], [10, -396], [14, -352], [2, -332], [-10, -352]], { fill: OUTFIT.tie, line: 2.8, seed: 55, grain: 0.2, breaks: 0.1 });
   ink(ctx, [[-30, -398], [-6, -334], [-12, -292]], 3.4, { seed: 56, color: OUTFIT.topD, taper: false });
   ink(ctx, [[34, -398], [8, -334], [14, -292]], 3.4, { seed: 57, color: OUTFIT.topD, taper: false });
 }
@@ -246,6 +248,16 @@ function drawProp(ctx, prop, J, pose) {
     ctx.save(); ctx.translate(hx, hy); ctx.rotate(prop.rot ?? 0.2);
     shape(ctx, rrect(-9, -132, 18, 150, 6), { fill: '#C58B4E', line: 3.4, seed: 190, grain: 0.3 });
     shape(ctx, spline([[-44, -168], [34, -170], [60, -150], [34, -146], [34, -132], [-44, -132]], true, 5), { fill: '#8E96A3', line: 3.6, seed: 191, grain: 0.25, shade: [{ pts: [[0, -172], [64, -172], [64, -128], [0, -128]], color: '#6B7380', alpha: 0.6 }] });
+    ctx.restore();
+  } else if (prop.kind === 'penguin') {   // Sue's lucky penguin doll, tucked under the arm
+    ctx.save(); ctx.translate(hx + (prop.dx ?? 10), hy + (prop.dy ?? -40)); ctx.rotate(prop.rot ?? 0.1); ctx.scale(prop.s ?? 1, prop.s ?? 1);
+    shape(ctx, ellipse(0, 0, 44, 62, 30), { fill: '#26282E', line: 3.6, seed: 230, grain: 0.2 });
+    shape(ctx, ellipse(8, 10, 28, 46, 26), { fill: PAL.white, line: 0, seed: 231, grain: 0.1 });
+    shape(ctx, ellipse(-2, -48, 32, 30, 24), { fill: '#26282E', line: 3.4, seed: 232, grain: 0.2 });
+    shape(ctx, ellipse(10, -48, 9, 10, 12), { fill: PAL.white, line: 0, seed: 233, grain: 0 }); shape(ctx, ellipse(12, -48, 4, 5, 10), { fill: PAL.ink, line: 0, seed: 234, grain: 0, off: [0, 0] });
+    shape(ctx, [[24, -46], [46, -40], [24, -34]], { fill: PAL.mustard, line: 2.6, seed: 235, grain: 0 });
+    [[-16, 60], [16, 60]].forEach(([fx, fy], i) => shape(ctx, ellipse(fx, fy, 15, 7, 12), { fill: PAL.mustard, line: 2.4, seed: 236 + i, grain: 0 }));
+    shape(ctx, ellipse(-38, 4, 10, 30, 14), { fill: '#26282E', line: 2.8, seed: 238, grain: 0.2 });
     ctx.restore();
   } else if (prop.kind === 'cable') {
     const pts = []; for (let i = 0; i <= 60; i++) { const u = i / 60; pts.push([hx + 14 + Math.sin(u * 13) * 16 * u, hy + 8 + u * (prop.len ?? 110)]); }

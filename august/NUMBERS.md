@@ -14,7 +14,7 @@ Every figure here is computed and checked by `august/tools/aug_numbers.py` (run 
 | Wood | 100 kg delivered, $100 + $10 GST; one contract price ($1/kg) for all deliveries, no FIFO for wood | Andreas |
 | Electricity | Sparky Power bill for **July's** power: $1 x 50 stools + 10% office = **$55 + $5.50 GST = $60.50**, paid and booked in August (cash style) | Andreas |
 | George | $500 wages paid; super 12% = $60 owed | July |
-| Sue Perdel | Starts 1 August. $300 base paid; super 12% = $36 owed. Bonus 5% of sales before GST = $90, **accrued at 31 August** in June's worksheet (earned in August, paid in September), plus super 12% = $10.80, shown as **$11** | Andreas, 2026-12-16 (accrual) |
+| Sue Perdeal | Starts 1 August. $300 base paid; super 12% = $36 owed. Bonus 5% of sales before GST = $90, **accrued at 31 August** in June's worksheet (earned in August, paid in September), plus super 12% = $10.80, shown as **$11** | Andreas, 2026-12-16 (accrual) |
 | Desk and chair | $150 + $100 = $250 + $25 GST, Allen Key Office Stuff. Each item under the **$300 capitalisation policy**, so expensed (6090) | Andreas |
 | Phones | 2 x $400 = $800 + $80 GST (assumed pre-GST). Each over $300, so an asset (1620 Telephones). Straight line over **3 years** from August, as the machine was depreciated from the month it was first used: $800 / 36 = $22.22, shown as **$22** | Andreas; method matches July |
 | Production | 40 kg left from July + 100 kg delivered = 140 kg. 90 stools use 90 kg, plus 5 kg offcuts (wastage) absorbed into the stool cost: **95 kg used, 45 kg left**. Cost of an August stool = 95 / 90 = $1.06 | Andreas |

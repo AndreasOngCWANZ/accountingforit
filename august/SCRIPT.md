@@ -5,7 +5,7 @@ Plan only: nothing is voiced or rendered yet. Build rules are in `CLAUDE.md` (af
 
 ## Hook sheet (one page)
 
-- **Who we root for:** June, now with a team: George at the machine and Sue Perdel, her new saleswoman.
+- **Who we root for:** June, now with a team: George at the machine and Sue Perdeal, her new saleswoman.
 - **What she could lose:** the cash. July lost $965 and sold nothing. Every month without sales eats the $100,000.
 - **The clock:** the month-end accounts at **31 August**. Did the first sales month make money?
 - **The big question of the episode:** *Can Amazing Stools make its first profit in August?*
@@ -21,7 +21,7 @@ Plan only: nothing is voiced or rendered yet. Build rules are in `CLAUDE.md` (af
 | 1 | August begins | (episode start) July lost $965 with 50 stools on the shelf | Can August make the first profit by 31 August? First, the bills are back. |
 | 2 | The bills are back, part 1 | Can you book the bills you met in July? (interest, rent, wood) | Two bills look different this month. Which? |
 | 3 | The bills are back, part 2 | Electricity is for July's power; wages now carry super owed | Stools don't sell themselves. Who will sell them? |
-| 4 | Hiring Sue Perdel | A saleswoman paid $300 plus super, bonus 5% next month | Sue needs a desk, a chair and a phone. Are they expenses? |
+| 4 | Hiring Sue Perdeal | A saleswoman paid $300 plus super, bonus 5% next month | Sue needs a desk, a chair and a phone. Are they expenses? |
 | 5 | Allen Key Office Stuff | Under $300 each: expense. Over $300: asset, worn down over 3 years | Has George made enough stools for Sue to sell? |
 | 6 | George's August run | 90 new stools, 5 kg offcuts, 140 stools on the shelf | Can Sue sell them? |
 | 7 | Sue's three orders | 60 stools sold, $1,980 in; the first credit that raises profit | What did those 60 stools cost us? |
@@ -39,7 +39,7 @@ Estimates use July's pace (14 scenes ran 32:13, B clips 70 to 85 s). Each scene'
 | 1 | **August begins.** | Title "AUGUST". 1 August, June unlocks the door ("AUGUST, stools for sale"), 50 stools on the shelf, July's result card (LOSS $965). A calendar with 31 August circled: month-end accounts. "Today we sell. But first, the bills." | none | 0:30 |
 | 2 | **The bills are back, part 1: interest, rent, wood.** | The mail and the truck: Bank of Promises letter, Mrs Lee at the door, Tom's Timber truck delivers 100 kg (show the delivery). | Quiz format: invoice on the left, chart of accounts on the right. "So, how should we process this invoice?" with "Pause the video" at the bottom, a 2 s silent hold, then the journal. Three invoices: interest $28 (no GST), rent $220, wood $110 (an asset until used). Running cash tracker. | 3:20 |
 | 3 | **The bills are back, part 2: power and pay.** | Sparky Power bill arrives ("for July's power": $1 a stool x 50 + 10% for the office = $55), June hands George his payslip. | Same quiz: electricity $55 + $5.50 GST = $60.50, with the on-screen line "July's power, paid and booked in August: cash style"; George $500 + super $60 owed. Ends with "If you got them all right, congratulations!" and a celebration shot (confetti, George cheers). | 2:50 |
-| 4 | **Hiring Sue Perdel.** | Vacancy sign "MASTER STOOL SALES, $300 a month + super + 5% of sales". Sue arrives: real-estate saleswoman, formal suit and skirt, carrying a penguin doll. Handshake, starts 1 August. | Wages 300 paid; super 36 owed (12%); the bonus explained: 5% of sales before GST, paid next month on this month's sales ("we'll work it out at month end"). Income statement and balance sheet update. | 2:20 |
+| 4 | **Hiring Sue Perdeal.** | Vacancy sign "MASTER STOOL SALES, $300 a month + super + 5% of sales". Sue arrives: real-estate saleswoman, formal suit and skirt, carrying a penguin doll. Handshake, starts 1 August. | Wages 300 paid; super 36 owed (12%); the bonus explained: 5% of sales before GST, paid next month on this month's sales ("we'll work it out at month end"). Income statement and balance sheet update. | 2:20 |
 | 5 | **Allen Key Office Stuff.** | June shops at the flat-pack store (Allen key logo): desk $150, chair $100, two phones $400 each. Flat-pack assembly gag. | Expense or asset? The $300 policy line: desk and chair (each under $300) expensed, $275 out; phones (each over $300) to 1620 Telephones, $880 out. Reveal 2: $880 out, $22 a month of expense over 3 years (36 tiles, like the machine's 60). | 2:30 |
 | 6 | **George's August run.** | 40 kg left + 100 kg delivered = 140 kg. The machine runs: counter to 90 stools, an offcut pile (5 kg). Shelf: 50 July stools + 90 new = 140. 45 kg left on the pallet. | Dr Finished goods 95 / Cr Raw materials 95; offcuts are part of the cost, so an August stool costs $1.06 (a July one $1.00); inventory panel; still no expense. | 2:05 |
 | 7 | **Sue's three orders.** | Sue returns with three order forms: O Mart, Kay Mart, Man Shop, 20 stools each. June and Sue box stools; the Postal Service truck drives off full of boxes. Ka-ching: $1,980 in. | New accounts Sales, GST payable, Shipping. Dr Transaction 1,980 / Cr Sales 1,800, Cr GST payable 180 (the tax office's money, not ours); shipping 60 x $0.50 = $30 + $3 GST. The debit/credit compass (Andreas's note): assets debit up, credit down; income credit = profit up; expenses debit = profit down. Ends: "What did those 60 stools cost us?" | 3:05 |
@@ -54,7 +54,7 @@ Margin: about 6.5 minutes. Cap each B clip at 2:15 so the margin holds if the vo
 ## Building notes per scene (for later)
 
 - **Reuse:** June, George, Tom, Mrs Lee, Sparky Power bill, Bank of Promises, the machine with belts, the SUPPORTING DOCUMENTS folder, the July invoice and loan props.
-- **New characters and props:** Sue Perdel (new outfit in `people.js`: suit jacket, skirt, penguin doll); Allen Key Office Stuff shopfront (generic flat-pack store, own logo, no real brand look); three store signs (O Mart, Kay Mart, Man Shop); the Postal Service truck and boxes; order forms; the quiz layout (invoice left, accounts right, "Pause the video" caption).
+- **New characters and props:** Sue Perdeal (new outfit in `people.js`: suit jacket, skirt, penguin doll); Allen Key Office Stuff shopfront (generic flat-pack store, own logo, no real brand look); three store signs (O Mart, Kay Mart, Man Shop); the Postal Service truck and boxes; order forms; the quiz layout (invoice left, accounts right, "Pause the video" caption).
 - **Quiz pause:** 2 s silent hold after "Pause the video", then the journal. The scene's own 2 s end gap stays.
 - **Flow zoom-outs:** after 2B to 9B, as in July (`page/flow.js`), with the 7 new accounts.
 - **Captions, chapters, credits and YouTube package:** chapter per scene (scene times + 26.5 s); `CREDITS.txt` started at build; cover from `youtube/make_cover.py` with a "FIRST PROFIT?" angle.
@@ -93,3 +93,8 @@ Andreas: "let's generate the video for part 1" (the bills recap, scenes 1 to 3).
 2. **"Pause the video" card:** 3 seconds of silence, with a 3, 2, 1 countdown in the banner (`PAUSE` in `tools/spec.py`).
 3. **Gap between invoices:** hold the finished entry for 3 seconds before the next invoice (`GAPQ`).
 4. **Answer in two steps.** First "What changed?": each changed account lights up in the chart of accounts with its amount and an arrow on the right, green up or red down (`c*` lines). Then the debit/credit talk and the journal entry, with Dr or Cr circled beside each account (`a*` lines). A liability going up shows a green arrow and is a credit.
+
+## Part 2 build (2026-12-17, awaiting Andreas's review)
+
+Andreas: "proceed with part 2" and the name is now **Sue Perdeal**. Scene 4, clip ids `a04a` (toon: vacancy sign "Master Stool Sales, $300 a month + super + 5% of sales", Sue walks in with her lucky penguin, handshake, starts 1 August, first pay $300), `a04b` (quiz page, same rules as part 1: Sue's payslip, wages 300 paid, super 36 owed, what changed then Dr/Cr; cash 38,003.50 -> 37,703.50; recap "AND THE BONUS?": 5% of sales, $0 sold so far, nothing to book today, worked out on 31 August), `a04c` (toon: Sue has no desk, chair or phone; "If June buys them, are they expenses too?", opens scene 5). Delivered as `scene04a`, `scene04b`, `scene04c` and `august-part2-720p.mp4` (1:49).
+- Sue is the `sue` outfit in `toon/engine/people.js` (navy suit jacket and skirt, blonde bob, white blouse) with a `penguin` prop held in the back arm.

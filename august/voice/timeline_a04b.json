@@ -1,0 +1,714 @@
+{
+ "lines": [
+  {
+   "id": "i0",
+   "t0": 1.2,
+   "t1": 3.441,
+   "pieces": [
+    {
+     "text": "Sue's first payslip. Your turn.",
+     "disp": "Sue's first payslip. Your turn.",
+     "t0": 1.2,
+     "t1": 3.441
+    }
+   ],
+   "words": [
+    [
+     "Sue's",
+     1.2,
+     1.528
+    ],
+    [
+     "first",
+     1.528,
+     1.911
+    ],
+    [
+     "payslip.",
+     1.911,
+     2.471
+    ],
+    [
+     "Your",
+     2.594,
+     2.922
+    ],
+    [
+     "turn.",
+     2.922,
+     3.347
+    ]
+   ]
+  },
+  {
+   "id": "q6",
+   "t0": 8.441,
+   "t1": 19.329,
+   "pieces": [
+    {
+     "text": "Number six, Sue's payslip.",
+     "disp": "Number six, Sue's payslip.",
+     "t0": 8.441,
+     "t1": 10.183
+    },
+    {
+     "text": "Wages, three hundred dollars, paid.",
+     "disp": "Wages, $300, paid.",
+     "t0": 10.583,
+     "t1": 12.921
+    },
+    {
+     "text": "Super, twelve percent, thirty six dollars, owed.",
+     "disp": "Super, 12%, $36, owed.",
+     "t0": 13.321,
+     "t1": 16.432
+    },
+    {
+     "text": "So, how should we process this payslip?",
+     "disp": "So, how should we process this payslip?",
+     "t0": 17.032,
+     "t1": 19.329
+    }
+   ],
+   "words": [
+    [
+     "Number",
+     8.441,
+     8.857
+    ],
+    [
+     "six,",
+     8.857,
+     9.156
+    ],
+    [
+     "Sue's",
+     9.221,
+     9.533
+    ],
+    [
+     "payslip.",
+     9.533,
+     10.066
+    ],
+    [
+     "Wages,",
+     10.583,
+     10.963
+    ],
+    [
+     "three",
+     11.046,
+     11.405
+    ],
+    [
+     "hundred",
+     11.405,
+     11.868
+    ],
+    [
+     "dollars,",
+     11.868,
+     12.331
+    ],
+    [
+     "paid.",
+     12.433,
+     12.833
+    ],
+    [
+     "Super,",
+     13.321,
+     13.695
+    ],
+    [
+     "twelve",
+     13.777,
+     14.181
+    ],
+    [
+     "percent,",
+     14.181,
+     14.638
+    ],
+    [
+     "thirty",
+     14.738,
+     15.142
+    ],
+    [
+     "six",
+     15.142,
+     15.395
+    ],
+    [
+     "dollars,",
+     15.395,
+     15.852
+    ],
+    [
+     "owed.",
+     15.952,
+     16.346
+    ],
+    [
+     "So,",
+     17.032,
+     17.256
+    ],
+    [
+     "how",
+     17.305,
+     17.533
+    ],
+    [
+     "should",
+     17.533,
+     17.897
+    ],
+    [
+     "we",
+     17.897,
+     18.078
+    ],
+    [
+     "process",
+     18.078,
+     18.488
+    ],
+    [
+     "this",
+     18.488,
+     18.761
+    ],
+    [
+     "payslip?",
+     18.761,
+     19.227
+    ]
+   ]
+  },
+  {
+   "id": "c6",
+   "t0": 22.779,
+   "t1": 33.816,
+   "pieces": [
+    {
+     "text": "What changed?",
+     "disp": "What changed?",
+     "t0": 22.779,
+     "t1": 23.683
+    },
+    {
+     "text": "Wages, up three hundred.",
+     "disp": "Wages, up $300.",
+     "t0": 24.083,
+     "t1": 25.814
+    },
+    {
+     "text": "The transaction account, down three hundred.",
+     "disp": "The transaction account, down $300.",
+     "t0": 26.114,
+     "t1": 28.653
+    },
+    {
+     "text": "Super expense, up thirty six.",
+     "disp": "Super expense, up $36.",
+     "t0": 28.953,
+     "t1": 30.931
+    },
+    {
+     "text": "Super payable, up thirty six. We owe it.",
+     "disp": "Super payable, up $36. We owe it.",
+     "t0": 31.231,
+     "t1": 33.816
+    }
+   ],
+   "words": [
+    [
+     "What",
+     22.779,
+     23.072
+    ],
+    [
+     "changed?",
+     23.072,
+     23.573
+    ],
+    [
+     "Wages,",
+     24.083,
+     24.476
+    ],
+    [
+     "up",
+     24.562,
+     24.776
+    ],
+    [
+     "three",
+     24.776,
+     25.148
+    ],
+    [
+     "hundred.",
+     25.148,
+     25.694
+    ],
+    [
+     "The",
+     26.114,
+     26.347
+    ],
+    [
+     "transaction",
+     26.347,
+     26.953
+    ],
+    [
+     "account,",
+     26.953,
+     27.373
+    ],
+    [
+     "down",
+     27.465,
+     27.744
+    ],
+    [
+     "three",
+     27.744,
+     28.07
+    ],
+    [
+     "hundred.",
+     28.07,
+     28.548
+    ],
+    [
+     "Super",
+     28.953,
+     29.312
+    ],
+    [
+     "expense,",
+     29.312,
+     29.776
+    ],
+    [
+     "up",
+     29.878,
+     30.083
+    ],
+    [
+     "thirty",
+     30.083,
+     30.495
+    ],
+    [
+     "six.",
+     30.495,
+     30.853
+    ],
+    [
+     "Super",
+     31.231,
+     31.56
+    ],
+    [
+     "payable,",
+     31.56,
+     31.984
+    ],
+    [
+     "up",
+     32.077,
+     32.265
+    ],
+    [
+     "thirty",
+     32.265,
+     32.641
+    ],
+    [
+     "six.",
+     32.641,
+     32.968
+    ],
+    [
+     "We",
+     33.04,
+     33.228
+    ],
+    [
+     "owe",
+     33.228,
+     33.463
+    ],
+    [
+     "it.",
+     33.463,
+     33.752
+    ]
+   ]
+  },
+  {
+   "id": "a6",
+   "t0": 34.816,
+   "t1": 44.177,
+   "pieces": [
+    {
+     "text": "Wages and super expense are debits.",
+     "disp": "Wages and super expense are debits.",
+     "t0": 34.816,
+     "t1": 37.313
+    },
+    {
+     "text": "The transaction account is a credit.",
+     "disp": "The transaction account is a credit.",
+     "t0": 37.613,
+     "t1": 39.793
+    },
+    {
+     "text": "Super payable is a liability going up, so that is a credit too.",
+     "disp": "Super payable is a liability going up, so that is a credit too.",
+     "t0": 40.093,
+     "t1": 44.177
+    }
+   ],
+   "words": [
+    [
+     "Wages",
+     34.816,
+     35.208
+    ],
+    [
+     "and",
+     35.208,
+     35.489
+    ],
+    [
+     "super",
+     35.489,
+     35.882
+    ],
+    [
+     "expense",
+     35.882,
+     36.387
+    ],
+    [
+     "are",
+     36.387,
+     36.667
+    ],
+    [
+     "debits.",
+     36.667,
+     37.197
+    ],
+    [
+     "The",
+     37.613,
+     37.852
+    ],
+    [
+     "transaction",
+     37.852,
+     38.475
+    ],
+    [
+     "account",
+     38.475,
+     38.907
+    ],
+    [
+     "is",
+     38.907,
+     39.098
+    ],
+    [
+     "a",
+     39.098,
+     39.242
+    ],
+    [
+     "credit.",
+     39.242,
+     39.694
+    ],
+    [
+     "Super",
+     40.093,
+     40.448
+    ],
+    [
+     "payable",
+     40.448,
+     40.905
+    ],
+    [
+     "is",
+     40.905,
+     41.108
+    ],
+    [
+     "a",
+     41.108,
+     41.26
+    ],
+    [
+     "liability",
+     41.26,
+     41.818
+    ],
+    [
+     "going",
+     41.818,
+     42.173
+    ],
+    [
+     "up,",
+     42.173,
+     42.423
+    ],
+    [
+     "so",
+     42.478,
+     42.681
+    ],
+    [
+     "that",
+     42.681,
+     42.985
+    ],
+    [
+     "is",
+     42.985,
+     43.188
+    ],
+    [
+     "a",
+     43.188,
+     43.34
+    ],
+    [
+     "credit",
+     43.34,
+     43.746
+    ],
+    [
+     "too.",
+     43.746,
+     44.1
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 48.977,
+   "t1": 60.978,
+   "pieces": [
+    {
+     "text": "And the bonus?",
+     "disp": "And the bonus?",
+     "t0": 48.977,
+     "t1": 49.947
+    },
+    {
+     "text": "Five percent of her sales, before GST.",
+     "disp": "5% of her sales, before GST.",
+     "t0": 50.447,
+     "t1": 53.293
+    },
+    {
+     "text": "Sue has not sold anything yet, so there is nothing to book today.",
+     "disp": "Sue has not sold anything yet, so there is nothing to book today.",
+     "t0": 53.693,
+     "t1": 57.519
+    },
+    {
+     "text": "June will work it out on the thirty first of August.",
+     "disp": "June will work it out on 31 August.",
+     "t0": 58.019,
+     "t1": 60.978
+    }
+   ],
+   "words": [
+    [
+     "And",
+     48.977,
+     49.214
+    ],
+    [
+     "the",
+     49.214,
+     49.451
+    ],
+    [
+     "bonus?",
+     49.451,
+     49.858
+    ],
+    [
+     "Five",
+     50.447,
+     50.792
+    ],
+    [
+     "percent",
+     50.792,
+     51.31
+    ],
+    [
+     "of",
+     51.31,
+     51.54
+    ],
+    [
+     "her",
+     51.54,
+     51.827
+    ],
+    [
+     "sales,",
+     51.827,
+     52.251
+    ],
+    [
+     "before",
+     52.345,
+     52.805
+    ],
+    [
+     "GST.",
+     52.805,
+     53.205
+    ],
+    [
+     "Sue",
+     53.693,
+     53.925
+    ],
+    [
+     "has",
+     53.925,
+     54.157
+    ],
+    [
+     "not",
+     54.157,
+     54.389
+    ],
+    [
+     "sold",
+     54.389,
+     54.667
+    ],
+    [
+     "anything",
+     54.667,
+     55.131
+    ],
+    [
+     "yet,",
+     55.131,
+     55.397
+    ],
+    [
+     "so",
+     55.455,
+     55.641
+    ],
+    [
+     "there",
+     55.641,
+     55.965
+    ],
+    [
+     "is",
+     55.965,
+     56.151
+    ],
+    [
+     "nothing",
+     56.151,
+     56.568
+    ],
+    [
+     "to",
+     56.568,
+     56.754
+    ],
+    [
+     "book",
+     56.754,
+     57.032
+    ],
+    [
+     "today.",
+     57.032,
+     57.431
+    ],
+    [
+     "June",
+     58.019,
+     58.286
+    ],
+    [
+     "will",
+     58.286,
+     58.553
+    ],
+    [
+     "work",
+     58.553,
+     58.82
+    ],
+    [
+     "it",
+     58.82,
+     58.998
+    ],
+    [
+     "out",
+     58.998,
+     59.22
+    ],
+    [
+     "on",
+     59.22,
+     59.398
+    ],
+    [
+     "the",
+     59.398,
+     59.621
+    ],
+    [
+     "thirty",
+     59.621,
+     59.977
+    ],
+    [
+     "first",
+     59.977,
+     60.289
+    ],
+    [
+     "of",
+     60.289,
+     60.467
+    ],
+    [
+     "August.",
+     60.467,
+     60.886
+    ]
+   ]
+  }
+ ],
+ "end": 63.578,
+ "speed": 0.88,
+ "scene": "a04b"
+}
