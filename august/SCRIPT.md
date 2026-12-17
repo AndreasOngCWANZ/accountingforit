@@ -94,7 +94,7 @@ Andreas: "let's generate the video for part 1" (the bills recap, scenes 1 to 3).
 3. **Gap between invoices:** hold the finished entry for 3 seconds before the next invoice (`GAPQ`).
 4. **Answer in two steps.** First "What changed?": each changed account lights up in the chart of accounts with its amount and an arrow on the right, green up or red down (`c*` lines). Then the debit/credit talk and the journal entry, with Dr or Cr circled beside each account (`a*` lines). A liability going up shows a green arrow and is a credit.
 
-## Part 2 build (2026-12-17, awaiting Andreas's review)
+## Part 2 build (2026-12-17): LOCKED, approved by Andreas 2026-12-17 (v3 cut). Do not regenerate scene 4.
 
 Andreas: "proceed with part 2" and the name is now **Sue Perdeal**. Scene 4, clip ids `a04a` (toon: vacancy sign "Master Stool Sales, $300 a month + super + 5% of sales", Sue walks in with her lucky penguin, handshake, starts 1 August, first pay $300), `a04b` (quiz page, same rules as part 1: Sue's payslip, wages 300 paid, super 36 owed, what changed then Dr/Cr; cash 38,003.50 -> 37,703.50; recap "AND THE BONUS?": 5% of sales, $0 sold so far, nothing to book today, worked out on 31 August), `a04c` (toon: Sue has no desk, chair or phone; "If June buys them, are they expenses too?", opens scene 5). Delivered as `scene04a`, `scene04b`, `scene04c` and `august-part2-720p.mp4` (1:49).
 - Sue is the `sue` outfit in `toon/engine/people.js` (navy suit jacket and skirt, blonde bob, white blouse) with a `penguin` prop held in the back arm.
