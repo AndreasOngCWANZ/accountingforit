@@ -1665,6 +1665,12 @@ function deskPhone(ctx, x, y, s, rot = 0) {   // a mobile phone lying on a surfa
   shape(ctx, rrect(-23, -44, 46, 82, 6), { fill: PAL.blueL, line: 0, seed: 3831, grain: 0, off: [0, 0] });
   ctx.restore();
 }
+function sitChair(ctx, x, y, drop = 0) {   // an office chair at seated height for a person at (x, y) facing left (dir -1)
+  ink(ctx, [[x - 80, y - 4], [x + 80, y - 4]], 10, { seed: 3880, taper: false }); ink(ctx, [[x + 10, y - 4], [x + 10, y - 228 + drop]], 14, { seed: 3881, taper: false });
+  [-80, 80].forEach((dx, i) => shape(ctx, ellipse(x + dx, y, 12, 12, 12), { fill: PAL.ink, line: 0, seed: 3882 + i, grain: 0, off: [0, 0] }));
+  shape(ctx, rrect(x + 52, y - 520 + drop, 46, 280, 14), { fill: PAL.coral, line: 4, seed: 3885, grain: 0.3, shade: [{ pts: [[x + 74, y - 520 + drop], [x + 104, y - 520 + drop], [x + 104, y - 236 + drop], [x + 74, y - 236 + drop]], color: PAL.coralD, alpha: 0.5 }] });
+  shape(ctx, rrect(x - 110, y - 252 + drop, 200, 32, 12), { fill: PAL.coral, line: 4, seed: 3884, grain: 0.3 });
+}
 function sceneA05a(ctx, t) {
   const tS = ls('s1'), tP = ls('p1'), tG = ls('g1'), tEnd = TL.end;
   const cut1 = tS - 0.9, cut2 = tP - 0.8, cut3 = tG - 0.8;
@@ -1710,9 +1716,9 @@ function sceneA05a(ctx, t) {
     if (t < tSit) allenKey(ctx, 552, 770, 0.6, wr);
     // the leftover screw
     if (t > tSc - 0.2) { const k = back(seg(t, tSc - 0.2, tSc + 0.4), 1.8); ctx.save(); ctx.translate(700, FY - 10); ctx.scale(k, k); shape(ctx, rrect(-6, -40, 12, 40, 3), { fill: '#8E96A3', line: 3, seed: 3870, grain: 0 }); shape(ctx, rrect(-16, -48, 32, 10, 3), { fill: '#8E96A3', line: 3, seed: 3871, grain: 0 }); ctx.restore(); tag(ctx, 700, 560, k, 'one left over', '', { w: 280, size: 40, seed: 3872, rot: -0.05 }); }
-    officeChair(ctx, 1180, FY, 1);
     const su = { ...SUE, x: 1180, dir: -1 };
-    if (t > tSit - 0.3) person(ctx, { ...su, x: 1230, dir: -1 }, t, { sit: true, face: 'happy', look: [-4, 0], armB: SUE_B, handB: 'grip', prop: { kind: 'phone', hand: 'B', dx: 10, dy: -40 } });
+    if (t > tSit - 0.3) { sitChair(ctx, 1230, FY, 105); } else officeChair(ctx, 1180, FY, 1);
+    if (t > tSit - 0.3) person(ctx, { ...su, x: 1230, dir: -1, drop: 108 }, t, { sit: true, face: 'happy', look: [-4, 0], armF: ik({ ...su, x: 1230, y: su.y + 105 }, 'F', 1140, FY - 185), handF: 'flat', armB: SUE_B, handB: 'grip', prop: { kind: 'phone', hand: 'B', dx: 10, dy: -40 } });
     else person(ctx, { ...su, x: 1500 }, t, { face: 'happy', look: [-4, 0], armB: SUE_B, handB: 'grip', prop: PENG });
     deskPhone(ctx, 860, 680, built, 0.1);
     const kq = back(seg(t, tQ - 0.2, tQ + 0.4), 2);

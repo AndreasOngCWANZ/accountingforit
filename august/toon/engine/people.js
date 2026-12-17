@@ -82,15 +82,18 @@ export function drawPerson(ctx, pose, t = 0) {
   ctx.save(); ctx.translate(pose.x, pose.y); ctx.scale((pose.s ?? 1) * (pose.dir ?? 1) * (OUTFIT.sx ?? 1), pose.s ?? 1);
   if (pose.shadow !== false) { ctx.save(); ctx.globalAlpha = 0.16; ctx.fillStyle = PAL.ink; ctx.beginPath(); ctx.ellipse(6, 2, 86, 10, 0, 0, TAU); ctx.fill(); ctx.restore(); }
   const front = view === 'front' || view === 'back';
+  const drop = pose.sit ? (pose.drop ?? 0) : 0;   // seated lower: the body drops, the shin gets shorter
+  if (drop) ctx.translate(0, drop);
   if (pose.kneel) { drawKneelLegs(ctx); ctx.translate(0, 150); }
   if (view !== 'back') drawArm(ctx, pose, 'B', 70);
   // legs (cigarette trousers), ankles, flats
   const legs = pose.kneel ? [] : front ? [[[-44, -286], [-2, -286], [-8, -26], [-34, -26]], [[2, -286], [44, -286], [34, -26], [8, -26]]]
     : [[[-40, -286], [4, -286], [-4, -26], [-30, -26]], [[-2, -286], [44, -286], [34, -26], [10, -26]]];
   if (pose.sit) {   // seated, facing +x: thigh forward, shin down
-    [[[-30, -300], [104, -312], [108, -266], [-30, -258]], [[84, -296], [124, -292], [120, -26], [86, -26]]].forEach((L, i) => shape(ctx, L, { fill: OUTFIT.legs, line: 3.8, seed: 200 + i, grain: 0.3, breaks: 0.15 }));
-    shape(ctx, spline([[78, -14], [100, -18], [138, -8], [134, 0], [78, 0]], true, 4), { fill: PAL.ink, line: 0, off: [0, 0], grain: 0 });
+    [[[-30, -300], [104, -312], [108, -266], [-30, -258]], [[84, -296], [124, -292], [120, -26 - drop], [86, -26 - drop]]].forEach((L, i) => shape(ctx, L, { fill: OUTFIT.legs, line: 3.8, seed: 200 + i, grain: 0.3, breaks: 0.15 }));
+    shape(ctx, spline([[78, -14 - drop], [100, -18 - drop], [138, -8 - drop], [134, -drop], [78, -drop]], true, 4), { fill: PAL.ink, line: 0, off: [0, 0], grain: 0 });
   }
+  if (pose.sit && OUTFIT.skirt) shape(ctx, [[-50, -340], [60, -330], [112, -318], [116, -262], [-48, -256]], { fill: OUTFIT.skirt, line: 4, seed: 49, grain: 0.3, breaks: 0.15 });
   (pose.sit ? [] : legs).forEach((L, i) => {
     const ax = (L[2][0] + L[3][0]) / 2;
     shape(ctx, rect(ax - 7, -30, 14, 18), { fill: OUTFIT.skin, line: 0, seed: 40 + i, grain: 0 });
