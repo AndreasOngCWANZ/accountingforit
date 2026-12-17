@@ -40,6 +40,7 @@ for g in groups:
     del sc
 gain = {}
 for k, (sv, sm, c) in acc.items():
+    if sm <= 0: continue   # no clips of this kind in the cut
     under = 10 * np.log10(sv / sm); gain[k] = 10 ** ((under - TARGET[k]) / 20)
     print(f'{k}: music {TARGET[k]:.1f} dB under the narration while she speaks (score default {under:.1f})')
 mix = np.concatenate([v + m * gain[k] for v, (k, m) in zip(vs, ms)])
