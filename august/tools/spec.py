@@ -345,7 +345,7 @@ SCENES = {
                ("Total equity: ninety nine thousand two hundred and twenty six.", .3, "Total equity: $99,226."),
                ("Exactly the net assets.", .5, None),
                ("And August's profit, one hundred and ninety one, is exactly how much equity grew.", 0, "And August's profit, $191, is exactly how much equity grew.")]),
-  ("r1", 4.5, [("One last look at the compass. Five kinds of account.", .5, None),
+  ("r1", 6.6, [("One last look at the compass. Five kinds of account.", .5, None),
                ("Assets go up with a debit, and down with a credit.", .4, None),
                ("Liabilities and equity work the other way: up with a credit, down with a debit.", .4, None),
                ("Income goes up with a credit.", .3, None),

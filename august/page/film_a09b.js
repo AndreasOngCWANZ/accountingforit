@@ -27,6 +27,7 @@ window.QUIZ = {
         ['Total equity', '99,035', '191', '99,226', ['b3', 'Total', 2], 'hl']],
       last: ['Equity = net assets', ['b3', 'Exactly']] },
   ],
+  overview: { blocks: [0, 1, 2, 3], from: 'b3' },
   recap: { id: 'r1', title: 'DEBIT / CREDIT COMPASS', cols: [['Increase', ['r1', 'Five']], ['Decrease', ['r1', 'Five']]],
     rows: [['Assets', 'Debit', 'Credit', ['r1', 'Assets']], ['Liabilities', 'Credit', 'Debit', ['r1', 'Liabilities']], ['Equity', 'Credit', 'Debit', ['r1', 'equity']], ['Income (sales)', 'Credit', 'Debit', ['r1', 'Income']], ['Expenses', 'Debit', 'Credit', ['r1', 'Expenses']]],
     last: ['This way, our accounts always balance', ['r1', 'balance']] },

@@ -139,7 +139,7 @@ function buildPage() {
   if (!PLAIN) introCard();
   Q.blocks.forEach((B, i) => {
     const X = x => BX(i) + x, Y = y => y;
-    if (B.table) { tableCard(X, Y, B); return; }
+    if (B.table) { const e0 = EL.length; tableCard(X, Y, B); B._els = [e0, EL.length]; return; }
     accountsCard(X, Y, at(B.acc_at), i > 0);
     invoiceCard(X, Y, B);
     changeMarks(X, Y, B);
@@ -248,11 +248,30 @@ window.TEXTS = t => {
   return out;
 };
 
+function overviewK(t) {
+  const O = Q.overview; if (!O) return 0;
+  const a = le(O.from) + 1.0, b = a + 3.9; if (t < a || t > b) return 0;   // 0.5 s fade in, 3 s hold, 0.4 s fade out
+  return clamp(Math.min((t - a) / 0.5, (b - t) / 0.5));
+}
+function overview(t, k) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = k; ctx.fillStyle = PAPER; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1;
+  if (k < 0.5) return;
+  ctx.fillStyle = DOT; for (let y = 13; y < H; y += 26) for (let x = 13; x < W; x += 26) { ctx.beginPath(); ctx.arc(x, y, 1.1, 0, TAU); ctx.fill(); }
+  const wx0 = 120, wy0 = 20, ww = 1600, wh = 960, cw = W / 2, ch = H / 2, s = Math.min(cw * 0.96 / ww, ch * 0.96 / wh);
+  Q.overview.blocks.forEach((bi, j) => {
+    const B = Q.blocks[bi]; if (!B._els) return;
+    const cx = (j % 2) * cw + (cw - ww * s) / 2, cy = Math.floor(j / 2) * ch + (ch - wh * s) / 2;
+    ctx.setTransform(s, 0, 0, s, cx - (BX(bi) + wx0) * s, cy - wy0 * s);
+    for (let e = B._els[0]; e < B._els[1]; e++) { const E = EL[e]; if (t < E.t0) continue; SEED = E.seed; E.draw(clamp((t - E.t0) / E.d)); }
+  });
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+}
 function renderFilm(t) {
   const f = Math.round(t * FPS); BOIL = Math.floor(f / 2) % 3;
   const c = cam(t);
   paper(c);
   for (const e of EL) { if (t < e.t0) continue; SEED = e.seed; e.draw(clamp((t - e.t0) / e.d)); }
+  const ok = overviewK(t); if (ok > 0) overview(t, ok);
   subtitles(t);
   pauseCard(t);
 }
