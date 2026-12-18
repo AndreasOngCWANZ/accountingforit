@@ -1009,7 +1009,7 @@
   {
    "id": "b2",
    "t0": 83.633,
-   "t1": 103.048,
+   "t1": 93.461,
    "pieces": [
     {
      "text": "What we owe: GST to pay, Sue's bonus, and super.",
@@ -1028,24 +1028,6 @@
      "disp": "$11,437 owed in all.",
      "t0": 89.968,
      "t1": 93.461
-    },
-    {
-     "text": "Take what we owe from what we own.",
-     "disp": "Take what we owe from what we own.",
-     "t0": 93.961,
-     "t1": 95.646
-    },
-    {
-     "text": "Total assets, less total liabilities:",
-     "disp": "Total assets, less total liabilities:",
-     "t0": 95.946,
-     "t1": 98.622
-    },
-    {
-     "text": "net assets, ninety nine thousand two hundred and twenty six dollars.",
-     "disp": "net assets, $99,226.",
-     "t0": 98.822,
-     "t1": 103.048
     }
    ],
    "words": [
@@ -1178,134 +1160,32 @@
      "all.",
      93.045,
      93.386
-    ],
-    [
-     "Take",
-     93.961,
-     94.183
-    ],
-    [
-     "what",
-     94.183,
-     94.405
-    ],
-    [
-     "we",
-     94.405,
-     94.553
-    ],
-    [
-     "owe",
-     94.553,
-     94.739
-    ],
-    [
-     "from",
-     94.739,
-     94.961
-    ],
-    [
-     "what",
-     94.961,
-     95.183
-    ],
-    [
-     "we",
-     95.183,
-     95.331
-    ],
-    [
-     "own.",
-     95.331,
-     95.59
-    ],
-    [
-     "Total",
-     95.946,
-     96.349
-    ],
-    [
-     "assets,",
-     96.349,
-     96.821
-    ],
-    [
-     "less",
-     96.925,
-     97.27
-    ],
-    [
-     "total",
-     97.27,
-     97.673
-    ],
-    [
-     "liabilities:",
-     97.673,
-     98.451
-    ],
-    [
-     "net",
-     98.822,
-     99.075
-    ],
-    [
-     "assets,",
-     99.075,
-     99.49
-    ],
-    [
-     "ninety",
-     99.581,
-     99.986
-    ],
-    [
-     "nine",
-     99.986,
-     100.29
-    ],
-    [
-     "thousand",
-     100.29,
-     100.796
-    ],
-    [
-     "two",
-     100.796,
-     101.049
-    ],
-    [
-     "hundred",
-     101.049,
-     101.505
-    ],
-    [
-     "and",
-     101.505,
-     101.758
-    ],
-    [
-     "twenty",
-     101.758,
-     102.163
-    ],
-    [
-     "six",
-     102.163,
-     102.416
-    ],
-    [
-     "dollars.",
-     102.416,
-     102.934
     ]
    ]
   },
   {
    "id": "b3",
-   "t0": 107.548,
+   "t0": 97.961,
    "t1": 130.055,
    "pieces": [
+    {
+     "text": "Take what we owe from what we own.",
+     "disp": "Take what we owe from what we own.",
+     "t0": 97.961,
+     "t1": 99.646
+    },
+    {
+     "text": "Total assets, less total liabilities:",
+     "disp": "Total assets, less total liabilities:",
+     "t0": 99.946,
+     "t1": 102.622
+    },
+    {
+     "text": "net assets, ninety nine thousand two hundred and twenty six dollars.",
+     "disp": "net assets, $99,226.",
+     "t0": 102.822,
+     "t1": 107.048
+    },
     {
      "text": "And who does that belong to? The owners. That's equity.",
      "disp": "And who does that belong to? The owners. That's equity.",
@@ -1344,6 +1224,126 @@
     }
    ],
    "words": [
+    [
+     "Take",
+     97.961,
+     98.183
+    ],
+    [
+     "what",
+     98.183,
+     98.405
+    ],
+    [
+     "we",
+     98.405,
+     98.553
+    ],
+    [
+     "owe",
+     98.553,
+     98.739
+    ],
+    [
+     "from",
+     98.739,
+     98.961
+    ],
+    [
+     "what",
+     98.961,
+     99.183
+    ],
+    [
+     "we",
+     99.183,
+     99.331
+    ],
+    [
+     "own.",
+     99.331,
+     99.59
+    ],
+    [
+     "Total",
+     99.946,
+     100.349
+    ],
+    [
+     "assets,",
+     100.349,
+     100.821
+    ],
+    [
+     "less",
+     100.925,
+     101.27
+    ],
+    [
+     "total",
+     101.27,
+     101.673
+    ],
+    [
+     "liabilities:",
+     101.673,
+     102.451
+    ],
+    [
+     "net",
+     102.822,
+     103.075
+    ],
+    [
+     "assets,",
+     103.075,
+     103.49
+    ],
+    [
+     "ninety",
+     103.581,
+     103.986
+    ],
+    [
+     "nine",
+     103.986,
+     104.29
+    ],
+    [
+     "thousand",
+     104.29,
+     104.796
+    ],
+    [
+     "two",
+     104.796,
+     105.049
+    ],
+    [
+     "hundred",
+     105.049,
+     105.505
+    ],
+    [
+     "and",
+     105.505,
+     105.758
+    ],
+    [
+     "twenty",
+     105.758,
+     106.163
+    ],
+    [
+     "six",
+     106.163,
+     106.416
+    ],
+    [
+     "dollars.",
+     106.416,
+     106.934
+    ],
     [
      "And",
      107.548,
