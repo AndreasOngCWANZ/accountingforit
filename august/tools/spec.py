@@ -352,6 +352,22 @@ SCENES = {
                ("Expenses go up with a debit.", .5, None),
                ("This way, our accounts always balance.", 0, None)]),
  ],
+ 'a09a': [
+  ("t1", 1.0, [("The thirty first of August. Did August make money?", 0, "31 August. Did August make money?")]),
+  ("s1", 1.7, [("In came one thousand eight hundred dollars of sales, and two hundred and one of interest.", .5, "In came $1,800 of sales, and $201 of interest."),
+               ("Out went sixty one dollars of wood, and one thousand seven hundred and forty nine of expenses.", 0, "Out went $61 of wood, and $1,749 of expenses.")]),
+  ("p1", 1.2, [("The result: a profit of one hundred and ninety one dollars.", .5, "The result: a profit of $191."),
+               ("Amazing Stools' very first profit.", 0, None)]),
+  ("j1", 1.4, [("And the owners' jar grows, from ninety nine thousand and thirty five, to ninety nine thousand two hundred and twenty six dollars.", .5, "And the owners' jar grows, from $99,035 to $99,226."),
+               ("Let's see it in the accounts.", 0, None)]),
+ ],
+ 'a09c': [
+  ("h1", 1.0, [("So August made a profit.", .4, None),
+               ("But then June checks the bank.", 0, None)]),
+  ("c1", 0.8, [("Cash went down, by two hundred and twenty five dollars and fifty cents.", .5, "Cash went down, by $225.50."),
+               ("Profit up. Cash down.", 0, None)]),
+  ("n1", 1.0, [("Where did the money go? Find out in September.", 0, None)]),
+ ],
 }
 GAPS = {}
 SFX = {'a02a': [('kaching', 'p1', 'pays', 0.05)], 'a03a': [('kaching', 'w1', 'george', 0.05)], 'a04a': [('kaching', 'h1', 'three', 0.05)], 'a05a': [('kaching', 'p1', 'pays', 0.05)], 'a07a': [('kaching', 'c1', 'comes', 0.05)]}

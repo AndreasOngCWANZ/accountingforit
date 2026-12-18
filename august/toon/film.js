@@ -1932,7 +1932,64 @@ function sceneA08a(ctx, t) {
   cover(ctx, t, tEnd - 1.6);
 }
 
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a };
+// ---------------- a09a: did August make money? the scoreboard and the owners' jar
+function augBoard(ctx, x, y, k, o) {   // centre-top at (x, y); o = { kIn, kOut, kRes }
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+  shape(ctx, rrect(-400, 0, 800, 520, 30), { fill: PAL.white, line: 6, seed: 4200, grain: 0.2 });
+  shape(ctx, rrect(-376, 22, 752, 90, 22), { fill: PAL.coral, line: 0, seed: 4201, grain: 0.3 });
+  text(ctx, 'AUGUST', 0, 88, { font: '72px Slab', fill: PAL.white, align: 'center', track: 6 });
+  ink(ctx, [[0, 130], [0, 370]], 4, { seed: 4202, taper: false });
+  text(ctx, 'IN', -200, 170, { font: '600 34px Jost', fill: GREEND, align: 'center', track: 4 });
+  text(ctx, 'OUT', 200, 170, { font: '600 34px Jost', fill: PAL.coralD, align: 'center', track: 4 });
+  if (o.kIn > 0) { ctx.save(); ctx.translate(-200, 250); ctx.scale(o.kIn, o.kIn); text(ctx, '$2,001', 0, 0, { font: '64px Slab', fill: PAL.ink, align: 'center' }); text(ctx, 'sales 1,800 + interest 201', 0, 56, { font: '600 24px Jost', fill: PAL.inkSoft, align: 'center', maxW: 340 }); ctx.restore(); }
+  if (o.kOut > 0) { ctx.save(); ctx.translate(200, 250); ctx.scale(o.kOut, o.kOut); text(ctx, '$1,810', 0, 0, { font: '64px Slab', fill: PAL.ink, align: 'center' }); text(ctx, 'wood 61 + expenses 1,749', 0, 56, { font: '600 24px Jost', fill: PAL.inkSoft, align: 'center', maxW: 340 }); ctx.restore(); }
+  ink(ctx, [[-360, 386], [360, 386]], 4, { seed: 4203, taper: false });
+  if (o.kRes > 0) {
+    shape(ctx, rrect(-360, 402, 720, 96, 18), { fill: GREEN, line: 0, seed: 4204, grain: 0.3, alpha: clamp(o.kRes) });
+    ctx.save(); ctx.translate(0, 474); ctx.scale(o.kRes, o.kRes); text(ctx, 'PROFIT  $191', 0, 0, { font: '68px Slab', fill: PAL.white, align: 'center' }); ctx.restore();
+  }
+  ctx.restore();
+}
+function sceneA09a(ctx, t) {
+  const tS = ls('s1'), tEnd = TL.end, cut1 = tS - 0.9;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, 'Did August make money?', 'THE AUGUST RESULTS', 'AUG'); blockCut(ctx, t, cut1); return; }
+  const tIn = wt('s1', 'In'), tOut = wt('s1', 'Out'), tP = ls('p1'), tPr = wt('p1', 'profit'), tF = wt('p1', 'first'), tJ = ls('j1'), tGr = wt('j1', 'grows'), tL = wt('j1', 'Let');
+  ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.03, seg(t, cut1, tEnd)) });
+  room(ctx, t, { stool: false });
+  const mv = eio(seg(t, tJ - 0.4, tJ + 0.5));
+  const bx = lerp(960, 720, mv), bk = lerp(1, 0.72, mv) * back(seg(t, cut1 + 0.4, cut1 + 1.0), 1.3);
+  augBoard(ctx, bx, lerp(120, 200, mv), bk, { kIn: back(seg(t, tIn - 0.1, tIn + 0.5), 1.5), kOut: back(seg(t, tOut - 0.1, tOut + 0.5), 1.5), kRes: back(seg(t, tPr - 0.2, tPr + 0.4), 1.5) });
+  if (t > tPr && t < tJ) confetti(ctx, t, tPr + 0.1, 50);
+  const j = { ...JUNE, x: 260, dir: 1 }, su = { ...SUE, x: 1700, dir: -1 };
+  person(ctx, j, t, { face: 'happy', look: [5, -3], armF: t > tF - 0.2 && t < tJ ? ik(j, 'F', 420, 420, 1) : REST_F, handF: 'point' });
+  person(ctx, su, t, { face: t > tPr ? 'wow' : 'happy', look: [-5, -3], armB: SUE_B, handB: 'grip', prop: PENG });
+  // the owners' jar fills a little: 99,035 -> 99,226
+  const kj = back(seg(t, tJ - 0.1, tJ + 0.5), 1.4), gr = seg(t, tGr - 0.2, tGr + 1.0);
+  ownersJar(ctx, 1300, FY - 4, 0.75 + 0.1 * gr, gr > 0.6 ? '$99,226' : '$99,035', kj);
+  if (kj > 0) for (let i = 0; i < 4; i++) { const u = seg(t, tGr - 0.3 + i * 0.2, tGr + 0.4 + i * 0.2); if (u > 0 && u < 1) shape(ctx, ellipse(1300 + (i - 1.5) * 30, lerp(FY - 520, FY - 330, u), 22, 10, 16), { fill: GREEN, line: 3, seed: 4210 + i, grain: 0.2, alpha: 1 - u * 0.5 }); }
+  tag(ctx, 1320, 260, back(seg(t, tGr + 0.6, tGr + 1.2), 1.6) * (1 - seg(t, tL - 0.3, tL)), '+$191', 'equity grows', { w: 260, size: 50, seed: 4215, rot: 0.04, fill: '#CDEBD1' });
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+}
+
+// ---------------- a09c: the September close: profit up, cash down
+function sceneA09c(ctx, t) {
+  const tPr = wt('h1', 'profit'), tB = wt('h1', 'bank'), tC = ls('c1'), tUp = wt('c1', 'Profit'), tN = ls('n1'), tSe = wt('n1', 'September'), tEnd = TL.end;
+  ctx.save(); camT(ctx, { x: lerp(960, 990, seg(t, 0, tEnd)), y: 540, z: lerp(1.0, 1.06, seg(t, 0, tEnd)) });
+  room(ctx, t, { stool: false });
+  const j = { ...JUNE, x: 520, dir: 1 }, shock = t > tC + 0.6;
+  person(ctx, j, t, { face: shock ? 'wow' : 'happy', look: t > tB - 0.2 ? [5, -2] : [4, -4], armF: t > tPr - 0.2 && t < tB ? ik(j, 'F', 780, 400, 1) : REST_F, handF: 'point' });
+  resultCard(ctx, 980, 420, back(seg(t, tPr - 0.1, tPr + 0.5), 1.6), 'PROFIT $191', 'in August', { seed: 4220, rot: -0.04, fill: '#CDEBD1', w: 440, size: 62 });
+  const kb = back(seg(t, tB - 0.1, tB + 0.5), 1.4), cnt = eio(seg(t, tC - 0.1, tC + 1.3));
+  bankBal(ctx, 1420, 660, kb, lerp(99122, 98896.5, cnt), seg(t, tC + 1.0, tC + 1.4));
+  if (t > tC + 1.0) { const ka = back(seg(t, tC + 1.0, tC + 1.5), 1.6); ctx.save(); ctx.translate(1790, 660); ctx.scale(ka, ka); arrow(ctx, [0, -90], [0, 90], { w: 12, head: 46, bend: 0, color: PAL.ink, fill: PAL.coral, seed: 4221 }); ctx.restore(); }
+  if (t > tUp) { const kq = back(seg(t, tUp - 0.1, tUp + 0.5), 2.2); ctx.save(); ctx.translate(1300, 300 + Math.sin(t * 3) * 8); ctx.rotate(0.12); ctx.scale(kq, kq); text(ctx, '?', 0, 60, { font: '700 200px Oleo', fill: PAL.coral, plate: PAL.ink, off: [6, 6], align: 'center' }); ctx.restore(); }
+  tag(ctx, 920, 830, back(seg(t, tSe - 0.3, tSe + 0.3), 1.6), 'Next: September', 'where did the money go?', { w: 460, size: 50, seed: 4222, rot: -0.03, fill: PAL.mustardL });
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+}
+
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a, a09a: sceneA09a, a09c: sceneA09c };
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);
