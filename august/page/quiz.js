@@ -121,18 +121,19 @@ function tableCard(X, Y, B) {   // a note table (e.g. property, plant and equipm
   const Y0 = Y, dy = B.dy || 0; Y = y => Y0(y + dy);
   const t0 = at(B.title_at || B.q), cx = B.cx || [1060, 1330, 1600];
   ribbon(X(900), Y(110), 760, 70, B.title, 44, t0, { d: 0.4, td: 0.7 });
-  box(X(140), Y(150), 1540, 110 + B.rows.length * 52 + 30, t0 + 0.1, 0.4);
+  const RH = B.rh || 52, FS = B.fs || 34;
+  box(X(140), Y(150), 1540, 110 + B.rows.length * RH + 30, t0 + 0.1, 0.4);
   B.cols.forEach((h, c) => TXT(h, X(cx[c]), Y(222), 36, { f: 'KB', align: 'right', col: INK2 }, t0 + 0.6 + c * 0.2, 0.4));
   INK_(line(X(180), Y(240), X(1640), Y(240)), { w: 2.4, amp: 0.9, passes: 1 }, t0 + 1.2, 0.3);
   B.rows.forEach((r, k) => {
-    const [lab, a, b, c, an, st] = r, y = 296 + k * 52, tt = at(an);
+    const [lab, a, b, c, an, st] = r, y = 296 + k * RH, tt = at(an);
     if (st === 'h') { TXT(lab, X(180), Y(y), 32, { f: 'KB', col: INK2 }, tt, 0.4); return; }
-    if (st === 'hl') MRK([[[X(190), Y(y - 34)], [X(1630), Y(y - 34)], [X(1630), Y(y + 10)], [X(190), Y(y + 10)]]], { col: YEL, w: 16 }, tt - 0.1, 0.5);
-    if (st === 'b') INK_(line(X(820), Y(y - 38), X(1640), Y(y - 38)), { w: 2.2, amp: 0.8, passes: 1 }, tt - 0.2, 0.3);
-    TXT(lab, X(210), Y(y), 34, { f: st === 'b' ? 'KB' : 'PH' }, tt, 0.4);
-    [a, b, c].slice(0, B.cols.length).forEach((v, j) => numRight(v, X(cx[j]), Y(y), st === 'b' ? 38 : 36, tt + 0.2 + j * 0.15, { d: 0.35 }));
+    if (st === 'hl') MRK([[[X(190), Y(y - FS)], [X(1630), Y(y - FS)], [X(1630), Y(y + 10)], [X(190), Y(y + 10)]]], { col: YEL, w: 16 }, tt - 0.1, 0.5);
+    if (st === 'b' || st === 'hl') INK_(line(X(820), Y(y - FS - 4), X(1640), Y(y - FS - 4)), { w: 2.2, amp: 0.8, passes: 1 }, tt - 0.2, 0.3);
+    TXT(lab, X(210), Y(y), FS, { f: st === 'b' ? 'KB' : 'PH' }, tt, 0.4);
+    [a, b, c].slice(0, B.cols.length).forEach((v, j) => numRight(v, X(cx[j]), Y(y), FS + (st === 'b' ? 4 : 2), tt + 0.2 + j * 0.15, { d: 0.35 }));
   });
-  if (B.last) { const tt = at(B.last[1]), y = 296 + B.rows.length * 52 + 70; TXT(B.last[0], X(910), Y(y), 36, { f: 'KB', align: 'center' }, tt, 0.8); }
+  if (B.last) { const tt = at(B.last[1]), y = 296 + B.rows.length * RH + 70; TXT(B.last[0], X(910), Y(y), 36, { f: 'KB', align: 'center' }, tt, 0.8); }
 }
 function buildPage() {
   if (!PLAIN) introCard();
