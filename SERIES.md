@@ -64,3 +64,8 @@ Audit planning (materiality, risk, sampling) is parked for a later arc. Goal for
 - Episode 2 is the **first month of the new financial year: July**. Episodes are monthly from now on (July, August, ...), not "Day 2, Day 3".
 - On 1 July the cash accounts start from an **opening balance** (Transaction 40,000, Deposit 60,000, share capital 100,000), not a "Shares" entry. The July journal therefore has 12 entries (the share issue belongs to June).
 - Wording to change when the clips are next regenerated: "DAY 2" title tags -> "JULY"; "for day 2" -> "for July"; "at the end of day 2" -> "at 31 July"; T-accounts "Shares" -> "Opening balance"; narration "day two/three/four" -> "July / August / September" (or "next month").
+
+## Episode 3: August (PLANNED 2026-12-16, awaiting Andreas's sign-off)
+- Plan in `august/NUMBERS.md` (19 entries, 29 accounts, checked by `august/tools/aug_numbers.py`) and `august/SCRIPT.md` (9 scenes, about 23.5 minutes in total, hook sheet, open questions).
+- Story: the bills are back (quiz recap, cash style) -> hiring Sue Perdeal ($300 + super + 5% bonus paid next month) -> Allen Key Office Stuff (desk and chair expensed under the $300 policy; two phones capitalised, 3 years) -> George makes 90 stools (5 kg offcuts in the cost) -> Sue's three orders (60 stools, $1,800 + GST) -> June's month-end worksheet (incl. Sue's bonus accrual) -> management accounts.
+- Proposed results: August profit 191 after Sue's bonus accrued in the worksheet, year to date (774); balance sheet 110,663 at 31 August; cash fell 225.50 despite the profit (opens September).

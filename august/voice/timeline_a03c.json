@@ -1,0 +1,179 @@
+{
+ "lines": [
+  {
+   "id": "c1",
+   "t0": 0.8,
+   "t1": 5.652,
+   "pieces": [
+    {
+     "text": "If you got them all right, congratulations!",
+     "disp": "If you got them all right, congratulations!",
+     "t0": 0.8,
+     "t1": 3.433
+    },
+    {
+     "text": "You just booked a month of bills.",
+     "disp": "You just booked a month of bills.",
+     "t0": 3.933,
+     "t1": 5.652
+    }
+   ],
+   "words": [
+    [
+     "If",
+     0.8,
+     0.993
+    ],
+    [
+     "you",
+     0.993,
+     1.235
+    ],
+    [
+     "got",
+     1.235,
+     1.476
+    ],
+    [
+     "them",
+     1.476,
+     1.766
+    ],
+    [
+     "all",
+     1.766,
+     2.008
+    ],
+    [
+     "right,",
+     2.008,
+     2.364
+    ],
+    [
+     "congratulations!",
+     2.443,
+     3.255
+    ],
+    [
+     "You",
+     3.933,
+     4.131
+    ],
+    [
+     "just",
+     4.131,
+     4.368
+    ],
+    [
+     "booked",
+     4.368,
+     4.684
+    ],
+    [
+     "a",
+     4.684,
+     4.802
+    ],
+    [
+     "month",
+     4.802,
+     5.079
+    ],
+    [
+     "of",
+     5.079,
+     5.237
+    ],
+    [
+     "bills.",
+     5.237,
+     5.577
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "t0": 7.052,
+   "t1": 10.716,
+   "pieces": [
+    {
+     "text": "But fifty stools are still waiting.",
+     "disp": "But fifty stools are still waiting.",
+     "t0": 7.052,
+     "t1": 8.947
+    },
+    {
+     "text": "Who is going to sell them?",
+     "disp": "Who is going to sell them?",
+     "t0": 9.347,
+     "t1": 10.716
+    }
+   ],
+   "words": [
+    [
+     "But",
+     7.052,
+     7.265
+    ],
+    [
+     "fifty",
+     7.265,
+     7.563
+    ],
+    [
+     "stools",
+     7.563,
+     7.904
+    ],
+    [
+     "are",
+     7.904,
+     8.117
+    ],
+    [
+     "still",
+     8.117,
+     8.415
+    ],
+    [
+     "waiting.",
+     8.415,
+     8.852
+    ],
+    [
+     "Who",
+     9.347,
+     9.54
+    ],
+    [
+     "is",
+     9.54,
+     9.694
+    ],
+    [
+     "going",
+     9.694,
+     9.964
+    ],
+    [
+     "to",
+     9.964,
+     10.118
+    ],
+    [
+     "sell",
+     10.118,
+     10.35
+    ],
+    [
+     "them?",
+     10.35,
+     10.65
+    ]
+   ]
+  }
+ ],
+ "end": 13.316,
+ "speed": 0.88,
+ "scene": "a03c"
+}
