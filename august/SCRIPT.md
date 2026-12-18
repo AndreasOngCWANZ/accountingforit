@@ -148,3 +148,7 @@ The closing debit/credit summary uses six rules, ending "This way our accounts a
 | Income statement | Expenses | Debit |
 
 The balance sheet in scene 9 shows assets, then liabilities and equity, in separate sections with subtotals (columns July, August, Total).
+
+## Final cut (2026-12-18): assembled from the locked parts
+- `sh assembly/assemble.sh` (PY = the library's .venv python, ffmpeg 7+ on PATH): opening 17 s, neon card 9.5 s, the 21 scene clips (story 21:12, 1 s fades), closing, credits card from `CREDITS.txt`. No whole-flow zoom-outs (the locked parts have none).
+- `august-final.mp4`: 21:53, -14.0 LUFS, true peak -1.3 dB, 803 MB. Split by stream copy at 11:28.8 (start of scene 7) into part 1 (11:29, 445 MB) and part 2 (10:24, 358 MB) in `/mnt/project-files/episode-3/final/`, with `august-final.srt` (320 cues, opening included) and `august-chapters.txt` from `assembly/make_srt.py`.

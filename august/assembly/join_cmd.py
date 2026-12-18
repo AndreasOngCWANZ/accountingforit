@@ -1,4 +1,4 @@
-"""Write the one ffmpeg command that joins opening, neon credit, the July story (scene clips + zoom-outs, faded), closing, credits.
+"""Write the one ffmpeg command that joins opening, neon credit, the episode story (scene clips, faded), closing, credits.
 python join_cmd.py <out_dir> <opening.mp4> <neon.mp4> <closing.mp4>   (reads <out_dir>/list.txt, story.wav, credits.png)"""
 import sys, subprocess, shlex
 out, OPEN, NEON, CLOSE = sys.argv[1:5]
