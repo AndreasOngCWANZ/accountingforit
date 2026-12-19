@@ -1,0 +1,345 @@
+{
+ "lines": [
+  {
+   "id": "o1",
+   "t0": 2.4,
+   "t1": 10.11,
+   "pieces": [
+    {
+     "text": "The first of September.",
+     "disp": "1 September.",
+     "t0": 2.4,
+     "t1": 3.784
+    },
+    {
+     "text": "In August, Amazing Stools made its first profit: one hundred and ninety one dollars.",
+     "disp": "In August, Amazing Stools made its first profit: $191.",
+     "t0": 4.384,
+     "t1": 10.11
+    }
+   ],
+   "words": [
+    [
+     "The",
+     2.4,
+     2.627
+    ],
+    [
+     "first",
+     2.627,
+     2.944
+    ],
+    [
+     "of",
+     2.944,
+     3.126
+    ],
+    [
+     "September.",
+     3.126,
+     3.665
+    ],
+    [
+     "In",
+     4.384,
+     4.602
+    ],
+    [
+     "August,",
+     4.602,
+     5.049
+    ],
+    [
+     "Amazing",
+     5.147,
+     5.638
+    ],
+    [
+     "Stools",
+     5.638,
+     6.074
+    ],
+    [
+     "made",
+     6.074,
+     6.402
+    ],
+    [
+     "its",
+     6.402,
+     6.674
+    ],
+    [
+     "first",
+     6.674,
+     7.056
+    ],
+    [
+     "profit:",
+     7.056,
+     7.57
+    ],
+    [
+     "one",
+     7.683,
+     7.956
+    ],
+    [
+     "hundred",
+     7.956,
+     8.447
+    ],
+    [
+     "and",
+     8.447,
+     8.719
+    ],
+    [
+     "ninety",
+     8.719,
+     9.155
+    ],
+    [
+     "one",
+     9.155,
+     9.428
+    ],
+    [
+     "dollars.",
+     9.428,
+     9.987
+    ]
+   ]
+  },
+  {
+   "id": "o2",
+   "t0": 12.01,
+   "t1": 19.435,
+   "pieces": [
+    {
+     "text": "But the bank balance went down, by two hundred and twenty five dollars and fifty cents.",
+     "disp": "But the bank balance went down, by $225.50.",
+     "t0": 12.01,
+     "t1": 17.144
+    },
+    {
+     "text": "Profit up. Cash down.",
+     "disp": "Profit up. Cash down.",
+     "t0": 17.744,
+     "t1": 19.435
+    }
+   ],
+   "words": [
+    [
+     "But",
+     12.01,
+     12.249
+    ],
+    [
+     "the",
+     12.249,
+     12.487
+    ],
+    [
+     "bank",
+     12.487,
+     12.774
+    ],
+    [
+     "balance",
+     12.774,
+     13.204
+    ],
+    [
+     "went",
+     13.204,
+     13.49
+    ],
+    [
+     "down,",
+     13.49,
+     13.804
+    ],
+    [
+     "by",
+     13.872,
+     14.063
+    ],
+    [
+     "two",
+     14.063,
+     14.302
+    ],
+    [
+     "hundred",
+     14.302,
+     14.732
+    ],
+    [
+     "and",
+     14.732,
+     14.971
+    ],
+    [
+     "twenty",
+     14.971,
+     15.353
+    ],
+    [
+     "five",
+     15.353,
+     15.64
+    ],
+    [
+     "dollars",
+     15.64,
+     16.069
+    ],
+    [
+     "and",
+     16.069,
+     16.308
+    ],
+    [
+     "fifty",
+     16.308,
+     16.642
+    ],
+    [
+     "cents.",
+     16.642,
+     17.054
+    ],
+    [
+     "Profit",
+     17.744,
+     18.18
+    ],
+    [
+     "up.",
+     18.18,
+     18.516
+    ],
+    [
+     "Cash",
+     18.589,
+     18.917
+    ],
+    [
+     "down.",
+     18.917,
+     19.341
+    ]
+   ]
+  },
+  {
+   "id": "o3",
+   "t0": 20.735,
+   "t1": 26.595,
+   "pieces": [
+    {
+     "text": "June closes the books again on the thirtieth of September.",
+     "disp": "June closes the books again on 30 September.",
+     "t0": 20.735,
+     "t1": 24.142
+    },
+    {
+     "text": "But first, where did the money go?",
+     "disp": "But first, where did the money go?",
+     "t0": 24.642,
+     "t1": 26.595
+    }
+   ],
+   "words": [
+    [
+     "June",
+     20.735,
+     21.021
+    ],
+    [
+     "closes",
+     21.021,
+     21.402
+    ],
+    [
+     "the",
+     21.402,
+     21.64
+    ],
+    [
+     "books",
+     21.64,
+     21.974
+    ],
+    [
+     "again",
+     21.974,
+     22.307
+    ],
+    [
+     "on",
+     22.307,
+     22.498
+    ],
+    [
+     "the",
+     22.498,
+     22.736
+    ],
+    [
+     "thirtieth",
+     22.736,
+     23.261
+    ],
+    [
+     "of",
+     23.261,
+     23.451
+    ],
+    [
+     "September.",
+     23.451,
+     24.018
+    ],
+    [
+     "But",
+     24.642,
+     24.857
+    ],
+    [
+     "first,",
+     24.857,
+     25.174
+    ],
+    [
+     "where",
+     25.243,
+     25.544
+    ],
+    [
+     "did",
+     25.544,
+     25.758
+    ],
+    [
+     "the",
+     25.758,
+     25.973
+    ],
+    [
+     "money",
+     25.973,
+     26.273
+    ],
+    [
+     "go?",
+     26.273,
+     26.537
+    ]
+   ]
+  }
+ ],
+ "end": 29.195,
+ "speed": 0.88,
+ "scene": "p01"
+}

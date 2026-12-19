@@ -1,0 +1,199 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 2.929,
+   "pieces": [
+    {
+     "text": "One phone. Three statements.",
+     "disp": "One phone. Three statements.",
+     "t0": 1.0,
+     "t1": 2.929
+    }
+   ],
+   "words": [
+    [
+     "One",
+     1.0,
+     1.254
+    ],
+    [
+     "phone.",
+     1.254,
+     1.691
+    ],
+    [
+     "Three",
+     1.787,
+     2.142
+    ],
+    [
+     "statements.",
+     2.142,
+     2.787
+    ]
+   ]
+  },
+  {
+   "id": "w1",
+   "t0": 4.429,
+   "t1": 13.48,
+   "pieces": [
+    {
+     "text": "June draws the three statements on the wall.",
+     "disp": "June draws the three statements on the wall.",
+     "t0": 4.429,
+     "t1": 6.927
+    },
+    {
+     "text": "The balance sheet. The income statement. The cash flow statement.",
+     "disp": "The balance sheet. The income statement. The cash flow statement.",
+     "t0": 7.327,
+     "t1": 11.244
+    },
+    {
+     "text": "Where does the phone show up in each?",
+     "disp": "Where does the phone show up in each?",
+     "t0": 11.744,
+     "t1": 13.48
+    }
+   ],
+   "words": [
+    [
+     "June",
+     4.429,
+     4.699
+    ],
+    [
+     "draws",
+     4.699,
+     5.014
+    ],
+    [
+     "the",
+     5.014,
+     5.239
+    ],
+    [
+     "three",
+     5.239,
+     5.554
+    ],
+    [
+     "statements",
+     5.554,
+     6.094
+    ],
+    [
+     "on",
+     6.094,
+     6.274
+    ],
+    [
+     "the",
+     6.274,
+     6.499
+    ],
+    [
+     "wall.",
+     6.499,
+     6.85
+    ],
+    [
+     "The",
+     7.327,
+     7.561
+    ],
+    [
+     "balance",
+     7.561,
+     7.983
+    ],
+    [
+     "sheet.",
+     7.983,
+     8.387
+    ],
+    [
+     "The",
+     8.476,
+     8.711
+    ],
+    [
+     "income",
+     8.711,
+     9.086
+    ],
+    [
+     "statement.",
+     9.086,
+     9.644
+    ],
+    [
+     "The",
+     9.766,
+     10.001
+    ],
+    [
+     "cash",
+     10.001,
+     10.282
+    ],
+    [
+     "flow",
+     10.282,
+     10.564
+    ],
+    [
+     "statement.",
+     10.564,
+     11.121
+    ],
+    [
+     "Where",
+     11.744,
+     11.994
+    ],
+    [
+     "does",
+     11.994,
+     12.209
+    ],
+    [
+     "the",
+     12.209,
+     12.388
+    ],
+    [
+     "phone",
+     12.388,
+     12.639
+    ],
+    [
+     "show",
+     12.639,
+     12.853
+    ],
+    [
+     "up",
+     12.853,
+     12.997
+    ],
+    [
+     "in",
+     12.997,
+     13.14
+    ],
+    [
+     "each?",
+     13.14,
+     13.419
+    ]
+   ]
+  }
+ ],
+ "end": 16.08,
+ "speed": 0.88,
+ "scene": "p05a"
+}

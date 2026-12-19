@@ -91,3 +91,11 @@ Estimates use August's pace (planned 22:35, ran 21:53). Cap each B clip at 2:15.
 - "Our $300 rule" with AASB 116. **AASB 116 paragraph numbers: Andreas wants them supplied when we plan the video.** Verify from the standard's text (AASB or legislation.gov.au) first; 7 (recognition) and 50 (depreciation over useful life) are unchecked.
 - The phones' $80 GST stays inside the $880 investing line (not answered, kept as proposed, flagged on screen).
 - Ending: question "Why is profit $395 but cash rises $624?", then "the tax office will pay us about $876".
+
+## Part 1 build (2026-12-19): scenes 1 to 5, awaiting Andreas's review
+Clip ids `p01` (toon), `p02a`/`p02b`, `p03a`/`p03b`, `p04a`/`p04b`, `p05a`/`p05b`/`p05c` (p05c = June learns something new, then "the bills are back again"). Delivered as `scene01`, `scene02a`, ..., `scene05c` and `september-part1-720p.mp4` (6:00, music) in `/mnt/project-files/episode-4/`.
+- Narration: `tools/spec.py` (af_heart 0.88, word times estimated, not checked by speech-to-text). Toon scenes `sceneP01` ... in `toon/film.js`; books pages `page/film_p02b.js` etc. on the August table engine (`page/quiz.js`, new `tiles` block for the 36 month tiles).
+- **AASB 116 paragraphs used** (verified from the standard's text on legislation.gov.au, the August 2015 compilation, and IAS 16 on ifrs.org): para 6 (used for more than one period), para 7 (recognition: probable benefit, reliable cost), para 9 (unit of measure, judgement; small items), para 50 (depreciable amount allocated over the useful life).
+- It runs 6:00, shorter than the 10:10 planned for part 1; the whole episode may land near 20 minutes.
+- Not built: the whole-flow zoom-outs after scenes 5, 11 and 12 (they belong to assembly).
+- Rebuild: `sh tools/render.sh p01 ...` after `tools/build_scene.py <id> 0.88` per id (library at `~/lemo-opuscar`, ffmpeg 7+ on PATH); review cut `assembly/review_cut.sh`.

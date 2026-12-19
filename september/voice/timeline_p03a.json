@@ -1,0 +1,219 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 2.462,
+   "pieces": [
+    {
+     "text": "Profit is not cash.",
+     "disp": "Profit is not cash.",
+     "t0": 1.0,
+     "t1": 2.462
+    }
+   ],
+   "words": [
+    [
+     "Profit",
+     1.0,
+     1.441
+    ],
+    [
+     "is",
+     1.441,
+     1.662
+    ],
+    [
+     "not",
+     1.662,
+     1.938
+    ],
+    [
+     "cash.",
+     1.938,
+     2.368
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "t0": 4.062,
+   "t1": 15.048,
+   "pieces": [
+    {
+     "text": "August profit: one hundred and ninety one dollars.",
+     "disp": "August profit: $191.",
+     "t0": 4.062,
+     "t1": 7.255
+    },
+    {
+     "text": "But running the business made six hundred and fifty four dollars fifty in cash.",
+     "disp": "But running the business made $654.50 in cash.",
+     "t0": 7.655,
+     "t1": 12.256
+    },
+    {
+     "text": "June wants to know why they are different.",
+     "disp": "June wants to know why they are different.",
+     "t0": 12.856,
+     "t1": 15.048
+    }
+   ],
+   "words": [
+    [
+     "August",
+     4.062,
+     4.461
+    ],
+    [
+     "profit:",
+     4.461,
+     4.932
+    ],
+    [
+     "one",
+     5.035,
+     5.284
+    ],
+    [
+     "hundred",
+     5.284,
+     5.733
+    ],
+    [
+     "and",
+     5.733,
+     5.983
+    ],
+    [
+     "ninety",
+     5.983,
+     6.382
+    ],
+    [
+     "one",
+     6.382,
+     6.631
+    ],
+    [
+     "dollars.",
+     6.631,
+     7.142
+    ],
+    [
+     "But",
+     7.655,
+     7.893
+    ],
+    [
+     "running",
+     7.893,
+     8.322
+    ],
+    [
+     "the",
+     8.322,
+     8.561
+    ],
+    [
+     "business",
+     8.561,
+     9.037
+    ],
+    [
+     "made",
+     9.037,
+     9.323
+    ],
+    [
+     "six",
+     9.323,
+     9.562
+    ],
+    [
+     "hundred",
+     9.562,
+     9.991
+    ],
+    [
+     "and",
+     9.991,
+     10.229
+    ],
+    [
+     "fifty",
+     10.229,
+     10.563
+    ],
+    [
+     "four",
+     10.563,
+     10.849
+    ],
+    [
+     "dollars",
+     10.849,
+     11.278
+    ],
+    [
+     "fifty",
+     11.278,
+     11.612
+    ],
+    [
+     "in",
+     11.612,
+     11.803
+    ],
+    [
+     "cash.",
+     11.803,
+     12.174
+    ],
+    [
+     "June",
+     12.856,
+     13.102
+    ],
+    [
+     "wants",
+     13.102,
+     13.388
+    ],
+    [
+     "to",
+     13.388,
+     13.552
+    ],
+    [
+     "know",
+     13.552,
+     13.798
+    ],
+    [
+     "why",
+     13.798,
+     14.003
+    ],
+    [
+     "they",
+     14.003,
+     14.249
+    ],
+    [
+     "are",
+     14.249,
+     14.454
+    ],
+    [
+     "different.",
+     14.454,
+     14.941
+    ]
+   ]
+  }
+ ],
+ "end": 17.648,
+ "speed": 0.88,
+ "scene": "p03a"
+}
