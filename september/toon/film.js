@@ -2144,7 +2144,57 @@ function sceneP05c(ctx, t) {
   blockCut(ctx, t, cut2);
 }
 
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a, a09a: sceneA09a, a09c: sceneA09c , p01: sceneP01, p02a: sceneP02a, p03a: sceneP03a, p04a: sceneP04a, p05a: sceneP05a, p05c: sceneP05c};
+// ---------------- p06a: quick-fire title, "Are you ready?", 3-2-1
+function sceneP06a(ctx, t) {
+  const tR = ls('r1'), tRe = TL.lines.find(l => l.id === 'r1').t1, tG = ls('g1'), tEnd = TL.end, cut1 = tR - 0.8;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, 'Quick-fire!', 'THE SAME CHARGES AS LAST MONTH', 'SEP'); blockCut(ctx, t, cut1); return; }
+  ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.05, seg(t, cut1, tEnd)) });
+  room(ctx, t, { stool: false });
+  const j = { ...JUNE, x: 420, dir: 1 }, go = t > tG - 0.1;
+  person(ctx, j, t, { face: go ? 'happy' : 'focus', look: [4, -2], armF: REST_F });
+  tag(ctx, 1100, 330, back(seg(t, tR + 0.2, tR + 0.8), 1.6), 'ARE YOU READY?', 'six bills, no pausing', { w: 640, size: 66, seed: 4700, rot: -0.03, fill: PAL.mustardL });
+  const a = tRe + 0.2, b = tG - 0.15;
+  if (t > a && t < b) {
+    const u = (t - a) / (b - a), n = 3 - Math.min(2, Math.floor(u * 3)), f = (u * 3) % 1, k = 0.85 + 0.25 * Math.sin(Math.min(1, f * 2) * Math.PI / 2);
+    ctx.save(); ctx.translate(1300, 640); ctx.scale(k, k);
+    shape(ctx, ellipse(0, 0, 150, 150, 50), { fill: PAL.white, line: 6, seed: 4701, grain: 0.2 });
+    ink(ctx, subpath(ellipse(0, 0, 124, 124, 50), 1 - f), 12, { seed: 4702, color: PAL.coral, taper: false });
+    text(ctx, String(n), 0, 56, { font: '700 170px Oleo', fill: PAL.ink, align: 'center' });
+    ctx.restore();
+  }
+  if (t >= tG - 0.1) { const k = back(seg(t, tG - 0.1, tG + 0.4), 2.2); ctx.save(); ctx.translate(1300, 640); ctx.rotate(-0.08); ctx.scale(k, k); text(ctx, 'GO!', 0, 60, { font: '700 200px Oleo', fill: PAL.coral, plate: PAL.ink, off: [6, 6], align: 'center' }); ctx.restore(); }
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+}
+// ---------------- p06c: congratulations, then two unpaid bills
+function sceneP06c(ctx, t) {
+  const tC = wt('c1', 'congratulations'), t2 = ls('c2'), tB = wt('c2', 'bonus'), tS = wt('c2', 'super'), tEnd = TL.end, cut = t2 - 0.6;
+  if (t < cut + 0.45) {
+    plane(ctx, rect(-80, -80, W + 160, H + 160), PAL.mustardL, { grain: 0.25 });
+    rays(ctx, W / 2, H / 2, 28, 1300, PAL.mustard, { rot: twos(t) * 0.05, alpha: 0.4 });
+    const hop = Math.abs(Math.sin(t * 6)) * 18, j = { ...JUNE, x: 600, dir: 1, y: JUNE.y - hop }, g = { ...GEORGE, x: 1360, dir: -1, y: GEORGE.y - hop * 0.7 }, su = { ...SUE, x: 1020, dir: -1, y: SUE.y - hop * 0.85 };
+    person(ctx, j, t, { face: 'happy', armF: ik(j, 'F', 720, 380 - hop), armB: ik(j, 'B', 500, 380 - hop), handF: 'open', handB: 'open', look: [3, -4] });
+    person(ctx, su, t, { face: 'happy', look: [-2, -4], armB: SUE_B, handB: 'grip', prop: PENG });
+    person(ctx, g, t, { face: 'happy', armF: ik(g, 'F', 1240, 420), armB: ik(g, 'B', 1480, 420), handF: 'open', handB: 'open', look: [-3, -4] });
+    const k = back(seg(t, tC - 0.4, tC + 0.3), 1.5);
+    if (k > 0) { ctx.save(); ctx.translate(W / 2, 200); ctx.rotate(-0.03); ctx.scale(k, k); shape(ctx, rrect(-640, -90, 1280, 180, 36), { fill: PAL.coral, line: 6, seed: 4710, grain: 0.3 }); text(ctx, 'CONGRATULATIONS!', 0, 36, { font: '110px Slab', fill: PAL.white, plate: PAL.coralD, off: [6, 6], align: 'center', maxW: 1180 }); ctx.restore(); }
+    confetti(ctx, t, tC - 0.3);
+    sparkles(ctx, t, 600, 360, tC, 8, 160); sparkles(ctx, t, 1360, 380, tC + 0.3, 8, 160);
+  } else {
+    ctx.save(); camT(ctx, { x: lerp(980, 1000, seg(t, cut, tEnd)), y: 540, z: lerp(1.0, 1.05, seg(t, cut, tEnd)) });
+    room(ctx, t, { stool: false });
+    const j = { ...JUNE, x: 460, dir: 1 };
+    person(ctx, j, t, { face: 'focus', look: [4, -2], armF: REST_F });
+    taxBill(ctx, 900, 480, back(seg(t, tB - 0.2, tB + 0.4), 1.4) * 0.95, { head: "SUE'S BONUS", color: PAL.plum, lines: [['5% of sales', '$90']], total: '$90', seed: 4720, rot: -0.04, stampK: seg(t, tB + 0.6, tB + 1.1), stampText: 'UNPAID', stampCol: PAL.coralD });
+    taxBill(ctx, 1280, 480, back(seg(t, tS - 0.2, tS + 0.4), 1.4) * 0.95, { head: 'SUPER OWED', color: PAL.teal, lines: [['July and Aug', '$167']], total: '$167', seed: 4721, rot: 0.04, stampK: seg(t, tS + 0.6, tS + 1.1), stampText: 'UNPAID', stampCol: PAL.coralD });
+    questionMark(ctx, t, 1640, 380, back(seg(t, tS + 0.8, tS + 1.3), 2.2), 0.1, 170);
+    ctx.restore();
+    cover(ctx, t, tEnd - 1.6);
+  }
+  blockCut(ctx, t, cut);
+}
+
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a, a09a: sceneA09a, a09c: sceneA09c , p01: sceneP01, p02a: sceneP02a, p03a: sceneP03a, p04a: sceneP04a, p05a: sceneP05a, p05c: sceneP05c, p06a: sceneP06a, p06c: sceneP06c};
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);

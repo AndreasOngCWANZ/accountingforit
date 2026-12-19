@@ -1,1131 +1,1544 @@
 {
  "lines": [
   {
-   "id": "n1",
-   "t0": 1.2,
-   "t1": 17.322,
+   "id": "q1",
+   "t0": 1.4,
+   "t1": 7.117,
    "pieces": [
     {
-     "text": "Here is the bank statement, next to the bills.",
-     "disp": "Here is the bank statement, next to the bills.",
-     "t0": 1.2,
-     "t1": 3.786
+     "text": "Bill one. Wood, from Tom's Timber.",
+     "disp": "Bill one. Wood, from Tom's Timber.",
+     "t0": 1.4,
+     "t1": 3.68
     },
     {
-     "text": "Loan interest. Rent. Wood. Electricity.",
-     "disp": "Loan interest. Rent. Wood. Electricity.",
-     "t0": 4.286,
-     "t1": 7.434
-    },
-    {
-     "text": "Wages for George and Sue.",
-     "disp": "Wages for George and Sue.",
-     "t0": 7.834,
-     "t1": 9.542
-    },
-    {
-     "text": "The desk and chair, the phones, and shipping.",
-     "disp": "The desk and chair, the phones, and shipping.",
-     "t0": 9.942,
-     "t1": 12.395
-    },
-    {
-     "text": "And one thing coming in: the three stores.",
-     "disp": "And one thing coming in: the three stores.",
-     "t0": 12.795,
-     "t1": 15.393
-    },
-    {
-     "text": "Every line matches.",
-     "disp": "Every line matches.",
-     "t0": 15.993,
-     "t1": 17.322
+     "text": "One hundred dollars, plus ten dollars GST.",
+     "disp": "$100, plus $10 GST.",
+     "t0": 3.98,
+     "t1": 7.117
     }
    ],
    "words": [
     [
-     "Here",
-     1.2,
-     1.461
-    ],
-    [
-     "is",
-     1.461,
-     1.635
-    ],
-    [
-     "the",
-     1.635,
-     1.852
-    ],
-    [
-     "bank",
-     1.852,
-     2.113
-    ],
-    [
-     "statement,",
-     2.113,
-     2.576
-    ],
-    [
-     "next",
-     2.678,
-     2.939
-    ],
-    [
-     "to",
-     2.939,
-     3.112
-    ],
-    [
-     "the",
-     3.112,
-     3.33
-    ],
-    [
-     "bills.",
-     3.33,
-     3.704
-    ],
-    [
-     "Loan",
-     4.286,
-     4.63
-    ],
-    [
-     "interest.",
-     4.63,
-     5.263
-    ],
-    [
-     "Rent.",
-     5.402,
-     5.848
-    ],
-    [
-     "Wood.",
-     5.946,
-     6.392
-    ],
-    [
-     "Electricity.",
-     6.49,
-     7.264
-    ],
-    [
-     "Wages",
-     7.834,
-     8.191
-    ],
-    [
-     "for",
-     8.191,
-     8.446
-    ],
-    [
-     "George",
-     8.446,
-     8.854
-    ],
-    [
-     "and",
-     8.854,
-     9.109
-    ],
-    [
-     "Sue.",
-     9.109,
-     9.464
-    ],
-    [
-     "The",
-     9.942,
-     10.152
-    ],
-    [
-     "desk",
-     10.152,
-     10.404
-    ],
-    [
-     "and",
-     10.404,
-     10.613
-    ],
-    [
-     "chair,",
-     10.613,
-     10.923
-    ],
-    [
-     "the",
-     10.991,
-     11.2
-    ],
-    [
-     "phones,",
-     11.2,
-     11.544
-    ],
-    [
-     "and",
-     11.62,
-     11.829
-    ],
-    [
-     "shipping.",
-     11.829,
-     12.293
-    ],
-    [
-     "And",
-     12.795,
-     13.027
-    ],
-    [
-     "one",
-     13.027,
-     13.259
-    ],
-    [
-     "thing",
-     13.259,
-     13.584
-    ],
-    [
-     "coming",
-     13.584,
-     13.955
-    ],
-    [
-     "in:",
-     13.955,
-     14.241
-    ],
-    [
-     "the",
-     14.303,
-     14.535
-    ],
-    [
-     "three",
-     14.535,
-     14.86
-    ],
-    [
-     "stores.",
-     14.86,
-     15.297
-    ],
-    [
-     "Every",
-     15.993,
-     16.358
-    ],
-    [
-     "line",
-     16.358,
-     16.671
-    ],
-    [
-     "matches.",
-     16.671,
-     17.205
-    ]
-   ]
-  },
-  {
-   "id": "f1",
-   "t0": 19.322,
-   "t1": 54.903,
-   "pieces": [
-    {
-     "text": "Now June sorts the money by what it was for.",
-     "disp": "Now June sorts the money by what it was for.",
-     "t0": 19.322,
-     "t1": 21.976
-    },
-    {
-     "text": "This is a cash flow statement.",
-     "disp": "This is a cash flow statement.",
-     "t0": 22.376,
-     "t1": 24.114
-    },
-    {
-     "text": "Money in from customers: one thousand nine hundred and eighty dollars.",
-     "disp": "Money in from customers: $1,980.",
-     "t0": 24.814,
-     "t1": 29.078
-    },
-    {
-     "text": "Paid to suppliers: six hundred and ninety eight dollars fifty.",
-     "disp": "Paid to suppliers: $698.50.",
-     "t0": 29.478,
-     "t1": 33.324
-    },
-    {
-     "text": "Paid to staff: eight hundred dollars.",
-     "disp": "Paid to staff: $800.",
-     "t0": 33.624,
-     "t1": 35.922
-    },
-    {
-     "text": "Interest paid: twenty eight dollars.",
-     "disp": "Interest paid: $28.",
-     "t0": 36.222,
-     "t1": 38.45
-    },
-    {
-     "text": "Interest received on the deposit: two hundred and one dollars.",
-     "disp": "Interest received on the deposit: $201.",
-     "t0": 38.75,
-     "t1": 42.816
-    },
-    {
-     "text": "Running the business brought in six hundred and fifty four dollars fifty.",
-     "disp": "Running the business brought in $654.50.",
-     "t0": 43.416,
-     "t1": 47.712
-    },
-    {
-     "text": "Then the phones took eight hundred and eighty dollars.",
-     "disp": "Then the phones took $880.",
-     "t0": 48.312,
-     "t1": 50.981
-    },
-    {
-     "text": "Cash fell by two hundred and twenty five dollars fifty.",
-     "disp": "Cash fell by $225.50.",
-     "t0": 51.581,
-     "t1": 54.903
-    }
-   ],
-   "words": [
-    [
-     "Now",
-     19.322,
-     19.553
-    ],
-    [
-     "June",
-     19.553,
-     19.829
-    ],
-    [
-     "sorts",
-     19.829,
-     20.153
-    ],
-    [
-     "the",
-     20.153,
-     20.383
-    ],
-    [
-     "money",
-     20.383,
-     20.707
-    ],
-    [
-     "by",
-     20.707,
-     20.891
-    ],
-    [
-     "what",
-     20.891,
-     21.168
-    ],
-    [
-     "it",
-     21.168,
-     21.353
-    ],
-    [
-     "was",
-     21.353,
-     21.584
-    ],
-    [
-     "for.",
-     21.584,
-     21.905
-    ],
-    [
-     "This",
-     22.376,
-     22.64
-    ],
-    [
-     "is",
-     22.64,
-     22.816
-    ],
-    [
-     "a",
-     22.816,
-     22.948
-    ],
-    [
-     "cash",
-     22.948,
-     23.212
-    ],
-    [
-     "flow",
-     23.212,
-     23.476
-    ],
-    [
-     "statement.",
-     23.476,
-     23.999
-    ],
-    [
-     "Money",
-     24.814,
-     25.157
-    ],
-    [
-     "in",
-     25.157,
-     25.353
-    ],
-    [
-     "from",
-     25.353,
-     25.647
-    ],
-    [
-     "customers:",
-     25.647,
-     26.23
-    ],
-    [
-     "one",
-     26.358,
-     26.603
-    ],
-    [
-     "thousand",
-     26.603,
-     27.093
-    ],
-    [
-     "nine",
-     27.093,
-     27.387
-    ],
-    [
-     "hundred",
-     27.387,
-     27.829
-    ],
-    [
-     "and",
-     27.829,
-     28.074
-    ],
-    [
-     "eighty",
-     28.074,
-     28.466
-    ],
-    [
-     "dollars.",
-     28.466,
-     28.968
-    ],
-    [
-     "Paid",
-     29.478,
-     29.774
-    ],
-    [
-     "to",
-     29.774,
-     29.972
-    ],
-    [
-     "suppliers:",
-     29.972,
-     30.558
-    ],
-    [
-     "six",
-     30.686,
-     30.933
-    ],
-    [
-     "hundred",
-     30.933,
-     31.377
-    ],
-    [
-     "and",
-     31.377,
-     31.623
-    ],
-    [
-     "ninety",
-     31.623,
-     32.018
-    ],
-    [
-     "eight",
-     32.018,
-     32.363
-    ],
-    [
-     "dollars",
-     32.363,
-     32.807
-    ],
-    [
-     "fifty.",
-     32.807,
-     33.231
-    ],
-    [
-     "Paid",
-     33.624,
-     33.906
-    ],
-    [
-     "to",
-     33.906,
-     34.093
-    ],
-    [
-     "staff:",
-     34.093,
-     34.497
-    ],
-    [
-     "eight",
-     34.586,
-     34.914
-    ],
-    [
-     "hundred",
-     34.914,
-     35.336
-    ],
-    [
-     "dollars.",
-     35.336,
-     35.817
-    ],
-    [
-     "Interest",
-     36.222,
-     36.696
-    ],
-    [
-     "paid:",
-     36.696,
-     37.065
-    ],
-    [
-     "twenty",
-     37.146,
-     37.526
-    ],
-    [
-     "eight",
-     37.526,
-     37.857
-    ],
-    [
-     "dollars.",
-     37.857,
-     38.343
-    ],
-    [
-     "Interest",
-     38.75,
-     39.271
-    ],
-    [
-     "received",
-     39.271,
-     39.793
-    ],
-    [
-     "on",
-     39.793,
-     40.001
-    ],
-    [
-     "the",
-     40.001,
-     40.262
-    ],
-    [
-     "deposit:",
-     40.262,
-     40.796
-    ],
-    [
-     "two",
-     40.913,
-     41.174
-    ],
-    [
-     "hundred",
-     41.174,
-     41.643
-    ],
-    [
-     "and",
-     41.643,
-     41.904
-    ],
-    [
-     "one",
-     41.904,
-     42.165
-    ],
-    [
-     "dollars.",
-     42.165,
-     42.699
-    ],
-    [
-     "Running",
-     43.416,
-     43.853
-    ],
-    [
-     "the",
-     43.853,
-     44.096
-    ],
-    [
-     "business",
-     44.096,
-     44.581
-    ],
-    [
-     "brought",
-     44.581,
-     45.018
-    ],
-    [
-     "in",
-     45.018,
-     45.212
-    ],
-    [
-     "six",
-     45.212,
-     45.455
-    ],
-    [
-     "hundred",
-     45.455,
-     45.892
-    ],
-    [
-     "and",
-     45.892,
-     46.134
-    ],
-    [
-     "fifty",
-     46.134,
-     46.474
-    ],
-    [
-     "four",
-     46.474,
-     46.765
-    ],
-    [
-     "dollars",
-     46.765,
-     47.202
-    ],
-    [
-     "fifty.",
-     47.202,
-     47.62
-    ],
-    [
-     "Then",
-     48.312,
-     48.552
-    ],
-    [
-     "the",
-     48.552,
-     48.753
-    ],
-    [
-     "phones",
-     48.753,
-     49.074
-    ],
-    [
-     "took",
-     49.074,
-     49.315
-    ],
-    [
-     "eight",
-     49.315,
-     49.596
-    ],
-    [
-     "hundred",
-     49.596,
-     49.957
-    ],
-    [
-     "and",
-     49.957,
-     50.158
-    ],
-    [
-     "eighty",
-     50.158,
-     50.479
-    ],
-    [
-     "dollars.",
-     50.479,
-     50.89
-    ],
-    [
-     "Cash",
-     51.581,
-     51.872
-    ],
-    [
-     "fell",
-     51.872,
-     52.163
-    ],
-    [
-     "by",
-     52.163,
-     52.357
-    ],
-    [
-     "two",
-     52.357,
-     52.599
-    ],
-    [
-     "hundred",
-     52.599,
-     53.035
-    ],
-    [
-     "and",
-     53.035,
-     53.278
-    ],
-    [
-     "twenty",
-     53.278,
-     53.666
-    ],
-    [
-     "five",
-     53.666,
-     53.957
-    ],
-    [
-     "dollars",
-     53.957,
-     54.393
-    ],
-    [
-     "fifty.",
-     54.393,
-     54.811
-    ]
-   ]
-  },
-  {
-   "id": "g1",
-   "t0": 56.903,
-   "t1": 72.897,
-   "pieces": [
-    {
-     "text": "But look. Where is the super?",
-     "disp": "But look. Where is the super?",
-     "t0": 56.903,
-     "t1": 58.543
-    },
-    {
-     "text": "It is an expense in August: one hundred and seven dollars.",
-     "disp": "It is an expense in August: $107.",
-     "t0": 59.043,
-     "t1": 62.824
-    },
-    {
-     "text": "But no super left the bank.",
-     "disp": "But no super left the bank.",
-     "t0": 63.224,
-     "t1": 64.748
-    },
-    {
-     "text": "June still owes it: one hundred and sixty seven dollars, with July's.",
-     "disp": "June still owes it: $167, with July's.",
-     "t0": 65.348,
-     "t1": 69.838
-    },
-    {
-     "text": "If she pays it, cash falls even further.",
-     "disp": "If she pays it, cash falls even further.",
-     "t0": 70.338,
-     "t1": 72.897
-    }
-   ],
-   "words": [
-    [
-     "But",
-     56.903,
-     57.103
-    ],
-    [
-     "look.",
-     57.103,
-     57.414
-    ],
-    [
-     "Where",
-     57.483,
-     57.763
-    ],
-    [
-     "is",
-     57.763,
-     57.923
-    ],
-    [
-     "the",
-     57.923,
-     58.123
-    ],
-    [
-     "super?",
-     58.123,
-     58.467
-    ],
-    [
-     "It",
-     59.043,
-     59.244
-    ],
-    [
-     "is",
-     59.244,
-     59.446
-    ],
-    [
-     "an",
-     59.446,
-     59.648
-    ],
-    [
-     "expense",
-     59.648,
-     60.101
-    ],
-    [
-     "in",
-     60.101,
-     60.303
-    ],
-    [
-     "August:",
-     60.303,
-     60.779
-    ],
-    [
-     "one",
-     60.883,
-     61.135
-    ],
-    [
-     "hundred",
-     61.135,
-     61.589
-    ],
-    [
-     "and",
-     61.589,
-     61.841
-    ],
-    [
-     "seven",
-     61.841,
-     62.194
-    ],
-    [
-     "dollars.",
-     62.194,
-     62.711
-    ],
-    [
-     "But",
-     63.224,
-     63.433
-    ],
-    [
-     "no",
-     63.433,
-     63.6
-    ],
-    [
-     "super",
-     63.6,
-     63.892
-    ],
-    [
-     "left",
-     63.892,
-     64.143
-    ],
-    [
-     "the",
-     64.143,
-     64.352
-    ],
-    [
-     "bank.",
-     64.352,
-     64.677
-    ],
-    [
-     "June",
-     65.348,
-     65.658
-    ],
-    [
-     "still",
-     65.658,
-     66.019
-    ],
-    [
-     "owes",
-     66.019,
-     66.329
-    ],
-    [
-     "it:",
-     66.329,
-     66.646
-    ],
-    [
-     "one",
-     66.716,
-     66.974
-    ],
-    [
-     "hundred",
-     66.974,
-     67.439
-    ],
-    [
-     "and",
-     67.439,
-     67.697
-    ],
-    [
-     "sixty",
-     67.697,
-     68.058
-    ],
-    [
-     "seven",
-     68.058,
-     68.419
-    ],
-    [
-     "dollars,",
-     68.419,
-     68.885
-    ],
-    [
-     "with",
-     68.987,
-     69.297
-    ],
-    [
-     "July's.",
-     69.297,
-     69.741
-    ],
-    [
-     "If",
-     70.338,
-     70.533
-    ],
-    [
-     "she",
-     70.533,
-     70.777
-    ],
-    [
-     "pays",
-     70.777,
-     71.07
-    ],
-    [
-     "it,",
-     71.07,
-     71.309
-    ],
-    [
-     "cash",
-     71.362,
-     71.655
-    ],
-    [
-     "falls",
-     71.655,
-     71.996
-    ],
-    [
-     "even",
-     71.996,
-     72.288
-    ],
-    [
-     "further.",
-     72.288,
-     72.788
-    ]
-   ]
-  },
-  {
-   "id": "e1",
-   "t0": 74.097,
-   "t1": 81.579,
-   "pieces": [
-    {
-     "text": "Profit was one hundred and ninety one. Running the business made six hundred and fifty four.",
-     "disp": "Profit was $191. Running the business made $654.50.",
-     "t0": 74.097,
-     "t1": 79.968
-    },
-    {
-     "text": "Why do they differ?",
-     "disp": "Why do they differ?",
-     "t0": 80.368,
-     "t1": 81.579
-    }
-   ],
-   "words": [
-    [
-     "Profit",
-     74.097,
-     74.509
-    ],
-    [
-     "was",
-     74.509,
-     74.767
-    ],
-    [
-     "one",
-     74.767,
-     75.024
-    ],
-    [
-     "hundred",
-     75.024,
-     75.488
-    ],
-    [
-     "and",
-     75.488,
-     75.745
-    ],
-    [
-     "ninety",
-     75.745,
-     76.157
+     "Bill",
+     1.4,
+     1.697
     ],
     [
      "one.",
-     76.157,
-     76.516
+     1.697,
+     2.043
     ],
     [
-     "Running",
-     76.595,
-     77.059
+     "Wood,",
+     2.119,
+     2.444
     ],
     [
-     "the",
-     77.059,
-     77.316
+     "from",
+     2.515,
+     2.813
     ],
     [
-     "business",
-     77.316,
-     77.831
+     "Tom's",
+     2.813,
+     3.11
     ],
     [
-     "made",
-     77.831,
-     78.14
+     "Timber.",
+     3.11,
+     3.577
     ],
     [
-     "six",
-     78.14,
-     78.397
+     "One",
+     3.98,
+     4.273
     ],
     [
      "hundred",
-     78.397,
-     78.861
+     4.273,
+     4.801
+    ],
+    [
+     "dollars,",
+     4.801,
+     5.33
+    ],
+    [
+     "plus",
+     5.446,
+     5.798
+    ],
+    [
+     "ten",
+     5.798,
+     6.091
+    ],
+    [
+     "dollars",
+     6.091,
+     6.619
+    ],
+    [
+     "GST.",
+     6.619,
+     7.028
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "t0": 7.617,
+   "t1": 17.507,
+   "pieces": [
+    {
+     "text": "Debit raw materials, one hundred.",
+     "disp": "Debit raw materials, $100.",
+     "t0": 7.617,
+     "t1": 9.82
+    },
+    {
+     "text": "Debit GST receivable, ten.",
+     "disp": "Debit GST receivable, $10.",
+     "t0": 10.02,
+     "t1": 12.333
+    },
+    {
+     "text": "Credit the transaction account, one hundred and ten.",
+     "disp": "Credit the transaction account, $110.",
+     "t0": 12.533,
+     "t1": 15.631
+    },
+    {
+     "text": "Debits equal credits.",
+     "disp": "Debits equal credits.",
+     "t0": 15.931,
+     "t1": 17.507
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     7.617,
+     7.98
+    ],
+    [
+     "raw",
+     7.98,
+     8.239
+    ],
+    [
+     "materials,",
+     8.239,
+     8.792
+    ],
+    [
+     "one",
+     8.913,
+     9.172
+    ],
+    [
+     "hundred.",
+     9.172,
+     9.703
+    ],
+    [
+     "Debit",
+     10.02,
+     10.489
+    ],
+    [
+     "GST",
+     10.489,
+     10.824
+    ],
+    [
+     "receivable,",
+     10.824,
+     11.594
+    ],
+    [
+     "ten.",
+     11.763,
+     12.23
+    ],
+    [
+     "Credit",
+     12.533,
+     12.917
+    ],
+    [
+     "the",
+     12.917,
+     13.157
+    ],
+    [
+     "transaction",
+     13.157,
+     13.782
+    ],
+    [
+     "account,",
+     13.782,
+     14.215
+    ],
+    [
+     "one",
+     14.31,
+     14.55
+    ],
+    [
+     "hundred",
+     14.55,
+     14.983
     ],
     [
      "and",
-     78.861,
-     79.118
+     14.983,
+     15.223
     ],
     [
-     "fifty",
-     79.118,
-     79.479
+     "ten.",
+     15.223,
+     15.558
+    ],
+    [
+     "Debits",
+     15.931,
+     16.389
+    ],
+    [
+     "equal",
+     16.389,
+     16.791
+    ],
+    [
+     "credits.",
+     16.791,
+     17.378
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "t0": 19.507,
+   "t1": 26.616,
+   "pieces": [
+    {
+     "text": "Bill two. Sparky Power, for August's power.",
+     "disp": "Bill two. Sparky Power, for August's power.",
+     "t0": 19.507,
+     "t1": 22.484
+    },
+    {
+     "text": "Ninety stools at a dollar, plus ten percent, plus GST.",
+     "disp": "90 stools at $1, plus 10%, plus GST.",
+     "t0": 22.784,
+     "t1": 26.616
+    }
+   ],
+   "words": [
+    [
+     "Bill",
+     19.507,
+     19.826
+    ],
+    [
+     "two.",
+     19.826,
+     20.197
+    ],
+    [
+     "Sparky",
+     20.278,
+     20.703
+    ],
+    [
+     "Power,",
+     20.703,
+     21.095
+    ],
+    [
+     "for",
+     21.182,
+     21.447
+    ],
+    [
+     "August's",
+     21.447,
+     21.926
+    ],
+    [
+     "power.",
+     21.926,
+     22.384
+    ],
+    [
+     "Ninety",
+     22.784,
+     23.225
+    ],
+    [
+     "stools",
+     23.225,
+     23.666
+    ],
+    [
+     "at",
+     23.666,
+     23.887
+    ],
+    [
+     "a",
+     23.887,
+     24.052
+    ],
+    [
+     "dollar,",
+     24.052,
+     24.504
+    ],
+    [
+     "plus",
+     24.603,
+     24.934
+    ],
+    [
+     "ten",
+     24.934,
+     25.21
+    ],
+    [
+     "percent,",
+     25.21,
+     25.707
+    ],
+    [
+     "plus",
+     25.816,
+     26.147
+    ],
+    [
+     "GST.",
+     26.147,
+     26.531
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 27.116,
+   "t1": 38.356,
+   "pieces": [
+    {
+     "text": "Debit electricity, ninety nine.",
+     "disp": "Debit electricity, $99.",
+     "t0": 27.116,
+     "t1": 29.249
+    },
+    {
+     "text": "Debit GST receivable, nine dollars ninety.",
+     "disp": "Debit GST receivable, $9.90.",
+     "t0": 29.449,
+     "t1": 32.808
+    },
+    {
+     "text": "Credit the transaction account, one hundred and eight ninety.",
+     "disp": "Credit the transaction account, $108.90.",
+     "t0": 33.008,
+     "t1": 36.48
+    },
+    {
+     "text": "Debits equal credits.",
+     "disp": "Debits equal credits.",
+     "t0": 36.78,
+     "t1": 38.356
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     27.116,
+     27.494
+    ],
+    [
+     "electricity,",
+     27.494,
+     28.158
+    ],
+    [
+     "ninety",
+     28.304,
+     28.736
+    ],
+    [
+     "nine.",
+     28.736,
+     29.156
+    ],
+    [
+     "Debit",
+     29.449,
+     29.896
+    ],
+    [
+     "GST",
+     29.896,
+     30.216
+    ],
+    [
+     "receivable,",
+     30.216,
+     30.951
+    ],
+    [
+     "nine",
+     31.112,
+     31.496
+    ],
+    [
+     "dollars",
+     31.496,
+     32.072
+    ],
+    [
+     "ninety.",
+     32.072,
+     32.676
+    ],
+    [
+     "Credit",
+     33.008,
+     33.381
+    ],
+    [
+     "the",
+     33.381,
+     33.614
+    ],
+    [
+     "transaction",
+     33.614,
+     34.22
+    ],
+    [
+     "account,",
+     34.22,
+     34.64
+    ],
+    [
+     "one",
+     34.732,
+     34.965
+    ],
+    [
+     "hundred",
+     34.965,
+     35.385
+    ],
+    [
+     "and",
+     35.385,
+     35.618
+    ],
+    [
+     "eight",
+     35.618,
+     35.944
+    ],
+    [
+     "ninety.",
+     35.944,
+     36.383
+    ],
+    [
+     "Debits",
+     36.78,
+     37.238
+    ],
+    [
+     "equal",
+     37.238,
+     37.639
+    ],
+    [
+     "credits.",
+     37.639,
+     38.227
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "t0": 40.356,
+   "t1": 45.901,
+   "pieces": [
+    {
+     "text": "Bill three. Rent, from Mrs Lee.",
+     "disp": "Bill three. Rent, from Mrs Lee.",
+     "t0": 40.356,
+     "t1": 42.523
+    },
+    {
+     "text": "Two hundred dollars, plus twenty dollars GST.",
+     "disp": "$200, plus $20 GST.",
+     "t0": 42.823,
+     "t1": 45.901
+    }
+   ],
+   "words": [
+    [
+     "Bill",
+     40.356,
+     40.651
+    ],
+    [
+     "three.",
+     40.651,
+     41.075
+    ],
+    [
+     "Rent,",
+     41.168,
+     41.491
+    ],
+    [
+     "from",
+     41.562,
+     41.858
+    ],
+    [
+     "Mrs",
+     41.858,
+     42.104
+    ],
+    [
+     "Lee.",
+     42.104,
+     42.447
+    ],
+    [
+     "Two",
+     42.823,
+     43.095
+    ],
+    [
+     "hundred",
+     43.095,
+     43.585
+    ],
+    [
+     "dollars,",
+     43.585,
+     44.077
+    ],
+    [
+     "plus",
+     44.185,
+     44.512
+    ],
+    [
+     "twenty",
+     44.512,
+     44.948
+    ],
+    [
+     "dollars",
+     44.948,
+     45.438
+    ],
+    [
+     "GST.",
+     45.438,
+     45.818
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 46.401,
+   "t1": 55.824,
+   "pieces": [
+    {
+     "text": "Debit rent, two hundred.",
+     "disp": "Debit rent, $200.",
+     "t0": 46.401,
+     "t1": 48.006
+    },
+    {
+     "text": "Debit GST receivable, twenty.",
+     "disp": "Debit GST receivable, $20.",
+     "t0": 48.206,
+     "t1": 50.623
+    },
+    {
+     "text": "Credit the transaction account, two hundred and twenty.",
+     "disp": "Credit the transaction account, $220.",
+     "t0": 50.823,
+     "t1": 53.948
+    },
+    {
+     "text": "Debits equal credits.",
+     "disp": "Debits equal credits.",
+     "t0": 54.248,
+     "t1": 55.824
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     46.401,
+     46.747
+    ],
+    [
+     "rent,",
+     46.747,
+     47.071
+    ],
+    [
+     "two",
+     47.142,
+     47.389
+    ],
+    [
+     "hundred.",
+     47.389,
+     47.895
+    ],
+    [
+     "Debit",
+     48.206,
+     48.657
+    ],
+    [
+     "GST",
+     48.657,
+     48.98
+    ],
+    [
+     "receivable,",
+     48.98,
+     49.719
+    ],
+    [
+     "twenty.",
+     49.882,
+     50.489
+    ],
+    [
+     "Credit",
+     50.823,
+     51.193
+    ],
+    [
+     "the",
+     51.193,
+     51.425
+    ],
+    [
+     "transaction",
+     51.425,
+     52.027
+    ],
+    [
+     "account,",
+     52.027,
+     52.444
+    ],
+    [
+     "two",
+     52.536,
+     52.767
+    ],
+    [
+     "hundred",
+     52.767,
+     53.184
+    ],
+    [
+     "and",
+     53.184,
+     53.416
+    ],
+    [
+     "twenty.",
+     53.416,
+     53.852
+    ],
+    [
+     "Debits",
+     54.248,
+     54.707
+    ],
+    [
+     "equal",
+     54.707,
+     55.108
+    ],
+    [
+     "credits.",
+     55.108,
+     55.695
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "t0": 57.824,
+   "t1": 64.022,
+   "pieces": [
+    {
+     "text": "Bill four. Loan interest, from the Bank of Promises.",
+     "disp": "Bill four. Loan interest, from the Bank of Promises.",
+     "t0": 57.824,
+     "t1": 61.14
+    },
+    {
+     "text": "Twenty eight dollars. No GST.",
+     "disp": "$28. No GST.",
+     "t0": 61.44,
+     "t1": 64.022
+    }
+   ],
+   "words": [
+    [
+     "Bill",
+     57.824,
+     58.117
     ],
     [
      "four.",
-     79.479,
-     79.88
+     58.117,
+     58.497
     ],
     [
-     "Why",
-     80.368,
-     80.597
+     "Loan",
+     58.58,
+     58.873
     ],
     [
-     "do",
-     80.597,
-     80.779
+     "interest,",
+     58.873,
+     59.353
     ],
     [
-     "they",
-     80.779,
-     81.054
+     "from",
+     59.458,
+     59.751
     ],
     [
-     "differ?",
-     81.054,
-     81.485
+     "the",
+     59.751,
+     59.994
+    ],
+    [
+     "Bank",
+     59.994,
+     60.287
+    ],
+    [
+     "of",
+     60.287,
+     60.482
+    ],
+    [
+     "Promises.",
+     60.482,
+     61.022
+    ],
+    [
+     "Twenty",
+     61.44,
+     61.957
+    ],
+    [
+     "eight",
+     61.957,
+     62.409
+    ],
+    [
+     "dollars.",
+     62.409,
+     63.07
+    ],
+    [
+     "No",
+     63.215,
+     63.474
+    ],
+    [
+     "GST.",
+     63.474,
+     63.923
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 64.522,
+   "t1": 71.317,
+   "pieces": [
+    {
+     "text": "Debit interest expense, twenty eight.",
+     "disp": "Debit interest expense, $28.",
+     "t0": 64.522,
+     "t1": 66.752
+    },
+    {
+     "text": "Credit the transaction account, twenty eight.",
+     "disp": "Credit the transaction account, $28.",
+     "t0": 66.952,
+     "t1": 69.441
+    },
+    {
+     "text": "Debits equal credits.",
+     "disp": "Debits equal credits.",
+     "t0": 69.741,
+     "t1": 71.317
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     64.522,
+     64.858
+    ],
+    [
+     "interest",
+     64.858,
+     65.338
+    ],
+    [
+     "expense,",
+     65.338,
+     65.77
+    ],
+    [
+     "twenty",
+     65.865,
+     66.249
+    ],
+    [
+     "eight.",
+     66.249,
+     66.662
+    ],
+    [
+     "Credit",
+     66.952,
+     67.311
+    ],
+    [
+     "the",
+     67.311,
+     67.535
+    ],
+    [
+     "transaction",
+     67.535,
+     68.118
+    ],
+    [
+     "account,",
+     68.118,
+     68.523
+    ],
+    [
+     "twenty",
+     68.612,
+     68.97
+    ],
+    [
+     "eight.",
+     68.97,
+     69.356
+    ],
+    [
+     "Debits",
+     69.741,
+     70.2
+    ],
+    [
+     "equal",
+     70.2,
+     70.601
+    ],
+    [
+     "credits.",
+     70.601,
+     71.188
+    ]
+   ]
+  },
+  {
+   "id": "q5",
+   "t0": 73.317,
+   "t1": 79.072,
+   "pieces": [
+    {
+     "text": "Number five. George's pay.",
+     "disp": "Number five. George's pay.",
+     "t0": 73.317,
+     "t1": 75.211
+    },
+    {
+     "text": "Five hundred dollars paid, sixty dollars of super owed.",
+     "disp": "$500 paid, $60 of super owed.",
+     "t0": 75.511,
+     "t1": 79.072
+    }
+   ],
+   "words": [
+    [
+     "Number",
+     73.317,
+     73.75
+    ],
+    [
+     "five.",
+     73.75,
+     74.171
+    ],
+    [
+     "George's",
+     74.264,
+     74.751
+    ],
+    [
+     "pay.",
+     74.751,
+     75.128
+    ],
+    [
+     "Five",
+     75.511,
+     75.823
+    ],
+    [
+     "hundred",
+     75.823,
+     76.29
+    ],
+    [
+     "dollars",
+     76.29,
+     76.758
+    ],
+    [
+     "paid,",
+     76.758,
+     77.099
+    ],
+    [
+     "sixty",
+     77.174,
+     77.538
+    ],
+    [
+     "dollars",
+     77.538,
+     78.006
+    ],
+    [
+     "of",
+     78.006,
+     78.214
+    ],
+    [
+     "super",
+     78.214,
+     78.578
+    ],
+    [
+     "owed.",
+     78.578,
+     78.983
+    ]
+   ]
+  },
+  {
+   "id": "a5",
+   "t0": 79.572,
+   "t1": 90.772,
+   "pieces": [
+    {
+     "text": "Debit wages, five hundred.",
+     "disp": "Debit wages, $500.",
+     "t0": 79.572,
+     "t1": 81.534
+    },
+    {
+     "text": "Credit the transaction account, five hundred.",
+     "disp": "Credit the transaction account, $500.",
+     "t0": 81.734,
+     "t1": 84.42
+    },
+    {
+     "text": "Debit super expense, sixty.",
+     "disp": "Debit super expense, $60.",
+     "t0": 84.62,
+     "t1": 86.7
+    },
+    {
+     "text": "Credit super payable, sixty.",
+     "disp": "Credit super payable, $60.",
+     "t0": 86.9,
+     "t1": 88.896
+    },
+    {
+     "text": "Debits equal credits.",
+     "disp": "Debits equal credits.",
+     "t0": 89.196,
+     "t1": 90.772
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     79.572,
+     79.97
+    ],
+    [
+     "wages,",
+     79.97,
+     80.39
+    ],
+    [
+     "five",
+     80.482,
+     80.823
+    ],
+    [
+     "hundred.",
+     80.823,
+     81.406
+    ],
+    [
+     "Credit",
+     81.734,
+     82.121
+    ],
+    [
+     "the",
+     82.121,
+     82.363
+    ],
+    [
+     "transaction",
+     82.363,
+     82.993
+    ],
+    [
+     "account,",
+     82.993,
+     83.429
+    ],
+    [
+     "five",
+     83.525,
+     83.815
+    ],
+    [
+     "hundred.",
+     83.815,
+     84.312
+    ],
+    [
+     "Debit",
+     84.62,
+     85.031
+    ],
+    [
+     "super",
+     85.031,
+     85.441
+    ],
+    [
+     "expense,",
+     85.441,
+     85.969
+    ],
+    [
+     "sixty.",
+     86.085,
+     86.589
+    ],
+    [
+     "Credit",
+     86.9,
+     87.337
+    ],
+    [
+     "super",
+     87.337,
+     87.72
+    ],
+    [
+     "payable,",
+     87.72,
+     88.213
+    ],
+    [
+     "sixty.",
+     88.322,
+     88.792
+    ],
+    [
+     "Debits",
+     89.196,
+     89.654
+    ],
+    [
+     "equal",
+     89.654,
+     90.055
+    ],
+    [
+     "credits.",
+     90.055,
+     90.643
+    ]
+   ]
+  },
+  {
+   "id": "q6",
+   "t0": 92.772,
+   "t1": 98.469,
+   "pieces": [
+    {
+     "text": "Number six. Sue's pay.",
+     "disp": "Number six. Sue's pay.",
+     "t0": 92.772,
+     "t1": 94.457
+    },
+    {
+     "text": "Three hundred dollars paid, thirty six dollars of super owed.",
+     "disp": "$300 paid, $36 of super owed.",
+     "t0": 94.757,
+     "t1": 98.469
+    }
+   ],
+   "words": [
+    [
+     "Number",
+     92.772,
+     93.207
+    ],
+    [
+     "six.",
+     93.207,
+     93.585
+    ],
+    [
+     "Sue's",
+     93.669,
+     93.995
+    ],
+    [
+     "pay.",
+     93.995,
+     94.373
+    ],
+    [
+     "Three",
+     94.757,
+     95.101
+    ],
+    [
+     "hundred",
+     95.101,
+     95.543
+    ],
+    [
+     "dollars",
+     95.543,
+     95.986
+    ],
+    [
+     "paid,",
+     95.986,
+     96.309
+    ],
+    [
+     "thirty",
+     96.379,
+     96.773
+    ],
+    [
+     "six",
+     96.773,
+     97.019
+    ],
+    [
+     "dollars",
+     97.019,
+     97.461
+    ],
+    [
+     "of",
+     97.461,
+     97.658
+    ],
+    [
+     "super",
+     97.658,
+     98.002
+    ],
+    [
+     "owed.",
+     98.002,
+     98.385
+    ]
+   ]
+  },
+  {
+   "id": "a6",
+   "t0": 98.969,
+   "t1": 110.322,
+   "pieces": [
+    {
+     "text": "Debit wages, three hundred.",
+     "disp": "Debit wages, $300.",
+     "t0": 98.969,
+     "t1": 100.823
+    },
+    {
+     "text": "Credit the transaction account, three hundred.",
+     "disp": "Credit the transaction account, $300.",
+     "t0": 101.023,
+     "t1": 103.609
+    },
+    {
+     "text": "Debit super expense, thirty six.",
+     "disp": "Debit super expense, $36.",
+     "t0": 103.809,
+     "t1": 106.053
+    },
+    {
+     "text": "Credit super payable, thirty six.",
+     "disp": "Credit super payable, $36.",
+     "t0": 106.253,
+     "t1": 108.446
+    },
+    {
+     "text": "Debits equal credits.",
+     "disp": "Debits equal credits.",
+     "t0": 108.746,
+     "t1": 110.322
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     98.969,
+     99.335
+    ],
+    [
+     "wages,",
+     99.335,
+     99.72
+    ],
+    [
+     "three",
+     99.805,
+     100.17
+    ],
+    [
+     "hundred.",
+     100.17,
+     100.705
+    ],
+    [
+     "Credit",
+     101.023,
+     101.389
+    ],
+    [
+     "the",
+     101.389,
+     101.618
+    ],
+    [
+     "transaction",
+     101.618,
+     102.213
+    ],
+    [
+     "account,",
+     102.213,
+     102.626
+    ],
+    [
+     "three",
+     102.717,
+     103.037
+    ],
+    [
+     "hundred.",
+     103.037,
+     103.506
+    ],
+    [
+     "Debit",
+     103.809,
+     104.188
+    ],
+    [
+     "super",
+     104.188,
+     104.566
+    ],
+    [
+     "expense,",
+     104.566,
+     105.054
+    ],
+    [
+     "thirty",
+     105.161,
+     105.593
+    ],
+    [
+     "six.",
+     105.593,
+     105.97
+    ],
+    [
+     "Credit",
+     106.253,
+     106.665
+    ],
+    [
+     "super",
+     106.665,
+     107.027
+    ],
+    [
+     "payable,",
+     107.027,
+     107.492
+    ],
+    [
+     "thirty",
+     107.595,
+     108.008
+    ],
+    [
+     "six.",
+     108.008,
+     108.367
+    ],
+    [
+     "Debits",
+     108.746,
+     109.205
+    ],
+    [
+     "equal",
+     109.205,
+     109.606
+    ],
+    [
+     "credits.",
+     109.606,
+     110.194
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 112.322,
+   "t1": 126.031,
+   "pieces": [
+    {
+     "text": "Six bills. One thousand two hundred and sixty six dollars ninety out.",
+     "disp": "Six bills. $1,266.90 out.",
+     "t0": 112.322,
+     "t1": 116.851
+    },
+    {
+     "text": "Ninety six dollars of super owed.",
+     "disp": "$96 of super owed.",
+     "t0": 117.251,
+     "t1": 119.386
+    },
+    {
+     "text": "The transaction account now holds thirty seven thousand, two hundred and twenty eight dollars sixty.",
+     "disp": "The transaction account now holds $37,228.60.",
+     "t0": 119.786,
+     "t1": 126.031
+    }
+   ],
+   "words": [
+    [
+     "Six",
+     112.322,
+     112.583
+    ],
+    [
+     "bills.",
+     112.583,
+     113.031
+    ],
+    [
+     "One",
+     113.129,
+     113.39
+    ],
+    [
+     "thousand",
+     113.39,
+     113.91
+    ],
+    [
+     "two",
+     113.91,
+     114.17
+    ],
+    [
+     "hundred",
+     114.17,
+     114.639
+    ],
+    [
+     "and",
+     114.639,
+     114.899
+    ],
+    [
+     "sixty",
+     114.899,
+     115.264
+    ],
+    [
+     "six",
+     115.264,
+     115.524
+    ],
+    [
+     "dollars",
+     115.524,
+     115.992
+    ],
+    [
+     "ninety",
+     115.992,
+     116.409
+    ],
+    [
+     "out.",
+     116.409,
+     116.772
+    ],
+    [
+     "Ninety",
+     117.251,
+     117.653
+    ],
+    [
+     "six",
+     117.653,
+     117.904
+    ],
+    [
+     "dollars",
+     117.904,
+     118.356
+    ],
+    [
+     "of",
+     118.356,
+     118.557
+    ],
+    [
+     "super",
+     118.557,
+     118.909
+    ],
+    [
+     "owed.",
+     118.909,
+     119.3
+    ],
+    [
+     "The",
+     119.786,
+     120.047
+    ],
+    [
+     "transaction",
+     120.047,
+     120.726
+    ],
+    [
+     "account",
+     120.726,
+     121.197
+    ],
+    [
+     "now",
+     121.197,
+     121.458
+    ],
+    [
+     "holds",
+     121.458,
+     121.824
+    ],
+    [
+     "thirty",
+     121.824,
+     122.242
+    ],
+    [
+     "seven",
+     122.242,
+     122.608
+    ],
+    [
+     "thousand,",
+     122.608,
+     123.122
+    ],
+    [
+     "two",
+     123.235,
+     123.496
+    ],
+    [
+     "hundred",
+     123.496,
+     123.967
+    ],
+    [
+     "and",
+     123.967,
+     124.228
+    ],
+    [
+     "twenty",
+     124.228,
+     124.646
+    ],
+    [
+     "eight",
+     124.646,
+     125.012
+    ],
+    [
+     "dollars",
+     125.012,
+     125.482
+    ],
+    [
+     "sixty.",
+     125.482,
+     125.932
     ]
    ]
   }
  ],
- "end": 84.179,
+ "end": 128.631,
  "speed": 0.88,
- "scene": "p02b"
+ "scene": "p06b"
 }

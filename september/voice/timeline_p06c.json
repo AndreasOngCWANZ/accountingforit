@@ -1,0 +1,169 @@
+{
+ "lines": [
+  {
+   "id": "c1",
+   "t0": 1.2,
+   "t1": 5.527,
+   "pieces": [
+    {
+     "text": "Did you get it all correct?",
+     "disp": "Did you get it all correct?",
+     "t0": 1.2,
+     "t1": 2.657
+    },
+    {
+     "text": "If you did, congratulations!",
+     "disp": "If you did, congratulations!",
+     "t0": 3.457,
+     "t1": 5.527
+    }
+   ],
+   "words": [
+    [
+     "Did",
+     1.2,
+     1.4
+    ],
+    [
+     "you",
+     1.4,
+     1.599
+    ],
+    [
+     "get",
+     1.599,
+     1.799
+    ],
+    [
+     "it",
+     1.799,
+     1.958
+    ],
+    [
+     "all",
+     1.958,
+     2.158
+    ],
+    [
+     "correct?",
+     2.158,
+     2.567
+    ],
+    [
+     "If",
+     3.457,
+     3.684
+    ],
+    [
+     "you",
+     3.684,
+     3.967
+    ],
+    [
+     "did,",
+     3.967,
+     4.293
+    ],
+    [
+     "congratulations!",
+     4.364,
+     5.317
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "t0": 7.127,
+   "t1": 12.083,
+   "pieces": [
+    {
+     "text": "But two bills from last month are still unpaid.",
+     "disp": "But two bills from last month are still unpaid.",
+     "t0": 7.127,
+     "t1": 9.736
+    },
+    {
+     "text": "Sue's bonus. And the super.",
+     "disp": "Sue's bonus. And the super.",
+     "t0": 10.236,
+     "t1": 12.083
+    }
+   ],
+   "words": [
+    [
+     "But",
+     7.127,
+     7.346
+    ],
+    [
+     "two",
+     7.346,
+     7.565
+    ],
+    [
+     "bills",
+     7.565,
+     7.872
+    ],
+    [
+     "from",
+     7.872,
+     8.135
+    ],
+    [
+     "last",
+     8.135,
+     8.398
+    ],
+    [
+     "month",
+     8.398,
+     8.705
+    ],
+    [
+     "are",
+     8.705,
+     8.925
+    ],
+    [
+     "still",
+     8.925,
+     9.232
+    ],
+    [
+     "unpaid.",
+     9.232,
+     9.645
+    ],
+    [
+     "Sue's",
+     10.236,
+     10.535
+    ],
+    [
+     "bonus.",
+     10.535,
+     10.965
+    ],
+    [
+     "And",
+     11.06,
+     11.309
+    ],
+    [
+     "the",
+     11.309,
+     11.559
+    ],
+    [
+     "super.",
+     11.559,
+     11.989
+    ]
+   ]
+  }
+ ],
+ "end": 14.683,
+ "speed": 0.88,
+ "scene": "p06c"
+}

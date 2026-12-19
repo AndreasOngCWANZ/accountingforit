@@ -99,3 +99,6 @@ Clip ids `p01` (toon), `p02a`/`p02b`, `p03a`/`p03b`, `p04a`/`p04b`, `p05a`/`p05b
 - It runs 6:00, shorter than the 10:10 planned for part 1; the whole episode may land near 20 minutes.
 - Not built: the whole-flow zoom-outs after scenes 5, 11 and 12 (they belong to assembly).
 - Rebuild: `sh tools/render.sh p01 ...` after `tools/build_scene.py <id> 0.88` per id (library at `~/lemo-opuscar`, ffmpeg 7+ on PATH); review cut `assembly/review_cut.sh`.
+
+## Part 2 build (2026-12-19): scene 6, quick-fire bills, awaiting Andreas's review
+Part 1 is LOCKED (Andreas, 2026-12-19: "lock it in"). Clip ids `p06a` (toon: "Quick-fire!" title, "Are you ready?", a 3, 2, 1 countdown in silence, "Go!"), `p06b` (books, plain journal, no pause cards: wood 110, August's electricity 108.90, rent 220, loan interest 28, George's pay 500 + super 60, Sue's pay 300 + super 36; running cash 38,495.50 to 37,228.60; recap card "SIX BILLS": $1,266.90 out, $96 super owed), `p06c` (toon: "Did you get it all correct?", CONGRATULATIONS with June, Sue and George, then the two unpaid bills: Sue's bonus $90 and super $167, opening scenes 7 and 8). Delivered as `scene06a/b/c` and `september-part2-720p.mp4` (2:39) in `/mnt/project-files/episode-4/`. The journal page renders slowly (about 35 minutes for 128 s).
