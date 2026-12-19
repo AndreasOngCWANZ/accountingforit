@@ -1,4 +1,4 @@
-# Episode 4, September: numbers (PLAN, awaiting Andreas's sign-off)
+# Episode 4, September: numbers (APPROVED by Andreas 2026-12-19; super paid by bank transfer)
 
 Every figure is computed and checked by `september/tools/sep_numbers.py` (`python3 september/tools/sep_numbers.py`; it asserts each entry balances, the trial balance agrees, the balance sheet balances, both cash flow statements reconcile and both profit-to-cash bridges hold).
 Opening balances are the **August closing** in `august/NUMBERS.md` (PR for August: branch `claude/project-thread-ezposv`).

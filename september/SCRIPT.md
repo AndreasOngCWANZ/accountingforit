@@ -1,4 +1,4 @@
-# Episode 4, September: scene list, hook sheet and open questions (PLAN, awaiting Andreas's sign-off)
+# Episode 4, September: scene list, hook sheet and open questions (PLAN, APPROVED by Andreas 2026-12-19)
 
 Theme: **profit is not cash.** Numbers: `september/NUMBERS.md` (lock them first). Plan only: nothing is voiced or rendered.
 Build rules are in `CLAUDE.md` (af_heart at 0.88; Sketchnote for books, Mid-century Cartoon for story; 2 s end gap; music at assembly only). BAS is **not** in this episode (October).
@@ -84,3 +84,10 @@ Estimates use August's pace (planned 22:35, ran 21:53). Cap each B clip at 2:15.
 2. Every scene leaves a question (chain above).
 3. Real details from `NUMBERS.md` that change expectations: reveals 1 to 3.
 4. Each answer opens the next question; no stacked teasers.
+
+## Decisions from Andreas (2026-12-19): plan approved
+- Stock 110 stools at 30 September; wood 100 kg used (90 + 10 offcuts, $1.11 a stool); electricity $108.90; loan interest $28 is the sixth quick-fire item; zoom-outs after scenes 5, 11 and 12 only.
+- Super: the full $167 is paid in September **by bank transfer**; it must show on the September bank statement as a transfer line.
+- "Our $300 rule" with AASB 116. **AASB 116 paragraph numbers: Andreas wants them supplied when we plan the video.** Verify from the standard's text (AASB or legislation.gov.au) first; 7 (recognition) and 50 (depreciation over useful life) are unchecked.
+- The phones' $80 GST stays inside the $880 investing line (not answered, kept as proposed, flagged on screen).
+- Ending: question "Why is profit $395 but cash rises $624?", then "the tax office will pay us about $876".
