@@ -1,0 +1,794 @@
+{
+ "lines": [
+  {
+   "id": "a1",
+   "t0": 1.4,
+   "t1": 13.352,
+   "pieces": [
+    {
+     "text": "Rule one is ours.",
+     "disp": "Rule one is ours.",
+     "t0": 1.4,
+     "t1": 2.684
+    },
+    {
+     "text": "Under three hundred dollars, expense it.",
+     "disp": "Under $300, expense it.",
+     "t0": 2.984,
+     "t1": 5.296
+    },
+    {
+     "text": "Over three hundred, it is an asset.",
+     "disp": "Over $300, it is an asset.",
+     "t0": 5.596,
+     "t1": 7.815
+    },
+    {
+     "text": "The desk and chair: an expense.",
+     "disp": "The desk and chair: an expense.",
+     "t0": 8.315,
+     "t1": 10.33
+    },
+    {
+     "text": "Each phone, four hundred dollars: an asset.",
+     "disp": "Each phone, $400: an asset.",
+     "t0": 10.63,
+     "t1": 13.352
+    }
+   ],
+   "words": [
+    [
+     "Rule",
+     1.4,
+     1.714
+    ],
+    [
+     "one",
+     1.714,
+     1.976
+    ],
+    [
+     "is",
+     1.976,
+     2.186
+    ],
+    [
+     "ours.",
+     2.186,
+     2.594
+    ],
+    [
+     "Under",
+     2.984,
+     3.304
+    ],
+    [
+     "three",
+     3.304,
+     3.625
+    ],
+    [
+     "hundred",
+     3.625,
+     4.037
+    ],
+    [
+     "dollars,",
+     4.037,
+     4.45
+    ],
+    [
+     "expense",
+     4.541,
+     4.953
+    ],
+    [
+     "it.",
+     4.953,
+     5.234
+    ],
+    [
+     "Over",
+     5.596,
+     5.882
+    ],
+    [
+     "three",
+     5.882,
+     6.216
+    ],
+    [
+     "hundred,",
+     6.216,
+     6.647
+    ],
+    [
+     "it",
+     6.741,
+     6.932
+    ],
+    [
+     "is",
+     6.932,
+     7.123
+    ],
+    [
+     "an",
+     7.123,
+     7.314
+    ],
+    [
+     "asset.",
+     7.314,
+     7.725
+    ],
+    [
+     "The",
+     8.315,
+     8.549
+    ],
+    [
+     "desk",
+     8.549,
+     8.83
+    ],
+    [
+     "and",
+     8.83,
+     9.065
+    ],
+    [
+     "chair:",
+     9.065,
+     9.468
+    ],
+    [
+     "an",
+     9.557,
+     9.744
+    ],
+    [
+     "expense.",
+     9.744,
+     10.224
+    ],
+    [
+     "Each",
+     10.63,
+     10.916
+    ],
+    [
+     "phone,",
+     10.916,
+     11.269
+    ],
+    [
+     "four",
+     11.346,
+     11.633
+    ],
+    [
+     "hundred",
+     11.633,
+     12.063
+    ],
+    [
+     "dollars:",
+     12.063,
+     12.552
+    ],
+    [
+     "an",
+     12.66,
+     12.851
+    ],
+    [
+     "asset.",
+     12.851,
+     13.262
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 15.352,
+   "t1": 39.306,
+   "pieces": [
+    {
+     "text": "Rule two is the standard, A A S B one sixteen.",
+     "disp": "Rule two is the standard, AASB 116.",
+     "t0": 15.352,
+     "t1": 18.715
+    },
+    {
+     "text": "Paragraph six: it is used for more than one period.",
+     "disp": "Paragraph six: it is used for more than one period.",
+     "t0": 19.215,
+     "t1": 22.513
+    },
+    {
+     "text": "Paragraph seven: if the benefit is probable and the cost is known, it is an asset.",
+     "disp": "Paragraph seven: if the benefit is probable and the cost is known, it is an asset.",
+     "t0": 22.913,
+     "t1": 28.254
+    },
+    {
+     "text": "Paragraph nine: for small items, use judgement. That is where our three hundred dollar rule fits.",
+     "disp": "Paragraph nine: for small items, use judgement. That is where our $300 rule fits.",
+     "t0": 28.654,
+     "t1": 35.309
+    },
+    {
+     "text": "Paragraph fifty: spread the cost over its useful life.",
+     "disp": "Paragraph fifty: spread the cost over its useful life.",
+     "t0": 35.709,
+     "t1": 39.306
+    }
+   ],
+   "words": [
+    [
+     "Rule",
+     15.352,
+     15.681
+    ],
+    [
+     "two",
+     15.681,
+     15.954
+    ],
+    [
+     "is",
+     15.954,
+     16.173
+    ],
+    [
+     "the",
+     16.173,
+     16.446
+    ],
+    [
+     "standard,",
+     16.446,
+     16.984
+    ],
+    [
+     "A",
+     17.102,
+     17.266
+    ],
+    [
+     "A",
+     17.266,
+     17.43
+    ],
+    [
+     "S",
+     17.43,
+     17.594
+    ],
+    [
+     "B",
+     17.594,
+     17.758
+    ],
+    [
+     "one",
+     17.758,
+     18.032
+    ],
+    [
+     "sixteen.",
+     18.032,
+     18.592
+    ],
+    [
+     "Paragraph",
+     19.215,
+     19.757
+    ],
+    [
+     "six:",
+     19.757,
+     20.1
+    ],
+    [
+     "it",
+     20.175,
+     20.372
+    ],
+    [
+     "is",
+     20.372,
+     20.569
+    ],
+    [
+     "used",
+     20.569,
+     20.864
+    ],
+    [
+     "for",
+     20.864,
+     21.11
+    ],
+    [
+     "more",
+     21.11,
+     21.406
+    ],
+    [
+     "than",
+     21.406,
+     21.701
+    ],
+    [
+     "one",
+     21.701,
+     21.947
+    ],
+    [
+     "period.",
+     21.947,
+     22.412
+    ],
+    [
+     "Paragraph",
+     22.913,
+     23.473
+    ],
+    [
+     "seven:",
+     23.473,
+     23.911
+    ],
+    [
+     "if",
+     24.007,
+     24.211
+    ],
+    [
+     "the",
+     24.211,
+     24.465
+    ],
+    [
+     "benefit",
+     24.465,
+     24.923
+    ],
+    [
+     "is",
+     24.923,
+     25.126
+    ],
+    [
+     "probable",
+     25.126,
+     25.635
+    ],
+    [
+     "and",
+     25.635,
+     25.889
+    ],
+    [
+     "the",
+     25.889,
+     26.143
+    ],
+    [
+     "cost",
+     26.143,
+     26.449
+    ],
+    [
+     "is",
+     26.449,
+     26.652
+    ],
+    [
+     "known,",
+     26.652,
+     27.028
+    ],
+    [
+     "it",
+     27.11,
+     27.313
+    ],
+    [
+     "is",
+     27.313,
+     27.517
+    ],
+    [
+     "an",
+     27.517,
+     27.72
+    ],
+    [
+     "asset.",
+     27.72,
+     28.158
+    ],
+    [
+     "Paragraph",
+     28.654,
+     29.252
+    ],
+    [
+     "nine:",
+     29.252,
+     29.675
+    ],
+    [
+     "for",
+     29.768,
+     30.04
+    ],
+    [
+     "small",
+     30.04,
+     30.42
+    ],
+    [
+     "items,",
+     30.42,
+     30.821
+    ],
+    [
+     "use",
+     30.909,
+     31.18
+    ],
+    [
+     "judgement.",
+     31.18,
+     31.826
+    ],
+    [
+     "That",
+     31.968,
+     32.294
+    ],
+    [
+     "is",
+     32.294,
+     32.511
+    ],
+    [
+     "where",
+     32.511,
+     32.892
+    ],
+    [
+     "our",
+     32.892,
+     33.163
+    ],
+    [
+     "three",
+     33.163,
+     33.544
+    ],
+    [
+     "hundred",
+     33.544,
+     34.032
+    ],
+    [
+     "dollar",
+     34.032,
+     34.467
+    ],
+    [
+     "rule",
+     34.467,
+     34.793
+    ],
+    [
+     "fits.",
+     34.793,
+     35.216
+    ],
+    [
+     "Paragraph",
+     35.709,
+     36.282
+    ],
+    [
+     "fifty:",
+     36.282,
+     36.731
+    ],
+    [
+     "spread",
+     36.83,
+     37.247
+    ],
+    [
+     "the",
+     37.247,
+     37.507
+    ],
+    [
+     "cost",
+     37.507,
+     37.82
+    ],
+    [
+     "over",
+     37.82,
+     38.133
+    ],
+    [
+     "its",
+     38.133,
+     38.393
+    ],
+    [
+     "useful",
+     38.393,
+     38.81
+    ],
+    [
+     "life.",
+     38.81,
+     39.216
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 41.306,
+   "t1": 58.587,
+   "pieces": [
+    {
+     "text": "That spreading is called depreciation.",
+     "disp": "That spreading is called depreciation.",
+     "t0": 41.306,
+     "t1": 43.51
+    },
+    {
+     "text": "The phones cost eight hundred dollars, and last three years.",
+     "disp": "The phones cost $800, and last three years.",
+     "t0": 44.01,
+     "t1": 47.423
+    },
+    {
+     "text": "Thirty six months. Thirty six tiles.",
+     "disp": "36 months. 36 tiles.",
+     "t0": 47.823,
+     "t1": 50.362
+    },
+    {
+     "text": "This month, one tile, twenty two dollars, goes into the income statement.",
+     "disp": "This month, one tile, $22, goes into the income statement.",
+     "t0": 50.862,
+     "t1": 55.453
+    },
+    {
+     "text": "The other thirty five wait on the balance sheet.",
+     "disp": "The other 35 wait on the balance sheet.",
+     "t0": 55.853,
+     "t1": 58.587
+    }
+   ],
+   "words": [
+    [
+     "That",
+     41.306,
+     41.59
+    ],
+    [
+     "spreading",
+     41.59,
+     42.112
+    ],
+    [
+     "is",
+     42.112,
+     42.301
+    ],
+    [
+     "called",
+     42.301,
+     42.681
+    ],
+    [
+     "depreciation.",
+     42.681,
+     43.361
+    ],
+    [
+     "The",
+     44.01,
+     44.239
+    ],
+    [
+     "phones",
+     44.239,
+     44.606
+    ],
+    [
+     "cost",
+     44.606,
+     44.881
+    ],
+    [
+     "eight",
+     44.881,
+     45.201
+    ],
+    [
+     "hundred",
+     45.201,
+     45.614
+    ],
+    [
+     "dollars,",
+     45.614,
+     46.027
+    ],
+    [
+     "and",
+     46.117,
+     46.346
+    ],
+    [
+     "last",
+     46.346,
+     46.621
+    ],
+    [
+     "three",
+     46.621,
+     46.942
+    ],
+    [
+     "years.",
+     46.942,
+     47.336
+    ],
+    [
+     "Thirty",
+     47.823,
+     48.246
+    ],
+    [
+     "six",
+     48.246,
+     48.511
+    ],
+    [
+     "months.",
+     48.511,
+     49.01
+    ],
+    [
+     "Thirty",
+     49.119,
+     49.542
+    ],
+    [
+     "six",
+     49.542,
+     49.807
+    ],
+    [
+     "tiles.",
+     49.807,
+     50.263
+    ],
+    [
+     "This",
+     50.862,
+     51.164
+    ],
+    [
+     "month,",
+     51.164,
+     51.534
+    ],
+    [
+     "one",
+     51.615,
+     51.866
+    ],
+    [
+     "tile,",
+     51.866,
+     52.195
+    ],
+    [
+     "twenty",
+     52.267,
+     52.669
+    ],
+    [
+     "two",
+     52.669,
+     52.919
+    ],
+    [
+     "dollars,",
+     52.919,
+     53.372
+    ],
+    [
+     "goes",
+     53.471,
+     53.772
+    ],
+    [
+     "into",
+     53.772,
+     54.073
+    ],
+    [
+     "the",
+     54.073,
+     54.324
+    ],
+    [
+     "income",
+     54.324,
+     54.725
+    ],
+    [
+     "statement.",
+     54.725,
+     55.322
+    ],
+    [
+     "The",
+     55.853,
+     56.079
+    ],
+    [
+     "other",
+     56.079,
+     56.395
+    ],
+    [
+     "thirty",
+     56.395,
+     56.757
+    ],
+    [
+     "five",
+     56.757,
+     57.028
+    ],
+    [
+     "wait",
+     57.028,
+     57.299
+    ],
+    [
+     "on",
+     57.299,
+     57.48
+    ],
+    [
+     "the",
+     57.48,
+     57.706
+    ],
+    [
+     "balance",
+     57.706,
+     58.112
+    ],
+    [
+     "sheet.",
+     58.112,
+     58.501
+    ]
+   ]
+  }
+ ],
+ "end": 61.187,
+ "speed": 0.88,
+ "scene": "p04b"
+}

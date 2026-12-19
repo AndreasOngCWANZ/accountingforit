@@ -1,0 +1,1131 @@
+{
+ "lines": [
+  {
+   "id": "n1",
+   "t0": 1.2,
+   "t1": 17.322,
+   "pieces": [
+    {
+     "text": "Here is the bank statement, next to the bills.",
+     "disp": "Here is the bank statement, next to the bills.",
+     "t0": 1.2,
+     "t1": 3.786
+    },
+    {
+     "text": "Loan interest. Rent. Wood. Electricity.",
+     "disp": "Loan interest. Rent. Wood. Electricity.",
+     "t0": 4.286,
+     "t1": 7.434
+    },
+    {
+     "text": "Wages for George and Sue.",
+     "disp": "Wages for George and Sue.",
+     "t0": 7.834,
+     "t1": 9.542
+    },
+    {
+     "text": "The desk and chair, the phones, and shipping.",
+     "disp": "The desk and chair, the phones, and shipping.",
+     "t0": 9.942,
+     "t1": 12.395
+    },
+    {
+     "text": "And one thing coming in: the three stores.",
+     "disp": "And one thing coming in: the three stores.",
+     "t0": 12.795,
+     "t1": 15.393
+    },
+    {
+     "text": "Every line matches.",
+     "disp": "Every line matches.",
+     "t0": 15.993,
+     "t1": 17.322
+    }
+   ],
+   "words": [
+    [
+     "Here",
+     1.2,
+     1.461
+    ],
+    [
+     "is",
+     1.461,
+     1.635
+    ],
+    [
+     "the",
+     1.635,
+     1.852
+    ],
+    [
+     "bank",
+     1.852,
+     2.113
+    ],
+    [
+     "statement,",
+     2.113,
+     2.576
+    ],
+    [
+     "next",
+     2.678,
+     2.939
+    ],
+    [
+     "to",
+     2.939,
+     3.112
+    ],
+    [
+     "the",
+     3.112,
+     3.33
+    ],
+    [
+     "bills.",
+     3.33,
+     3.704
+    ],
+    [
+     "Loan",
+     4.286,
+     4.63
+    ],
+    [
+     "interest.",
+     4.63,
+     5.263
+    ],
+    [
+     "Rent.",
+     5.402,
+     5.848
+    ],
+    [
+     "Wood.",
+     5.946,
+     6.392
+    ],
+    [
+     "Electricity.",
+     6.49,
+     7.264
+    ],
+    [
+     "Wages",
+     7.834,
+     8.191
+    ],
+    [
+     "for",
+     8.191,
+     8.446
+    ],
+    [
+     "George",
+     8.446,
+     8.854
+    ],
+    [
+     "and",
+     8.854,
+     9.109
+    ],
+    [
+     "Sue.",
+     9.109,
+     9.464
+    ],
+    [
+     "The",
+     9.942,
+     10.152
+    ],
+    [
+     "desk",
+     10.152,
+     10.404
+    ],
+    [
+     "and",
+     10.404,
+     10.613
+    ],
+    [
+     "chair,",
+     10.613,
+     10.923
+    ],
+    [
+     "the",
+     10.991,
+     11.2
+    ],
+    [
+     "phones,",
+     11.2,
+     11.544
+    ],
+    [
+     "and",
+     11.62,
+     11.829
+    ],
+    [
+     "shipping.",
+     11.829,
+     12.293
+    ],
+    [
+     "And",
+     12.795,
+     13.027
+    ],
+    [
+     "one",
+     13.027,
+     13.259
+    ],
+    [
+     "thing",
+     13.259,
+     13.584
+    ],
+    [
+     "coming",
+     13.584,
+     13.955
+    ],
+    [
+     "in:",
+     13.955,
+     14.241
+    ],
+    [
+     "the",
+     14.303,
+     14.535
+    ],
+    [
+     "three",
+     14.535,
+     14.86
+    ],
+    [
+     "stores.",
+     14.86,
+     15.297
+    ],
+    [
+     "Every",
+     15.993,
+     16.358
+    ],
+    [
+     "line",
+     16.358,
+     16.671
+    ],
+    [
+     "matches.",
+     16.671,
+     17.205
+    ]
+   ]
+  },
+  {
+   "id": "f1",
+   "t0": 19.322,
+   "t1": 54.903,
+   "pieces": [
+    {
+     "text": "Now June sorts the money by what it was for.",
+     "disp": "Now June sorts the money by what it was for.",
+     "t0": 19.322,
+     "t1": 21.976
+    },
+    {
+     "text": "This is a cash flow statement.",
+     "disp": "This is a cash flow statement.",
+     "t0": 22.376,
+     "t1": 24.114
+    },
+    {
+     "text": "Money in from customers: one thousand nine hundred and eighty dollars.",
+     "disp": "Money in from customers: $1,980.",
+     "t0": 24.814,
+     "t1": 29.078
+    },
+    {
+     "text": "Paid to suppliers: six hundred and ninety eight dollars fifty.",
+     "disp": "Paid to suppliers: $698.50.",
+     "t0": 29.478,
+     "t1": 33.324
+    },
+    {
+     "text": "Paid to staff: eight hundred dollars.",
+     "disp": "Paid to staff: $800.",
+     "t0": 33.624,
+     "t1": 35.922
+    },
+    {
+     "text": "Interest paid: twenty eight dollars.",
+     "disp": "Interest paid: $28.",
+     "t0": 36.222,
+     "t1": 38.45
+    },
+    {
+     "text": "Interest received on the deposit: two hundred and one dollars.",
+     "disp": "Interest received on the deposit: $201.",
+     "t0": 38.75,
+     "t1": 42.816
+    },
+    {
+     "text": "Running the business brought in six hundred and fifty four dollars fifty.",
+     "disp": "Running the business brought in $654.50.",
+     "t0": 43.416,
+     "t1": 47.712
+    },
+    {
+     "text": "Then the phones took eight hundred and eighty dollars.",
+     "disp": "Then the phones took $880.",
+     "t0": 48.312,
+     "t1": 50.981
+    },
+    {
+     "text": "Cash fell by two hundred and twenty five dollars fifty.",
+     "disp": "Cash fell by $225.50.",
+     "t0": 51.581,
+     "t1": 54.903
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     19.322,
+     19.553
+    ],
+    [
+     "June",
+     19.553,
+     19.829
+    ],
+    [
+     "sorts",
+     19.829,
+     20.153
+    ],
+    [
+     "the",
+     20.153,
+     20.383
+    ],
+    [
+     "money",
+     20.383,
+     20.707
+    ],
+    [
+     "by",
+     20.707,
+     20.891
+    ],
+    [
+     "what",
+     20.891,
+     21.168
+    ],
+    [
+     "it",
+     21.168,
+     21.353
+    ],
+    [
+     "was",
+     21.353,
+     21.584
+    ],
+    [
+     "for.",
+     21.584,
+     21.905
+    ],
+    [
+     "This",
+     22.376,
+     22.64
+    ],
+    [
+     "is",
+     22.64,
+     22.816
+    ],
+    [
+     "a",
+     22.816,
+     22.948
+    ],
+    [
+     "cash",
+     22.948,
+     23.212
+    ],
+    [
+     "flow",
+     23.212,
+     23.476
+    ],
+    [
+     "statement.",
+     23.476,
+     23.999
+    ],
+    [
+     "Money",
+     24.814,
+     25.157
+    ],
+    [
+     "in",
+     25.157,
+     25.353
+    ],
+    [
+     "from",
+     25.353,
+     25.647
+    ],
+    [
+     "customers:",
+     25.647,
+     26.23
+    ],
+    [
+     "one",
+     26.358,
+     26.603
+    ],
+    [
+     "thousand",
+     26.603,
+     27.093
+    ],
+    [
+     "nine",
+     27.093,
+     27.387
+    ],
+    [
+     "hundred",
+     27.387,
+     27.829
+    ],
+    [
+     "and",
+     27.829,
+     28.074
+    ],
+    [
+     "eighty",
+     28.074,
+     28.466
+    ],
+    [
+     "dollars.",
+     28.466,
+     28.968
+    ],
+    [
+     "Paid",
+     29.478,
+     29.774
+    ],
+    [
+     "to",
+     29.774,
+     29.972
+    ],
+    [
+     "suppliers:",
+     29.972,
+     30.558
+    ],
+    [
+     "six",
+     30.686,
+     30.933
+    ],
+    [
+     "hundred",
+     30.933,
+     31.377
+    ],
+    [
+     "and",
+     31.377,
+     31.623
+    ],
+    [
+     "ninety",
+     31.623,
+     32.018
+    ],
+    [
+     "eight",
+     32.018,
+     32.363
+    ],
+    [
+     "dollars",
+     32.363,
+     32.807
+    ],
+    [
+     "fifty.",
+     32.807,
+     33.231
+    ],
+    [
+     "Paid",
+     33.624,
+     33.906
+    ],
+    [
+     "to",
+     33.906,
+     34.093
+    ],
+    [
+     "staff:",
+     34.093,
+     34.497
+    ],
+    [
+     "eight",
+     34.586,
+     34.914
+    ],
+    [
+     "hundred",
+     34.914,
+     35.336
+    ],
+    [
+     "dollars.",
+     35.336,
+     35.817
+    ],
+    [
+     "Interest",
+     36.222,
+     36.696
+    ],
+    [
+     "paid:",
+     36.696,
+     37.065
+    ],
+    [
+     "twenty",
+     37.146,
+     37.526
+    ],
+    [
+     "eight",
+     37.526,
+     37.857
+    ],
+    [
+     "dollars.",
+     37.857,
+     38.343
+    ],
+    [
+     "Interest",
+     38.75,
+     39.271
+    ],
+    [
+     "received",
+     39.271,
+     39.793
+    ],
+    [
+     "on",
+     39.793,
+     40.001
+    ],
+    [
+     "the",
+     40.001,
+     40.262
+    ],
+    [
+     "deposit:",
+     40.262,
+     40.796
+    ],
+    [
+     "two",
+     40.913,
+     41.174
+    ],
+    [
+     "hundred",
+     41.174,
+     41.643
+    ],
+    [
+     "and",
+     41.643,
+     41.904
+    ],
+    [
+     "one",
+     41.904,
+     42.165
+    ],
+    [
+     "dollars.",
+     42.165,
+     42.699
+    ],
+    [
+     "Running",
+     43.416,
+     43.853
+    ],
+    [
+     "the",
+     43.853,
+     44.096
+    ],
+    [
+     "business",
+     44.096,
+     44.581
+    ],
+    [
+     "brought",
+     44.581,
+     45.018
+    ],
+    [
+     "in",
+     45.018,
+     45.212
+    ],
+    [
+     "six",
+     45.212,
+     45.455
+    ],
+    [
+     "hundred",
+     45.455,
+     45.892
+    ],
+    [
+     "and",
+     45.892,
+     46.134
+    ],
+    [
+     "fifty",
+     46.134,
+     46.474
+    ],
+    [
+     "four",
+     46.474,
+     46.765
+    ],
+    [
+     "dollars",
+     46.765,
+     47.202
+    ],
+    [
+     "fifty.",
+     47.202,
+     47.62
+    ],
+    [
+     "Then",
+     48.312,
+     48.552
+    ],
+    [
+     "the",
+     48.552,
+     48.753
+    ],
+    [
+     "phones",
+     48.753,
+     49.074
+    ],
+    [
+     "took",
+     49.074,
+     49.315
+    ],
+    [
+     "eight",
+     49.315,
+     49.596
+    ],
+    [
+     "hundred",
+     49.596,
+     49.957
+    ],
+    [
+     "and",
+     49.957,
+     50.158
+    ],
+    [
+     "eighty",
+     50.158,
+     50.479
+    ],
+    [
+     "dollars.",
+     50.479,
+     50.89
+    ],
+    [
+     "Cash",
+     51.581,
+     51.872
+    ],
+    [
+     "fell",
+     51.872,
+     52.163
+    ],
+    [
+     "by",
+     52.163,
+     52.357
+    ],
+    [
+     "two",
+     52.357,
+     52.599
+    ],
+    [
+     "hundred",
+     52.599,
+     53.035
+    ],
+    [
+     "and",
+     53.035,
+     53.278
+    ],
+    [
+     "twenty",
+     53.278,
+     53.666
+    ],
+    [
+     "five",
+     53.666,
+     53.957
+    ],
+    [
+     "dollars",
+     53.957,
+     54.393
+    ],
+    [
+     "fifty.",
+     54.393,
+     54.811
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "t0": 56.903,
+   "t1": 72.897,
+   "pieces": [
+    {
+     "text": "But look. Where is the super?",
+     "disp": "But look. Where is the super?",
+     "t0": 56.903,
+     "t1": 58.543
+    },
+    {
+     "text": "It is an expense in August: one hundred and seven dollars.",
+     "disp": "It is an expense in August: $107.",
+     "t0": 59.043,
+     "t1": 62.824
+    },
+    {
+     "text": "But no super left the bank.",
+     "disp": "But no super left the bank.",
+     "t0": 63.224,
+     "t1": 64.748
+    },
+    {
+     "text": "June still owes it: one hundred and sixty seven dollars, with July's.",
+     "disp": "June still owes it: $167, with July's.",
+     "t0": 65.348,
+     "t1": 69.838
+    },
+    {
+     "text": "If she pays it, cash falls even further.",
+     "disp": "If she pays it, cash falls even further.",
+     "t0": 70.338,
+     "t1": 72.897
+    }
+   ],
+   "words": [
+    [
+     "But",
+     56.903,
+     57.103
+    ],
+    [
+     "look.",
+     57.103,
+     57.414
+    ],
+    [
+     "Where",
+     57.483,
+     57.763
+    ],
+    [
+     "is",
+     57.763,
+     57.923
+    ],
+    [
+     "the",
+     57.923,
+     58.123
+    ],
+    [
+     "super?",
+     58.123,
+     58.467
+    ],
+    [
+     "It",
+     59.043,
+     59.244
+    ],
+    [
+     "is",
+     59.244,
+     59.446
+    ],
+    [
+     "an",
+     59.446,
+     59.648
+    ],
+    [
+     "expense",
+     59.648,
+     60.101
+    ],
+    [
+     "in",
+     60.101,
+     60.303
+    ],
+    [
+     "August:",
+     60.303,
+     60.779
+    ],
+    [
+     "one",
+     60.883,
+     61.135
+    ],
+    [
+     "hundred",
+     61.135,
+     61.589
+    ],
+    [
+     "and",
+     61.589,
+     61.841
+    ],
+    [
+     "seven",
+     61.841,
+     62.194
+    ],
+    [
+     "dollars.",
+     62.194,
+     62.711
+    ],
+    [
+     "But",
+     63.224,
+     63.433
+    ],
+    [
+     "no",
+     63.433,
+     63.6
+    ],
+    [
+     "super",
+     63.6,
+     63.892
+    ],
+    [
+     "left",
+     63.892,
+     64.143
+    ],
+    [
+     "the",
+     64.143,
+     64.352
+    ],
+    [
+     "bank.",
+     64.352,
+     64.677
+    ],
+    [
+     "June",
+     65.348,
+     65.658
+    ],
+    [
+     "still",
+     65.658,
+     66.019
+    ],
+    [
+     "owes",
+     66.019,
+     66.329
+    ],
+    [
+     "it:",
+     66.329,
+     66.646
+    ],
+    [
+     "one",
+     66.716,
+     66.974
+    ],
+    [
+     "hundred",
+     66.974,
+     67.439
+    ],
+    [
+     "and",
+     67.439,
+     67.697
+    ],
+    [
+     "sixty",
+     67.697,
+     68.058
+    ],
+    [
+     "seven",
+     68.058,
+     68.419
+    ],
+    [
+     "dollars,",
+     68.419,
+     68.885
+    ],
+    [
+     "with",
+     68.987,
+     69.297
+    ],
+    [
+     "July's.",
+     69.297,
+     69.741
+    ],
+    [
+     "If",
+     70.338,
+     70.533
+    ],
+    [
+     "she",
+     70.533,
+     70.777
+    ],
+    [
+     "pays",
+     70.777,
+     71.07
+    ],
+    [
+     "it,",
+     71.07,
+     71.309
+    ],
+    [
+     "cash",
+     71.362,
+     71.655
+    ],
+    [
+     "falls",
+     71.655,
+     71.996
+    ],
+    [
+     "even",
+     71.996,
+     72.288
+    ],
+    [
+     "further.",
+     72.288,
+     72.788
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "t0": 74.097,
+   "t1": 81.579,
+   "pieces": [
+    {
+     "text": "Profit was one hundred and ninety one. Running the business made six hundred and fifty four.",
+     "disp": "Profit was $191. Running the business made $654.50.",
+     "t0": 74.097,
+     "t1": 79.968
+    },
+    {
+     "text": "Why do they differ?",
+     "disp": "Why do they differ?",
+     "t0": 80.368,
+     "t1": 81.579
+    }
+   ],
+   "words": [
+    [
+     "Profit",
+     74.097,
+     74.509
+    ],
+    [
+     "was",
+     74.509,
+     74.767
+    ],
+    [
+     "one",
+     74.767,
+     75.024
+    ],
+    [
+     "hundred",
+     75.024,
+     75.488
+    ],
+    [
+     "and",
+     75.488,
+     75.745
+    ],
+    [
+     "ninety",
+     75.745,
+     76.157
+    ],
+    [
+     "one.",
+     76.157,
+     76.516
+    ],
+    [
+     "Running",
+     76.595,
+     77.059
+    ],
+    [
+     "the",
+     77.059,
+     77.316
+    ],
+    [
+     "business",
+     77.316,
+     77.831
+    ],
+    [
+     "made",
+     77.831,
+     78.14
+    ],
+    [
+     "six",
+     78.14,
+     78.397
+    ],
+    [
+     "hundred",
+     78.397,
+     78.861
+    ],
+    [
+     "and",
+     78.861,
+     79.118
+    ],
+    [
+     "fifty",
+     79.118,
+     79.479
+    ],
+    [
+     "four.",
+     79.479,
+     79.88
+    ],
+    [
+     "Why",
+     80.368,
+     80.597
+    ],
+    [
+     "do",
+     80.597,
+     80.779
+    ],
+    [
+     "they",
+     80.779,
+     81.054
+    ],
+    [
+     "differ?",
+     81.054,
+     81.485
+    ]
+   ]
+  }
+ ],
+ "end": 84.179,
+ "speed": 0.88,
+ "scene": "p02b"
+}
