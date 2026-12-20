@@ -2194,7 +2194,42 @@ function sceneP06c(ctx, t) {
   blockCut(ctx, t, cut);
 }
 
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a, a09a: sceneA09a, a09c: sceneA09c , p01: sceneP01, p02a: sceneP02a, p03a: sceneP03a, p04a: sceneP04a, p05a: sceneP05a, p05c: sceneP05c, p06a: sceneP06a, p06c: sceneP06c};
+// ---------------- p07a: Sue's bonus is paid
+function sceneP07a(ctx, t) {
+  const tS = ls('b1'), tSold = wt('b1', 'sold'), tFive = wt('b1', 'five'), tPut = wt('b1', 'aside'), tToday = wt('b1', 'Today'), tEnd = TL.end, cut1 = tS - 0.9;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, "Sue's bonus", 'LAST MONTH, PAID TODAY', 'SEP'); blockCut(ctx, t, cut1); return; }
+  ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.05, seg(t, cut1, tEnd)) });
+  room(ctx, t, { stool: false }); table(ctx, 560, 1500, 780);
+  const j = { ...JUNE, x: 360, dir: 1 }, su = { ...SUE, x: 1700, dir: -1 };
+  person(ctx, j, t, { face: 'happy', look: [4, 0], armF: t > tToday ? ik(j, 'F', 760, 640, 1) : REST_F, handF: 'grip' });
+  person(ctx, su, t, { face: t > tToday ? 'wow' : 'happy', look: [-4, 0], armB: SUE_B, handB: 'grip', prop: PENG });
+  resultCard(ctx, 820, 460, back(seg(t, tSold - 0.2, tSold + 0.4), 1.6), 'SALES $1,800', 'in August', { seed: 4800, rot: -0.04, fill: '#CDEBD1', w: 440, size: 58 });
+  resultCard(ctx, 1260, 460, back(seg(t, tFive - 0.2, tFive + 0.4), 1.6), 'BONUS 5%', '= $90', { seed: 4801, rot: 0.04, fill: PAL.mustardL, w: 380, size: 58 });
+  const k = back(seg(t, tPut - 0.1, tPut + 0.5), 1.4);
+  if (k > 0) { ctx.save(); ctx.translate(960, 220); ctx.scale(k, k); calendarS(ctx, 0, 0, 0.6, 'AUGUST', 31, seg(t, tPut + 0.2, tPut + 0.9)); ctx.restore(); }
+  taxBill(ctx, 1090, 640, back(seg(t, tToday - 0.2, tToday + 0.4), 1.4) * 0.5, { head: 'BONUS CARD', color: PAL.plum, lines: [['5% of sales', '$90']], total: '$90', seed: 4802, rot: 0.03, stampK: seg(t, tToday + 0.5, tToday + 1.0), stampText: 'PAY', stampCol: GREEND });
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+}
+// ---------------- p08a: the super goes to the fund
+function sceneP08a(ctx, t) {
+  const tS = ls('b1'), tEvery = wt('b1', 'Every'), tWr = wt('b1', 'written'), tTo = wt('b1', 'Today'), tEnd = TL.end, cut1 = tS - 0.9;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, 'The super', 'OWED SINCE JULY', 'SEP'); blockCut(ctx, t, cut1); return; }
+  ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.05, seg(t, cut1, tEnd)) });
+  room(ctx, t, { stool: false }); table(ctx, 520, 1500, 780);
+  const j = { ...JUNE, x: 340, dir: 1 }, g = { ...GEORGE, x: 1680, dir: -1 };
+  person(ctx, j, t, { face: t > tTo ? 'happy' : 'focus', look: [4, 0], armF: REST_F });
+  person(ctx, g, t, { face: 'happy', look: [-4, 0], armF: REST_F });
+  tag(ctx, 760, 470, back(seg(t, tEvery - 0.1, tEvery + 0.5), 1.6), 'SUPER, JULY', '$60', { w: 340, size: 50, seed: 4810, rot: -0.04, fill: PAL.blueL });
+  tag(ctx, 1130, 470, back(seg(t, tWr - 0.1, tWr + 0.5), 1.6), 'SUPER, AUGUST', '$107', { w: 400, size: 50, seed: 4811, rot: 0.04, fill: PAL.blueL });
+  const kf = back(seg(t, tTo - 0.2, tTo + 0.5), 1.5);
+  if (kf > 0) { ctx.save(); ctx.translate(1320, 250); ctx.scale(kf, kf); bankIcon(ctx, 0, 40, 0.5); text(ctx, 'SUPER FUND', 0, 80, { font: '40px Slab', fill: PAL.ink, align: 'center' }); ctx.restore();
+    const u = eio(seg(t, tTo + 0.2, tTo + 1.4)); envelope(ctx, lerp(1000, 1320, u), lerp(640, 470, u), 0.5 * (1 - 0.3 * u), -0.1, { fill: PAL.white, seal: true }); }
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+}
+
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a, a09a: sceneA09a, a09c: sceneA09c , p01: sceneP01, p02a: sceneP02a, p03a: sceneP03a, p04a: sceneP04a, p05a: sceneP05a, p05c: sceneP05c, p06a: sceneP06a, p06c: sceneP06c, p07a: sceneP07a, p08a: sceneP08a};
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);

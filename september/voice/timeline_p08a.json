@@ -1,0 +1,199 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 1.976,
+   "pieces": [
+    {
+     "text": "And the super.",
+     "disp": "And the super.",
+     "t0": 1.0,
+     "t1": 1.976
+    }
+   ],
+   "words": [
+    [
+     "And",
+     1.0,
+     1.238
+    ],
+    [
+     "the",
+     1.238,
+     1.476
+    ],
+    [
+     "super.",
+     1.476,
+     1.886
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "t0": 3.576,
+   "t1": 12.571,
+   "pieces": [
+    {
+     "text": "Every month, George and Sue earn super.",
+     "disp": "Every month, George and Sue earn super.",
+     "t0": 3.576,
+     "t1": 5.838
+    },
+    {
+     "text": "June has written it down, but never paid it.",
+     "disp": "June has written it down, but never paid it.",
+     "t0": 6.239,
+     "t1": 8.629
+    },
+    {
+     "text": "Today, she sends it to the super fund, by bank transfer.",
+     "disp": "Today, she sends it to the super fund, by bank transfer.",
+     "t0": 9.129,
+     "t1": 12.571
+    }
+   ],
+   "words": [
+    [
+     "Every",
+     3.576,
+     3.89
+    ],
+    [
+     "month,",
+     3.89,
+     4.22
+    ],
+    [
+     "George",
+     4.293,
+     4.651
+    ],
+    [
+     "and",
+     4.651,
+     4.875
+    ],
+    [
+     "Sue",
+     4.875,
+     5.099
+    ],
+    [
+     "earn",
+     5.099,
+     5.368
+    ],
+    [
+     "super.",
+     5.368,
+     5.754
+    ],
+    [
+     "June",
+     6.239,
+     6.488
+    ],
+    [
+     "has",
+     6.488,
+     6.696
+    ],
+    [
+     "written",
+     6.696,
+     7.07
+    ],
+    [
+     "it",
+     7.07,
+     7.236
+    ],
+    [
+     "down,",
+     7.236,
+     7.509
+    ],
+    [
+     "but",
+     7.569,
+     7.777
+    ],
+    [
+     "never",
+     7.777,
+     8.068
+    ],
+    [
+     "paid",
+     8.068,
+     8.317
+    ],
+    [
+     "it.",
+     8.317,
+     8.573
+    ],
+    [
+     "Today,",
+     9.129,
+     9.479
+    ],
+    [
+     "she",
+     9.556,
+     9.793
+    ],
+    [
+     "sends",
+     9.793,
+     10.126
+    ],
+    [
+     "it",
+     10.126,
+     10.316
+    ],
+    [
+     "to",
+     10.316,
+     10.506
+    ],
+    [
+     "the",
+     10.506,
+     10.743
+    ],
+    [
+     "super",
+     10.743,
+     11.075
+    ],
+    [
+     "fund,",
+     11.075,
+     11.387
+    ],
+    [
+     "by",
+     11.455,
+     11.645
+    ],
+    [
+     "bank",
+     11.645,
+     11.93
+    ],
+    [
+     "transfer.",
+     11.93,
+     12.456
+    ]
+   ]
+  }
+ ],
+ "end": 15.171,
+ "speed": 0.88,
+ "scene": "p08a"
+}
