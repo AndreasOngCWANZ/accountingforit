@@ -2229,7 +2229,102 @@ function sceneP08a(ctx, t) {
   cover(ctx, t, tEnd - 1.6);
 }
 
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a, a09a: sceneA09a, a09c: sceneA09c , p01: sceneP01, p02a: sceneP02a, p03a: sceneP03a, p04a: sceneP04a, p05a: sceneP05a, p05c: sceneP05c, p06a: sceneP06a, p06c: sceneP06c, p07a: sceneP07a, p08a: sceneP08a};
+// ---------------- p09a: George's September run (staging from a06a, September numbers)
+function sceneP09a(ctx, t) {
+  const tW = ls('w1'), tR = ls('r1'), tEnd = TL.end, cut1 = tW - 0.9;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, "George's September run", 'MAKING STOOLS', 'SEP'); blockCut(ctx, t, cut1); return; }
+  const tShelf = wt('r1', 'shelf'), cut2 = tShelf - 0.9;
+  if (t < cut2 + 0.45) {
+    const tFo = wt('w1', 'forty'), tDel = wt('w1', 'delivery'), tAll = wt('w1', 'all'), tM = ls('m1'), tN = wt('m1', 'Ninety'), tO = wt('m1', 'offcuts'), tU = wt('r1', 'used'), tL = wt('r1', 'left');
+    const run = t > tM && t < tR + 0.3;
+    ctx.save(); camT(ctx, { x: lerp(960, 980, seg(t, cut1, cut2)), y: 540, z: 1.0 });
+    room(ctx, t, { stool: false });
+    belt(ctx, t, 100, 760, 826, run, 710); belt(ctx, t, 1160, 1840, 826, run, 730);
+    // the pallet: 2 layers (40 kg) + 3 delivered (100 kg) = 5, down to 2 again (45 kg) by the end of the run
+    const add = Math.floor(3 * clamp(seg(t, tDel - 0.2, tDel + 0.9) * 1.0001));
+    const used = Math.floor(3 * eio(seg(t, tM + 0.4, tU)));
+    const layers = 2 + add - used;
+    for (let i = 0; i < layers; i++) shape(ctx, rrect(150 + (i % 2) * 10, FY - 34 * (i + 1), 260, 34, 6), { fill: i % 2 ? PAL.kraftL : PAL.kraft, line: 3.4, seed: 1081 + i, grain: 0.4 });
+    if (run) for (let i = 0; i < 3; i++) { const x = 440 + ((t - tM) * 150 + i * 110) % 320; plank(ctx, x, 824, 750 + i * 4); }
+    machine(ctx, t, run, { press: false });
+    // stools ride out; the counter ticks to 90
+    const n = Math.min(90, Math.floor(90 * eio(seg(t, tM + 0.3, tO + 0.4))));
+    if (run) for (let i = 0; i < 3; i++) { const u = ((t - tM) * 0.5 + i / 3) % 1; stool(ctx, lerp(1180, 1820, u), 822, 0.42, t, false); }
+    if (n > 0) badge(ctx, 1640, 500, 1, String(n), { r: 110, size: 72, dy: 4, sub: 'new stools', seed: 3900 });
+    if (n === 90 && t < tO + 2) sparkles(ctx, t, 1640, 500, tO, 8, 160);
+    // the offcut pile under the machine's outfeed
+    const ko = back(seg(t, tO - 0.2, tO + 0.4), 1.6);
+    if (ko > 0) { ctx.save(); ctx.translate(1240, FY); ctx.scale(ko * 1.4, ko * 1.4); shape(ctx, spline([[-70, 0], [-40, -34], [0, -46], [40, -30], [70, 0]], true, 5), { fill: PAL.kraftL, line: 3.4, seed: 3901, grain: 0.6 }); for (let i = 0; i < 5; i++) shape(ctx, rrect(-50 + i * 22, -40 + (i % 2) * 10, 26, 8, 2), { fill: PAL.kraft, line: 2, seed: 3902 + i, grain: 0.3 }); ctx.restore(); }
+    tag(ctx, 1275, 690, ko, '10 kg', 'offcuts', { w: 200, seed: 3908, rot: 0.04 });
+    const g = { ...GEORGE, x: 520, dir: 1 }, k = Math.sin(t * 5);
+    person(ctx, g, t, { face: 'happy', look: [4, 0], armF: run ? ik(g, 'F', 600 + 30 * (k > 0), 790) : REST_F, armB: { a1: 2.25, a2: -1.45 }, handB: 'grip', prop: { kind: 'hammer', hand: 'B', rot: -0.4 } });
+    const kk = (a) => back(seg(t, a - 0.1, a + 0.5), 1.6);
+    const wtag = t < tDel - 0.2 ? ['45 kg', 'left from August'] : t < tAll - 0.2 ? ['+ 100 kg', 'September delivery'] : t < tL - 0.3 ? ['145 kg', 'in all'] : ['45 kg', 'left'];
+    tag(ctx, 280, 640, kk(tFo), wtag[0], wtag[1], { w: 280, seed: 3909, rot: 0.04, fill: t > tAll - 0.2 && t < tL - 0.3 ? PAL.mustardL : PAL.white });
+    tag(ctx, 960, 150, kk(tU), '100 kg used', '90 in stools + 10 offcuts', { w: 400, seed: 3910, rot: -0.03 });
+    ctx.restore();
+  } else {
+    ctx.save(); camT(ctx, { x: lerp(1080, 1110, seg(t, cut2, tEnd)), y: 560, z: lerp(1.08, 1.12, seg(t, cut2, tEnd)) });
+    room(ctx, t, { stool: false });
+    stoolRack(ctx, 1420, FY - 10, 1, t);
+    tag(ctx, 1420, FY - 480, back(seg(t, tShelf - 0.2, tShelf + 0.4), 1.6), '170 stools', '80 August + 90 September', { w: 380, seed: 3920, rot: 0.04, fill: PAL.mustardL });
+    const g = { ...GEORGE, x: 800, dir: 1 };
+    person(ctx, g, t, { face: 'happy', look: [4, -2], armF: ik(g, 'F', 1000, 560, 1), handF: 'point' });
+    ctx.restore();
+    cover(ctx, t, tEnd - 1.6);
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2);
+}
+// ---------------- p10a: the same three orders again (staging from a07a)
+function sceneP10a(ctx, t) {
+  const tO = ls('o1'), tP = ls('p1'), tC = ls('c1'), tEnd = TL.end;
+  const cut1 = tO - 0.9, cut2 = tP - 0.8, cut3 = tC - 0.8;
+  if (t < cut1 + 0.45) titleCard(ctx, t, "Three orders, again", 'SAME STORES, SAME STOOLS', 'SEP');
+  else if (t < cut2 + 0.45) {
+    const tBack = wt('o1', 'back'), t1 = wt('o1', 'Mart'), t2 = wt('o1', 'Kay'), t3 = wt('o1', 'Man');
+    ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.04, seg(t, cut1, cut2)) });
+    room(ctx, t, { stool: false });
+    const walk = eio(seg(t, cut1 + 0.3, tBack + 0.4)), su = { ...SUE, x: lerp(2100, 1660, walk), dir: -1 }, j = { ...JUNE, x: 330, dir: 1 };
+    person(ctx, j, t, { face: t > t1 ? 'happy' : 'neutral', look: [4, 0] });
+    person(ctx, su, t, { face: 'happy', look: [-4, 0], armB: SUE_B, handB: 'grip', prop: PENG, armF: t > t1 - 0.4 ? ik(su, 'F', 1500, 600) : REST_F, handF: 'open' });
+    const kk = (a) => back(seg(t, a - 0.2, a + 0.4), 1.4);
+    orderForm(ctx, 760, 480, kk(t1), 'O MART', PAL.coral, 3960, -0.05);
+    orderForm(ctx, 1050, 470, kk(t2), 'KAY MART', PAL.blue, 3965, 0.03);
+    orderForm(ctx, 1340, 480, kk(t3), 'MAN SHOP', PAL.avocadoD, 3970, -0.02);
+    ctx.restore();
+  } else if (t < cut3 + 0.45) {
+    const tBox = wt('p1', 'box'), tV = wt('p1', 'van'), tA = wt('p1', 'away');
+    const arrive = eio(seg(t, tBox + 0.6, tV - 0.1)), leave = eio(seg(t, tA - 0.2, tA + 1.6));
+    const vx = lerp(2100, 1000, arrive) - leave * 1500, loaded = t > tV + 0.4;
+    ctx.save(); camT(ctx, { x: 980, y: 470, z: 1.06 });
+    building(ctx, t, { sign: 1 });
+    postVan(ctx, vx, FY + 4, t, (arrive > 0 && arrive < 1) || leave > 0, loaded);
+    // the pile of boxes on the footpath, shrinking as the van is loaded
+    const nb = loaded ? 0 : Math.min(12, Math.floor(12 * seg(t, tBox - 0.3, tBox + 1.4)));
+    for (let i = 0; i < nb; i++) stoolBox(ctx, 740 + (i % 4) * 100, FY - Math.floor(i / 4) * 70, 1.0, 3980 + i);
+    const j = { ...JUNE, x: 560, dir: 1 }, su = { ...SUE, x: 1180, dir: -1 };
+    if (leave <= 0.1) { person(ctx, j, t, { face: 'happy', look: [4, 0] }); }
+    if (vx > 1100 || leave > 0) person(ctx, su, t, { face: 'happy', look: [-4, 0], armB: SUE_B, handB: 'grip', prop: PENG });
+    if (leave > 0.1) person(ctx, j, t, { face: 'happy', look: [-2, 0], armF: ik(j, 'F', 700, 420), handF: 'open' });
+    tag(ctx, 1500, 180, back(seg(t, tBox - 0.1, tBox + 0.5), 1.6), '60 stools', '3 x 20, boxed', { w: 340, seed: 3995, rot: 0.03, fill: PAL.mustardL });
+    ctx.restore();
+  } else {
+    const tPay = wt('c1', 'pay'), tSix = wt('c1', 'Sixty'), tCome = wt('c1', 'comes');
+    ctx.save(); camT(ctx, { x: lerp(960, 990, seg(t, cut3, tEnd)), y: 540, z: 1.04 });
+    room(ctx, t, { stool: false });
+    const j = { ...JUNE, x: 420, dir: 1 }, su = { ...SUE, x: 1500, dir: -1 };
+    person(ctx, j, t, { face: t > tCome ? 'happy' : 'focus', look: [4, 0], armF: t > tPay - 0.4 ? ik(j, 'F', 560, 640) : REST_F, handF: 'grip' });
+    person(ctx, su, t, { face: 'happy', look: [-4, 0], armB: SUE_B, handB: 'grip', prop: PENG });
+    bankCard(ctx, 640, 600, back(seg(t, tPay - 0.4, tPay + 0.2), 1.4), -0.06, t > tCome + 0.4 ? '$38,951.60' : '$36,971.60');
+    tag(ctx, 1000, 360, back(seg(t, tSix - 0.1, tSix + 0.5), 1.6), '60 x $30', '= $1,800 + $180 GST', { w: 400, seed: 3996, rot: -0.03 });
+    badge(ctx, 1080, 640, back(seg(t, tCome + 0.3, tCome + 1.0), 1.8), '+$1,980', { r: 130, size: 56, dy: 18, seed: 3997 });
+    if (t > tCome) sparkles(ctx, t, 1080, 640, tCome + 0.3, 8, 170);
+    ctx.restore();
+    cover(ctx, t, tEnd - 1.6);
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
+}
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a, a09a: sceneA09a, a09c: sceneA09c , p01: sceneP01, p02a: sceneP02a, p03a: sceneP03a, p04a: sceneP04a, p05a: sceneP05a, p05c: sceneP05c, p06a: sceneP06a, p06c: sceneP06c, p07a: sceneP07a, p08a: sceneP08a, p09a: sceneP09a, p10a: sceneP10a};
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);

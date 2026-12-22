@@ -2,7 +2,7 @@
 # Every scene ends with a 2 second hold. Numbers are spelled the way they are heard.
 GAP = 2.0
 GAPS = {}
-SFX = {}
+SFX = {'p10a': [('kaching', 'c1', 'comes', 0.05)]}
 SCENES = {
  'p01': [
   ("o1", 2.4, [("The first of September.", .6, "1 September."),
@@ -207,5 +207,64 @@ SCENES = {
   ("n2", 1.0, [("Again, no new expense.", .4, None),
                ("The debt is paid, and the cash goes out.", .4, None),
                ("Now, the stools. George has work to do.", 0, None)]),
+ ],
+ 'p09a': [
+  ("t1", 1.0, [("Meanwhile, in the workshop.", 0, None)]),
+  ("w1", 1.7, [("George has forty five kilos of wood left from August.", .4, "George has 45 kg of wood left from August."),
+               ("Plus September's delivery, one hundred kilos.", .4, "Plus September's delivery, 100 kg."),
+               ("One hundred and forty five kilos in all.", 0, "145 kg in all.")]),
+  ("m1", 1.5, [("The machine runs all month.", .4, None),
+               ("Ninety new stools.", .5, "90 new stools."),
+               ("But this time, ten kilos end up as offcuts. In August, it was five.", 0, "But this time, 10 kg end up as offcuts. In August, it was 5.")]),
+  ("r1", 1.5, [("One hundred kilos used. Forty five kilos left on the pallet.", .5, "100 kg used. 45 kg left on the pallet."),
+               ("And the shelf now holds one hundred and seventy stools.", 0, "And the shelf now holds 170 stools.")]),
+ ],
+ 'p09b': [
+  ("q1", 1.2, [("George's production sheet.", .4, None),
+               ("Ninety kilos of wood went into ninety stools.", .4, "90 kg of wood went into 90 stools."),
+               ("Ten kilos became offcuts.", .4, "10 kg became offcuts."),
+               ("All one hundred kilos are part of the cost of the stools.", .5, "All 100 kg are part of the cost of the stools."),
+               ("Where do you think this will go?", 0, None)]),
+  ("a1", 3.45, [("Finished goods, an asset, go up: a debit.", .3, None),
+                ("Raw materials, also an asset, go down: a credit.", .4, None),
+                ("Wood became stools. No cash moved, and no expense yet.", 0, None)]),
+  ("r1", 3.0, [("So what do more offcuts do to the cost?", .5, None),
+               ("An August stool cost one dollar and six cents.", .4, "An August stool cost $1.06."),
+               ("A September stool costs one hundred dollars over ninety stools: about one dollar and eleven cents.", .4, "A September stool costs $100 over 90 stools: about $1.11."),
+               ("Raw materials are back to forty five dollars.", .3, "Raw materials are back to $45."),
+               ("Finished goods are up to one hundred and eighty four dollars.", .5, "Finished goods are up to $184."),
+               ("One hundred and seventy stools on the shelf. Can Sue sell them again?", 0, "170 stools on the shelf. Can Sue sell them again?")]),
+ ],
+ 'p10a': [
+  ("t1", 1.0, [("Sue goes selling again.", 0, None)]),
+  ("o1", 1.7, [("She is back with the same three orders.", .5, None),
+               ("O Mart, twenty stools.", .4, "O Mart, 20 stools."),
+               ("Kay Mart, twenty stools.", .4, "Kay Mart, 20 stools."),
+               ("Man Shop, twenty stools.", 0, "Man Shop, 20 stools.")]),
+  ("p1", 1.6, [("June and Sue box up sixty stools.", .4, "June and Sue box up 60 stools."),
+               ("The Postal Service van takes them away.", 0, None)]),
+  ("c1", 1.6, [("The stores pay on delivery.", .4, None),
+               ("Sixty stools at thirty dollars, plus GST.", .4, "60 stools at $30, plus GST."),
+               ("One thousand nine hundred and eighty dollars comes in.", 0, "$1,980 comes in.")]),
+ ],
+ 'p10b': [
+  ("q1", 1.2, [("Three tax invoices, the same as August.", .4, None),
+               ("Sixty stools: one thousand eight hundred dollars, plus one hundred and eighty dollars GST.", .5, "60 stools: $1,800, plus $180 GST."),
+               ("Where do you think this will go?", 0, None)]),
+  ("a1", 3.45, [("The transaction account goes up: a debit.", .3, None),
+                ("Sales, our income, goes up: a credit.", .3, None),
+                ("GST payable goes up: a credit.", .3, None),
+                ("That GST is still the tax office's money, not ours.", 0, None)]),
+  ("q2", 3.0, [("Then the Postal Service bill.", .4, None),
+               ("Sixty boxes at fifty cents: thirty dollars, plus three dollars GST.", .5, "60 boxes at 50 cents: $30, plus $3 GST."),
+               ("Where do you think this will go?", 0, None)]),
+  ("a2", 3.45, [("Shipping, an expense, goes up: a debit.", .3, None),
+                ("GST receivable goes up: a debit.", .3, None),
+                ("The transaction account goes down: a credit.", 0, None)]),
+  ("r1", 3.0, [("One hundred and ten stools are left on the shelf.", .4, "110 stools are left on the shelf."),
+               ("The bank started September with thirty eight thousand, four hundred and ninety five dollars and fifty cents.", .4, "The bank started September with $38,495.50."),
+               ("Now it holds thirty eight thousand, nine hundred and eighteen dollars and sixty cents.", .5, "Now it holds $38,918.60."),
+               ("Even after paying the bonus and the super, there is more cash than before.", .5, None),
+               ("But did September make a profit?", 0, None)]),
  ],
 }

@@ -105,3 +105,7 @@ Part 1 is LOCKED (Andreas, 2026-12-19: "lock it in"). Clip ids `p06a` (toon: "Qu
 
 ## Part 3 build (2026-12-20)
 Scenes 7 and 8 built: p07a (toon, Sue's bonus card), p07b (calculation, "Where do you think this will go?" 3 s pause, journal Dr Accrued expenses 90 / Cr Transaction 90, no new expense), p08a (toon, super fund), p08b (super owed table 60 + 60 + 36 + 11 = 167, pause, journal Dr Super payable 167 / Cr Transaction 167). Cash 37,228.60 to 37,138.60 to 36,971.60. Review cut `september-part3-720p.mp4` (1:56). Voice timing is estimated, not checked by speech-to-text.
+Part 3 is LOCKED (Andreas, 2026-12-22).
+
+## Part 4 build (2026-12-22): scenes 9 and 10, awaiting Andreas's review
+Clip ids `p09a` (toon: 45 + 100 = 145 kg, 90 stools, 10 kg offcuts, 170 on the shelf), `p09b` (pause, Dr Finished goods 100 / Cr Raw materials 100; a stool costs $1.11, August $1.06), `p10a` (toon: O Mart, Kay Mart, Man Shop, the van, $1,980 in), `p10b` (pause, Dr Transaction 1,980 / Cr Sales 1,800 / Cr GST payable 180; pause, shipping 30 + 3 GST; "September so far": 110 stools, transaction account 38,495.50 to 38,918.60, up 423.10). The toon staging is reused from August's `a06a` and `a07a`. Review cut `september-part4-720p.mp4` (3:25). Voice timing is estimated, not checked by speech-to-text.
