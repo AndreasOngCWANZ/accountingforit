@@ -184,7 +184,8 @@ The desk and chair reconcile with one line (GST). The phones do not: 880 out, 22
 | Telephones, net | | 778 | (22) | 756 |
 | **Total assets** | **110,095** | **568** | **515** | **111,178** |
 | GST payable | | 180 | 180 | 360 |
-| Accrued expenses (Sue's bonus) | | 90 | 0 | 90 |
+| Accrued expenses: Sue's August bonus | | 90 | (90) | 0 |
+| Accrued expenses: Sue's September bonus | | | 90 | 90 |
 | Super payable | 60 | 107 | (60) | 107 |
 | Bank loan | 11,000 | 0 | 0 | 11,000 |
 | **Total liabilities** | **11,060** | **377** | **120** | **11,557** |
