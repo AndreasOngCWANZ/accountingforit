@@ -154,12 +154,14 @@ function buildPage() {
     const X = x => BX(i) + x, Y = y => y;
     if (B.tiles) { const e0 = EL.length; tilesCard(X, Y, B); B._els = [e0, EL.length]; return; }
     if (B.table) { const e0 = EL.length; tableCard(X, Y, B); B._els = [e0, EL.length]; return; }
+    const e0 = EL.length;
     accountsCard(X, Y, at(B.acc_at), i > 0);
     invoiceCard(X, Y, B);
     changeMarks(X, Y, B);
     journalCard(X, Y, B);
+    B._els = [e0, EL.length];
   });
-  if (Q.recap) recapCard(Q.blocks.length);
+  if (Q.recap) { const e0 = EL.length; recapCard(Q.blocks.length); Q.recap._els = [e0, EL.length]; }
 }
 // "Pause the video" card in screen space, held through the silence before each answer
 function pauseCard(t) {
