@@ -126,12 +126,12 @@ function tableCard(X, Y, B) {   // a note table (e.g. property, plant and equipm
   B.cols.forEach((h, c) => TXT(h, X(cx[c]), Y(222), 36, { f: 'KB', align: 'right', col: INK2 }, t0 + 0.6 + c * 0.2, 0.4));
   INK_(line(X(180), Y(240), X(1640), Y(240)), { w: 2.4, amp: 0.9, passes: 1 }, t0 + 1.2, 0.3);
   B.rows.forEach((r, k) => {
-    const [lab, a, b, c, an, st] = r, y = 296 + k * RH, tt = at(an);
+    const nv = Math.max(3, B.cols.length), lab = r[0], an = r[nv + 1], st = r[nv + 2], y = 296 + k * RH, tt = at(an);
     if (st === 'h') { TXT(lab, X(180), Y(y), 32, { f: 'KB', col: INK2 }, tt, 0.4); return; }
     if (st === 'hl') MRK([[[X(190), Y(y - FS)], [X(1630), Y(y - FS)], [X(1630), Y(y + 10)], [X(190), Y(y + 10)]]], { col: YEL, w: 16 }, tt - 0.1, 0.5);
     if (st === 'b' || st === 'hl') INK_(line(X(820), Y(y - FS - 4), X(1640), Y(y - FS - 4)), { w: 2.2, amp: 0.8, passes: 1 }, tt - 0.2, 0.3);
     TXT(lab, X(210), Y(y), FS, { f: st === 'b' ? 'KB' : 'PH' }, tt, 0.4);
-    [a, b, c].slice(0, B.cols.length).forEach((v, j) => numRight(v, X(cx[j]), Y(y), FS + (st === 'b' ? 4 : 2), tt + 0.2 + j * 0.15, { d: 0.35 }));
+    r.slice(1, 1 + B.cols.length).forEach((v, j) => numRight(v, X(cx[j]), Y(y), FS + (st === 'b' ? 4 : 2), tt + 0.2 + j * 0.15, { d: 0.35 }));
   });
   if (B.last) { const tt = at(B.last[1]), y = 296 + B.rows.length * RH + 70; TXT(B.last[0], X(910), Y(y), 36, { f: 'KB', align: 'center' }, tt, 0.8); }
 }
@@ -173,7 +173,7 @@ function pauseCard(t) {
     ctx.fillStyle = rgba(PL.acc, 0.95); ctx.fill(pathOf(rrect(-w / 2, -h / 2, w, h, 14)));
     ctx.strokeStyle = INK; ctx.lineWidth = 4; ctx.stroke(pathOf(rrect(-w / 2, -h / 2, w, h, 14)));
     ctx.fillStyle = INK; ctx.fillRect(-w / 2 + 40, -24, 14, 48); ctx.fillRect(-w / 2 + 64, -24, 14, 48);
-    ctx.font = '52px KB'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(PLAIN ? 'Where will it go?' : 'Pause the video', 0, 4);
+    ctx.font = '52px KB'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(B.askText || (PLAIN ? 'Where will it go?' : 'Pause the video'), 0, 4);
     const n = Math.max(1, Math.min(3, Math.ceil(b - t - 1e-6))), fr = (b - t) - (n - 1);   // 3, 2, 1
     ctx.fillStyle = PAPER; ctx.beginPath(); ctx.arc(w / 2 - 52, 0, 34, 0, TAU); ctx.fill(); ctx.lineWidth = 4; ctx.stroke();
     ctx.strokeStyle = rgba(PL.accS, 0.9); ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(w / 2 - 52, 0, 26, -Math.PI / 2, -Math.PI / 2 + TAU * clamp(fr)); ctx.stroke();
@@ -264,7 +264,7 @@ window.TEXTS = t => {
 
 function overviewK(t) {
   const O = Q.overview; if (!O) return 0;
-  const a = le(O.from) + 1.0, b = ls(Q.recap.id) + 0.35; if (t < a || t > b) return 0;   // fade in, hold until the camera has landed on the recap underneath, then a quick cut away (no step back)
+  const a = le(O.from) + 1.0, b = O.to ? ls(O.to) - 0.45 : ls(Q.recap.id) + 0.35; if (t < a || t > b) return 0;   // fade in, hold until the camera has landed on the recap underneath, then a quick cut away (no step back)
   return clamp(Math.min((t - a) / 0.5, (b - t) / 0.2));
 }
 function overview(t, k) {

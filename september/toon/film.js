@@ -2324,7 +2324,96 @@ function sceneP10a(ctx, t) {
   }
   blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
 }
-const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a, a09a: sceneA09a, a09c: sceneA09c , p01: sceneP01, p02a: sceneP02a, p03a: sceneP03a, p04a: sceneP04a, p05a: sceneP05a, p05c: sceneP05c, p06a: sceneP06a, p06c: sceneP06c, p07a: sceneP07a, p08a: sceneP08a, p09a: sceneP09a, p10a: sceneP10a};
+// ---------------- p11a: June's worksheet, 30 September (staging from a08a)
+function sceneP11a(ctx, t) {
+  const tW = ls('w1'), tEnd = TL.end, cut1 = tW - 0.9;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, "June's worksheet", 'MONTH END, 30 SEPTEMBER', 'SEP'); blockCut(ctx, t, cut1); return; }
+  const tB = ls('b1'), tM = ls('m1'), tS = ls('s1'), tWd = wt('s1', 'forty'), tC = ls('c1'), tN = wt('c1', 'Ninety'), tE = ls('e1'), tQ = wt('e1', 'where'), tFour = wt('w1', 'four');
+  ctx.save(); camT(ctx, { x: lerp(940, 980, seg(t, cut1, tEnd)), y: 540, z: lerp(1.0, 1.04, seg(t, cut1, tEnd)) });
+  room(ctx, t, { stool: false });
+  table(ctx, 120, 820, 700);
+  const n = (t > tB) + (t > tM) + (t > tS) + (t > tC);
+  worksheet(ctx, 470, 640, back(seg(t, cut1 + 0.6, cut1 + 1.2), 1.4), n);
+  folder(ctx, 230, 650, 0.45, 'SUPPORTING DOCUMENTS');
+  const j = { ...JUNE, x: 700, dir: -1 };
+  person(ctx, j, t, { face: t > tQ ? 'focus' : 'happy', look: t > tB - 0.2 ? [5, -2] : [-4, 3], armF: t > tC - 0.2 && t < tE ? ik(j, 'F', 560, 640) : REST_F, handF: 'point' });
+  // the four things, in a 2 x 2 grid, each numbered
+  const kk = a => back(seg(t, a - 0.1, a + 0.5), 1.5);
+  const cells = [[1020, 380], [1480, 380], [1020, 720], [1480, 720]];
+  const ks = [kk(tB), kk(tM), kk(tS), kk(tC)];
+  cells.forEach(([x, y], i) => {
+    const k = ks[i]; if (k <= 0) return;
+    ctx.save(); ctx.translate(x, y); ctx.rotate([-0.03, 0.02, 0.025, -0.02][i]); ctx.scale(k, k);
+    shape(ctx, rrect(-210, -150, 420, 300, 22), { fill: i === 3 ? PAL.mustardL : PAL.white, line: 5, seed: 4160 + i, grain: 0.2 });
+    if (i === 0) { drawStatement(ctx, -110, 10, 0.3, { rot: -0.06, detail: 0 }); text(ctx, '+$201', 85, 0, { font: '64px Slab', fill: GREEND, align: 'center', maxW: 220 }); text(ctx, 'deposit interest', 85, 50, { font: '600 28px Jost', fill: PAL.ink, align: 'center', maxW: 220 }); }
+    if (i === 1) { deskPhone(ctx, -130, 20, 1.3, -0.1); text(ctx, '1 more', 60, -10, { font: '58px Slab', fill: PAL.ink, align: 'center', maxW: 260 }); text(ctx, 'month', 60, 50, { font: '58px Slab', fill: PAL.ink, align: 'center' }); text(ctx, 'machine and phones', 0, 120, { font: '600 26px Jost', fill: PAL.inkSoft, align: 'center', maxW: 380 }); }
+    if (i === 2) { stoolRack(ctx, -95, 115, 0.3, t); text(ctx, '110 stools', 95, -30, { font: '44px Slab', fill: PAL.ink, align: 'center', maxW: 210 }); if (t > tWd - 0.2) text(ctx, '45 kg wood', 95, 40, { font: '600 34px Jost', fill: PAL.ink, align: 'center', maxW: 210 }); text(ctx, "George's count", 95, 110, { font: '600 26px Jost', fill: PAL.inkSoft, align: 'center', maxW: 210 }); }
+    if (i === 3) { calcPad(ctx, -115, 10, 0.95, t > tN - 0.3 ? '90' : '1800'); text(ctx, '$90', 90, -10, { font: '72px Slab', fill: PAL.coralD, align: 'center' }); text(ctx, "Sue's bonus", 90, 50, { font: '600 30px Jost', fill: PAL.ink, align: 'center', maxW: 220 }); text(ctx, 'paid in Oct.', 90, 100, { font: '600 26px Jost', fill: PAL.inkSoft, align: 'center', maxW: 220 }); }
+    ctx.restore();
+    badge(ctx, x - 200, y - 140, k * 0.55, String(i + 1), { r: 50, size: 52, dy: 3, seed: 4150 + i });
+  });
+  if (t > tFour - 0.2 && t < tB - 0.2) tag(ctx, 1340, 560, back(seg(t, tFour - 0.2, tFour + 0.4), 1.6), '4 things', "the bills don't tell", { w: 380, size: 52, seed: 4155, rot: -0.03, fill: PAL.mustardL });
+  if (t > tQ) { const kq = back(seg(t, tQ - 0.1, tQ + 0.5), 2.2); ctx.save(); ctx.translate(1250, 520 + Math.sin(t * 3) * 8); ctx.rotate(0.12); ctx.scale(kq, kq); text(ctx, '?', 0, 60, { font: '700 220px Oleo', fill: PAL.coral, plate: PAL.ink, off: [6, 6], align: 'center' }); ctx.restore(); }
+  ctx.restore();
+  ctx.fillStyle = 'rgba(40,40,90,0.14)'; ctx.fillRect(0, 0, W, H);   // evening
+  cover(ctx, t, tEnd - 1.6);
+}
+function sepBoard(ctx, x, y, k, o) {   // centre-top at (x, y); o = { kIn, kOut, kRes }
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+  shape(ctx, rrect(-400, 0, 800, 520, 30), { fill: PAL.white, line: 6, seed: 4200, grain: 0.2 });
+  shape(ctx, rrect(-376, 22, 752, 90, 22), { fill: PAL.coral, line: 0, seed: 4201, grain: 0.3 });
+  text(ctx, 'SEPTEMBER', 0, 88, { font: '72px Slab', fill: PAL.white, align: 'center', track: 6 });
+  ink(ctx, [[0, 130], [0, 370]], 4, { seed: 4202, taper: false });
+  text(ctx, 'IN', -200, 170, { font: '600 34px Jost', fill: GREEND, align: 'center', track: 4 });
+  text(ctx, 'OUT', 200, 170, { font: '600 34px Jost', fill: PAL.coralD, align: 'center', track: 4 });
+  if (o.kIn > 0) { ctx.save(); ctx.translate(-200, 250); ctx.scale(o.kIn, o.kIn); text(ctx, '$2,001', 0, 0, { font: '64px Slab', fill: PAL.ink, align: 'center' }); text(ctx, 'sales 1,800 + interest 201', 0, 56, { font: '600 24px Jost', fill: PAL.inkSoft, align: 'center', maxW: 340 }); ctx.restore(); }
+  if (o.kOut > 0) { ctx.save(); ctx.translate(200, 250); ctx.scale(o.kOut, o.kOut); text(ctx, '$1,606', 0, 0, { font: '64px Slab', fill: PAL.ink, align: 'center' }); text(ctx, 'wood 63 + expenses 1,543', 0, 56, { font: '600 24px Jost', fill: PAL.inkSoft, align: 'center', maxW: 340 }); ctx.restore(); }
+  ink(ctx, [[-360, 386], [360, 386]], 4, { seed: 4203, taper: false });
+  if (o.kRes > 0) {
+    shape(ctx, rrect(-360, 402, 720, 96, 18), { fill: GREEN, line: 0, seed: 4204, grain: 0.3, alpha: clamp(o.kRes) });
+    ctx.save(); ctx.translate(0, 474); ctx.scale(o.kRes, o.kRes); text(ctx, 'PROFIT  $395', 0, 0, { font: '68px Slab', fill: PAL.white, align: 'center' }); ctx.restore();
+  }
+  ctx.restore();
+}
+// ---------------- p12a: did September make money? the scoreboard, then the bank
+function sceneP12a(ctx, t) {
+  const tS = ls('s1'), tIn = wt('s1', 'In'), tOut = wt('s1', 'Out'), tPr = wt('p1', 'profit'), tD = wt('p1', 'double'), tC = ls('c1'), tB = wt('c1', 'bank'), tUp = wt('c1', 'up'), tSix = wt('c1', 'six'), tEnd = TL.end, cut1 = tS - 0.9;
+  if (t < cut1 + 0.45) { titleCard(ctx, t, 'Did September make money?', 'THE SEPTEMBER RESULTS', 'SEP'); blockCut(ctx, t, cut1); return; }
+  ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.03, seg(t, cut1, tEnd)) });
+  room(ctx, t, { stool: false });
+  const mv = eio(seg(t, tC - 0.5, tC + 0.5));
+  sepBoard(ctx, lerp(960, 760, mv), lerp(120, 90, mv), lerp(1, 0.7, mv) * back(seg(t, cut1 + 0.4, cut1 + 1.0), 1.3), { kIn: back(seg(t, tIn - 0.1, tIn + 0.5), 1.5), kOut: back(seg(t, tOut - 0.1, tOut + 0.5), 1.5), kRes: back(seg(t, tPr - 0.2, tPr + 0.4), 1.5) });
+  if (t > tPr && t < tC) confetti(ctx, t, tPr + 0.1, 50);
+  const j = { ...JUNE, x: 260, dir: 1 }, su = { ...SUE, x: 1720, dir: -1 }, breath = t > tC - 0.1 && t < tUp;
+  person(ctx, j, t, { face: breath ? 'focus' : 'happy', look: [5, breath ? 1 : -3], armF: t > tD - 0.2 && t < tC ? ik(j, 'F', 420, 420, 1) : REST_F, handF: 'point' });
+  person(ctx, su, t, { face: t > tPr && t < tC ? 'wow' : 'happy', look: [-5, -2], armB: SUE_B, handB: 'grip', prop: PENG });
+  bankBal(ctx, 1080, 690, back(seg(t, tB - 0.2, tB + 0.4), 1.4) * 0.95, lerp(98896.5, 99520.6, eio(seg(t, tUp - 0.1, tUp + 1.3))), 0);
+  if (t > tUp + 0.2) { const ka = back(seg(t, tUp + 0.2, tUp + 0.7), 1.6); ctx.save(); ctx.translate(1440, 690); ctx.scale(ka, ka); arrow(ctx, [0, 90], [0, -90], { w: 12, head: 46, bend: 0, color: PAL.ink, fill: GREEN, seed: 4901 }); ctx.restore(); }
+  resultCard(ctx, 1330, 440, back(seg(t, tSix - 0.1, tSix + 0.5), 1.6), 'UP $624.10', 'in September', { seed: 4902, rot: 0.04, fill: '#CDEBD1', w: 400, size: 58 });
+  if (t > tSix) sparkles(ctx, t, 1330, 440, tSix + 0.2, 8, 180);
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+}
+// ---------------- p12c: the ending: the tax office will pay us about $876
+function sceneP12c(ctx, t) {
+  const tNot = wt('g1', 'not'), tCo = wt('g1', 'three'), tPa = wt('g2', 'one'), tW = wt('g2', 'who'), t3 = ls('g3'), tPay = wt('g3', 'pay'), tE = wt('g3', 'eight'), tO = wt('g3', 'October'), tEnd = TL.end;
+  ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.05, seg(t, 0, tEnd)) });
+  room(ctx, t, { stool: false });
+  const j = { ...JUNE, x: 330, dir: 1 }, got = t > tPay + 1.2;
+  person(ctx, j, t, { face: got ? 'happy' : t > tNot ? 'wow' : 'happy', look: [5, -2], armF: got ? ik(j, 'F', 560, 600, 1) : REST_F, handF: 'open' });
+  const kb = back(seg(t, tCo - 1.0, tCo - 0.4), 1.4);
+  if (kb > 0) { ctx.save(); ctx.translate(1560, FY - 60); ctx.scale(kb, kb); bankIcon(ctx, 0, 0, 1.25); text(ctx, 'TAX OFFICE', 0, -270, { font: '56px Slab', fill: PAL.ink, align: 'center' }); ctx.restore(); }
+  resultCard(ctx, 900, 330, back(seg(t, tCo - 0.1, tCo + 0.5), 1.6), 'COLLECTED $360', 'we owe them', { seed: 4910, rot: -0.03, w: 480, size: 54 });
+  resultCard(ctx, 900, 490, back(seg(t, tPa - 0.1, tPa + 0.5), 1.6), 'PAID $1,236', 'they owe us', { seed: 4911, rot: 0.03, fill: '#CDEBD1', w: 480, size: 54 });
+  if (t < t3) questionMark(ctx, t, 1240, 400, back(seg(t, tW - 0.1, tW + 0.5), 2.2));
+  if (t > tPay - 0.2) { const u = eio(seg(t, tPay, tPay + 1.2)); envelope(ctx, lerp(1430, 620, u), lerp(720, 640, u) - Math.sin(u * Math.PI) * 60, 0.75, -0.08, { fill: PAL.white, seal: true }); }
+  badge(ctx, 900, 730, back(seg(t, tE - 0.1, tE + 0.6), 1.8), '$876', { r: 140, size: 80, dy: 14, sub: 'coming to us', seed: 4912 });
+  if (t > tE) sparkles(ctx, t, 900, 730, tE + 0.2, 8, 190);
+  tag(ctx, 1300, 190, back(seg(t, tO - 0.4, tO + 0.2), 1.6), 'Next: October', 'how do we ask for it?', { w: 460, size: 50, seed: 4913, rot: 0.03, fill: PAL.mustardL });
+  ctx.restore();
+  cover(ctx, t, tEnd - 1.6);
+}
+const SCENES = { s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a, a09a: sceneA09a, a09c: sceneA09c , p01: sceneP01, p02a: sceneP02a, p03a: sceneP03a, p04a: sceneP04a, p05a: sceneP05a, p05c: sceneP05c, p06a: sceneP06a, p06c: sceneP06c, p07a: sceneP07a, p08a: sceneP08a, p09a: sceneP09a, p10a: sceneP10a, p11a: sceneP11a, p12a: sceneP12a, p12c: sceneP12c};
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);

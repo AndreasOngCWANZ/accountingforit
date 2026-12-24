@@ -1,0 +1,2236 @@
+{
+ "lines": [
+  {
+   "id": "q1",
+   "t0": 1.2,
+   "t1": 9.263,
+   "pieces": [
+    {
+     "text": "First, the bank statement.",
+     "disp": "First, the bank statement.",
+     "t0": 1.2,
+     "t1": 2.85
+    },
+    {
+     "text": "Two hundred and one dollars of interest, added to the deposit.",
+     "disp": "$201 of interest, added to the deposit.",
+     "t0": 3.25,
+     "t1": 7.234
+    },
+    {
+     "text": "Where do you think this will go?",
+     "disp": "Where do you think this will go?",
+     "t0": 7.734,
+     "t1": 9.263
+    }
+   ],
+   "words": [
+    [
+     "First,",
+     1.2,
+     1.553
+    ],
+    [
+     "the",
+     1.63,
+     1.87
+    ],
+    [
+     "bank",
+     1.87,
+     2.157
+    ],
+    [
+     "statement.",
+     2.157,
+     2.725
+    ],
+    [
+     "Two",
+     3.25,
+     3.507
+    ],
+    [
+     "hundred",
+     3.507,
+     3.97
+    ],
+    [
+     "and",
+     3.97,
+     4.227
+    ],
+    [
+     "one",
+     4.227,
+     4.484
+    ],
+    [
+     "dollars",
+     4.484,
+     4.946
+    ],
+    [
+     "of",
+     4.946,
+     5.152
+    ],
+    [
+     "interest,",
+     5.152,
+     5.658
+    ],
+    [
+     "added",
+     5.769,
+     6.129
+    ],
+    [
+     "to",
+     6.129,
+     6.334
+    ],
+    [
+     "the",
+     6.334,
+     6.591
+    ],
+    [
+     "deposit.",
+     6.591,
+     7.118
+    ],
+    [
+     "Where",
+     7.734,
+     7.986
+    ],
+    [
+     "do",
+     7.986,
+     8.13
+    ],
+    [
+     "you",
+     8.13,
+     8.309
+    ],
+    [
+     "think",
+     8.309,
+     8.561
+    ],
+    [
+     "this",
+     8.561,
+     8.777
+    ],
+    [
+     "will",
+     8.777,
+     8.993
+    ],
+    [
+     "go?",
+     8.993,
+     9.214
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "t0": 12.713,
+   "t1": 20.1,
+   "pieces": [
+    {
+     "text": "Debit the deposit, two hundred and one.",
+     "disp": "Debit the deposit, $201.",
+     "t0": 12.713,
+     "t1": 15.227
+    },
+    {
+     "text": "Credit interest income, two hundred and one.",
+     "disp": "Credit interest income, $201.",
+     "t0": 15.527,
+     "t1": 18.224
+    },
+    {
+     "text": "Debits equal credits.",
+     "disp": "Debits equal credits.",
+     "t0": 18.524,
+     "t1": 20.1
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     12.713,
+     13.061
+    ],
+    [
+     "the",
+     13.061,
+     13.31
+    ],
+    [
+     "deposit,",
+     13.31,
+     13.759
+    ],
+    [
+     "two",
+     13.858,
+     14.107
+    ],
+    [
+     "hundred",
+     14.107,
+     14.555
+    ],
+    [
+     "and",
+     14.555,
+     14.804
+    ],
+    [
+     "one.",
+     14.804,
+     15.151
+    ],
+    [
+     "Credit",
+     15.527,
+     15.916
+    ],
+    [
+     "interest",
+     15.916,
+     16.402
+    ],
+    [
+     "income,",
+     16.402,
+     16.8
+    ],
+    [
+     "two",
+     16.888,
+     17.131
+    ],
+    [
+     "hundred",
+     17.131,
+     17.568
+    ],
+    [
+     "and",
+     17.568,
+     17.811
+    ],
+    [
+     "one.",
+     17.811,
+     18.149
+    ],
+    [
+     "Debits",
+     18.524,
+     18.982
+    ],
+    [
+     "equal",
+     18.982,
+     19.383
+    ],
+    [
+     "credits.",
+     19.383,
+     19.971
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "t0": 24.1,
+   "t1": 49.261,
+   "pieces": [
+    {
+     "text": "Next, depreciation. The same table as August.",
+     "disp": "Next, depreciation. The same table as August.",
+     "t0": 24.1,
+     "t1": 27.506
+    },
+    {
+     "text": "Cost: ten thousand eight hundred dollars. Nothing new was bought.",
+     "disp": "Cost: $10,800. Nothing new was bought.",
+     "t0": 28.006,
+     "t1": 31.865
+    },
+    {
+     "text": "Accumulated depreciation starts at three hundred and fifty six.",
+     "disp": "Accumulated depreciation starts at $356.",
+     "t0": 32.365,
+     "t1": 36.602
+    },
+    {
+     "text": "September adds one hundred and sixty seven for the machine, and twenty two for the phones.",
+     "disp": "September adds $167 for the machine, and $22 for the phones.",
+     "t0": 37.002,
+     "t1": 42.194
+    },
+    {
+     "text": "That makes five hundred and forty five.",
+     "disp": "That makes $545.",
+     "t0": 42.594,
+     "t1": 44.774
+    },
+    {
+     "text": "What is left: ten thousand, two hundred and fifty five dollars.",
+     "disp": "What is left: $10,255.",
+     "t0": 45.274,
+     "t1": 49.261
+    }
+   ],
+   "words": [
+    [
+     "Next,",
+     24.1,
+     24.479
+    ],
+    [
+     "depreciation.",
+     24.562,
+     25.39
+    ],
+    [
+     "The",
+     25.572,
+     25.861
+    ],
+    [
+     "same",
+     25.861,
+     26.207
+    ],
+    [
+     "table",
+     26.207,
+     26.611
+    ],
+    [
+     "as",
+     26.611,
+     26.842
+    ],
+    [
+     "August.",
+     26.842,
+     27.386
+    ],
+    [
+     "Cost:",
+     28.006,
+     28.366
+    ],
+    [
+     "ten",
+     28.445,
+     28.676
+    ],
+    [
+     "thousand",
+     28.676,
+     29.138
+    ],
+    [
+     "eight",
+     29.138,
+     29.462
+    ],
+    [
+     "hundred",
+     29.462,
+     29.878
+    ],
+    [
+     "dollars.",
+     29.878,
+     30.351
+    ],
+    [
+     "Nothing",
+     30.455,
+     30.871
+    ],
+    [
+     "new",
+     30.871,
+     31.103
+    ],
+    [
+     "was",
+     31.103,
+     31.334
+    ],
+    [
+     "bought.",
+     31.334,
+     31.769
+    ],
+    [
+     "Accumulated",
+     32.365,
+     33.095
+    ],
+    [
+     "depreciation",
+     33.095,
+     33.88
+    ],
+    [
+     "starts",
+     33.88,
+     34.329
+    ],
+    [
+     "at",
+     34.329,
+     34.554
+    ],
+    [
+     "three",
+     34.554,
+     34.947
+    ],
+    [
+     "hundred",
+     34.947,
+     35.452
+    ],
+    [
+     "and",
+     35.452,
+     35.732
+    ],
+    [
+     "fifty",
+     35.732,
+     36.125
+    ],
+    [
+     "six.",
+     36.125,
+     36.516
+    ],
+    [
+     "September",
+     37.002,
+     37.519
+    ],
+    [
+     "adds",
+     37.519,
+     37.801
+    ],
+    [
+     "one",
+     37.801,
+     38.036
+    ],
+    [
+     "hundred",
+     38.036,
+     38.459
+    ],
+    [
+     "and",
+     38.459,
+     38.694
+    ],
+    [
+     "sixty",
+     38.694,
+     39.023
+    ],
+    [
+     "seven",
+     39.023,
+     39.351
+    ],
+    [
+     "for",
+     39.351,
+     39.586
+    ],
+    [
+     "the",
+     39.586,
+     39.821
+    ],
+    [
+     "machine,",
+     39.821,
+     40.245
+    ],
+    [
+     "and",
+     40.338,
+     40.573
+    ],
+    [
+     "twenty",
+     40.573,
+     40.949
+    ],
+    [
+     "two",
+     40.949,
+     41.184
+    ],
+    [
+     "for",
+     41.184,
+     41.419
+    ],
+    [
+     "the",
+     41.419,
+     41.654
+    ],
+    [
+     "phones.",
+     41.654,
+     42.097
+    ],
+    [
+     "That",
+     42.594,
+     42.858
+    ],
+    [
+     "makes",
+     42.858,
+     43.167
+    ],
+    [
+     "five",
+     43.167,
+     43.431
+    ],
+    [
+     "hundred",
+     43.431,
+     43.827
+    ],
+    [
+     "and",
+     43.827,
+     44.047
+    ],
+    [
+     "forty",
+     44.047,
+     44.355
+    ],
+    [
+     "five.",
+     44.355,
+     44.698
+    ],
+    [
+     "What",
+     45.274,
+     45.569
+    ],
+    [
+     "is",
+     45.569,
+     45.766
+    ],
+    [
+     "left:",
+     45.766,
+     46.15
+    ],
+    [
+     "ten",
+     46.234,
+     46.48
+    ],
+    [
+     "thousand,",
+     46.48,
+     46.964
+    ],
+    [
+     "two",
+     47.071,
+     47.317
+    ],
+    [
+     "hundred",
+     47.317,
+     47.76
+    ],
+    [
+     "and",
+     47.76,
+     48.006
+    ],
+    [
+     "fifty",
+     48.006,
+     48.351
+    ],
+    [
+     "five",
+     48.351,
+     48.646
+    ],
+    [
+     "dollars.",
+     48.646,
+     49.151
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "t0": 53.261,
+   "t1": 59.376,
+   "pieces": [
+    {
+     "text": "One hundred and eighty nine dollars of depreciation this month.",
+     "disp": "$189 of depreciation this month.",
+     "t0": 53.261,
+     "t1": 57.347
+    },
+    {
+     "text": "Where do you think this will go?",
+     "disp": "Where do you think this will go?",
+     "t0": 57.847,
+     "t1": 59.376
+    }
+   ],
+   "words": [
+    [
+     "One",
+     53.261,
+     53.528
+    ],
+    [
+     "hundred",
+     53.528,
+     54.009
+    ],
+    [
+     "and",
+     54.009,
+     54.276
+    ],
+    [
+     "eighty",
+     54.276,
+     54.703
+    ],
+    [
+     "nine",
+     54.703,
+     55.024
+    ],
+    [
+     "dollars",
+     55.024,
+     55.504
+    ],
+    [
+     "of",
+     55.504,
+     55.718
+    ],
+    [
+     "depreciation",
+     55.718,
+     56.466
+    ],
+    [
+     "this",
+     56.466,
+     56.786
+    ],
+    [
+     "month.",
+     56.786,
+     57.246
+    ],
+    [
+     "Where",
+     57.847,
+     58.099
+    ],
+    [
+     "do",
+     58.099,
+     58.243
+    ],
+    [
+     "you",
+     58.243,
+     58.423
+    ],
+    [
+     "think",
+     58.423,
+     58.674
+    ],
+    [
+     "this",
+     58.674,
+     58.89
+    ],
+    [
+     "will",
+     58.89,
+     59.106
+    ],
+    [
+     "go?",
+     59.106,
+     59.327
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 62.826,
+   "t1": 75.565,
+   "pieces": [
+    {
+     "text": "Debit depreciation, one hundred and eighty nine.",
+     "disp": "Debit depreciation, $189.",
+     "t0": 62.826,
+     "t1": 65.901
+    },
+    {
+     "text": "Credit accumulated depreciation: the machine, one hundred and sixty seven.",
+     "disp": "Credit accumulated depreciation: the machine, $167.",
+     "t0": 66.201,
+     "t1": 71.516
+    },
+    {
+     "text": "The phones, twenty two.",
+     "disp": "The phones, $22.",
+     "t0": 71.816,
+     "t1": 73.299
+    },
+    {
+     "text": "An expense, but no cash leaves.",
+     "disp": "An expense, but no cash leaves.",
+     "t0": 73.599,
+     "t1": 75.565
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     62.826,
+     63.187
+    ],
+    [
+     "depreciation,",
+     63.187,
+     63.865
+    ],
+    [
+     "one",
+     64.014,
+     64.273
+    ],
+    [
+     "hundred",
+     64.273,
+     64.738
+    ],
+    [
+     "and",
+     64.738,
+     64.996
+    ],
+    [
+     "eighty",
+     64.996,
+     65.41
+    ],
+    [
+     "nine.",
+     65.41,
+     65.812
+    ],
+    [
+     "Credit",
+     66.201,
+     66.668
+    ],
+    [
+     "accumulated",
+     66.668,
+     67.427
+    ],
+    [
+     "depreciation:",
+     67.427,
+     68.265
+    ],
+    [
+     "the",
+     68.449,
+     68.741
+    ],
+    [
+     "machine,",
+     68.741,
+     69.268
+    ],
+    [
+     "one",
+     69.384,
+     69.676
+    ],
+    [
+     "hundred",
+     69.676,
+     70.202
+    ],
+    [
+     "and",
+     70.202,
+     70.494
+    ],
+    [
+     "sixty",
+     70.494,
+     70.902
+    ],
+    [
+     "seven.",
+     70.902,
+     71.405
+    ],
+    [
+     "The",
+     71.816,
+     72.051
+    ],
+    [
+     "phones,",
+     72.051,
+     72.437
+    ],
+    [
+     "twenty",
+     72.522,
+     72.899
+    ],
+    [
+     "two.",
+     72.899,
+     73.227
+    ],
+    [
+     "An",
+     73.599,
+     73.788
+    ],
+    [
+     "expense,",
+     73.788,
+     74.216
+    ],
+    [
+     "but",
+     74.31,
+     74.546
+    ],
+    [
+     "no",
+     74.546,
+     74.736
+    ],
+    [
+     "cash",
+     74.736,
+     75.02
+    ],
+    [
+     "leaves.",
+     75.02,
+     75.467
+    ]
+   ]
+  },
+  {
+   "id": "k4",
+   "t0": 79.565,
+   "t1": 102.194,
+   "pieces": [
+    {
+     "text": "Now the stools. What did the sixty we sold cost?",
+     "disp": "Now the stools. What did the 60 we sold cost?",
+     "t0": 79.565,
+     "t1": 82.678
+    },
+    {
+     "text": "We started with eighty, at eighty four dollars.",
+     "disp": "We started with 80, at $84.",
+     "t0": 83.178,
+     "t1": 85.848
+    },
+    {
+     "text": "George made ninety more, for one hundred dollars.",
+     "disp": "George made 90 more, for $100.",
+     "t0": 86.248,
+     "t1": 89.12
+    },
+    {
+     "text": "One hundred and seventy to sell, at one hundred and eighty four dollars.",
+     "disp": "170 to sell, at $184.",
+     "t0": 89.52,
+     "t1": 93.844
+    },
+    {
+     "text": "One hundred and ten are still here, at one hundred and twenty one dollars.",
+     "disp": "110 are still here, at $121.",
+     "t0": 94.344,
+     "t1": 98.817
+    },
+    {
+     "text": "So the sixty we sold cost sixty three dollars.",
+     "disp": "So the 60 we sold cost $63.",
+     "t0": 99.317,
+     "t1": 102.194
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     79.565,
+     79.808
+    ],
+    [
+     "the",
+     79.808,
+     80.052
+    ],
+    [
+     "stools.",
+     80.052,
+     80.51
+    ],
+    [
+     "What",
+     80.611,
+     80.903
+    ],
+    [
+     "did",
+     80.903,
+     81.146
+    ],
+    [
+     "the",
+     81.146,
+     81.389
+    ],
+    [
+     "sixty",
+     81.389,
+     81.729
+    ],
+    [
+     "we",
+     81.729,
+     81.924
+    ],
+    [
+     "sold",
+     81.924,
+     82.216
+    ],
+    [
+     "cost?",
+     82.216,
+     82.595
+    ],
+    [
+     "We",
+     83.178,
+     83.357
+    ],
+    [
+     "started",
+     83.357,
+     83.761
+    ],
+    [
+     "with",
+     83.761,
+     84.03
+    ],
+    [
+     "eighty,",
+     84.03,
+     84.398
+    ],
+    [
+     "at",
+     84.479,
+     84.659
+    ],
+    [
+     "eighty",
+     84.659,
+     85.018
+    ],
+    [
+     "four",
+     85.018,
+     85.287
+    ],
+    [
+     "dollars.",
+     85.287,
+     85.747
+    ],
+    [
+     "George",
+     86.248,
+     86.622
+    ],
+    [
+     "made",
+     86.622,
+     86.902
+    ],
+    [
+     "ninety",
+     86.902,
+     87.275
+    ],
+    [
+     "more,",
+     87.275,
+     87.582
+    ],
+    [
+     "for",
+     87.649,
+     87.883
+    ],
+    [
+     "one",
+     87.883,
+     88.116
+    ],
+    [
+     "hundred",
+     88.116,
+     88.537
+    ],
+    [
+     "dollars.",
+     88.537,
+     89.015
+    ],
+    [
+     "One",
+     89.52,
+     89.762
+    ],
+    [
+     "hundred",
+     89.762,
+     90.197
+    ],
+    [
+     "and",
+     90.197,
+     90.438
+    ],
+    [
+     "seventy",
+     90.438,
+     90.873
+    ],
+    [
+     "to",
+     90.873,
+     91.066
+    ],
+    [
+     "sell,",
+     91.066,
+     91.383
+    ],
+    [
+     "at",
+     91.453,
+     91.646
+    ],
+    [
+     "one",
+     91.646,
+     91.887
+    ],
+    [
+     "hundred",
+     91.887,
+     92.322
+    ],
+    [
+     "and",
+     92.322,
+     92.564
+    ],
+    [
+     "eighty",
+     92.564,
+     92.95
+    ],
+    [
+     "four",
+     92.95,
+     93.24
+    ],
+    [
+     "dollars.",
+     93.24,
+     93.735
+    ],
+    [
+     "One",
+     94.344,
+     94.586
+    ],
+    [
+     "hundred",
+     94.586,
+     95.021
+    ],
+    [
+     "and",
+     95.021,
+     95.263
+    ],
+    [
+     "ten",
+     95.263,
+     95.504
+    ],
+    [
+     "are",
+     95.504,
+     95.746
+    ],
+    [
+     "still",
+     95.746,
+     96.085
+    ],
+    [
+     "here,",
+     96.085,
+     96.402
+    ],
+    [
+     "at",
+     96.472,
+     96.665
+    ],
+    [
+     "one",
+     96.665,
+     96.907
+    ],
+    [
+     "hundred",
+     96.907,
+     97.342
+    ],
+    [
+     "and",
+     97.342,
+     97.584
+    ],
+    [
+     "twenty",
+     97.584,
+     97.971
+    ],
+    [
+     "one",
+     97.971,
+     98.212
+    ],
+    [
+     "dollars.",
+     98.212,
+     98.708
+    ],
+    [
+     "So",
+     99.317,
+     99.513
+    ],
+    [
+     "the",
+     99.513,
+     99.759
+    ],
+    [
+     "sixty",
+     99.759,
+     100.104
+    ],
+    [
+     "we",
+     100.104,
+     100.3
+    ],
+    [
+     "sold",
+     100.3,
+     100.595
+    ],
+    [
+     "cost",
+     100.595,
+     100.891
+    ],
+    [
+     "sixty",
+     100.891,
+     101.235
+    ],
+    [
+     "three",
+     101.235,
+     101.579
+    ],
+    [
+     "dollars.",
+     101.579,
+     102.083
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "t0": 106.194,
+   "t1": 111.69,
+   "pieces": [
+    {
+     "text": "First made, first shipped: all sixty were August stools.",
+     "disp": "First made, first shipped: all 60 were August stools.",
+     "t0": 106.194,
+     "t1": 109.661
+    },
+    {
+     "text": "Where do you think this will go?",
+     "disp": "Where do you think this will go?",
+     "t0": 110.161,
+     "t1": 111.69
+    }
+   ],
+   "words": [
+    [
+     "First",
+     106.194,
+     106.531
+    ],
+    [
+     "made,",
+     106.531,
+     106.847
+    ],
+    [
+     "first",
+     106.916,
+     107.253
+    ],
+    [
+     "shipped:",
+     107.253,
+     107.747
+    ],
+    [
+     "all",
+     107.855,
+     108.096
+    ],
+    [
+     "sixty",
+     108.096,
+     108.433
+    ],
+    [
+     "were",
+     108.433,
+     108.722
+    ],
+    [
+     "August",
+     108.722,
+     109.107
+    ],
+    [
+     "stools.",
+     109.107,
+     109.561
+    ],
+    [
+     "Where",
+     110.161,
+     110.413
+    ],
+    [
+     "do",
+     110.413,
+     110.557
+    ],
+    [
+     "you",
+     110.557,
+     110.736
+    ],
+    [
+     "think",
+     110.736,
+     110.988
+    ],
+    [
+     "this",
+     110.988,
+     111.204
+    ],
+    [
+     "will",
+     111.204,
+     111.42
+    ],
+    [
+     "go?",
+     111.42,
+     111.641
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 115.14,
+   "t1": 124.016,
+   "pieces": [
+    {
+     "text": "Debit cost of goods sold, sixty three.",
+     "disp": "Debit cost of goods sold, $63.",
+     "t0": 115.14,
+     "t1": 117.692
+    },
+    {
+     "text": "Credit finished goods, sixty three.",
+     "disp": "Credit finished goods, $63.",
+     "t0": 117.992,
+     "t1": 120.135
+    },
+    {
+     "text": "The stools left the shelf, so now their cost is an expense.",
+     "disp": "The stools left the shelf, so now their cost is an expense.",
+     "t0": 120.435,
+     "t1": 124.016
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     115.14,
+     115.501
+    ],
+    [
+     "cost",
+     115.501,
+     115.81
+    ],
+    [
+     "of",
+     115.81,
+     116.016
+    ],
+    [
+     "goods",
+     116.016,
+     116.377
+    ],
+    [
+     "sold,",
+     116.377,
+     116.715
+    ],
+    [
+     "sixty",
+     116.79,
+     117.15
+    ],
+    [
+     "three.",
+     117.15,
+     117.594
+    ],
+    [
+     "Credit",
+     117.992,
+     118.377
+    ],
+    [
+     "finished",
+     118.377,
+     118.859
+    ],
+    [
+     "goods,",
+     118.859,
+     119.214
+    ],
+    [
+     "sixty",
+     119.292,
+     119.629
+    ],
+    [
+     "three.",
+     119.629,
+     120.044
+    ],
+    [
+     "The",
+     120.435,
+     120.672
+    ],
+    [
+     "stools",
+     120.672,
+     121.051
+    ],
+    [
+     "left",
+     121.051,
+     121.336
+    ],
+    [
+     "the",
+     121.336,
+     121.573
+    ],
+    [
+     "shelf,",
+     121.573,
+     121.923
+    ],
+    [
+     "so",
+     122.0,
+     122.19
+    ],
+    [
+     "now",
+     122.19,
+     122.427
+    ],
+    [
+     "their",
+     122.427,
+     122.759
+    ],
+    [
+     "cost",
+     122.759,
+     123.043
+    ],
+    [
+     "is",
+     123.043,
+     123.233
+    ],
+    [
+     "an",
+     123.233,
+     123.423
+    ],
+    [
+     "expense.",
+     123.423,
+     123.909
+    ]
+   ]
+  },
+  {
+   "id": "f4",
+   "t0": 128.016,
+   "t1": 149.473,
+   "pieces": [
+    {
+     "text": "Let's follow the finished goods account through the month.",
+     "disp": "Let's follow the finished goods account through the month.",
+     "t0": 128.016,
+     "t1": 130.788
+    },
+    {
+     "text": "It opened at eighty four dollars.",
+     "disp": "It opened at $84.",
+     "t0": 131.288,
+     "t1": 133.324
+    },
+    {
+     "text": "George made stools: debit finished goods, one hundred. Credit raw materials.",
+     "disp": "George made stools: debit finished goods, $100. Credit raw materials.",
+     "t0": 133.724,
+     "t1": 138.822
+    },
+    {
+     "text": "Sue sold stools: credit finished goods, sixty three. Debit cost of goods sold.",
+     "disp": "Sue sold stools: credit finished goods, $63. Debit cost of goods sold.",
+     "t0": 139.322,
+     "t1": 144.586
+    },
+    {
+     "text": "One hundred and twenty one dollars left: exactly George's count.",
+     "disp": "$121 left: exactly George's count.",
+     "t0": 145.086,
+     "t1": 149.473
+    }
+   ],
+   "words": [
+    [
+     "Let's",
+     128.016,
+     128.255
+    ],
+    [
+     "follow",
+     128.255,
+     128.574
+    ],
+    [
+     "the",
+     128.574,
+     128.773
+    ],
+    [
+     "finished",
+     128.773,
+     129.172
+    ],
+    [
+     "goods",
+     129.172,
+     129.452
+    ],
+    [
+     "account",
+     129.452,
+     129.81
+    ],
+    [
+     "through",
+     129.81,
+     130.169
+    ],
+    [
+     "the",
+     130.169,
+     130.369
+    ],
+    [
+     "month.",
+     130.369,
+     130.712
+    ],
+    [
+     "It",
+     131.288,
+     131.479
+    ],
+    [
+     "opened",
+     131.479,
+     131.863
+    ],
+    [
+     "at",
+     131.863,
+     132.054
+    ],
+    [
+     "eighty",
+     132.054,
+     132.438
+    ],
+    [
+     "four",
+     132.438,
+     132.725
+    ],
+    [
+     "dollars.",
+     132.725,
+     133.216
+    ],
+    [
+     "George",
+     133.724,
+     134.146
+    ],
+    [
+     "made",
+     134.146,
+     134.463
+    ],
+    [
+     "stools:",
+     134.463,
+     134.962
+    ],
+    [
+     "debit",
+     135.071,
+     135.441
+    ],
+    [
+     "finished",
+     135.441,
+     135.969
+    ],
+    [
+     "goods,",
+     135.969,
+     136.359
+    ],
+    [
+     "one",
+     136.445,
+     136.709
+    ],
+    [
+     "hundred.",
+     136.709,
+     137.25
+    ],
+    [
+     "Credit",
+     137.369,
+     137.792
+    ],
+    [
+     "raw",
+     137.792,
+     138.056
+    ],
+    [
+     "materials.",
+     138.056,
+     138.684
+    ],
+    [
+     "Sue",
+     139.322,
+     139.584
+    ],
+    [
+     "sold",
+     139.584,
+     139.898
+    ],
+    [
+     "stools:",
+     139.898,
+     140.392
+    ],
+    [
+     "credit",
+     140.501,
+     140.92
+    ],
+    [
+     "finished",
+     140.92,
+     141.443
+    ],
+    [
+     "goods,",
+     141.443,
+     141.83
+    ],
+    [
+     "sixty",
+     141.915,
+     142.281
+    ],
+    [
+     "three.",
+     142.281,
+     142.732
+    ],
+    [
+     "Debit",
+     142.831,
+     143.198
+    ],
+    [
+     "cost",
+     143.198,
+     143.512
+    ],
+    [
+     "of",
+     143.512,
+     143.722
+    ],
+    [
+     "goods",
+     143.722,
+     144.089
+    ],
+    [
+     "sold.",
+     144.089,
+     144.497
+    ],
+    [
+     "One",
+     145.086,
+     145.364
+    ],
+    [
+     "hundred",
+     145.364,
+     145.864
+    ],
+    [
+     "and",
+     145.864,
+     146.141
+    ],
+    [
+     "twenty",
+     146.141,
+     146.585
+    ],
+    [
+     "one",
+     146.585,
+     146.863
+    ],
+    [
+     "dollars",
+     146.863,
+     147.363
+    ],
+    [
+     "left:",
+     147.363,
+     147.795
+    ],
+    [
+     "exactly",
+     147.89,
+     148.39
+    ],
+    [
+     "George's",
+     148.39,
+     148.89
+    ],
+    [
+     "count.",
+     148.89,
+     149.368
+    ]
+   ]
+  },
+  {
+   "id": "q5",
+   "t0": 153.473,
+   "t1": 162.227,
+   "pieces": [
+    {
+     "text": "Last, Sue's bonus: ninety dollars, plus eleven of super.",
+     "disp": "Last, Sue's bonus: $90, plus $11 of super.",
+     "t0": 153.473,
+     "t1": 157.465
+    },
+    {
+     "text": "Earned in September, paid in October.",
+     "disp": "Earned in September, paid in October.",
+     "t0": 157.965,
+     "t1": 160.299
+    },
+    {
+     "text": "Where do you think this will go?",
+     "disp": "Where do you think this will go?",
+     "t0": 160.699,
+     "t1": 162.227
+    }
+   ],
+   "words": [
+    [
+     "Last,",
+     153.473,
+     153.836
+    ],
+    [
+     "Sue's",
+     153.916,
+     154.249
+    ],
+    [
+     "bonus:",
+     154.249,
+     154.726
+    ],
+    [
+     "ninety",
+     154.831,
+     155.275
+    ],
+    [
+     "dollars,",
+     155.275,
+     155.775
+    ],
+    [
+     "plus",
+     155.885,
+     156.217
+    ],
+    [
+     "eleven",
+     156.217,
+     156.661
+    ],
+    [
+     "of",
+     156.661,
+     156.883
+    ],
+    [
+     "super.",
+     156.883,
+     157.36
+    ],
+    [
+     "Earned",
+     157.965,
+     158.358
+    ],
+    [
+     "in",
+     158.358,
+     158.554
+    ],
+    [
+     "September,",
+     158.554,
+     159.078
+    ],
+    [
+     "paid",
+     159.193,
+     159.488
+    ],
+    [
+     "in",
+     159.488,
+     159.685
+    ],
+    [
+     "October.",
+     159.685,
+     160.188
+    ],
+    [
+     "Where",
+     160.699,
+     160.951
+    ],
+    [
+     "do",
+     160.951,
+     161.094
+    ],
+    [
+     "you",
+     161.094,
+     161.274
+    ],
+    [
+     "think",
+     161.274,
+     161.526
+    ],
+    [
+     "this",
+     161.526,
+     161.742
+    ],
+    [
+     "will",
+     161.742,
+     161.958
+    ],
+    [
+     "go?",
+     161.958,
+     162.179
+    ]
+   ]
+  },
+  {
+   "id": "a5",
+   "t0": 165.677,
+   "t1": 178.087,
+   "pieces": [
+    {
+     "text": "Debit sales bonus, ninety.",
+     "disp": "Debit sales bonus, $90.",
+     "t0": 165.677,
+     "t1": 167.596
+    },
+    {
+     "text": "Debit super expense, eleven.",
+     "disp": "Debit super expense, $11.",
+     "t0": 167.896,
+     "t1": 169.945
+    },
+    {
+     "text": "Credit accrued expenses, ninety.",
+     "disp": "Credit accrued expenses, $90.",
+     "t0": 170.245,
+     "t1": 172.598
+    },
+    {
+     "text": "Credit super payable, eleven.",
+     "disp": "Credit super payable, $11.",
+     "t0": 172.898,
+     "t1": 174.923
+    },
+    {
+     "text": "September's expense. October's cash.",
+     "disp": "September's expense. October's cash.",
+     "t0": 175.323,
+     "t1": 178.087
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     165.677,
+     166.067
+    ],
+    [
+     "sales",
+     166.067,
+     166.456
+    ],
+    [
+     "bonus,",
+     166.456,
+     166.867
+    ],
+    [
+     "ninety.",
+     166.957,
+     167.481
+    ],
+    [
+     "Debit",
+     167.896,
+     168.289
+    ],
+    [
+     "super",
+     168.289,
+     168.682
+    ],
+    [
+     "expense,",
+     168.682,
+     169.188
+    ],
+    [
+     "eleven.",
+     169.3,
+     169.829
+    ],
+    [
+     "Credit",
+     170.245,
+     170.71
+    ],
+    [
+     "accrued",
+     170.71,
+     171.232
+    ],
+    [
+     "expenses,",
+     171.232,
+     171.804
+    ],
+    [
+     "ninety.",
+     171.93,
+     172.477
+    ],
+    [
+     "Credit",
+     172.898,
+     173.33
+    ],
+    [
+     "super",
+     173.33,
+     173.708
+    ],
+    [
+     "payable,",
+     173.708,
+     174.195
+    ],
+    [
+     "eleven.",
+     174.302,
+     174.812
+    ],
+    [
+     "September's",
+     175.323,
+     176.077
+    ],
+    [
+     "expense.",
+     176.077,
+     176.721
+    ],
+    [
+     "October's",
+     176.862,
+     177.491
+    ],
+    [
+     "cash.",
+     177.491,
+     177.98
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 182.087,
+   "t1": 195.106,
+   "pieces": [
+    {
+     "text": "And the trial balance? Twenty nine accounts.",
+     "disp": "And the trial balance? 29 accounts.",
+     "t0": 182.087,
+     "t1": 184.656
+    },
+    {
+     "text": "One hundred and sixteen thousand, three hundred and four dollars of debits.",
+     "disp": "$116,304 of debits.",
+     "t0": 185.056,
+     "t1": 189.662
+    },
+    {
+     "text": "And the same in credits.",
+     "disp": "And the same in credits.",
+     "t0": 189.962,
+     "t1": 191.391
+    },
+    {
+     "text": "The books balance. So, did September make a profit?",
+     "disp": "The books balance. So, did September make a profit?",
+     "t0": 191.891,
+     "t1": 195.106
+    }
+   ],
+   "words": [
+    [
+     "And",
+     182.087,
+     182.313
+    ],
+    [
+     "the",
+     182.313,
+     182.538
+    ],
+    [
+     "trial",
+     182.538,
+     182.854
+    ],
+    [
+     "balance?",
+     182.854,
+     183.315
+    ],
+    [
+     "Twenty",
+     183.417,
+     183.777
+    ],
+    [
+     "nine",
+     183.777,
+     184.048
+    ],
+    [
+     "accounts.",
+     184.048,
+     184.547
+    ],
+    [
+     "One",
+     185.056,
+     185.308
+    ],
+    [
+     "hundred",
+     185.308,
+     185.761
+    ],
+    [
+     "and",
+     185.761,
+     186.012
+    ],
+    [
+     "sixteen",
+     186.012,
+     186.465
+    ],
+    [
+     "thousand,",
+     186.465,
+     186.961
+    ],
+    [
+     "three",
+     187.07,
+     187.422
+    ],
+    [
+     "hundred",
+     187.422,
+     187.875
+    ],
+    [
+     "and",
+     187.875,
+     188.127
+    ],
+    [
+     "four",
+     188.127,
+     188.429
+    ],
+    [
+     "dollars",
+     188.429,
+     188.882
+    ],
+    [
+     "of",
+     188.882,
+     189.083
+    ],
+    [
+     "debits.",
+     189.083,
+     189.558
+    ],
+    [
+     "And",
+     189.962,
+     190.182
+    ],
+    [
+     "the",
+     190.182,
+     190.402
+    ],
+    [
+     "same",
+     190.402,
+     190.666
+    ],
+    [
+     "in",
+     190.666,
+     190.841
+    ],
+    [
+     "credits.",
+     190.841,
+     191.292
+    ],
+    [
+     "The",
+     191.891,
+     192.131
+    ],
+    [
+     "books",
+     192.131,
+     192.467
+    ],
+    [
+     "balance.",
+     192.467,
+     192.959
+    ],
+    [
+     "So,",
+     193.067,
+     193.303
+    ],
+    [
+     "did",
+     193.354,
+     193.594
+    ],
+    [
+     "September",
+     193.594,
+     194.122
+    ],
+    [
+     "make",
+     194.122,
+     194.41
+    ],
+    [
+     "a",
+     194.41,
+     194.554
+    ],
+    [
+     "profit?",
+     194.554,
+     195.006
+    ]
+   ]
+  }
+ ],
+ "end": 197.706,
+ "speed": 0.88,
+ "scene": "p11b"
+}
