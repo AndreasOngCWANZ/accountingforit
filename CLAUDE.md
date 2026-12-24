@@ -16,6 +16,7 @@ Keep user and project details out of any outside request. Confirm before anythin
 | `neon-opening/` | **"Made with Claude" neon credit card** (9.5 s), `neon-opening-audio.mp4`, kept in git. Approved sound is v3 (`HUM=blink`). |
 | `closing-toon/` | **Channel closing** (toon June clicking subscribe, bell, like, share; af_heart voice): `closing-audio.mp4`, kept in git. |
 | `episode-1-assembly/` | `assemble.sh` for Day One and `credits_card.py` (the credits card for every episode). |
+| `tools/listen.py` | Listens to a clip with Whisper and compares it with the script (`tools/LISTEN.md`). |
 | `tools/score.py` | The series background music (approved v3). |
 | `youtube/` | YouTube packages per episode (`epN-*.md`), covers (`make_cover.py`, `covers/`), and the steps in `youtube/README.md`. |
 | `bright-rovers-opening/`, `bright-rovers-closing/`, `bright-rovers-closing-v2/` | **Old** opening and closings, kept for history. Do not use: the Art Deco closing v2 was rejected. |
@@ -111,7 +112,7 @@ How to use both when scripting a month: after the numbers are locked, write a on
 
 - **Narrator: Kokoro `af_heart`** (American female, `en-us`, speed **0.88**), Andreas's choice for every episode from now on (Episodes 0, 1 and 2 were all re-voiced with it). Do not switch voices. `bm_george` and ElevenLabs "Johnny" were tried and dropped.
 - `tools/spec.py` holds the lines per scene, the end gap and the sound effects; `build_scene.py <scene> 0.88` writes `voice/<scene>.wav` and the timeline with estimated word times. Use the library's `.venv` Python.
-- **Not verified by speech-to-text** (Whisper cannot be downloaded here), so word timing is an estimate. Always say so, and ask for a listening check.
+- **Check the voice with `tools/listen.py`** (Whisper, runs in the cloud; how-to and limits in `tools/LISTEN.md`): after `build_scene.py`, before the picture is rendered. It finds missing, wrong or doubled words, dropped or quiet lines and long silences. The word times in the timeline are still estimates, and how a line sounds (tone, stress) still needs a listening check, so say so.
 - Narration style: short plain sentences for engineers, one idea per line, numbers spelled the way they are heard.
 
 ## Sound and music
@@ -151,6 +152,7 @@ Order: **opening (17 s) -> neon "made with Claude" card (9.5 s) -> the episode (
 
 **Build (per scene)**
 - [ ] Bullet script with the story skill; check it against the four hook rules (answers the last question, opens the next, any reveal true to `NUMBERS.md`); Andreas's steer; then build A and B.
+- [ ] `tools/listen.py` on every new voice; fix or explain each difference before rendering.
 - [ ] Contact sheet: overlapping or cut-off text, hands or stamps over numbers, headless characters.
 - [ ] Clips to `/mnt/project-files/<episode>/`; code only to GitHub.
 - [ ] Every 3-4 scenes: a 720p combined cut Andreas can watch on his phone.
