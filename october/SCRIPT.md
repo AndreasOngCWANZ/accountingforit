@@ -1,4 +1,4 @@
-# Episode 5, October: scene list and hook sheet (PLAN, awaiting Andreas's sign-off)
+# Episode 5, October: scene list and hook sheet (PLAN, APPROVED by Andreas 2026-12-25)
 
 Theme: **GST is money passing through. The BAS is where it gets settled.** Numbers: `october/NUMBERS.md` (lock them first). Nothing is voiced or rendered.
 The BAS gets about half the running time; everything else is a recap or a quick run (Andreas, 2026-12-25). Build rules are in `CLAUDE.md`.
@@ -58,9 +58,11 @@ Only the refund landing and Sue's car are carried past the episode.
 - Build in four parts for review: 1 = scenes 1-3, 2 = scenes 4-5, 3 = scenes 6-8, 4 = scenes 9-11.
 - November will need: the refund landing (Dr Transaction 876 / Cr BAS refund due 876) and AASB 16 paragraphs, checked from the standard before they are used.
 
-## Questions for Andreas
+## Decisions from Andreas (2026-12-25): plan approved
 
-1. Give the refund its own account, **1310 BAS refund due** (recommended), or leave the $876 inside GST receivable?
-2. Does Sue's 5% bonus include the school order? Planned: yes, $150.
-3. Columns **Jul-Sep / October / Total** instead of one column per month? Recommended: five columns are too small on a phone, and Jul-Sep is exactly the BAS quarter.
-4. Super: real employers must now pay within 7 business days of payday (since 1 July 2026). Planned: keep our one-month delay and add an on-screen note, "simplified: real super is due within days of payday". Or change to paying it in the same month from October.
+1. The refund gets its own account, **1310 BAS refund due**.
+2. Sue's 5% bonus includes the school order: $150, paid in November.
+3. The accounts show **Jul-Sep / October / Total**.
+4. Super keeps the one-month delay in October, with an on-screen note: "simplified: real super is due within days of payday". The timing is adjusted in **January**.
+
+For later months: annual leave and long service leave are not accounted for yet; they come in **December**, when June hires an accountant.

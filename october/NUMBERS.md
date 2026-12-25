@@ -1,4 +1,4 @@
-# Episode 5, October: numbers (PROPOSED, awaiting Andreas's sign-off)
+# Episode 5, October: numbers (APPROVED by Andreas 2026-12-25)
 
 Every figure is computed and checked by `october/tools/oct_numbers.py` (`python3 october/tools/oct_numbers.py`; it asserts each entry balances, the BAS agrees with the books, the trial balance and balance sheet balance, and the cash bridge holds).
 Opening balances are the **September closing** in `september/NUMBERS.md`.
@@ -9,7 +9,7 @@ Opening balances are the **September closing** in `september/NUMBERS.md`.
 |---|---|---|
 | BAS | **One** BAS for July to September, lodged early in October, **before** any October bill. Refund **$876** arrives in November | Andreas, 2026-12-24 and 25 |
 | Whole dollars | The form takes whole dollars, cents dropped (ATO rule): 1,236.40 becomes 1,236. The $0.40 stays in GST receivable and rolls into the next claim (simplification) | Proposed |
-| New account | **1310 BAS refund due**, so GST receivable starts October clean and the $876 has its own line to match in November | Proposed, question 1 |
+| New account | **1310 BAS refund due**, so GST receivable starts October clean and the $876 has its own line to match in November | Andreas, 2026-12-25 |
 | NTE Primary School | One-off, 40 stools at $30 + GST: $1,200 + $120 = **$1,320**, paid on delivery like the stores. (Private note: NTE = "Not Too Early") | Andreas; paid on delivery assumed |
 | Regular sales | O Mart, Kay Mart, Man Shop, 20 each: $1,800 + $180 = $1,980 | Andreas |
 | Production | Same as September: 90 stools from 100 kg (10 kg offcuts), $100 | Andreas |
@@ -18,7 +18,7 @@ Opening balances are the **September closing** in `september/NUMBERS.md`.
 | Bills | Wood 110, rent 220, loan interest 28, George 500, Sue 300: as September. Electricity for September's power (90 stools) $99 + $9.90 = $108.90 | Series |
 | Last month's debts | Sue's September bonus **$90** and September's super **$107**, both paid | As September |
 | Shipping | 100 x $0.50 = $50 + $5 GST = $55 | As September |
-| Sue's bonus | 5% x **3,000** (school order included) = **$150**, super $18, accrued and paid in November | Proposed, question 2 |
+| Sue's bonus | 5% x **3,000** (school order included) = **$150**, super $18, accrued and paid in November | Andreas, 2026-12-25 |
 | Deposit interest | 60,602 x 4% / 12 = 202.01, shown **$202** | Series |
 | Depreciation | 167 + 22 = **$189** | Series |
 
@@ -162,4 +162,5 @@ Profit 1,462 + depreciation 189 + less stock 10 + GST collected 300 - GST paid 4
 
 - A real BAS can also carry wages, tax withheld and income tax instalments. We show only the GST boxes.
 - Income tax on the year-to-date profit is not booked. It has not been modelled in the series and needs its own episode.
-- **Super timing:** the series pays super the month after it is earned. Since 1 July 2026 the real rule is "Payday Super": the fund must receive it within 7 business days of payday ([source](https://www.ato.gov.au/businesses-and-organisations/super-for-employers/about-payday-super)). The "real super is quarterly" note in `september/NUMBERS.md` is out of date. October keeps the series timing with a small on-screen note (question 4).
+- **Super timing:** the series pays super the month after it is earned. Since 1 July 2026 the real rule is "Payday Super": the fund must receive it within 7 business days of payday ([source](https://www.ato.gov.au/businesses-and-organisations/super-for-employers/about-payday-super)). The "real super is quarterly" note in `september/NUMBERS.md` is out of date. October keeps the series timing with a small on-screen note; the timing is **adjusted in January** (Andreas, 2026-12-25).
+- **Annual leave and long service leave** are not accounted for yet. They come in **December**, when June hires an accountant (Andreas, 2026-12-25).
