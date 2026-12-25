@@ -8,7 +8,7 @@ Opening balances are the **September closing** in `september/NUMBERS.md`.
 | Item | Value | Source |
 |---|---|---|
 | BAS | **One** BAS for July to September, lodged early in October, **before** any October bill. Refund **$876** arrives in November | Andreas, 2026-12-24 and 25 |
-| Whole dollars | The form takes whole dollars, cents dropped (ATO rule): 1,236.40 becomes 1,236. The $0.40 stays in GST receivable and rolls into the next claim (simplification) | Proposed |
+| Whole dollars | The form takes whole dollars, cents dropped (ATO rule): 1,236.40 becomes 1,236. The $0.40 stays in GST receivable and rolls into the next claim (simplification) | Plan approved 2026-12-25 |
 | New account | **1310 BAS refund due**, so GST receivable starts October clean and the $876 has its own line to match in November | Andreas, 2026-12-25 |
 | NTE Primary School | One-off, 40 stools at $30 + GST: $1,200 + $120 = **$1,320**, paid on delivery like the stores. (Private note: NTE = "Not Too Early") | Andreas; paid on delivery assumed |
 | Regular sales | O Mart, Kay Mart, Man Shop, 20 each: $1,800 + $180 = $1,980 | Andreas |
