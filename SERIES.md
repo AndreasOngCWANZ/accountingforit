@@ -69,3 +69,9 @@ Audit planning (materiality, risk, sampling) is parked for a later arc. Goal for
 - Plan in `august/NUMBERS.md` (19 entries, 29 accounts, checked by `august/tools/aug_numbers.py`) and `august/SCRIPT.md` (9 scenes, about 23.5 minutes in total, hook sheet, open questions).
 - Story: the bills are back (quiz recap, cash style) -> hiring Sue Perdeal ($300 + super + 5% bonus paid next month) -> Allen Key Office Stuff (desk and chair expensed under the $300 policy; two phones capitalised, 3 years) -> George makes 90 stools (5 kg offcuts in the cost) -> Sue's three orders (60 stools, $1,800 + GST) -> June's month-end worksheet (incl. Sue's bonus accrual) -> management accounts.
 - Proposed results: August profit 191 after Sue's bonus accrued in the worksheet, year to date (774); balance sheet 110,663 at 31 August; cash fell 225.50 despite the profit (opens September).
+
+## Episode 5: October (PLANNED 2026-12-25, awaiting Andreas's sign-off)
+- Plan in `october/NUMBERS.md` (21 entries, 30 accounts, checked by `october/tools/oct_numbers.py`) and `october/SCRIPT.md` (11 scenes, about 20 minutes in total).
+- Focus: the **BAS** for July to September (collected 360, paid 1,236, refund 876 expected in November). Everything else is a recap or quick run.
+- One-off order from NTE Primary School (40 stools). Proposed results: October profit 1,462, year to date +1,083, cash 101,503.70, balance sheet 112,647.
+- Ends with Sue asking for a company car (seed for leases and right-of-use assets in November).
