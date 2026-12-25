@@ -1,0 +1,764 @@
+{
+ "lines": [
+  {
+   "id": "q1",
+   "t0": 1.2,
+   "t1": 14.288,
+   "pieces": [
+    {
+     "text": "George's production sheet.",
+     "disp": "George's production sheet.",
+     "t0": 1.2,
+     "t1": 2.757
+    },
+    {
+     "text": "Ninety kilos of wood went into ninety stools.",
+     "disp": "90 kg of wood went into 90 stools.",
+     "t0": 3.157,
+     "t1": 6.091
+    },
+    {
+     "text": "Five kilos became offcuts.",
+     "disp": "5 kg became offcuts.",
+     "t0": 6.491,
+     "t1": 8.377
+    },
+    {
+     "text": "All ninety five kilos are part of the cost of the stools.",
+     "disp": "All 95 kg are part of the cost of the stools.",
+     "t0": 8.777,
+     "t1": 12.26
+    },
+    {
+     "text": "Where do you think this will go?",
+     "disp": "Where do you think this will go?",
+     "t0": 12.76,
+     "t1": 14.288
+    }
+   ],
+   "words": [
+    [
+     "George's",
+     1.2,
+     1.645
+    ],
+    [
+     "production",
+     1.645,
+     2.238
+    ],
+    [
+     "sheet.",
+     2.238,
+     2.664
+    ],
+    [
+     "Ninety",
+     3.157,
+     3.573
+    ],
+    [
+     "kilos",
+     3.573,
+     3.936
+    ],
+    [
+     "of",
+     3.936,
+     4.144
+    ],
+    [
+     "wood",
+     4.144,
+     4.456
+    ],
+    [
+     "went",
+     4.456,
+     4.767
+    ],
+    [
+     "into",
+     4.767,
+     5.079
+    ],
+    [
+     "ninety",
+     5.079,
+     5.494
+    ],
+    [
+     "stools.",
+     5.494,
+     5.984
+    ],
+    [
+     "Five",
+     6.491,
+     6.829
+    ],
+    [
+     "kilos",
+     6.829,
+     7.223
+    ],
+    [
+     "became",
+     7.223,
+     7.673
+    ],
+    [
+     "offcuts.",
+     7.673,
+     8.25
+    ],
+    [
+     "All",
+     8.777,
+     9.017
+    ],
+    [
+     "ninety",
+     9.017,
+     9.401
+    ],
+    [
+     "five",
+     9.401,
+     9.689
+    ],
+    [
+     "kilos",
+     9.689,
+     10.026
+    ],
+    [
+     "are",
+     10.026,
+     10.266
+    ],
+    [
+     "part",
+     10.266,
+     10.554
+    ],
+    [
+     "of",
+     10.554,
+     10.746
+    ],
+    [
+     "the",
+     10.746,
+     10.987
+    ],
+    [
+     "cost",
+     10.987,
+     11.275
+    ],
+    [
+     "of",
+     11.275,
+     11.467
+    ],
+    [
+     "the",
+     11.467,
+     11.707
+    ],
+    [
+     "stools.",
+     11.707,
+     12.16
+    ],
+    [
+     "Where",
+     12.76,
+     13.011
+    ],
+    [
+     "do",
+     13.011,
+     13.155
+    ],
+    [
+     "you",
+     13.155,
+     13.335
+    ],
+    [
+     "think",
+     13.335,
+     13.587
+    ],
+    [
+     "this",
+     13.587,
+     13.803
+    ],
+    [
+     "will",
+     13.803,
+     14.019
+    ],
+    [
+     "go?",
+     14.019,
+     14.24
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "t0": 17.738,
+   "t1": 28.237,
+   "pieces": [
+    {
+     "text": "Finished goods, an asset, go up: a debit.",
+     "disp": "Finished goods, an asset, go up: a debit.",
+     "t0": 17.738,
+     "t1": 20.216
+    },
+    {
+     "text": "Raw materials, also an asset, go down: a credit.",
+     "disp": "Raw materials, also an asset, go down: a credit.",
+     "t0": 20.516,
+     "t1": 23.914
+    },
+    {
+     "text": "Wood became stools. No cash moved, and no expense yet.",
+     "disp": "Wood became stools. No cash moved, and no expense yet.",
+     "t0": 24.314,
+     "t1": 28.237
+    }
+   ],
+   "words": [
+    [
+     "Finished",
+     17.738,
+     18.173
+    ],
+    [
+     "goods,",
+     18.173,
+     18.494
+    ],
+    [
+     "an",
+     18.564,
+     18.738
+    ],
+    [
+     "asset,",
+     18.738,
+     19.059
+    ],
+    [
+     "go",
+     19.129,
+     19.303
+    ],
+    [
+     "up:",
+     19.303,
+     19.571
+    ],
+    [
+     "a",
+     19.629,
+     19.76
+    ],
+    [
+     "debit.",
+     19.76,
+     20.134
+    ],
+    [
+     "Raw",
+     20.516,
+     20.777
+    ],
+    [
+     "materials,",
+     20.777,
+     21.335
+    ],
+    [
+     "also",
+     21.457,
+     21.771
+    ],
+    [
+     "an",
+     21.771,
+     21.98
+    ],
+    [
+     "asset,",
+     21.98,
+     22.366
+    ],
+    [
+     "go",
+     22.45,
+     22.66
+    ],
+    [
+     "down:",
+     22.66,
+     23.067
+    ],
+    [
+     "a",
+     23.156,
+     23.313
+    ],
+    [
+     "credit.",
+     23.313,
+     23.806
+    ],
+    [
+     "Wood",
+     24.314,
+     24.646
+    ],
+    [
+     "became",
+     24.646,
+     25.088
+    ],
+    [
+     "stools.",
+     25.088,
+     25.609
+    ],
+    [
+     "No",
+     25.723,
+     25.944
+    ],
+    [
+     "cash",
+     25.944,
+     26.275
+    ],
+    [
+     "moved,",
+     26.275,
+     26.683
+    ],
+    [
+     "and",
+     26.773,
+     27.049
+    ],
+    [
+     "no",
+     27.049,
+     27.27
+    ],
+    [
+     "expense",
+     27.27,
+     27.767
+    ],
+    [
+     "yet.",
+     27.767,
+     28.152
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 32.737,
+   "t1": 57.793,
+   "pieces": [
+    {
+     "text": "So what does one stool cost?",
+     "disp": "So what does one stool cost?",
+     "t0": 32.737,
+     "t1": 34.537
+    },
+    {
+     "text": "A July stool cost one dollar.",
+     "disp": "A July stool cost $1.",
+     "t0": 35.037,
+     "t1": 37.044
+    },
+    {
+     "text": "An August stool costs ninety five dollars over ninety stools: about one dollar and six cents.",
+     "disp": "An August stool costs $95 over 90 stools: about $1.06.",
+     "t0": 37.444,
+     "t1": 43.601
+    },
+    {
+     "text": "The offcuts make each stool a little dearer.",
+     "disp": "The offcuts make each stool a little dearer.",
+     "t0": 44.001,
+     "t1": 46.459
+    },
+    {
+     "text": "Raw materials are down to forty five dollars.",
+     "disp": "Raw materials are down to $45.",
+     "t0": 46.959,
+     "t1": 49.817
+    },
+    {
+     "text": "Finished goods are up to one hundred and forty five dollars.",
+     "disp": "Finished goods are up to $145.",
+     "t0": 50.117,
+     "t1": 53.518
+    },
+    {
+     "text": "One hundred and forty stools on the shelf. Can Sue sell them?",
+     "disp": "140 stools on the shelf. Can Sue sell them?",
+     "t0": 54.018,
+     "t1": 57.793
+    }
+   ],
+   "words": [
+    [
+     "So",
+     32.737,
+     32.929
+    ],
+    [
+     "what",
+     32.929,
+     33.217
+    ],
+    [
+     "does",
+     33.217,
+     33.505
+    ],
+    [
+     "one",
+     33.505,
+     33.745
+    ],
+    [
+     "stool",
+     33.745,
+     34.081
+    ],
+    [
+     "cost?",
+     34.081,
+     34.455
+    ],
+    [
+     "A",
+     35.037,
+     35.193
+    ],
+    [
+     "July",
+     35.193,
+     35.506
+    ],
+    [
+     "stool",
+     35.506,
+     35.871
+    ],
+    [
+     "cost",
+     35.871,
+     36.184
+    ],
+    [
+     "one",
+     36.184,
+     36.445
+    ],
+    [
+     "dollar.",
+     36.445,
+     36.936
+    ],
+    [
+     "An",
+     37.444,
+     37.658
+    ],
+    [
+     "August",
+     37.658,
+     38.087
+    ],
+    [
+     "stool",
+     38.087,
+     38.461
+    ],
+    [
+     "costs",
+     38.461,
+     38.836
+    ],
+    [
+     "ninety",
+     38.836,
+     39.264
+    ],
+    [
+     "five",
+     39.264,
+     39.586
+    ],
+    [
+     "dollars",
+     39.586,
+     40.068
+    ],
+    [
+     "over",
+     40.068,
+     40.389
+    ],
+    [
+     "ninety",
+     40.389,
+     40.817
+    ],
+    [
+     "stools:",
+     40.817,
+     41.322
+    ],
+    [
+     "about",
+     41.433,
+     41.807
+    ],
+    [
+     "one",
+     41.807,
+     42.075
+    ],
+    [
+     "dollar",
+     42.075,
+     42.503
+    ],
+    [
+     "and",
+     42.503,
+     42.771
+    ],
+    [
+     "six",
+     42.771,
+     43.039
+    ],
+    [
+     "cents.",
+     43.039,
+     43.5
+    ],
+    [
+     "The",
+     44.001,
+     44.222
+    ],
+    [
+     "offcuts",
+     44.222,
+     44.621
+    ],
+    [
+     "make",
+     44.621,
+     44.887
+    ],
+    [
+     "each",
+     44.887,
+     45.153
+    ],
+    [
+     "stool",
+     45.153,
+     45.463
+    ],
+    [
+     "a",
+     45.463,
+     45.595
+    ],
+    [
+     "little",
+     45.595,
+     45.95
+    ],
+    [
+     "dearer.",
+     45.95,
+     46.367
+    ],
+    [
+     "Raw",
+     46.959,
+     47.212
+    ],
+    [
+     "materials",
+     47.212,
+     47.768
+    ],
+    [
+     "are",
+     47.768,
+     48.021
+    ],
+    [
+     "down",
+     48.021,
+     48.325
+    ],
+    [
+     "to",
+     48.325,
+     48.527
+    ],
+    [
+     "forty",
+     48.527,
+     48.881
+    ],
+    [
+     "five",
+     48.881,
+     49.185
+    ],
+    [
+     "dollars.",
+     49.185,
+     49.703
+    ],
+    [
+     "Finished",
+     50.117,
+     50.574
+    ],
+    [
+     "goods",
+     50.574,
+     50.893
+    ],
+    [
+     "are",
+     50.893,
+     51.121
+    ],
+    [
+     "up",
+     51.121,
+     51.304
+    ],
+    [
+     "to",
+     51.304,
+     51.487
+    ],
+    [
+     "one",
+     51.487,
+     51.715
+    ],
+    [
+     "hundred",
+     51.715,
+     52.126
+    ],
+    [
+     "and",
+     52.126,
+     52.354
+    ],
+    [
+     "forty",
+     52.354,
+     52.673
+    ],
+    [
+     "five",
+     52.673,
+     52.947
+    ],
+    [
+     "dollars.",
+     52.947,
+     53.415
+    ],
+    [
+     "One",
+     54.018,
+     54.257
+    ],
+    [
+     "hundred",
+     54.257,
+     54.687
+    ],
+    [
+     "and",
+     54.687,
+     54.926
+    ],
+    [
+     "forty",
+     54.926,
+     55.26
+    ],
+    [
+     "stools",
+     55.26,
+     55.643
+    ],
+    [
+     "on",
+     55.643,
+     55.834
+    ],
+    [
+     "the",
+     55.834,
+     56.073
+    ],
+    [
+     "shelf.",
+     56.073,
+     56.484
+    ],
+    [
+     "Can",
+     56.574,
+     56.813
+    ],
+    [
+     "Sue",
+     56.813,
+     57.052
+    ],
+    [
+     "sell",
+     57.052,
+     57.339
+    ],
+    [
+     "them?",
+     57.339,
+     57.711
+    ]
+   ]
+  }
+ ],
+ "end": 60.393,
+ "speed": 0.88,
+ "scene": "a06b"
+}

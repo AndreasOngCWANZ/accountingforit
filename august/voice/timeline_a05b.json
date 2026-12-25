@@ -1,0 +1,1016 @@
+{
+ "lines": [
+  {
+   "id": "q1",
+   "t0": 1.2,
+   "t1": 13.537,
+   "pieces": [
+    {
+     "text": "Receipt one. A desk and a chair, two hundred and fifty dollars, plus twenty five dollars GST.",
+     "disp": "Receipt one. A desk and a chair, $250, plus $25 GST.",
+     "t0": 1.2,
+     "t1": 7.714
+    },
+    {
+     "text": "Each one costs less than three hundred dollars, our limit.",
+     "disp": "Each one costs less than $300, our limit.",
+     "t0": 8.214,
+     "t1": 11.509
+    },
+    {
+     "text": "Where do you think this will go?",
+     "disp": "Where do you think this will go?",
+     "t0": 12.009,
+     "t1": 13.537
+    }
+   ],
+   "words": [
+    [
+     "Receipt",
+     1.2,
+     1.697
+    ],
+    [
+     "one.",
+     1.697,
+     2.082
+    ],
+    [
+     "A",
+     2.166,
+     2.332
+    ],
+    [
+     "desk",
+     2.332,
+     2.663
+    ],
+    [
+     "and",
+     2.663,
+     2.939
+    ],
+    [
+     "a",
+     2.939,
+     3.104
+    ],
+    [
+     "chair,",
+     3.104,
+     3.512
+    ],
+    [
+     "two",
+     3.601,
+     3.877
+    ],
+    [
+     "hundred",
+     3.877,
+     4.374
+    ],
+    [
+     "and",
+     4.374,
+     4.65
+    ],
+    [
+     "fifty",
+     4.65,
+     5.036
+    ],
+    [
+     "dollars,",
+     5.036,
+     5.534
+    ],
+    [
+     "plus",
+     5.644,
+     5.975
+    ],
+    [
+     "twenty",
+     5.975,
+     6.416
+    ],
+    [
+     "five",
+     6.416,
+     6.748
+    ],
+    [
+     "dollars",
+     6.748,
+     7.244
+    ],
+    [
+     "GST.",
+     7.244,
+     7.629
+    ],
+    [
+     "Each",
+     8.214,
+     8.486
+    ],
+    [
+     "one",
+     8.486,
+     8.714
+    ],
+    [
+     "costs",
+     8.714,
+     9.032
+    ],
+    [
+     "less",
+     9.032,
+     9.304
+    ],
+    [
+     "than",
+     9.304,
+     9.577
+    ],
+    [
+     "three",
+     9.577,
+     9.895
+    ],
+    [
+     "hundred",
+     9.895,
+     10.304
+    ],
+    [
+     "dollars,",
+     10.304,
+     10.714
+    ],
+    [
+     "our",
+     10.804,
+     11.031
+    ],
+    [
+     "limit.",
+     11.031,
+     11.423
+    ],
+    [
+     "Where",
+     12.009,
+     12.26
+    ],
+    [
+     "do",
+     12.26,
+     12.404
+    ],
+    [
+     "you",
+     12.404,
+     12.584
+    ],
+    [
+     "think",
+     12.584,
+     12.836
+    ],
+    [
+     "this",
+     12.836,
+     13.052
+    ],
+    [
+     "will",
+     13.052,
+     13.268
+    ],
+    [
+     "go?",
+     13.268,
+     13.489
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "t0": 16.987,
+   "t1": 28.334,
+   "pieces": [
+    {
+     "text": "So they are simply expenses.",
+     "disp": "So they are simply expenses.",
+     "t0": 16.987,
+     "t1": 18.672
+    },
+    {
+     "text": "Office furniture, an expense, goes up: a debit.",
+     "disp": "Office furniture, an expense, goes up: a debit.",
+     "t0": 19.072,
+     "t1": 22.164
+    },
+    {
+     "text": "GST receivable goes up: a debit.",
+     "disp": "GST receivable goes up: a debit.",
+     "t0": 22.464,
+     "t1": 25.261
+    },
+    {
+     "text": "The transaction account goes down: a credit.",
+     "disp": "The transaction account goes down: a credit.",
+     "t0": 25.561,
+     "t1": 28.334
+    }
+   ],
+   "words": [
+    [
+     "So",
+     16.987,
+     17.172
+    ],
+    [
+     "they",
+     17.172,
+     17.449
+    ],
+    [
+     "are",
+     17.449,
+     17.68
+    ],
+    [
+     "simply",
+     17.68,
+     18.049
+    ],
+    [
+     "expenses.",
+     18.049,
+     18.56
+    ],
+    [
+     "Office",
+     19.072,
+     19.465
+    ],
+    [
+     "furniture,",
+     19.465,
+     19.988
+    ],
+    [
+     "an",
+     20.103,
+     20.299
+    ],
+    [
+     "expense,",
+     20.299,
+     20.742
+    ],
+    [
+     "goes",
+     20.839,
+     21.133
+    ],
+    [
+     "up:",
+     21.133,
+     21.435
+    ],
+    [
+     "a",
+     21.501,
+     21.649
+    ],
+    [
+     "debit.",
+     21.649,
+     22.071
+    ],
+    [
+     "GST",
+     22.464,
+     22.782
+    ],
+    [
+     "receivable",
+     22.782,
+     23.545
+    ],
+    [
+     "goes",
+     23.545,
+     23.926
+    ],
+    [
+     "up:",
+     23.926,
+     24.317
+    ],
+    [
+     "a",
+     24.403,
+     24.593
+    ],
+    [
+     "debit.",
+     24.593,
+     25.141
+    ],
+    [
+     "The",
+     25.561,
+     25.804
+    ],
+    [
+     "transaction",
+     25.804,
+     26.436
+    ],
+    [
+     "account",
+     26.436,
+     26.874
+    ],
+    [
+     "goes",
+     26.874,
+     27.166
+    ],
+    [
+     "down:",
+     27.166,
+     27.545
+    ],
+    [
+     "a",
+     27.628,
+     27.774
+    ],
+    [
+     "credit.",
+     27.774,
+     28.233
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "t0": 32.834,
+   "t1": 44.574,
+   "pieces": [
+    {
+     "text": "Receipt two. Two phones, eight hundred dollars, plus eighty dollars GST.",
+     "disp": "Receipt two. Two phones, $800, plus $80 GST.",
+     "t0": 32.834,
+     "t1": 37.813
+    },
+    {
+     "text": "Each phone costs more than three hundred dollars, and will last for years.",
+     "disp": "Each phone costs more than $300, and will last for years.",
+     "t0": 38.313,
+     "t1": 42.545
+    },
+    {
+     "text": "Where do you think this will go?",
+     "disp": "Where do you think this will go?",
+     "t0": 43.045,
+     "t1": 44.574
+    }
+   ],
+   "words": [
+    [
+     "Receipt",
+     32.834,
+     33.326
+    ],
+    [
+     "two.",
+     33.326,
+     33.708
+    ],
+    [
+     "Two",
+     33.791,
+     34.065
+    ],
+    [
+     "phones,",
+     34.065,
+     34.514
+    ],
+    [
+     "eight",
+     34.612,
+     34.995
+    ],
+    [
+     "hundred",
+     34.995,
+     35.488
+    ],
+    [
+     "dollars,",
+     35.488,
+     35.981
+    ],
+    [
+     "plus",
+     36.09,
+     36.418
+    ],
+    [
+     "eighty",
+     36.418,
+     36.856
+    ],
+    [
+     "dollars",
+     36.856,
+     37.348
+    ],
+    [
+     "GST.",
+     37.348,
+     37.729
+    ],
+    [
+     "Each",
+     38.313,
+     38.591
+    ],
+    [
+     "phone",
+     38.591,
+     38.914
+    ],
+    [
+     "costs",
+     38.914,
+     39.238
+    ],
+    [
+     "more",
+     39.238,
+     39.516
+    ],
+    [
+     "than",
+     39.516,
+     39.793
+    ],
+    [
+     "three",
+     39.793,
+     40.117
+    ],
+    [
+     "hundred",
+     40.117,
+     40.533
+    ],
+    [
+     "dollars,",
+     40.533,
+     40.95
+    ],
+    [
+     "and",
+     41.042,
+     41.273
+    ],
+    [
+     "will",
+     41.273,
+     41.551
+    ],
+    [
+     "last",
+     41.551,
+     41.828
+    ],
+    [
+     "for",
+     41.828,
+     42.059
+    ],
+    [
+     "years.",
+     42.059,
+     42.458
+    ],
+    [
+     "Where",
+     43.045,
+     43.297
+    ],
+    [
+     "do",
+     43.297,
+     43.441
+    ],
+    [
+     "you",
+     43.441,
+     43.62
+    ],
+    [
+     "think",
+     43.62,
+     43.872
+    ],
+    [
+     "this",
+     43.872,
+     44.088
+    ],
+    [
+     "will",
+     44.088,
+     44.304
+    ],
+    [
+     "go?",
+     44.304,
+     44.525
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 48.024,
+   "t1": 59.51,
+   "pieces": [
+    {
+     "text": "So the phones are an asset, like the machine.",
+     "disp": "So the phones are an asset, like the machine.",
+     "t0": 48.024,
+     "t1": 50.49
+    },
+    {
+     "text": "Telephones, an asset, go up: a debit.",
+     "disp": "Telephones, an asset, go up: a debit.",
+     "t0": 50.89,
+     "t1": 53.34
+    },
+    {
+     "text": "GST receivable goes up: a debit.",
+     "disp": "GST receivable goes up: a debit.",
+     "t0": 53.64,
+     "t1": 56.437
+    },
+    {
+     "text": "The transaction account goes down: a credit.",
+     "disp": "The transaction account goes down: a credit.",
+     "t0": 56.737,
+     "t1": 59.51
+    }
+   ],
+   "words": [
+    [
+     "So",
+     48.024,
+     48.192
+    ],
+    [
+     "the",
+     48.192,
+     48.403
+    ],
+    [
+     "phones",
+     48.403,
+     48.74
+    ],
+    [
+     "are",
+     48.74,
+     48.951
+    ],
+    [
+     "an",
+     48.951,
+     49.12
+    ],
+    [
+     "asset,",
+     49.12,
+     49.431
+    ],
+    [
+     "like",
+     49.499,
+     49.752
+    ],
+    [
+     "the",
+     49.752,
+     49.963
+    ],
+    [
+     "machine.",
+     49.963,
+     50.395
+    ],
+    [
+     "Telephones,",
+     50.89,
+     51.431
+    ],
+    [
+     "an",
+     51.55,
+     51.738
+    ],
+    [
+     "asset,",
+     51.738,
+     52.086
+    ],
+    [
+     "go",
+     52.162,
+     52.351
+    ],
+    [
+     "up:",
+     52.351,
+     52.64
+    ],
+    [
+     "a",
+     52.704,
+     52.845
+    ],
+    [
+     "debit.",
+     52.845,
+     53.251
+    ],
+    [
+     "GST",
+     53.64,
+     53.958
+    ],
+    [
+     "receivable",
+     53.958,
+     54.72
+    ],
+    [
+     "goes",
+     54.72,
+     55.102
+    ],
+    [
+     "up:",
+     55.102,
+     55.493
+    ],
+    [
+     "a",
+     55.578,
+     55.769
+    ],
+    [
+     "debit.",
+     55.769,
+     56.316
+    ],
+    [
+     "The",
+     56.737,
+     56.98
+    ],
+    [
+     "transaction",
+     56.98,
+     57.612
+    ],
+    [
+     "account",
+     57.612,
+     58.05
+    ],
+    [
+     "goes",
+     58.05,
+     58.342
+    ],
+    [
+     "down:",
+     58.342,
+     58.721
+    ],
+    [
+     "a",
+     58.804,
+     58.95
+    ],
+    [
+     "credit.",
+     58.95,
+     59.409
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 64.01,
+   "t1": 82.165,
+   "pieces": [
+    {
+     "text": "Eight hundred and eighty dollars left the bank for the phones.",
+     "disp": "$880 left the bank for the phones.",
+     "t0": 64.01,
+     "t1": 67.498
+    },
+    {
+     "text": "But they last three years, thirty six months.",
+     "disp": "But they last three years, 36 months.",
+     "t0": 67.998,
+     "t1": 70.459
+    },
+    {
+     "text": "So each month, only twenty two dollars becomes an expense.",
+     "disp": "So each month, only $22 becomes an expense.",
+     "t0": 70.859,
+     "t1": 74.563
+    },
+    {
+     "text": "June will book August's share at month end.",
+     "disp": "June will book August's share at month end.",
+     "t0": 75.063,
+     "t1": 77.154
+    },
+    {
+     "text": "Meanwhile, in the workshop: has George made enough stools for Sue to sell?",
+     "disp": "Meanwhile, in the workshop: has George made enough stools for Sue to sell?",
+     "t0": 77.754,
+     "t1": 82.165
+    }
+   ],
+   "words": [
+    [
+     "Eight",
+     64.01,
+     64.329
+    ],
+    [
+     "hundred",
+     64.329,
+     64.739
+    ],
+    [
+     "and",
+     64.739,
+     64.967
+    ],
+    [
+     "eighty",
+     64.967,
+     65.332
+    ],
+    [
+     "dollars",
+     65.332,
+     65.743
+    ],
+    [
+     "left",
+     65.743,
+     66.016
+    ],
+    [
+     "the",
+     66.016,
+     66.244
+    ],
+    [
+     "bank",
+     66.244,
+     66.518
+    ],
+    [
+     "for",
+     66.518,
+     66.746
+    ],
+    [
+     "the",
+     66.746,
+     66.974
+    ],
+    [
+     "phones.",
+     66.974,
+     67.404
+    ],
+    [
+     "But",
+     67.998,
+     68.212
+    ],
+    [
+     "they",
+     68.212,
+     68.469
+    ],
+    [
+     "last",
+     68.469,
+     68.726
+    ],
+    [
+     "three",
+     68.726,
+     69.025
+    ],
+    [
+     "years,",
+     69.025,
+     69.341
+    ],
+    [
+     "thirty",
+     69.41,
+     69.753
+    ],
+    [
+     "six",
+     69.753,
+     69.967
+    ],
+    [
+     "months.",
+     69.967,
+     70.37
+    ],
+    [
+     "So",
+     70.859,
+     71.063
+    ],
+    [
+     "each",
+     71.063,
+     71.37
+    ],
+    [
+     "month,",
+     71.37,
+     71.747
+    ],
+    [
+     "only",
+     71.83,
+     72.136
+    ],
+    [
+     "twenty",
+     72.136,
+     72.545
+    ],
+    [
+     "two",
+     72.545,
+     72.8
+    ],
+    [
+     "dollars",
+     72.8,
+     73.26
+    ],
+    [
+     "becomes",
+     73.26,
+     73.72
+    ],
+    [
+     "an",
+     73.72,
+     73.924
+    ],
+    [
+     "expense.",
+     73.924,
+     74.448
+    ],
+    [
+     "June",
+     75.063,
+     75.298
+    ],
+    [
+     "will",
+     75.298,
+     75.532
+    ],
+    [
+     "book",
+     75.532,
+     75.767
+    ],
+    [
+     "August's",
+     75.767,
+     76.118
+    ],
+    [
+     "share",
+     76.118,
+     76.392
+    ],
+    [
+     "at",
+     76.392,
+     76.548
+    ],
+    [
+     "month",
+     76.548,
+     76.822
+    ],
+    [
+     "end.",
+     76.822,
+     77.094
+    ],
+    [
+     "Meanwhile,",
+     77.754,
+     78.254
+    ],
+    [
+     "in",
+     78.364,
+     78.552
+    ],
+    [
+     "the",
+     78.552,
+     78.786
+    ],
+    [
+     "workshop:",
+     78.786,
+     79.306
+    ],
+    [
+     "has",
+     79.42,
+     79.654
+    ],
+    [
+     "George",
+     79.654,
+     80.03
+    ],
+    [
+     "made",
+     80.03,
+     80.311
+    ],
+    [
+     "enough",
+     80.311,
+     80.687
+    ],
+    [
+     "stools",
+     80.687,
+     81.062
+    ],
+    [
+     "for",
+     81.062,
+     81.297
+    ],
+    [
+     "Sue",
+     81.297,
+     81.531
+    ],
+    [
+     "to",
+     81.531,
+     81.719
+    ],
+    [
+     "sell?",
+     81.719,
+     82.085
+    ]
+   ]
+  }
+ ],
+ "end": 84.765,
+ "speed": 0.88,
+ "scene": "a05b"
+}

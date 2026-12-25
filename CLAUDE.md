@@ -12,6 +12,7 @@ Keep user and project details out of any outside request. Confirm before anythin
 | `debit-credit/` | Episode 0, Debit and Credit (done, re-voiced with af_heart). `build.sh` does voice, intro, render, mix and the full cut. |
 | `day-one/` | Episode 1, Day one (done, re-voiced with af_heart, about 192 s). Wrapped by `episode-1-assembly/assemble.sh` (`MAIN=...`). |
 | `day-two/` | Episode 2, **July** (done, 14 scenes; final cut 32:13). `NUMBERS.md` (all figures), `SCRIPT.md` (scene list and status), `CREDITS.txt`. Scenes build with `tools/scene_any.sh`; the final cut with `assembly/assemble.sh`; zoom-outs with `assembly/flow_shots.sh` and `page/flow.js`. The carpenter **George** is the `carpenter` outfit in `day-two/toon/engine/people.js`; uncle Tom is `TOM` in `day-two/toon/film.js`. |
+| `august/` | Episode 3, **August** (planned, not built): `NUMBERS.md` (checked by `tools/aug_numbers.py`), `SCRIPT.md` (scenes, hook sheet, open questions). |
 | `bright-rovers-opening-v2/` | **Channel opening** (17 s): `audio-opening.mp4` (used) and `silent-opening.mp4`, kept in git. |
 | `neon-opening/` | **"Made with Claude" neon credit card** (9.5 s), `neon-opening-audio.mp4`, kept in git. Approved sound is v3 (`HUM=blink`). |
 | `closing-toon/` | **Channel closing** (toon June clicking subscribe, bell, like, share; af_heart voice): `closing-audio.mp4`, kept in git. |
@@ -38,6 +39,8 @@ Film library: Lemo-Opuscar, cloned by the `lemo-opuscar` skill to `~/lemo-opusca
 ## Series arc ("Follow the money")
 
 July money out (journal, general ledger, trial balance, income statement, balance sheet, changes in equity, a first look at the cash flow statement) -> August money back in (sales, receivables, cost of goods sold, GST collected) -> later months: profit is not cash (full **cash flow statement**, GST and super paid, loan repaid), then the cycle (80 stools a month, the holiday boost needs cash).
+
+**Quizzes dropped from part 2 on (Andreas 2026-12-17: "No need for quiz anymore. Just show the journal allocations as per normal"); part 1 stays as approved.** Old quiz rules, for part 1 only: (August onward, Andreas 2026-12-16): readable quiz title hold, a 3 s "Pause the video" card with a 3-2-1 countdown, 3 s between invoices, and every answer shows "what changed" first (account, amount, green up or red down arrow) before the debit/credit talk. Details in `august/SCRIPT.md`.
 
 For August, explore **debit/credit and increase/decrease** further: for assets on the balance sheet, debit = increase and credit = decrease; on the income statement, debit = decrease in profit and credit = increase.
 

@@ -1,0 +1,1143 @@
+{
+ "lines": [
+  {
+   "id": "i0",
+   "t0": 1.2,
+   "t1": 2.727,
+   "pieces": [
+    {
+     "text": "Two more. You know the drill.",
+     "disp": "Two more. You know the drill.",
+     "t0": 1.2,
+     "t1": 2.727
+    }
+   ],
+   "words": [
+    [
+     "Two",
+     1.2,
+     1.386
+    ],
+    [
+     "more.",
+     1.386,
+     1.676
+    ],
+    [
+     "You",
+     1.74,
+     1.926
+    ],
+    [
+     "know",
+     1.926,
+     2.15
+    ],
+    [
+     "the",
+     2.15,
+     2.336
+    ],
+    [
+     "drill.",
+     2.336,
+     2.657
+    ]
+   ]
+  },
+  {
+   "id": "q4",
+   "t0": 7.727,
+   "t1": 17.839,
+   "pieces": [
+    {
+     "text": "Invoice four, from Sparky Power, for July's power.",
+     "disp": "Invoice four, from Sparky Power, for July's power.",
+     "t0": 7.727,
+     "t1": 10.987
+    },
+    {
+     "text": "Fifty five dollars, plus five dollars fifty GST.",
+     "disp": "$55, plus $5.50 GST.",
+     "t0": 11.387,
+     "t1": 14.937
+    },
+    {
+     "text": "So, how should we process this invoice?",
+     "disp": "So, how should we process this invoice?",
+     "t0": 15.537,
+     "t1": 17.839
+    }
+   ],
+   "words": [
+    [
+     "Invoice",
+     7.727,
+     8.197
+    ],
+    [
+     "four,",
+     8.197,
+     8.539
+    ],
+    [
+     "from",
+     8.614,
+     8.927
+    ],
+    [
+     "Sparky",
+     8.927,
+     9.344
+    ],
+    [
+     "Power,",
+     9.344,
+     9.729
+    ],
+    [
+     "for",
+     9.813,
+     10.074
+    ],
+    [
+     "July's",
+     10.074,
+     10.439
+    ],
+    [
+     "power.",
+     10.439,
+     10.888
+    ],
+    [
+     "Fifty",
+     11.387,
+     11.797
+    ],
+    [
+     "five",
+     11.797,
+     12.15
+    ],
+    [
+     "dollars,",
+     12.15,
+     12.679
+    ],
+    [
+     "plus",
+     12.795,
+     13.147
+    ],
+    [
+     "five",
+     13.147,
+     13.499
+    ],
+    [
+     "dollars",
+     13.499,
+     14.028
+    ],
+    [
+     "fifty",
+     14.028,
+     14.438
+    ],
+    [
+     "GST.",
+     14.438,
+     14.848
+    ],
+    [
+     "So,",
+     15.537,
+     15.762
+    ],
+    [
+     "how",
+     15.811,
+     16.039
+    ],
+    [
+     "should",
+     16.039,
+     16.403
+    ],
+    [
+     "we",
+     16.403,
+     16.586
+    ],
+    [
+     "process",
+     16.586,
+     16.996
+    ],
+    [
+     "this",
+     16.996,
+     17.269
+    ],
+    [
+     "invoice?",
+     17.269,
+     17.737
+    ]
+   ]
+  },
+  {
+   "id": "c4",
+   "t0": 21.289,
+   "t1": 31.275,
+   "pieces": [
+    {
+     "text": "What changed?",
+     "disp": "What changed?",
+     "t0": 21.289,
+     "t1": 22.193
+    },
+    {
+     "text": "Electricity, up fifty five.",
+     "disp": "Electricity, up $55.",
+     "t0": 22.593,
+     "t1": 24.622
+    },
+    {
+     "text": "GST receivable, up five dollars fifty.",
+     "disp": "GST receivable, up $5.50.",
+     "t0": 24.922,
+     "t1": 27.914
+    },
+    {
+     "text": "The transaction account, down sixty dollars fifty.",
+     "disp": "The transaction account, down $60.50.",
+     "t0": 28.214,
+     "t1": 31.275
+    }
+   ],
+   "words": [
+    [
+     "What",
+     21.289,
+     21.582
+    ],
+    [
+     "changed?",
+     21.582,
+     22.083
+    ],
+    [
+     "Electricity,",
+     22.593,
+     23.296
+    ],
+    [
+     "up",
+     23.45,
+     23.679
+    ],
+    [
+     "fifty",
+     23.679,
+     24.079
+    ],
+    [
+     "five.",
+     24.079,
+     24.525
+    ],
+    [
+     "GST",
+     24.922,
+     25.231
+    ],
+    [
+     "receivable,",
+     25.231,
+     25.939
+    ],
+    [
+     "up",
+     26.094,
+     26.341
+    ],
+    [
+     "five",
+     26.341,
+     26.711
+    ],
+    [
+     "dollars",
+     26.711,
+     27.266
+    ],
+    [
+     "fifty.",
+     27.266,
+     27.798
+    ],
+    [
+     "The",
+     28.214,
+     28.463
+    ],
+    [
+     "transaction",
+     28.463,
+     29.11
+    ],
+    [
+     "account,",
+     29.11,
+     29.559
+    ],
+    [
+     "down",
+     29.658,
+     29.956
+    ],
+    [
+     "sixty",
+     29.956,
+     30.305
+    ],
+    [
+     "dollars",
+     30.305,
+     30.753
+    ],
+    [
+     "fifty.",
+     30.753,
+     31.181
+    ]
+   ]
+  },
+  {
+   "id": "a4",
+   "t0": 32.275,
+   "t1": 44.168,
+   "pieces": [
+    {
+     "text": "Electricity and GST receivable are debits.",
+     "disp": "Electricity and GST receivable are debits.",
+     "t0": 32.275,
+     "t1": 35.523
+    },
+    {
+     "text": "The transaction account is a credit.",
+     "disp": "The transaction account is a credit.",
+     "t0": 35.823,
+     "t1": 38.004
+    },
+    {
+     "text": "It was July's power, but we record it when we pay it, in August.",
+     "disp": "It was July's power, but we record it when we pay it, in August.",
+     "t0": 38.604,
+     "t1": 42.57
+    },
+    {
+     "text": "That keeps it simple.",
+     "disp": "That keeps it simple.",
+     "t0": 42.87,
+     "t1": 44.168
+    }
+   ],
+   "words": [
+    [
+     "Electricity",
+     32.275,
+     33.095
+    ],
+    [
+     "and",
+     33.095,
+     33.41
+    ],
+    [
+     "GST",
+     33.41,
+     33.726
+    ],
+    [
+     "receivable",
+     33.726,
+     34.483
+    ],
+    [
+     "are",
+     34.483,
+     34.798
+    ],
+    [
+     "debits.",
+     34.798,
+     35.393
+    ],
+    [
+     "The",
+     35.823,
+     36.063
+    ],
+    [
+     "transaction",
+     36.063,
+     36.686
+    ],
+    [
+     "account",
+     36.686,
+     37.117
+    ],
+    [
+     "is",
+     37.117,
+     37.309
+    ],
+    [
+     "a",
+     37.309,
+     37.453
+    ],
+    [
+     "credit.",
+     37.453,
+     37.905
+    ],
+    [
+     "It",
+     38.604,
+     38.796
+    ],
+    [
+     "was",
+     38.796,
+     39.037
+    ],
+    [
+     "July's",
+     39.037,
+     39.373
+    ],
+    [
+     "power,",
+     39.373,
+     39.728
+    ],
+    [
+     "but",
+     39.806,
+     40.046
+    ],
+    [
+     "we",
+     40.046,
+     40.238
+    ],
+    [
+     "record",
+     40.238,
+     40.623
+    ],
+    [
+     "it",
+     40.623,
+     40.815
+    ],
+    [
+     "when",
+     40.815,
+     41.104
+    ],
+    [
+     "we",
+     41.104,
+     41.296
+    ],
+    [
+     "pay",
+     41.296,
+     41.536
+    ],
+    [
+     "it,",
+     41.536,
+     41.773
+    ],
+    [
+     "in",
+     41.825,
+     42.017
+    ],
+    [
+     "August.",
+     42.017,
+     42.47
+    ],
+    [
+     "That",
+     42.87,
+     43.143
+    ],
+    [
+     "keeps",
+     43.143,
+     43.462
+    ],
+    [
+     "it",
+     43.462,
+     43.644
+    ],
+    [
+     "simple.",
+     43.644,
+     44.074
+    ]
+   ]
+  },
+  {
+   "id": "q5",
+   "t0": 48.968,
+   "t1": 58.966,
+   "pieces": [
+    {
+     "text": "Number five, George's payslip.",
+     "disp": "Number five, George's payslip.",
+     "t0": 48.968,
+     "t1": 50.982
+    },
+    {
+     "text": "Wages, five hundred dollars, paid.",
+     "disp": "Wages, $500, paid.",
+     "t0": 51.382,
+     "t1": 53.782
+    },
+    {
+     "text": "Super, sixty dollars, owed.",
+     "disp": "Super, $60, owed.",
+     "t0": 54.182,
+     "t1": 56.069
+    },
+    {
+     "text": "So, how should we process this payslip?",
+     "disp": "So, how should we process this payslip?",
+     "t0": 56.669,
+     "t1": 58.966
+    }
+   ],
+   "words": [
+    [
+     "Number",
+     48.968,
+     49.398
+    ],
+    [
+     "five,",
+     49.398,
+     49.75
+    ],
+    [
+     "George's",
+     49.827,
+     50.311
+    ],
+    [
+     "payslip.",
+     50.311,
+     50.862
+    ],
+    [
+     "Wages,",
+     51.382,
+     51.78
+    ],
+    [
+     "five",
+     51.868,
+     52.191
+    ],
+    [
+     "hundred",
+     52.191,
+     52.677
+    ],
+    [
+     "dollars,",
+     52.677,
+     53.163
+    ],
+    [
+     "paid.",
+     53.27,
+     53.69
+    ],
+    [
+     "Super,",
+     54.182,
+     54.564
+    ],
+    [
+     "sixty",
+     54.648,
+     55.009
+    ],
+    [
+     "dollars,",
+     55.009,
+     55.475
+    ],
+    [
+     "owed.",
+     55.578,
+     55.98
+    ],
+    [
+     "So,",
+     56.669,
+     56.893
+    ],
+    [
+     "how",
+     56.942,
+     57.169
+    ],
+    [
+     "should",
+     57.169,
+     57.533
+    ],
+    [
+     "we",
+     57.533,
+     57.715
+    ],
+    [
+     "process",
+     57.715,
+     58.124
+    ],
+    [
+     "this",
+     58.124,
+     58.397
+    ],
+    [
+     "payslip?",
+     58.397,
+     58.863
+    ]
+   ]
+  },
+  {
+   "id": "c5",
+   "t0": 62.416,
+   "t1": 73.155,
+   "pieces": [
+    {
+     "text": "What changed?",
+     "disp": "What changed?",
+     "t0": 62.416,
+     "t1": 63.319
+    },
+    {
+     "text": "Wages, up five hundred.",
+     "disp": "Wages, up $500.",
+     "t0": 63.719,
+     "t1": 65.576
+    },
+    {
+     "text": "The transaction account, down five hundred.",
+     "disp": "The transaction account, down $500.",
+     "t0": 65.876,
+     "t1": 68.412
+    },
+    {
+     "text": "Super expense, up sixty.",
+     "disp": "Super expense, up $60.",
+     "t0": 68.712,
+     "t1": 70.48
+    },
+    {
+     "text": "Super payable, up sixty. We owe it.",
+     "disp": "Super payable, up $60. We owe it.",
+     "t0": 70.78,
+     "t1": 73.155
+    }
+   ],
+   "words": [
+    [
+     "What",
+     62.416,
+     62.709
+    ],
+    [
+     "changed?",
+     62.709,
+     63.209
+    ],
+    [
+     "Wages,",
+     63.719,
+     64.154
+    ],
+    [
+     "up",
+     64.25,
+     64.485
+    ],
+    [
+     "five",
+     64.485,
+     64.839
+    ],
+    [
+     "hundred.",
+     64.839,
+     65.443
+    ],
+    [
+     "The",
+     65.876,
+     66.113
+    ],
+    [
+     "transaction",
+     66.113,
+     66.729
+    ],
+    [
+     "account,",
+     66.729,
+     67.157
+    ],
+    [
+     "down",
+     67.251,
+     67.535
+    ],
+    [
+     "five",
+     67.535,
+     67.82
+    ],
+    [
+     "hundred.",
+     67.82,
+     68.306
+    ],
+    [
+     "Super",
+     68.712,
+     69.093
+    ],
+    [
+     "expense,",
+     69.093,
+     69.584
+    ],
+    [
+     "up",
+     69.692,
+     69.909
+    ],
+    [
+     "sixty.",
+     69.909,
+     70.378
+    ],
+    [
+     "Super",
+     70.78,
+     71.12
+    ],
+    [
+     "payable,",
+     71.12,
+     71.557
+    ],
+    [
+     "up",
+     71.653,
+     71.847
+    ],
+    [
+     "sixty.",
+     71.847,
+     72.264
+    ],
+    [
+     "We",
+     72.356,
+     72.55
+    ],
+    [
+     "owe",
+     72.55,
+     72.792
+    ],
+    [
+     "it.",
+     72.792,
+     73.09
+    ]
+   ]
+  },
+  {
+   "id": "a5",
+   "t0": 74.155,
+   "t1": 85.9,
+   "pieces": [
+    {
+     "text": "Wages and super expense are debits.",
+     "disp": "Wages and super expense are debits.",
+     "t0": 74.155,
+     "t1": 76.652
+    },
+    {
+     "text": "The transaction account is a credit.",
+     "disp": "The transaction account is a credit.",
+     "t0": 76.952,
+     "t1": 79.133
+    },
+    {
+     "text": "Super payable goes up too, but it is a liability, so that is a credit.",
+     "disp": "Super payable goes up too, but it is a liability, so that is a credit.",
+     "t0": 79.433,
+     "t1": 83.776
+    },
+    {
+     "text": "No GST on wages.",
+     "disp": "No GST on wages.",
+     "t0": 84.176,
+     "t1": 85.9
+    }
+   ],
+   "words": [
+    [
+     "Wages",
+     74.155,
+     74.548
+    ],
+    [
+     "and",
+     74.548,
+     74.829
+    ],
+    [
+     "super",
+     74.829,
+     75.222
+    ],
+    [
+     "expense",
+     75.222,
+     75.727
+    ],
+    [
+     "are",
+     75.727,
+     76.007
+    ],
+    [
+     "debits.",
+     76.007,
+     76.536
+    ],
+    [
+     "The",
+     76.952,
+     77.192
+    ],
+    [
+     "transaction",
+     77.192,
+     77.815
+    ],
+    [
+     "account",
+     77.815,
+     78.246
+    ],
+    [
+     "is",
+     78.246,
+     78.438
+    ],
+    [
+     "a",
+     78.438,
+     78.582
+    ],
+    [
+     "credit.",
+     78.582,
+     79.034
+    ],
+    [
+     "Super",
+     79.433,
+     79.769
+    ],
+    [
+     "payable",
+     79.769,
+     80.201
+    ],
+    [
+     "goes",
+     80.201,
+     80.489
+    ],
+    [
+     "up",
+     80.489,
+     80.681
+    ],
+    [
+     "too,",
+     80.681,
+     80.956
+    ],
+    [
+     "but",
+     81.017,
+     81.257
+    ],
+    [
+     "it",
+     81.257,
+     81.449
+    ],
+    [
+     "is",
+     81.449,
+     81.641
+    ],
+    [
+     "a",
+     81.641,
+     81.785
+    ],
+    [
+     "liability,",
+     81.785,
+     82.296
+    ],
+    [
+     "so",
+     82.409,
+     82.601
+    ],
+    [
+     "that",
+     82.601,
+     82.888
+    ],
+    [
+     "is",
+     82.888,
+     83.08
+    ],
+    [
+     "a",
+     83.08,
+     83.224
+    ],
+    [
+     "credit.",
+     83.224,
+     83.677
+    ],
+    [
+     "No",
+     84.176,
+     84.47
+    ],
+    [
+     "GST",
+     84.47,
+     84.836
+    ],
+    [
+     "on",
+     84.836,
+     85.13
+    ],
+    [
+     "wages.",
+     85.13,
+     85.761
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 90.7,
+   "t1": 100.073,
+   "pieces": [
+    {
+     "text": "Look at the pattern.",
+     "disp": "Look at the pattern.",
+     "t0": 90.7,
+     "t1": 91.825
+    },
+    {
+     "text": "Every expense went up with a debit.",
+     "disp": "Every expense went up with a debit.",
+     "t0": 92.325,
+     "t1": 94.278
+    },
+    {
+     "text": "Cash went down with a credit.",
+     "disp": "Cash went down with a credit.",
+     "t0": 94.678,
+     "t1": 96.292
+    },
+    {
+     "text": "Five bills, nine hundred and eighteen dollars fifty out.",
+     "disp": "Five bills, $918.50 out.",
+     "t0": 96.792,
+     "t1": 100.073
+    }
+   ],
+   "words": [
+    [
+     "Look",
+     90.7,
+     90.946
+    ],
+    [
+     "at",
+     90.946,
+     91.109
+    ],
+    [
+     "the",
+     91.109,
+     91.314
+    ],
+    [
+     "pattern.",
+     91.314,
+     91.733
+    ],
+    [
+     "Every",
+     92.325,
+     92.626
+    ],
+    [
+     "expense",
+     92.626,
+     93.012
+    ],
+    [
+     "went",
+     93.012,
+     93.27
+    ],
+    [
+     "up",
+     93.27,
+     93.441
+    ],
+    [
+     "with",
+     93.441,
+     93.699
+    ],
+    [
+     "a",
+     93.699,
+     93.828
+    ],
+    [
+     "debit.",
+     93.828,
+     94.197
+    ],
+    [
+     "Cash",
+     94.678,
+     94.93
+    ],
+    [
+     "went",
+     94.93,
+     95.181
+    ],
+    [
+     "down",
+     95.181,
+     95.433
+    ],
+    [
+     "with",
+     95.433,
+     95.684
+    ],
+    [
+     "a",
+     95.684,
+     95.81
+    ],
+    [
+     "credit.",
+     95.81,
+     96.205
+    ],
+    [
+     "Five",
+     96.792,
+     97.075
+    ],
+    [
+     "bills,",
+     97.075,
+     97.424
+    ],
+    [
+     "nine",
+     97.5,
+     97.784
+    ],
+    [
+     "hundred",
+     97.784,
+     98.208
+    ],
+    [
+     "and",
+     98.208,
+     98.444
+    ],
+    [
+     "eighteen",
+     98.444,
+     98.917
+    ],
+    [
+     "dollars",
+     98.917,
+     99.341
+    ],
+    [
+     "fifty",
+     99.341,
+     99.672
+    ],
+    [
+     "out.",
+     99.672,
+     100.001
+    ]
+   ]
+  }
+ ],
+ "end": 102.673,
+ "speed": 0.88,
+ "scene": "a03b"
+}
