@@ -1,6 +1,6 @@
 # Episode 4: September (YouTube package)
 
-Video: https://youtu.be/mnJXtm2M2lQ (uploaded by Andreas, 23:31). Status: **approved by Andreas 2026-12-25, to be applied once the YouTube quota resets**.
+Video: https://youtu.be/mnJXtm2M2lQ (uploaded by Andreas, 23:31). Status: **applied 2026-12-25** (title, description, tags, cover, English captions); still private.
 Cover: `ep4-september-cover.jpg` (1280x720, cover text **BLAME THE PHONES**, frame from 1:17: June at the August bank statement, the phones line circled).
 Captions: `episode-4/final/september-final.srt` (already includes the 26.5 s opening; do not shift).
 
