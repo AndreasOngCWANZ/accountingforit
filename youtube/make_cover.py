@@ -4,6 +4,7 @@ python make_cover.py <config.json> <out.jpg>
 The config names a still (a PNG grabbed from the finished episode), how to crop it, and the cover text:
 {"frame": "h2.png", "crop": [x, y, w, h], "lines": ["WHERE'D", "IT GO?"], "badge": "EP 2",
  "box": [x, y], "size": 118, "tilt": -3, "tick": false}
+Optional: "ring": [cx, cy, rx, ry] circles one detail of the still in red.
 Every cover shares one layout: the scene fills the frame, the words sit on the red title-card plate
 (cream rim, ink outline, drop shadow) used by the episode title cards, and a yellow starburst carries
 the episode number, like the JULY badge in the film. Fonts: Alfa Slab One and Jost (SIL OFL), from toon/fonts.
@@ -95,6 +96,11 @@ def main(cfg_path, out):
     fr = Image.open(os.path.join(base, c['frame'])).convert('RGB')
     x, y, w, h = c['crop']
     img = fr.crop((x, y, x + w, y + h)).resize((W * S, H * S), Image.LANCZOS).convert('RGBA')
+    if c.get('ring'):  # red marker ring round one detail: [cx, cy, rx, ry] in cover pixels
+        cx, cy, rx, ry = (v * S for v in c['ring'])
+        d = ImageDraw.Draw(img)
+        d.ellipse((cx - rx, cy - ry, cx + rx, cy + ry), outline=INK, width=18 * S)
+        d.ellipse((cx - rx + 3 * S, cy - ry + 3 * S, cx + rx - 3 * S, cy + ry - 3 * S), outline=RED, width=12 * S)
     p = plate(c['lines'], c.get('size', 118), c.get('tick', False)).rotate(c.get('tilt', -3), resample=Image.BICUBIC, expand=True)
     bx, by = c['box']
     img.alpha_composite(p, (int(bx * S), int(by * S)))
