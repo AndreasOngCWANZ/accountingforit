@@ -1,0 +1,452 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 2.635,
+   "pieces": [
+    {
+     "text": "Meanwhile, in the workshop.",
+     "disp": "Meanwhile, in the workshop.",
+     "t0": 1.0,
+     "t1": 2.635
+    }
+   ],
+   "words": [
+    [
+     "Meanwhile,",
+     1.0,
+     1.491
+    ],
+    [
+     "in",
+     1.599,
+     1.783
+    ],
+    [
+     "the",
+     1.783,
+     2.013
+    ],
+    [
+     "workshop.",
+     2.013,
+     2.523
+    ]
+   ]
+  },
+  {
+   "id": "w1",
+   "t0": 4.335,
+   "t1": 14.077,
+   "pieces": [
+    {
+     "text": "George has forty five kilos of wood left from August.",
+     "disp": "George has 45 kg of wood left from August.",
+     "t0": 4.335,
+     "t1": 7.65
+    },
+    {
+     "text": "Plus September's delivery, one hundred kilos.",
+     "disp": "Plus September's delivery, 100 kg.",
+     "t0": 8.05,
+     "t1": 10.985
+    },
+    {
+     "text": "One hundred and forty five kilos in all.",
+     "disp": "145 kg in all.",
+     "t0": 11.385,
+     "t1": 14.077
+    }
+   ],
+   "words": [
+    [
+     "George",
+     4.335,
+     4.734
+    ],
+    [
+     "has",
+     4.734,
+     4.983
+    ],
+    [
+     "forty",
+     4.983,
+     5.332
+    ],
+    [
+     "five",
+     5.332,
+     5.631
+    ],
+    [
+     "kilos",
+     5.631,
+     5.98
+    ],
+    [
+     "of",
+     5.98,
+     6.179
+    ],
+    [
+     "wood",
+     6.179,
+     6.478
+    ],
+    [
+     "left",
+     6.478,
+     6.777
+    ],
+    [
+     "from",
+     6.777,
+     7.076
+    ],
+    [
+     "August.",
+     7.076,
+     7.547
+    ],
+    [
+     "Plus",
+     8.05,
+     8.373
+    ],
+    [
+     "September's",
+     8.373,
+     9.019
+    ],
+    [
+     "delivery,",
+     9.019,
+     9.549
+    ],
+    [
+     "one",
+     9.666,
+     9.935
+    ],
+    [
+     "hundred",
+     9.935,
+     10.42
+    ],
+    [
+     "kilos.",
+     10.42,
+     10.883
+    ],
+    [
+     "One",
+     11.385,
+     11.647
+    ],
+    [
+     "hundred",
+     11.647,
+     12.117
+    ],
+    [
+     "and",
+     12.117,
+     12.378
+    ],
+    [
+     "forty",
+     12.378,
+     12.744
+    ],
+    [
+     "five",
+     12.744,
+     13.058
+    ],
+    [
+     "kilos",
+     13.058,
+     13.424
+    ],
+    [
+     "in",
+     13.424,
+     13.633
+    ],
+    [
+     "all.",
+     13.633,
+     13.997
+    ]
+   ]
+  },
+  {
+   "id": "m1",
+   "t0": 15.577,
+   "t1": 24.068,
+   "pieces": [
+    {
+     "text": "The machine runs all month.",
+     "disp": "The machine runs all month.",
+     "t0": 15.577,
+     "t1": 17.123
+    },
+    {
+     "text": "Ninety new stools.",
+     "disp": "90 new stools.",
+     "t0": 17.523,
+     "t1": 18.784
+    },
+    {
+     "text": "But this time, ten kilos end up as offcuts. In August, it was five.",
+     "disp": "But this time, 10 kg end up as offcuts. In August, it was 5.",
+     "t0": 19.284,
+     "t1": 24.068
+    }
+   ],
+   "words": [
+    [
+     "The",
+     15.577,
+     15.795
+    ],
+    [
+     "machine",
+     15.795,
+     16.187
+    ],
+    [
+     "runs",
+     16.187,
+     16.448
+    ],
+    [
+     "all",
+     16.448,
+     16.666
+    ],
+    [
+     "month.",
+     16.666,
+     17.041
+    ],
+    [
+     "Ninety",
+     17.523,
+     17.935
+    ],
+    [
+     "new",
+     17.935,
+     18.192
+    ],
+    [
+     "stools.",
+     18.192,
+     18.678
+    ],
+    [
+     "But",
+     19.284,
+     19.553
+    ],
+    [
+     "this",
+     19.553,
+     19.876
+    ],
+    [
+     "time,",
+     19.876,
+     20.228
+    ],
+    [
+     "ten",
+     20.306,
+     20.574
+    ],
+    [
+     "kilos",
+     20.574,
+     20.951
+    ],
+    [
+     "end",
+     20.951,
+     21.219
+    ],
+    [
+     "up",
+     21.219,
+     21.434
+    ],
+    [
+     "as",
+     21.434,
+     21.649
+    ],
+    [
+     "offcuts.",
+     21.649,
+     22.2
+    ],
+    [
+     "In",
+     22.321,
+     22.536
+    ],
+    [
+     "August,",
+     22.536,
+     22.977
+    ],
+    [
+     "it",
+     23.074,
+     23.289
+    ],
+    [
+     "was",
+     23.289,
+     23.557
+    ],
+    [
+     "five.",
+     23.557,
+     23.976
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 25.568,
+   "t1": 33.329,
+   "pieces": [
+    {
+     "text": "One hundred kilos used. Forty five kilos left on the pallet.",
+     "disp": "100 kg used. 45 kg left on the pallet.",
+     "t0": 25.568,
+     "t1": 29.745
+    },
+    {
+     "text": "And the shelf now holds one hundred and seventy stools.",
+     "disp": "And the shelf now holds 170 stools.",
+     "t0": 30.245,
+     "t1": 33.329
+    }
+   ],
+   "words": [
+    [
+     "One",
+     25.568,
+     25.839
+    ],
+    [
+     "hundred",
+     25.839,
+     26.327
+    ],
+    [
+     "kilos",
+     26.327,
+     26.707
+    ],
+    [
+     "used.",
+     26.707,
+     27.13
+    ],
+    [
+     "Forty",
+     27.222,
+     27.602
+    ],
+    [
+     "five",
+     27.602,
+     27.928
+    ],
+    [
+     "kilos",
+     27.928,
+     28.307
+    ],
+    [
+     "left",
+     28.307,
+     28.633
+    ],
+    [
+     "on",
+     28.633,
+     28.85
+    ],
+    [
+     "the",
+     28.85,
+     29.121
+    ],
+    [
+     "pallet.",
+     29.121,
+     29.632
+    ],
+    [
+     "And",
+     30.245,
+     30.47
+    ],
+    [
+     "the",
+     30.47,
+     30.695
+    ],
+    [
+     "shelf",
+     30.695,
+     31.01
+    ],
+    [
+     "now",
+     31.01,
+     31.235
+    ],
+    [
+     "holds",
+     31.235,
+     31.55
+    ],
+    [
+     "one",
+     31.55,
+     31.776
+    ],
+    [
+     "hundred",
+     31.776,
+     32.181
+    ],
+    [
+     "and",
+     32.181,
+     32.406
+    ],
+    [
+     "seventy",
+     32.406,
+     32.811
+    ],
+    [
+     "stools.",
+     32.811,
+     33.236
+    ]
+   ]
+  }
+ ],
+ "end": 35.929,
+ "speed": 0.88,
+ "scene": "p09a"
+}

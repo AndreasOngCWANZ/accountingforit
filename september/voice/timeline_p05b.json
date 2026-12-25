@@ -1,0 +1,362 @@
+{
+ "lines": [
+  {
+   "id": "p1",
+   "t0": 1.4,
+   "t1": 29.579,
+   "pieces": [
+    {
+     "text": "Balance sheet: the phones are an asset, seven hundred and seventy eight dollars.",
+     "disp": "Balance sheet: the phones are an asset, $778.",
+     "t0": 1.4,
+     "t1": 6.331
+    },
+    {
+     "text": "Income statement: depreciation, twenty two dollars.",
+     "disp": "Income statement: depreciation, $22.",
+     "t0": 6.831,
+     "t1": 10.305
+    },
+    {
+     "text": "Cash flow statement: eight hundred and eighty dollars paid, under investing.",
+     "disp": "Cash flow statement: $880 paid, under investing.",
+     "t0": 10.805,
+     "t1": 15.442
+    },
+    {
+     "text": "The cost, eight hundred, is twenty two expensed, plus seven hundred and seventy eight still to come.",
+     "disp": "The cost, $800, is $22 expensed, plus $778 still to come.",
+     "t0": 16.042,
+     "t1": 22.17
+    },
+    {
+     "text": "The eighty dollars of GST sits in GST receivable.",
+     "disp": "The $80 of GST sits in GST receivable.",
+     "t0": 22.67,
+     "t1": 26.739
+    },
+    {
+     "text": "One phone, three statements, one story.",
+     "disp": "One phone, three statements, one story.",
+     "t0": 27.239,
+     "t1": 29.579
+    }
+   ],
+   "words": [
+    [
+     "Balance",
+     1.4,
+     1.844
+    ],
+    [
+     "sheet:",
+     1.844,
+     2.268
+    ],
+    [
+     "the",
+     2.362,
+     2.608
+    ],
+    [
+     "phones",
+     2.608,
+     3.003
+    ],
+    [
+     "are",
+     3.003,
+     3.249
+    ],
+    [
+     "an",
+     3.249,
+     3.446
+    ],
+    [
+     "asset,",
+     3.446,
+     3.81
+    ],
+    [
+     "seven",
+     3.89,
+     4.235
+    ],
+    [
+     "hundred",
+     4.235,
+     4.679
+    ],
+    [
+     "and",
+     4.679,
+     4.926
+    ],
+    [
+     "seventy",
+     4.926,
+     5.369
+    ],
+    [
+     "eight",
+     5.369,
+     5.715
+    ],
+    [
+     "dollars.",
+     5.715,
+     6.22
+    ],
+    [
+     "Income",
+     6.831,
+     7.265
+    ],
+    [
+     "statement:",
+     7.265,
+     7.91
+    ],
+    [
+     "depreciation,",
+     8.052,
+     8.764
+    ],
+    [
+     "twenty",
+     8.921,
+     9.355
+    ],
+    [
+     "two",
+     9.355,
+     9.626
+    ],
+    [
+     "dollars.",
+     9.626,
+     10.183
+    ],
+    [
+     "Cash",
+     10.805,
+     11.101
+    ],
+    [
+     "flow",
+     11.101,
+     11.397
+    ],
+    [
+     "statement:",
+     11.397,
+     11.983
+    ],
+    [
+     "eight",
+     12.112,
+     12.457
+    ],
+    [
+     "hundred",
+     12.457,
+     12.901
+    ],
+    [
+     "and",
+     12.901,
+     13.148
+    ],
+    [
+     "eighty",
+     13.148,
+     13.543
+    ],
+    [
+     "dollars",
+     13.543,
+     13.987
+    ],
+    [
+     "paid,",
+     13.987,
+     14.31
+    ],
+    [
+     "under",
+     14.381,
+     14.727
+    ],
+    [
+     "investing.",
+     14.727,
+     15.313
+    ],
+    [
+     "The",
+     16.042,
+     16.29
+    ],
+    [
+     "cost,",
+     16.29,
+     16.616
+    ],
+    [
+     "eight",
+     16.687,
+     17.035
+    ],
+    [
+     "hundred,",
+     17.035,
+     17.482
+    ],
+    [
+     "is",
+     17.58,
+     17.779
+    ],
+    [
+     "twenty",
+     17.779,
+     18.176
+    ],
+    [
+     "two",
+     18.176,
+     18.424
+    ],
+    [
+     "expensed,",
+     18.424,
+     18.912
+    ],
+    [
+     "plus",
+     19.019,
+     19.317
+    ],
+    [
+     "seven",
+     19.317,
+     19.665
+    ],
+    [
+     "hundred",
+     19.665,
+     20.111
+    ],
+    [
+     "and",
+     20.111,
+     20.359
+    ],
+    [
+     "seventy",
+     20.359,
+     20.806
+    ],
+    [
+     "eight",
+     20.806,
+     21.153
+    ],
+    [
+     "still",
+     21.153,
+     21.501
+    ],
+    [
+     "to",
+     21.501,
+     21.699
+    ],
+    [
+     "come.",
+     21.699,
+     22.086
+    ],
+    [
+     "The",
+     22.67,
+     23.001
+    ],
+    [
+     "eighty",
+     23.001,
+     23.531
+    ],
+    [
+     "dollars",
+     23.531,
+     24.126
+    ],
+    [
+     "of",
+     24.126,
+     24.391
+    ],
+    [
+     "GST",
+     24.391,
+     24.721
+    ],
+    [
+     "sits",
+     24.721,
+     25.118
+    ],
+    [
+     "in",
+     25.118,
+     25.383
+    ],
+    [
+     "GST",
+     25.383,
+     25.714
+    ],
+    [
+     "receivable.",
+     25.714,
+     26.555
+    ],
+    [
+     "One",
+     27.239,
+     27.471
+    ],
+    [
+     "phone,",
+     27.471,
+     27.813
+    ],
+    [
+     "three",
+     27.888,
+     28.213
+    ],
+    [
+     "statements,",
+     28.213,
+     28.744
+    ],
+    [
+     "one",
+     28.861,
+     29.093
+    ],
+    [
+     "story.",
+     29.093,
+     29.492
+    ]
+   ]
+  }
+ ],
+ "end": 32.179,
+ "speed": 0.88,
+ "scene": "p05b"
+}

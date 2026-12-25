@@ -1,0 +1,389 @@
+{
+ "lines": [
+  {
+   "id": "k1",
+   "t0": 1.4,
+   "t1": 8.848,
+   "pieces": [
+    {
+     "text": "Here is the calculation.",
+     "disp": "Here is the calculation.",
+     "t0": 1.4,
+     "t1": 3.001
+    },
+    {
+     "text": "Sales, one thousand eight hundred dollars.",
+     "disp": "Sales, $1,800.",
+     "t0": 3.401,
+     "t1": 5.781
+    },
+    {
+     "text": "Times five percent.",
+     "disp": "Times 5%.",
+     "t0": 6.081,
+     "t1": 7.411
+    },
+    {
+     "text": "Ninety dollars.",
+     "disp": "$90.",
+     "t0": 7.711,
+     "t1": 8.848
+    }
+   ],
+   "words": [
+    [
+     "Here",
+     1.4,
+     1.705
+    ],
+    [
+     "is",
+     1.705,
+     1.908
+    ],
+    [
+     "the",
+     1.908,
+     2.162
+    ],
+    [
+     "calculation.",
+     2.162,
+     2.85
+    ],
+    [
+     "Sales,",
+     3.401,
+     3.736
+    ],
+    [
+     "one",
+     3.809,
+     4.036
+    ],
+    [
+     "thousand",
+     4.036,
+     4.489
+    ],
+    [
+     "eight",
+     4.489,
+     4.807
+    ],
+    [
+     "hundred",
+     4.807,
+     5.215
+    ],
+    [
+     "dollars.",
+     5.215,
+     5.679
+    ],
+    [
+     "Times",
+     6.081,
+     6.446
+    ],
+    [
+     "five",
+     6.446,
+     6.759
+    ],
+    [
+     "percent.",
+     6.759,
+     7.294
+    ],
+    [
+     "Ninety",
+     7.711,
+     8.155
+    ],
+    [
+     "dollars.",
+     8.155,
+     8.723
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "t0": 11.848,
+   "t1": 15.705,
+   "pieces": [
+    {
+     "text": "June pays Sue ninety dollars.",
+     "disp": "June pays Sue $90.",
+     "t0": 11.848,
+     "t1": 13.776
+    },
+    {
+     "text": "Where do you think this will go?",
+     "disp": "Where do you think this will go?",
+     "t0": 14.176,
+     "t1": 15.705
+    }
+   ],
+   "words": [
+    [
+     "June",
+     11.848,
+     12.156
+    ],
+    [
+     "pays",
+     12.156,
+     12.465
+    ],
+    [
+     "Sue",
+     12.465,
+     12.722
+    ],
+    [
+     "ninety",
+     12.722,
+     13.133
+    ],
+    [
+     "dollars.",
+     13.133,
+     13.661
+    ],
+    [
+     "Where",
+     14.176,
+     14.428
+    ],
+    [
+     "do",
+     14.428,
+     14.572
+    ],
+    [
+     "you",
+     14.572,
+     14.752
+    ],
+    [
+     "think",
+     14.752,
+     15.004
+    ],
+    [
+     "this",
+     15.004,
+     15.219
+    ],
+    [
+     "will",
+     15.219,
+     15.435
+    ],
+    [
+     "go?",
+     15.435,
+     15.656
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "t0": 19.155,
+   "t1": 25.993,
+   "pieces": [
+    {
+     "text": "Debit accrued expenses, ninety.",
+     "disp": "Debit accrued expenses, $90.",
+     "t0": 19.155,
+     "t1": 21.426
+    },
+    {
+     "text": "Credit the transaction account, ninety.",
+     "disp": "Credit the transaction account, $90.",
+     "t0": 21.626,
+     "t1": 24.117
+    },
+    {
+     "text": "Debits equal credits.",
+     "disp": "Debits equal credits.",
+     "t0": 24.417,
+     "t1": 25.993
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     19.155,
+     19.557
+    ],
+    [
+     "accrued",
+     19.557,
+     20.075
+    ],
+    [
+     "expenses,",
+     20.075,
+     20.641
+    ],
+    [
+     "ninety.",
+     20.765,
+     21.307
+    ],
+    [
+     "Credit",
+     21.626,
+     22.037
+    ],
+    [
+     "the",
+     22.037,
+     22.293
+    ],
+    [
+     "transaction",
+     22.293,
+     22.961
+    ],
+    [
+     "account,",
+     22.961,
+     23.424
+    ],
+    [
+     "ninety.",
+     23.526,
+     24.01
+    ],
+    [
+     "Debits",
+     24.417,
+     24.875
+    ],
+    [
+     "equal",
+     24.875,
+     25.276
+    ],
+    [
+     "credits.",
+     25.276,
+     25.864
+    ]
+   ]
+  },
+  {
+   "id": "n1",
+   "t0": 26.993,
+   "t1": 33.78,
+   "pieces": [
+    {
+     "text": "No new expense. August already carried the cost.",
+     "disp": "No new expense. August already carried the cost.",
+     "t0": 26.993,
+     "t1": 30.225
+    },
+    {
+     "text": "Today, the liability falls, and so does the cash.",
+     "disp": "Today, the liability falls, and so does the cash.",
+     "t0": 30.625,
+     "t1": 33.78
+    }
+   ],
+   "words": [
+    [
+     "No",
+     26.993,
+     27.201
+    ],
+    [
+     "new",
+     27.201,
+     27.462
+    ],
+    [
+     "expense.",
+     27.462,
+     27.996
+    ],
+    [
+     "August",
+     28.114,
+     28.531
+    ],
+    [
+     "already",
+     28.531,
+     29.0
+    ],
+    [
+     "carried",
+     29.0,
+     29.469
+    ],
+    [
+     "the",
+     29.469,
+     29.73
+    ],
+    [
+     "cost.",
+     29.73,
+     30.136
+    ],
+    [
+     "Today,",
+     30.625,
+     30.992
+    ],
+    [
+     "the",
+     31.072,
+     31.321
+    ],
+    [
+     "liability",
+     31.321,
+     31.867
+    ],
+    [
+     "falls,",
+     31.867,
+     32.234
+    ],
+    [
+     "and",
+     32.315,
+     32.563
+    ],
+    [
+     "so",
+     32.563,
+     32.762
+    ],
+    [
+     "does",
+     32.762,
+     33.06
+    ],
+    [
+     "the",
+     33.06,
+     33.308
+    ],
+    [
+     "cash.",
+     33.308,
+     33.695
+    ]
+   ]
+  }
+ ],
+ "end": 36.38,
+ "speed": 0.88,
+ "scene": "p07b"
+}

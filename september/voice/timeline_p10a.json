@@ -1,0 +1,398 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 2.391,
+   "pieces": [
+    {
+     "text": "Sue goes selling again.",
+     "disp": "Sue goes selling again.",
+     "t0": 1.0,
+     "t1": 2.391
+    }
+   ],
+   "words": [
+    [
+     "Sue",
+     1.0,
+     1.228
+    ],
+    [
+     "goes",
+     1.228,
+     1.502
+    ],
+    [
+     "selling",
+     1.502,
+     1.912
+    ],
+    [
+     "again.",
+     1.912,
+     2.305
+    ]
+   ]
+  },
+  {
+   "id": "o1",
+   "t0": 4.091,
+   "t1": 12.325,
+   "pieces": [
+    {
+     "text": "She is back with the same three orders.",
+     "disp": "She is back with the same three orders.",
+     "t0": 4.091,
+     "t1": 6.251
+    },
+    {
+     "text": "O Mart, twenty stools.",
+     "disp": "O Mart, 20 stools.",
+     "t0": 6.751,
+     "t1": 8.268
+    },
+    {
+     "text": "Kay Mart, twenty stools.",
+     "disp": "Kay Mart, 20 stools.",
+     "t0": 8.668,
+     "t1": 10.272
+    },
+    {
+     "text": "Man Shop, twenty stools.",
+     "disp": "Man Shop, 20 stools.",
+     "t0": 10.672,
+     "t1": 12.325
+    }
+   ],
+   "words": [
+    [
+     "She",
+     4.091,
+     4.305
+    ],
+    [
+     "is",
+     4.305,
+     4.476
+    ],
+    [
+     "back",
+     4.476,
+     4.733
+    ],
+    [
+     "with",
+     4.733,
+     4.989
+    ],
+    [
+     "the",
+     4.989,
+     5.203
+    ],
+    [
+     "same",
+     5.203,
+     5.46
+    ],
+    [
+     "three",
+     5.46,
+     5.759
+    ],
+    [
+     "orders.",
+     5.759,
+     6.162
+    ],
+    [
+     "O",
+     6.751,
+     6.9
+    ],
+    [
+     "Mart,",
+     6.9,
+     7.226
+    ],
+    [
+     "twenty",
+     7.298,
+     7.696
+    ],
+    [
+     "stools.",
+     7.696,
+     8.165
+    ],
+    [
+     "Kay",
+     8.668,
+     8.915
+    ],
+    [
+     "Mart,",
+     8.915,
+     9.239
+    ],
+    [
+     "twenty",
+     9.31,
+     9.705
+    ],
+    [
+     "stools.",
+     9.705,
+     10.17
+    ],
+    [
+     "Man",
+     10.672,
+     10.926
+    ],
+    [
+     "Shop,",
+     10.926,
+     11.26
+    ],
+    [
+     "twenty",
+     11.333,
+     11.74
+    ],
+    [
+     "stools.",
+     11.74,
+     12.219
+    ]
+   ]
+  },
+  {
+   "id": "p1",
+   "t0": 13.925,
+   "t1": 19.064,
+   "pieces": [
+    {
+     "text": "June and Sue box up sixty stools.",
+     "disp": "June and Sue box up 60 stools.",
+     "t0": 13.925,
+     "t1": 16.155
+    },
+    {
+     "text": "The Postal Service van takes them away.",
+     "disp": "The Postal Service van takes them away.",
+     "t0": 16.555,
+     "t1": 19.064
+    }
+   ],
+   "words": [
+    [
+     "June",
+     13.925,
+     14.232
+    ],
+    [
+     "and",
+     14.232,
+     14.489
+    ],
+    [
+     "Sue",
+     14.489,
+     14.745
+    ],
+    [
+     "box",
+     14.745,
+     15.002
+    ],
+    [
+     "up",
+     15.002,
+     15.207
+    ],
+    [
+     "sixty",
+     15.207,
+     15.566
+    ],
+    [
+     "stools.",
+     15.566,
+     16.049
+    ],
+    [
+     "The",
+     16.555,
+     16.809
+    ],
+    [
+     "Postal",
+     16.809,
+     17.214
+    ],
+    [
+     "Service",
+     17.214,
+     17.67
+    ],
+    [
+     "van",
+     17.67,
+     17.924
+    ],
+    [
+     "takes",
+     17.924,
+     18.279
+    ],
+    [
+     "them",
+     18.279,
+     18.583
+    ],
+    [
+     "away.",
+     18.583,
+     18.978
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "t0": 20.664,
+   "t1": 29.346,
+   "pieces": [
+    {
+     "text": "The stores pay on delivery.",
+     "disp": "The stores pay on delivery.",
+     "t0": 20.664,
+     "t1": 22.272
+    },
+    {
+     "text": "Sixty stools at thirty dollars, plus GST.",
+     "disp": "60 stools at $30, plus GST.",
+     "t0": 22.672,
+     "t1": 25.7
+    },
+    {
+     "text": "One thousand nine hundred and eighty dollars comes in.",
+     "disp": "$1,980 comes in.",
+     "t0": 26.1,
+     "t1": 29.346
+    }
+   ],
+   "words": [
+    [
+     "The",
+     20.664,
+     20.891
+    ],
+    [
+     "stores",
+     20.891,
+     21.253
+    ],
+    [
+     "pay",
+     21.253,
+     21.479
+    ],
+    [
+     "on",
+     21.479,
+     21.661
+    ],
+    [
+     "delivery.",
+     21.661,
+     22.162
+    ],
+    [
+     "Sixty",
+     22.672,
+     23.076
+    ],
+    [
+     "stools",
+     23.076,
+     23.537
+    ],
+    [
+     "at",
+     23.537,
+     23.768
+    ],
+    [
+     "thirty",
+     23.768,
+     24.229
+    ],
+    [
+     "dollars,",
+     24.229,
+     24.75
+    ],
+    [
+     "plus",
+     24.864,
+     25.21
+    ],
+    [
+     "GST.",
+     25.21,
+     25.612
+    ],
+    [
+     "One",
+     26.1,
+     26.344
+    ],
+    [
+     "thousand",
+     26.344,
+     26.832
+    ],
+    [
+     "nine",
+     26.832,
+     27.125
+    ],
+    [
+     "hundred",
+     27.125,
+     27.564
+    ],
+    [
+     "and",
+     27.564,
+     27.809
+    ],
+    [
+     "eighty",
+     27.809,
+     28.199
+    ],
+    [
+     "dollars",
+     28.199,
+     28.638
+    ],
+    [
+     "comes",
+     28.638,
+     28.98
+    ],
+    [
+     "in.",
+     28.98,
+     29.28
+    ]
+   ]
+  }
+ ],
+ "end": 31.946,
+ "speed": 0.88,
+ "scene": "p10a"
+}

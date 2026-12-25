@@ -1,0 +1,143 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.0,
+   "t1": 5.885,
+   "pieces": [
+    {
+     "text": "Time for a quick-fire round.",
+     "disp": "Time for a quick-fire round.",
+     "t0": 1.0,
+     "t1": 2.657
+    },
+    {
+     "text": "Let's process the same charges as last month.",
+     "disp": "Let's process the same charges as last month.",
+     "t0": 3.057,
+     "t1": 5.885
+    }
+   ],
+   "words": [
+    [
+     "Time",
+     1.0,
+     1.28
+    ],
+    [
+     "for",
+     1.28,
+     1.513
+    ],
+    [
+     "a",
+     1.513,
+     1.654
+    ],
+    [
+     "quick-fire",
+     1.654,
+     2.167
+    ],
+    [
+     "round.",
+     2.167,
+     2.569
+    ],
+    [
+     "Let's",
+     3.057,
+     3.363
+    ],
+    [
+     "process",
+     3.363,
+     3.822
+    ],
+    [
+     "the",
+     3.822,
+     4.076
+    ],
+    [
+     "same",
+     4.076,
+     4.382
+    ],
+    [
+     "charges",
+     4.382,
+     4.841
+    ],
+    [
+     "as",
+     4.841,
+     5.045
+    ],
+    [
+     "last",
+     5.045,
+     5.35
+    ],
+    [
+     "month.",
+     5.35,
+     5.789
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 7.685,
+   "t1": 8.585,
+   "pieces": [
+    {
+     "text": "Are you ready?",
+     "disp": "Are you ready?",
+     "t0": 7.685,
+     "t1": 8.585
+    }
+   ],
+   "words": [
+    [
+     "Are",
+     7.685,
+     7.905
+    ],
+    [
+     "you",
+     7.905,
+     8.124
+    ],
+    [
+     "ready?",
+     8.124,
+     8.502
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "t0": 12.185,
+   "t1": 12.787,
+   "pieces": [
+    {
+     "text": "Go!",
+     "disp": "Go!",
+     "t0": 12.185,
+     "t1": 12.787
+    }
+   ],
+   "words": [
+    [
+     "Go!",
+     12.185,
+     12.679
+    ]
+   ]
+  }
+ ],
+ "end": 15.387,
+ "speed": 0.88,
+ "scene": "p06a"
+}
