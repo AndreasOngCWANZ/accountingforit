@@ -14,7 +14,7 @@ Rules that never change: **never commit `.mp4` files** (public repo), deliver cl
 | `story-craft-studio` skill | **Not in git.** Andreas keeps the `.skill` package; install it by hand (step 6) |
 | Narrator voice | Kokoro `af_heart`, installed by `setup.sh deps voice` |
 | Series music | `tools/score.py` (synthesised; needs numpy, scipy, soundfile) |
-| Episode build scripts | `day-two/tools`, `day-two/assembly` (July); the August copies are on an unmerged branch (see step 9) |
+| Episode build scripts | `tools/` and `assembly/` inside `day-two/` (July), `august/` and `september/` (see step 9) |
 
 ## 2. Choose where it runs
 
@@ -69,7 +69,7 @@ This installs the voice tier into `$LIB/.venv` and downloads the Kokoro model fi
 
 The narrator is **`af_heart`, American English `en-us`, speed 0.88**, for every episode. Do not switch voices. ElevenLabs and `bm_george` were tried and dropped; no account or key is needed.
 
-Always run Python with the library's venv: `$LIB/.venv/bin/python` (on Windows `$LIB/.venv/Scripts/python.exe`). Word timings in the timelines are estimates because speech-to-text is not available, so ask Andreas for a listening check.
+Always run Python with the library's venv: `$LIB/.venv/bin/python` (on Windows `$LIB/.venv/Scripts/python.exe`). Check each new voice with `tools/listen.py` (Whisper; setup and limits in `tools/LISTEN.md`) before rendering. Word timings in the timelines are still estimates, so ask Andreas for a listening check too.
 
 ## 6. The story-craft-studio skill (kept out of git)
 
@@ -109,19 +109,20 @@ sh episode-1-assembly/assemble.sh                                          # Epi
 
 `assemble.sh` runs `flow_shots.sh` (whole-flow zoom-outs, once), `mix_story.py` (joins clip audio and lays `tools/score.py` music: story about 15 dB and page about 31 dB under the narration), the credits card from `CREDITS.txt`, one `concat` join to 1920x1080, 24 fps, limited-range yuv420p, then two-pass `loudnorm` to -14 LUFS, true peak -1.5 dB. Copy the scripts into a new month's folder. Check stills at every join.
 
-Delivery: write clips to `/mnt/project-files/<episode>/`. The folder takes about 500 MB per file, so deliver full-quality episodes as split parts under 500 MB (Andreas joins them) and do not re-encode the master small. For phone review cuts use the 720p review script (`august/assembly/review_cut.sh`).
+Delivery: write clips to `/mnt/project-files/<episode>/`. The folder takes about 500 MB per file, so deliver full-quality episodes as split parts under 500 MB (Andreas joins them) and do not re-encode the master small. For phone review cuts use the 720p review script (`september/assembly/review_cut.sh`).
 
-## 9. August (Episode 3): current state of the code
+## 9. August, September and new months
 
-The August folder (`august/`, with its own `tools/`, `toon/`, `page/` and `assembly/`) is **not on `main` yet**. It lives on branch `claude/project-thread-ezposv` and has the unmerged `NUMBERS.md`, `SCRIPT.md`, `aug_numbers.py` (checks the numbers), `build_scene.py`, `scene_any.sh`, `render.sh` (render without re-voicing), `contact.sh` (contact sheet) and `review_cut.sh`. To use it:
+All episode folders are on `main`. `august/` (Episode 3) and `september/` (Episode 4) each have their own `NUMBERS.md`, `SCRIPT.md`, `tools/`, `toon/`, `page/` and `assembly/`. Copy the newest month for a new episode. Beyond the July tools they add:
+
+- `tools/aug_numbers.py` / `sep_numbers.py`: checks the month's numbers.
+- `tools/render.sh`: renders again without re-voicing.
+- `tools/contact.sh`: contact sheet for one scene.
+- `assembly/review_cut.sh`: 720p review cut; `assembly/make_srt.py`: subtitles.
 
 ```sh
-git fetch origin claude/project-thread-ezposv
-git checkout -b my-august origin/claude/project-thread-ezposv   # or merge its PR to main first
-sh august/tools/scene_any.sh a02a a02b
+sh september/tools/scene_any.sh p02a p02b     # September scene ids start with p, August with a, July with s
 ```
-
-Finished August clips and the numbers/script copies are in the project files folder under `episode-3/`. Merge that branch's PR to `main` when Andreas agrees, so new threads start from current rules.
 
 ## 10. Known gotchas
 
@@ -149,4 +150,4 @@ ls $LIB/core/tts/kokoro-v1.0.onnx $LIB/.venv/bin/python
 sh day-two/tools/scene_any.sh s01 && ffprobe -v error -show_entries format=duration -of csv=p=0 day-two/out/s01.mp4
 ```
 
-If `s01.mp4` appears with a duration of several seconds and has narration, the toolchain is ready. Tell Andreas the word timing is unverified and needs a listening check.
+If `s01.mp4` appears with a duration of several seconds and has narration, the toolchain is ready. Then run `tools/listen.py` on it to check the words.
