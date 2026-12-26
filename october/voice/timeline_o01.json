@@ -1,0 +1,529 @@
+{
+ "lines": [
+  {
+   "id": "l1",
+   "t0": 2.4,
+   "t1": 12.511,
+   "pieces": [
+    {
+     "text": "The first of October.",
+     "disp": "1 October.",
+     "t0": 2.4,
+     "t1": 3.759
+    },
+    {
+     "text": "A letter arrives from the tax office.",
+     "disp": "A letter arrives from the tax office.",
+     "t0": 4.259,
+     "t1": 6.53
+    },
+    {
+     "text": "Inside is a form: the business activity statement.",
+     "disp": "Inside is a form: the business activity statement.",
+     "t0": 7.13,
+     "t1": 10.5
+    },
+    {
+     "text": "Everyone calls it the bazz.",
+     "disp": "Everyone calls it the BAS.",
+     "t0": 10.9,
+     "t1": 12.511
+    }
+   ],
+   "words": [
+    [
+     "The",
+     2.4,
+     2.638
+    ],
+    [
+     "first",
+     2.638,
+     2.972
+    ],
+    [
+     "of",
+     2.972,
+     3.163
+    ],
+    [
+     "October.",
+     3.163,
+     3.651
+    ],
+    [
+     "A",
+     4.259,
+     4.402
+    ],
+    [
+     "letter",
+     4.402,
+     4.785
+    ],
+    [
+     "arrives",
+     4.785,
+     5.215
+    ],
+    [
+     "from",
+     5.215,
+     5.502
+    ],
+    [
+     "the",
+     5.502,
+     5.741
+    ],
+    [
+     "tax",
+     5.741,
+     5.98
+    ],
+    [
+     "office.",
+     5.98,
+     6.431
+    ],
+    [
+     "Inside",
+     7.13,
+     7.552
+    ],
+    [
+     "is",
+     7.552,
+     7.762
+    ],
+    [
+     "a",
+     7.762,
+     7.92
+    ],
+    [
+     "form:",
+     7.92,
+     8.33
+    ],
+    [
+     "the",
+     8.42,
+     8.684
+    ],
+    [
+     "business",
+     8.684,
+     9.21
+    ],
+    [
+     "activity",
+     9.21,
+     9.737
+    ],
+    [
+     "statement.",
+     9.737,
+     10.363
+    ],
+    [
+     "Everyone",
+     10.9,
+     11.354
+    ],
+    [
+     "calls",
+     11.354,
+     11.671
+    ],
+    [
+     "it",
+     11.671,
+     11.853
+    ],
+    [
+     "the",
+     11.853,
+     12.08
+    ],
+    [
+     "bazz.",
+     12.08,
+     12.433
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "t0": 13.811,
+   "t1": 18.611,
+   "pieces": [
+    {
+     "text": "It is due on the twenty eighth of October.",
+     "disp": "It is due on 28 October.",
+     "t0": 13.811,
+     "t1": 16.324
+    },
+    {
+     "text": "June has never filled one in.",
+     "disp": "June has never filled one in.",
+     "t0": 16.824,
+     "t1": 18.611
+    }
+   ],
+   "words": [
+    [
+     "It",
+     13.811,
+     13.995
+    ],
+    [
+     "is",
+     13.995,
+     14.18
+    ],
+    [
+     "due",
+     14.18,
+     14.41
+    ],
+    [
+     "on",
+     14.41,
+     14.595
+    ],
+    [
+     "the",
+     14.595,
+     14.826
+    ],
+    [
+     "twenty",
+     14.826,
+     15.194
+    ],
+    [
+     "eighth",
+     15.194,
+     15.563
+    ],
+    [
+     "of",
+     15.563,
+     15.748
+    ],
+    [
+     "October.",
+     15.748,
+     16.221
+    ],
+    [
+     "June",
+     16.824,
+     17.103
+    ],
+    [
+     "has",
+     17.103,
+     17.335
+    ],
+    [
+     "never",
+     17.335,
+     17.66
+    ],
+    [
+     "filled",
+     17.66,
+     18.031
+    ],
+    [
+     "one",
+     18.031,
+     18.263
+    ],
+    [
+     "in.",
+     18.263,
+     18.549
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "t0": 20.111,
+   "t1": 36.209,
+   "pieces": [
+    {
+     "text": "At the end of September, she worked out that the tax office should pay her about eight hundred and seventy six dollars.",
+     "disp": "In September, she worked out that the tax office should pay her about $876.",
+     "t0": 20.111,
+     "t1": 26.797
+    },
+    {
+     "text": "But one wrong box, and she asks for the wrong amount.",
+     "disp": "But one wrong box, and she asks for the wrong amount.",
+     "t0": 27.398,
+     "t1": 30.44
+    },
+    {
+     "text": "And something bothers her.",
+     "disp": "And something bothers her.",
+     "t0": 31.14,
+     "t1": 32.581
+    },
+    {
+     "text": "The tax office collects money. So why would it pay us?",
+     "disp": "The tax office collects money. So why would it pay us?",
+     "t0": 32.981,
+     "t1": 36.209
+    }
+   ],
+   "words": [
+    [
+     "At",
+     20.111,
+     20.295
+    ],
+    [
+     "the",
+     20.295,
+     20.525
+    ],
+    [
+     "end",
+     20.525,
+     20.755
+    ],
+    [
+     "of",
+     20.755,
+     20.938
+    ],
+    [
+     "September,",
+     20.938,
+     21.428
+    ],
+    [
+     "she",
+     21.536,
+     21.766
+    ],
+    [
+     "worked",
+     21.766,
+     22.133
+    ],
+    [
+     "out",
+     22.133,
+     22.363
+    ],
+    [
+     "that",
+     22.363,
+     22.639
+    ],
+    [
+     "the",
+     22.639,
+     22.869
+    ],
+    [
+     "tax",
+     22.869,
+     23.098
+    ],
+    [
+     "office",
+     23.098,
+     23.466
+    ],
+    [
+     "should",
+     23.466,
+     23.834
+    ],
+    [
+     "pay",
+     23.834,
+     24.063
+    ],
+    [
+     "her",
+     24.063,
+     24.293
+    ],
+    [
+     "about",
+     24.293,
+     24.615
+    ],
+    [
+     "eight",
+     24.615,
+     24.936
+    ],
+    [
+     "hundred",
+     24.936,
+     25.35
+    ],
+    [
+     "and",
+     25.35,
+     25.58
+    ],
+    [
+     "seventy",
+     25.58,
+     25.993
+    ],
+    [
+     "six",
+     25.993,
+     26.223
+    ],
+    [
+     "dollars.",
+     26.223,
+     26.694
+    ],
+    [
+     "But",
+     27.398,
+     27.62
+    ],
+    [
+     "one",
+     27.62,
+     27.842
+    ],
+    [
+     "wrong",
+     27.842,
+     28.153
+    ],
+    [
+     "box,",
+     28.153,
+     28.408
+    ],
+    [
+     "and",
+     28.464,
+     28.686
+    ],
+    [
+     "she",
+     28.686,
+     28.908
+    ],
+    [
+     "asks",
+     28.908,
+     29.174
+    ],
+    [
+     "for",
+     29.174,
+     29.397
+    ],
+    [
+     "the",
+     29.397,
+     29.619
+    ],
+    [
+     "wrong",
+     29.619,
+     29.93
+    ],
+    [
+     "amount.",
+     29.93,
+     30.349
+    ],
+    [
+     "And",
+     31.14,
+     31.355
+    ],
+    [
+     "something",
+     31.355,
+     31.828
+    ],
+    [
+     "bothers",
+     31.828,
+     32.215
+    ],
+    [
+     "her.",
+     32.215,
+     32.515
+    ],
+    [
+     "The",
+     32.981,
+     33.208
+    ],
+    [
+     "tax",
+     33.208,
+     33.435
+    ],
+    [
+     "office",
+     33.435,
+     33.799
+    ],
+    [
+     "collects",
+     33.799,
+     34.254
+    ],
+    [
+     "money.",
+     34.254,
+     34.645
+    ],
+    [
+     "So",
+     34.731,
+     34.913
+    ],
+    [
+     "why",
+     34.913,
+     35.14
+    ],
+    [
+     "would",
+     35.14,
+     35.459
+    ],
+    [
+     "it",
+     35.459,
+     35.641
+    ],
+    [
+     "pay",
+     35.641,
+     35.868
+    ],
+    [
+     "us?",
+     35.868,
+     36.147
+    ]
+   ]
+  }
+ ],
+ "end": 38.809,
+ "speed": 0.88,
+ "scene": "o01"
+}

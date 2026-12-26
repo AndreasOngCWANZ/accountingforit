@@ -1,6 +1,6 @@
 # Episode 5, October: scene list and hook sheet (PLAN, APPROVED by Andreas 2026-12-25)
 
-Theme: **GST is money passing through. The BAS is where it gets settled.** Numbers: `october/NUMBERS.md` (lock them first). Nothing is voiced or rendered.
+Theme: **GST is money passing through. The BAS is where it gets settled.** Numbers: `october/NUMBERS.md` (lock them first). Build status is in the "Part 1 build" section below.
 The BAS gets about half the running time; everything else is a recap or a quick run (Andreas, 2026-12-25). Build rules are in `CLAUDE.md`.
 
 ## Hook sheet
@@ -66,3 +66,9 @@ Only the refund landing and Sue's car are carried past the episode.
 4. Super keeps the one-month delay in October, with an on-screen note: "simplified: real super is due within days of payday". The timing is adjusted in **January**.
 
 For later months: annual leave and long service leave are not accounted for yet; they come in **December**, when June hires an accountant.
+
+## Part 1 build (2026-12-26): scenes 1 to 3, awaiting Andreas's review
+Clip ids `o01` (toon: the letter, the form, due 28 October, "why would it pay us?"), `o02a` (toon: a store pays $33 and $3 goes into the "not ours" jar; June pays Tom $110 and $10 goes into the "claim back" jar), `o02b` (books: the jars are GST payable and GST receivable; what the BAS does; GST collected 0 + 180 + 180 = 360), `o03a` (toon: bills sorted into no GST and has GST; over $82.50 needs a tax invoice; George brings the machine's invoice), `o03b` (books: GST paid 1,050 + 143.50 + 42.90 = 1,236.40; the same bills by size, the machine about four fifths; 360 against 1,236.40, ready for the form). Delivered as `scene01`, `scene02a/b`, `scene03a/b` and `october-part1-720p.mp4` in `/mnt/project-files/episode-5/`.
+- The voice says "bazz" for BAS (spelled that way in `tools/spec.py` only). Checked with `tools/listen.py`: no wrong or missing words.
+- The form on screen is our own layout, not the tax office's. The "without the machine we would pay $124" reveal is kept for scene 4.
+- New blocks in `page/quiz.js`: `jars` and `bars` (bar lengths are to scale). `tools/render.sh` renders each scene from its own copy, so two can run at once.
