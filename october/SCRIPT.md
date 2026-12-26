@@ -1,6 +1,6 @@
 # Episode 5, October: scene list and hook sheet (PLAN, APPROVED by Andreas 2026-12-25)
 
-Theme: **GST is money passing through. The BAS is where it gets settled.** Numbers: `october/NUMBERS.md` (lock them first). Nothing is voiced or rendered.
+Theme: **GST is money passing through. The BAS is where it gets settled.** Numbers: `october/NUMBERS.md` (lock them first). Build status is in the "build" sections below.
 The BAS gets about half the running time; everything else is a recap or a quick run (Andreas, 2026-12-25). Build rules are in `CLAUDE.md`.
 
 ## Hook sheet
@@ -66,3 +66,29 @@ Only the refund landing and Sue's car are carried past the episode.
 4. Super keeps the one-month delay in October, with an on-screen note: "simplified: real super is due within days of payday". The timing is adjusted in **January**.
 
 For later months: annual leave and long service leave are not accounted for yet; they come in **December**, when June hires an accountant.
+
+## Part 1 build (2026-12-26): scenes 1 to 3, LOCKED by Andreas 2026-12-26
+Clip ids `o01` (toon: the letter, the form, due 28 October, "why would it pay us?"), `o02a` (toon: a store pays $33 and $3 goes into the "not ours" jar; June pays Tom $110 and $10 goes into the "claim back" jar), `o02b` (books: the jars are GST payable and GST receivable; what the BAS does; GST collected 0 + 180 + 180 = 360), `o03a` (toon: bills sorted into no GST and has GST; over $82.50 needs a tax invoice; George brings the machine's invoice), `o03b` (books: GST paid 1,050 + 143.50 + 42.90 = 1,236.40; the same bills by size, the machine about four fifths; 360 against 1,236.40, ready for the form). Delivered as `scene01`, `scene02a/b`, `scene03a/b` and `october-part1-720p.mp4` in `/mnt/project-files/episode-5/`.
+- The voice says "bazz" for BAS (spelled that way in `tools/spec.py` only). Checked with `tools/listen.py`: no wrong or missing words.
+- The form on screen is our own layout, not the tax office's. The "without the machine we would pay $124" reveal is kept for scene 4.
+- New blocks in `page/quiz.js`: `jars` and `bars` (bar lengths are to scale). `tools/render.sh` renders each scene from its own copy, so two can run at once.
+
+## Part 2 build (2026-12-26): scenes 4 and 5, LOCKED by Andreas 2026-12-26
+Clip ids `o04b` (books: the form fills in, G1 4,562, 1A 360, 1B 1,236, "Pay or refund?", refund 876; then without the machine: pay 124), `o05a` (toon: June presses LODGE, the bank balance stays at 38,918.60, "so where is it?"), `o05b` (books: "Where do you think this will go?", Dr GST payable 360, Dr BAS refund due 876, Cr GST receivable 1,236; before and after; cash and profit do not move; refund expected in November). Delivered as `scene04b`, `scene05a`, `scene05b` and `october-part2-720p.mp4` in `/mnt/project-files/episode-5/`.
+- New block in `page/quiz.js`: `boxes` (the BAS form, our own layout, with a note that a real BAS has more boxes). A table value can now be `[text, anchor, colour]`, so columns can fill in separately.
+- `build_scene.py` now also writes `voice/timeline_<scene>.json`, which the render, contact sheet and listening check read.
+- The zoom-out after scene 5 is added at final assembly.
+
+## Part 3 build (2026-12-26): scenes 6 to 8, LOCKED by Andreas 2026-12-26
+Clip ids `o06a` (toon: "Are you ready?" 3, 2, 1), `o06b` (books: eight payments, one journal each, 1,463.90 out), `o06c` (toon: congratulations; the bank falls to 37,454.70 and nothing has come in), `o07a` (toon: NTE Primary School phones; 110 stools, less 60 and 40, leaves 10), `o08a` (toon: 90 stools made, four deliveries, the children sit down), `o08b` (books: four journals for making, selling to the stores, selling to the school, posting; 100 stools left, transaction account 40,699.70). Delivered as `scene06a/b/c`, `scene07a`, `scene08a/b` and `october-part3-720p.mp4` in `/mnt/project-files/episode-5/`.
+- About 2 seconds of hold after each finished journal. To keep the pace, "Debits equal credits" is shown (the circled totals) but not spoken.
+- The super payment carries the on-screen note "Simplified: real super is due days after payday" (decision 4).
+- The cost of the 100 stools sold is not booked here: it comes in the scene 9 worksheet, as in September.
+- New toon blocks: `classroom`, `kid`, `TEACHER`, `ringing`. A time in a page config can be `{end: 'a1'}`, meaning when that line has been spoken.
+
+## Part 4 build (2026-12-26): scenes 9 to 11, awaiting Andreas's review
+Clip ids `o09b` (books: interest 202, depreciation 189, cost of goods sold 110, the finished goods account 121 + 100 - 110 = 111, Sue's bonus 150 + super 18, trial balance 119,702), `o10a` (toon: scoreboard 1,462; the year-so-far bar climbs from (379) to 1,083; without the school October makes 393, about the same as September's 395), `o10b` (books: income statement and balance sheet in Jul to Sep, October, Total; wide shot; October's GST so far, 300 collected less 44.90 paid, so 255.10 owed on the next BAS), `o11a` (toon: Sue's bus, the car brochure, "Who said buy?", "If we only rent it, is it ours?", next: November). Delivered as `scene09b`, `scene10a/b`, `scene11a` and `october-part4-720p.mp4` in `/mnt/project-files/episode-5/`.
+- No "Where will it go?" stops in the worksheet: it is a quick run, as Andreas asked. The finished goods account check stays.
+- The year-so-far and monthly profit bars are drawn to scale.
+- The zoom-out after scene 10 is added at final assembly.
+- New toon blocks: `octBoard`, `carPic`, `busPic`, `brochure`, `say` (speech bubble), `thought` (thought bubble).

@@ -1,0 +1,332 @@
+{
+ "lines": [
+  {
+   "id": "l1",
+   "t0": 2.4,
+   "t1": 9.417,
+   "pieces": [
+    {
+     "text": "June checks the form one last time.",
+     "disp": "June checks the form one last time.",
+     "t0": 2.4,
+     "t1": 4.525
+    },
+    {
+     "text": "Then she presses lodge.",
+     "disp": "Then she presses lodge.",
+     "t0": 5.025,
+     "t1": 6.521
+    },
+    {
+     "text": "Done. Weeks before the deadline.",
+     "disp": "Done. Weeks before the deadline.",
+     "t0": 7.421,
+     "t1": 9.417
+    }
+   ],
+   "words": [
+    [
+     "June",
+     2.4,
+     2.68
+    ],
+    [
+     "checks",
+     2.68,
+     3.054
+    ],
+    [
+     "the",
+     3.054,
+     3.287
+    ],
+    [
+     "form",
+     3.287,
+     3.568
+    ],
+    [
+     "one",
+     3.568,
+     3.801
+    ],
+    [
+     "last",
+     3.801,
+     4.081
+    ],
+    [
+     "time.",
+     4.081,
+     4.445
+    ],
+    [
+     "Then",
+     5.025,
+     5.319
+    ],
+    [
+     "she",
+     5.319,
+     5.565
+    ],
+    [
+     "presses",
+     5.565,
+     6.006
+    ],
+    [
+     "lodge.",
+     6.006,
+     6.429
+    ],
+    [
+     "Done.",
+     7.421,
+     7.783
+    ],
+    [
+     "Weeks",
+     7.862,
+     8.187
+    ],
+    [
+     "before",
+     8.187,
+     8.558
+    ],
+    [
+     "the",
+     8.558,
+     8.79
+    ],
+    [
+     "deadline.",
+     8.79,
+     9.304
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "t0": 11.017,
+   "t1": 19.19,
+   "pieces": [
+    {
+     "text": "She checks the bank.",
+     "disp": "She checks the bank.",
+     "t0": 11.017,
+     "t1": 12.179
+    },
+    {
+     "text": "Thirty eight thousand nine hundred and eighteen dollars, sixty.",
+     "disp": "$38,918.60.",
+     "t0": 12.679,
+     "t1": 16.142
+    },
+    {
+     "text": "She checks again. Exactly the same.",
+     "disp": "She checks again. Exactly the same.",
+     "t0": 16.742,
+     "t1": 19.19
+    }
+   ],
+   "words": [
+    [
+     "She",
+     11.017,
+     11.228
+    ],
+    [
+     "checks",
+     11.228,
+     11.566
+    ],
+    [
+     "the",
+     11.566,
+     11.778
+    ],
+    [
+     "bank.",
+     11.778,
+     12.107
+    ],
+    [
+     "Thirty",
+     12.679,
+     13.041
+    ],
+    [
+     "eight",
+     13.041,
+     13.358
+    ],
+    [
+     "thousand",
+     13.358,
+     13.811
+    ],
+    [
+     "nine",
+     13.811,
+     14.082
+    ],
+    [
+     "hundred",
+     14.082,
+     14.49
+    ],
+    [
+     "and",
+     14.49,
+     14.716
+    ],
+    [
+     "eighteen",
+     14.716,
+     15.169
+    ],
+    [
+     "dollars,",
+     15.169,
+     15.577
+    ],
+    [
+     "sixty.",
+     15.667,
+     16.057
+    ],
+    [
+     "She",
+     16.742,
+     17.003
+    ],
+    [
+     "checks",
+     17.003,
+     17.419
+    ],
+    [
+     "again.",
+     17.419,
+     17.868
+    ],
+    [
+     "Exactly",
+     17.966,
+     18.435
+    ],
+    [
+     "the",
+     18.435,
+     18.695
+    ],
+    [
+     "same.",
+     18.695,
+     19.101
+    ]
+   ]
+  },
+  {
+   "id": "w1",
+   "t0": 20.59,
+   "t1": 25.78,
+   "pieces": [
+    {
+     "text": "The tax office owes her eight hundred and seventy six dollars.",
+     "disp": "The tax office owes her $876.",
+     "t0": 20.59,
+     "t1": 24.395
+    },
+    {
+     "text": "So where is it?",
+     "disp": "So where is it?",
+     "t0": 24.795,
+     "t1": 25.78
+    }
+   ],
+   "words": [
+    [
+     "The",
+     20.59,
+     20.838
+    ],
+    [
+     "tax",
+     20.838,
+     21.087
+    ],
+    [
+     "office",
+     21.087,
+     21.485
+    ],
+    [
+     "owes",
+     21.485,
+     21.783
+    ],
+    [
+     "her",
+     21.783,
+     22.032
+    ],
+    [
+     "eight",
+     22.032,
+     22.38
+    ],
+    [
+     "hundred",
+     22.38,
+     22.828
+    ],
+    [
+     "and",
+     22.828,
+     23.077
+    ],
+    [
+     "seventy",
+     23.077,
+     23.524
+    ],
+    [
+     "six",
+     23.524,
+     23.773
+    ],
+    [
+     "dollars.",
+     23.773,
+     24.283
+    ],
+    [
+     "So",
+     24.795,
+     24.97
+    ],
+    [
+     "where",
+     24.97,
+     25.276
+    ],
+    [
+     "is",
+     25.276,
+     25.451
+    ],
+    [
+     "it?",
+     25.451,
+     25.721
+    ]
+   ]
+  }
+ ],
+ "end": 28.38,
+ "speed": 0.88,
+ "scene": "o05a"
+}
