@@ -79,9 +79,16 @@ Clip ids `o04b` (books: the form fills in, G1 4,562, 1A 360, 1B 1,236, "Pay or r
 - `build_scene.py` now also writes `voice/timeline_<scene>.json`, which the render, contact sheet and listening check read.
 - The zoom-out after scene 5 is added at final assembly.
 
-## Part 3 build (2026-12-26): scenes 6 to 8, awaiting Andreas's review
+## Part 3 build (2026-12-26): scenes 6 to 8, LOCKED by Andreas 2026-12-26
 Clip ids `o06a` (toon: "Are you ready?" 3, 2, 1), `o06b` (books: eight payments, one journal each, 1,463.90 out), `o06c` (toon: congratulations; the bank falls to 37,454.70 and nothing has come in), `o07a` (toon: NTE Primary School phones; 110 stools, less 60 and 40, leaves 10), `o08a` (toon: 90 stools made, four deliveries, the children sit down), `o08b` (books: four journals for making, selling to the stores, selling to the school, posting; 100 stools left, transaction account 40,699.70). Delivered as `scene06a/b/c`, `scene07a`, `scene08a/b` and `october-part3-720p.mp4` in `/mnt/project-files/episode-5/`.
 - About 2 seconds of hold after each finished journal. To keep the pace, "Debits equal credits" is shown (the circled totals) but not spoken.
 - The super payment carries the on-screen note "Simplified: real super is due days after payday" (decision 4).
 - The cost of the 100 stools sold is not booked here: it comes in the scene 9 worksheet, as in September.
 - New toon blocks: `classroom`, `kid`, `TEACHER`, `ringing`. A time in a page config can be `{end: 'a1'}`, meaning when that line has been spoken.
+
+## Part 4 build (2026-12-26): scenes 9 to 11, awaiting Andreas's review
+Clip ids `o09b` (books: interest 202, depreciation 189, cost of goods sold 110, the finished goods account 121 + 100 - 110 = 111, Sue's bonus 150 + super 18, trial balance 119,702), `o10a` (toon: scoreboard 1,462; the year-so-far bar climbs from (379) to 1,083; without the school October makes 393, about the same as September's 395), `o10b` (books: income statement and balance sheet in Jul to Sep, October, Total; wide shot; October's GST so far, 300 collected less 44.90 paid, so 255.10 owed on the next BAS), `o11a` (toon: Sue's bus, the car brochure, "Who said buy?", "If we only rent it, is it ours?", next: November). Delivered as `scene09b`, `scene10a/b`, `scene11a` and `october-part4-720p.mp4` in `/mnt/project-files/episode-5/`.
+- No "Where will it go?" stops in the worksheet: it is a quick run, as Andreas asked. The finished goods account check stays.
+- The year-so-far and monthly profit bars are drawn to scale.
+- The zoom-out after scene 10 is added at final assembly.
+- New toon blocks: `octBoard`, `carPic`, `busPic`, `brochure`, `say` (speech bubble), `thought` (thought bubble).

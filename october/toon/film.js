@@ -2754,7 +2754,169 @@ function sceneO08a(ctx, t) {
   }
   blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
 }
-const SCENES = { o06a: sceneO06a, o06c: sceneO06c, o07a: sceneO07a, o08a: sceneO08a, o05a: sceneO05a, o01: sceneO01, o02a: sceneO02a, o03a: sceneO03a, s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a, a09a: sceneA09a, a09c: sceneA09c , p01: sceneP01, p02a: sceneP02a, p03a: sceneP03a, p04a: sceneP04a, p05a: sceneP05a, p05c: sceneP05c, p06a: sceneP06a, p06c: sceneP06c, p07a: sceneP07a, p08a: sceneP08a, p09a: sceneP09a, p10a: sceneP10a, p11a: sceneP11a, p12a: sceneP12a, p12c: sceneP12c};
+// ---- October part 4: the scoreboard and Sue's car ----
+function octBoard(ctx, x, y, k, o) {   // centre-top at (x, y); o = { kIn, kOut, kRes }
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+  shape(ctx, rrect(-400, 0, 800, 520, 30), { fill: PAL.white, line: 6, seed: 5400, grain: 0.2 });
+  shape(ctx, rrect(-376, 22, 752, 90, 22), { fill: PAL.coral, line: 0, seed: 5401, grain: 0.3 });
+  text(ctx, 'OCTOBER', 0, 88, { font: '72px Slab', fill: PAL.white, align: 'center', track: 6 });
+  ink(ctx, [[0, 130], [0, 370]], 4, { seed: 5402, taper: false });
+  [[-200, 'IN', GREEND, o.kIn, '$3,202', 'sales 3,000 + interest 202'], [200, 'OUT', PAL.coralD, o.kOut, '$1,740', 'wood 110 + expenses 1,630']].forEach(([cx, h, c, kk, a, b]) => {
+    text(ctx, h, cx, 170, { font: '600 34px Jost', fill: c, align: 'center', track: 4 });
+    if (kk > 0) { ctx.save(); ctx.translate(cx, 250); ctx.scale(kk, kk); text(ctx, a, 0, 0, { font: '64px Slab', fill: PAL.ink, align: 'center' }); text(ctx, b, 0, 56, { font: '600 26px Jost', fill: PAL.inkSoft, align: 'center', maxW: 350 }); ctx.restore(); }
+  });
+  ink(ctx, [[-360, 386], [360, 386]], 4, { seed: 5403, taper: false });
+  if (o.kRes > 0) {
+    shape(ctx, rrect(-360, 402, 720, 96, 18), { fill: GREEN, line: 0, seed: 5404, grain: 0.3, alpha: clamp(o.kRes) });
+    ctx.save(); ctx.translate(0, 474); ctx.scale(o.kRes, o.kRes); text(ctx, 'PROFIT  $1,462', 0, 0, { font: '68px Slab', fill: PAL.white, align: 'center' }); ctx.restore();
+  }
+  ctx.restore();
+}
+function sceneO10a(ctx, t) {
+  const tS = ls('s1'), tP = ls('p1'), tY = ls('y1'), tN = ls('n1'), tEnd = TL.end, cut1 = tS - 0.9, cut2 = tY - 0.75, cut3 = tN - 0.9;
+  if (t < cut1 + 0.45) titleCard(ctx, t, 'Still in the red?', 'THE OCTOBER RESULTS', 'OCT');
+  else if (t < cut2 + 0.45) {
+    const tOne = wt('p1', 'one');
+    ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.03, seg(t, cut1, cut2)) });
+    room(ctx, t, { stool: false });
+    octBoard(ctx, 960, 120, back(seg(t, cut1 + 0.4, cut1 + 1.0), 1.3), { kIn: pop(t, wt('s1', 'three')), kOut: pop(t, wt('s1', 'one')), kRes: pop(t, tOne) });
+    if (t > tOne) confetti(ctx, t, tOne + 0.1, 50);
+    tag(ctx, 960, 730, pop(t, wt('p1', 'More')), 'September: $395', null, { w: 440, size: 48, seed: 5410, rot: -0.02, fill: PAL.mustardL });
+    person(ctx, { ...JUNE, x: 270, dir: 1 }, t, { face: t > tOne ? 'wow' : 'focus', look: [5, -3], armF: REST_F });
+    person(ctx, { ...SUE, x: 1690, dir: -1 }, t, { face: 'happy', look: [-5, -2], armB: SUE_B, handB: 'grip', prop: PENG });
+    ctx.restore();
+  } else if (t < cut3 + 0.45) {   // the year so far: a bar that climbs through zero, drawn to scale
+    const tAf = wt('y1', 'After'), tAdd = wt('y1', 'Add'), tOne = wt('y1', 'One'), tBl = wt('y1', 'black'), u = eio(seg(t, tAdd, tOne - 0.05)), v = lerp(-379, 1083, u), z = 670, px = 0.34;
+    ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.04, seg(t, cut2, cut3)) });
+    room(ctx, t, { stool: false });
+    shape(ctx, rrect(620, 90, 680, 800, 30), { fill: PAL.white, line: 6, seed: 5420, grain: 0.2 });
+    text(ctx, 'THE YEAR SO FAR', 960, 160, { font: '54px Slab', fill: PAL.ink, align: 'center', maxW: 600 });
+    const kb = eio(seg(t, tAf, tAf + 0.7)), h = v * px * kb;
+    if (kb > 0 && Math.abs(h) > 2) shape(ctx, rect(860, Math.min(z, z - h), 200, Math.abs(h)), { fill: v < 0 ? PAL.coral : GREEN, line: 5, seed: 5421, grain: 0.3 });
+    ink(ctx, [[670, z], [1250, z]], 6, { seed: 5422, taper: false }); text(ctx, '$0', 690, z - 16, { font: '600 34px Jost', fill: PAL.inkSoft });
+    const s = v < 0 ? '($' + Math.round(-v) + ')' : '$' + Math.round(v).toLocaleString('en-US');
+    if (kb > 0.6) text(ctx, s, 960, v < 0 ? z - h + 60 : z - h - 26, { font: '66px Slab', fill: v < 0 ? PAL.coralD : GREEND, align: 'center' });
+    const won = t > tOne - 0.05, hop = won ? Math.abs(Math.sin((t - tOne) * 6)) * 16 : 0, j = { ...JUNE, x: 330, dir: 1, y: JUNE.y - hop }, su = { ...SUE, x: 1600, dir: -1, y: SUE.y - hop * 0.8 };
+    person(ctx, j, t, won ? { face: 'happy', look: [5, -3], armF: ik(j, 'F', 450, 390 - hop), armB: ik(j, 'B', 230, 390 - hop), handF: 'open', handB: 'open' } : { face: 'focus', look: [5, u > 0.3 ? -1 : 2], armF: REST_F });
+    person(ctx, su, t, { face: won ? 'happy' : 'neutral', look: [-5, -2], armB: SUE_B, handB: 'grip', prop: PENG });
+    if (won) { confetti(ctx, t, tOne, 70); sparkles(ctx, t, 960, 260, tOne + 0.1, 8, 200); }
+    tag(ctx, 960, 780, pop(t, tBl), 'In the black!', 'for the first time', { w: 400, size: 54, seed: 5425, rot: -0.02, fill: '#CDEBD1' });
+    ctx.restore();
+  } else {   // October with and without the school: bars drawn to scale
+    const tW = wt('n1', 'Without'), tTh = wt('n1', 'three'), tSe = wt('n1', 'September'), tJ = wt('n1', 'just'), z = 795, px = 0.36, lift = eio(seg(t, tW, tW + 1.1));
+    ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.04, seg(t, cut3, tEnd)) });
+    room(ctx, t, { stool: false });
+    shape(ctx, rrect(560, 80, 1240, 790, 30), { fill: PAL.white, line: 6, seed: 5430, grain: 0.2 });
+    text(ctx, 'MONTHLY PROFIT', 1180, 150, { font: '54px Slab', fill: PAL.ink, align: 'center' });
+    ink(ctx, [[620, z], [1740, z]], 6, { seed: 5431, taper: false });
+    [['SEPTEMBER', 780], ['OCTOBER', 1120]].forEach(([s, x]) => text(ctx, s, x, z + 50, { font: '600 34px Jost', fill: PAL.ink, align: 'center', track: 2 }));
+    shape(ctx, rect(690, z - 395 * px, 180, 395 * px), { fill: PAL.blueL, line: 5, seed: 5432, grain: 0.3 });
+    text(ctx, '$395', 780, z - 395 * px - 22, { font: '52px Slab', fill: PAL.ink, align: 'center' });
+    shape(ctx, rect(1030, z - 393 * px, 180, 393 * px), { fill: GREEN, line: 5, seed: 5433, grain: 0.3 });
+    if (t > tTh - 0.1) text(ctx, '$393', 1120, z - 393 * px - 22, { font: '52px Slab', fill: GREEND, align: 'center' });
+    ctx.save(); ctx.translate(lift * 370, -lift * 40); ctx.rotate(lift * 0.04);
+    shape(ctx, rect(1030, z - 1462 * px, 180, 1069 * px), { fill: PAL.mustard, line: 5, seed: 5434, grain: 0.3 });
+    text(ctx, lift > 0.5 ? '$1,069' : '$1,462', 1120, z - 1462 * px - 22, { font: '52px Slab', fill: PAL.ink, align: 'center' });
+    text(ctx, 'THE', 1120, z - 960 * px - 20, { font: '600 34px Jost', fill: PAL.ink, align: 'center' }); text(ctx, 'SCHOOL', 1120, z - 960 * px + 22, { font: '600 34px Jost', fill: PAL.ink, align: 'center' });
+    ctx.restore();
+    if (t > tSe) sparkles(ctx, t, 950, z - 200, tSe, 6, 120);
+    tag(ctx, 1480, 715, pop(t, tJ), 'just this once', null, { w: 340, size: 42, seed: 5435, rot: 0.03, fill: PAL.mustardL });
+    person(ctx, { ...JUNE, x: 300, dir: 1 }, t, { face: t > tJ - 0.2 ? 'wow' : 'focus', look: [5, -1], armF: REST_F });
+    ctx.restore(); cover(ctx, t, tEnd - 1.6);
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
+}
+function carPic(ctx, x, y, s, col = PAL.coral) {   // a small car facing left; (x, y) = middle of the ground line
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  shape(ctx, spline([[-120, -82], [-78, -140], [10, -148], [72, -128], [112, -80]], false, 8).concat([[112, -76], [-120, -76]]), { fill: PAL.blueL, line: 5, seed: 5440, grain: 0.15 });
+  ink(ctx, [[-6, -146], [-2, -78]], 6, { seed: 5441, taper: false });
+  shape(ctx, rrect(-196, -86, 380, 62, 26), { fill: col, line: 5, seed: 5442, grain: 0.3 });
+  shape(ctx, ellipse(-180, -58, 11, 13, 14), { fill: PAL.mustardL, line: 3, seed: 5443, grain: 0, off: [0, 0] });
+  ink(ctx, [[4, -62], [34, -62]], 5, { seed: 5444, taper: false });
+  [-112, 104].forEach((dx, i) => { shape(ctx, ellipse(dx, -24, 34, 34, 24), { fill: PAL.ink, line: 0, seed: 5445 + i, grain: 0.1, off: [0, 0] }); shape(ctx, ellipse(dx, -24, 14, 14, 16), { fill: PAL.white, line: 0, seed: 5447 + i, grain: 0, off: [0, 0] }); });
+  ctx.restore();
+}
+function busPic(ctx, x, y, s) {   // a city bus facing left, with stools on the roof
+  ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+  for (let i = 0; i < 3; i++) stool(ctx, -90 + i * 95, -196, 0.2, 0, false);
+  shape(ctx, rrect(-200, -196, 400, 168, 22), { fill: PAL.teal, line: 5, seed: 5450, grain: 0.3 });
+  for (let i = 0; i < 4; i++) shape(ctx, rrect(-180 + i * 92, -172, 78, 62, 8), { fill: PAL.white, line: 3.5, seed: 5451 + i, grain: 0.1 });
+  text(ctx, 'BUS', 10, -52, { font: '46px Slab', fill: PAL.white, align: 'center' });
+  [-120, 120].forEach((dx, i) => { shape(ctx, ellipse(dx, -26, 32, 32, 24), { fill: PAL.ink, line: 0, seed: 5456 + i, grain: 0.1, off: [0, 0] }); shape(ctx, ellipse(dx, -26, 13, 13, 16), { fill: PAL.white, line: 0, seed: 5458 + i, grain: 0, off: [0, 0] }); });
+  ctx.restore();
+}
+function brochure(ctx, x, y, k, rot = 0) {   // the car brochure, local 460 x 340
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(k, k);
+  shape(ctx, rrect(-230, -170, 460, 340, 14), { fill: PAL.white, line: 5, seed: 5460, grain: 0.15 });
+  shape(ctx, rect(-212, -152, 424, 74), { fill: PAL.blue, line: 0, seed: 5461, grain: 0.3 });
+  text(ctx, 'COMPANY CARS', 0, -98, { font: '50px Slab', fill: PAL.white, align: 'center', maxW: 390 });
+  shape(ctx, rect(-212, -66, 424, 170), { fill: PAL.mustardL, line: 0, seed: 5462, grain: 0.2 });
+  carPic(ctx, 6, 96, 0.92);
+  text(ctx, 'for people who sell a lot', 0, 142, { font: '600 28px Jost', fill: PAL.inkSoft, align: 'center', maxW: 400 });
+  ctx.restore();
+}
+function say(ctx, x, y, k, lines, tail, seed, o = {}) {   // a speech bubble; tail = where it points
+  if (k <= 0) return; const w = o.w ?? 460, h = 60 + lines.length * 62;
+  ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+  shape(ctx, [[-34, h / 2 - 8], [tail[0] - x, tail[1] - y], [34, h / 2 - 8]], { fill: PAL.white, line: 5, seed: seed + 1, grain: 0.1 });
+  shape(ctx, rrect(-w / 2, -h / 2, w, h, 40), { fill: PAL.white, line: 5, seed, grain: 0.15 });
+  shape(ctx, rect(-28, h / 2 - 16, 56, 11), { fill: PAL.white, line: 0, seed: seed + 2, grain: 0, off: [0, 0] });
+  lines.forEach((s, i) => text(ctx, s, 0, -h / 2 + 74 + i * 62, { font: '54px Slab', fill: PAL.ink, align: 'center', maxW: w - 50 }));
+  ctx.restore();
+}
+function thought(ctx, x, y, k, w, h, to, seed) {   // a thought bubble with three small puffs leading to `to`
+  if (k <= 0) return; ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
+  [0.45, 0.68, 0.88].forEach((u, i) => shape(ctx, ellipse((to[0] - x) * u, (to[1] - y) * u, 26 - i * 7, 20 - i * 5, 20), { fill: PAL.white, line: 4, seed: seed + 1 + i, grain: 0.1 }));
+  const pts = []; for (let i = 0; i < 120; i++) { const a = i / 120 * TAU, r = 1 + 0.055 * Math.abs(Math.sin(a * 5)) * 2; pts.push([Math.cos(a) * w / 2 * r, Math.sin(a) * h / 2 * r]); }
+  shape(ctx, pts, { fill: PAL.white, line: 5, seed, grain: 0.12 }); ctx.restore();
+}
+function sceneO11a(ctx, t) {
+  const tS = ls('s1'), tFo = wt('s1', 'Forty'), tBus = wt('s1', 'bus'), tB = ls('b1'), tCar = wt('b1', 'company'), tJ = ls('j1'), tWe = wt('j1', 'We'), tW = ls('w1'), tWho = wt('w1', 'Who'), tE = ls('e1'), tRent = wt('e1', 'rent'), tOurs = wt('e1', 'ours'), tEnd = TL.end, cut1 = tS - 0.9, cut2 = tB - 0.7, cut3 = tJ - 0.8, cut4 = tE - 0.8;
+  if (t < cut1 + 0.45) titleCard(ctx, t, 'Sue has an idea', '31 OCTOBER, AFTER WORK', 'OCT');
+  else if (t < cut2 + 0.45) {
+    const u = eio(seg(t, cut1 + 0.3, tS + 1.6)), walk = u > 0 && u < 1, su = { ...SUE, x: lerp(2080, 1420, u), dir: -1, y: SUE.y - (walk ? Math.abs(Math.sin(t * 9)) * 12 : 0) };
+    ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.03, seg(t, cut1, cut2)) });
+    room(ctx, t, { stool: false }); table(ctx, 560, 1080, 700); worksheet(ctx, 760, 640, 0.8, 4);
+    person(ctx, { ...JUNE, x: 340, dir: 1 }, t, { face: t > tFo && t < tBus ? 'happy' : 'neutral', look: [5, -1], armF: REST_F });
+    person(ctx, su, t, { face: t > tBus - 0.3 ? 'focus' : 'happy', look: [-5, 0], armB: SUE_B, handB: 'grip', prop: PENG });
+    badge(ctx, 860, 300, pop(t, tFo, 1.8) * (1 - eio(seg(t, tBus - 0.7, tBus - 0.4))), '40', { r: 125, size: 92, dy: 14, sub: 'stools', seed: 5470 });
+    const kt = pop(t, tBus - 0.3); thought(ctx, 880, 290, kt, 520, 330, [1290, 400], 5471);
+    if (kt > 0) busPic(ctx, 880 + Math.sin(t * 7) * 3, 290 + 130 * kt, 0.98 * kt);
+    ctx.restore();
+  } else if (t < cut3 + 0.45) {   // close on the desk: the brochure slides in
+    plane(ctx, rect(-80, -80, W + 160, H + 160), PAL.kraftL, { grain: 0.4 });
+    for (let i = 0; i < 7; i++) ink(ctx, [[-60, 90 + i * 160], [W + 60, 70 + i * 160]], 3, { seed: 5480 + i, color: PAL.kraftD, breaks: 0.3 });
+    ctx.save(); ctx.translate(330, 760); ctx.rotate(-0.08); worksheet(ctx, 0, 0, 1.7, 4); ctx.restore();
+    const u = eo(seg(t, tB, tB + 1.3)); brochure(ctx, lerp(2500, 1000, u), lerp(330, 480, u), 2.0, lerp(0.5, -0.05, u));
+    if (t > tCar) sparkles(ctx, t, 1000, 480, tCar, 8, 560);
+  } else if (t < cut4 + 0.45) {
+    ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.04, seg(t, cut3, cut4)) });
+    room(ctx, t, { stool: false }); table(ctx, 620, 1240, 700); brochure(ctx, 930, 600, 0.62, -0.05);
+    const shake = t > tJ && t < tWe + 1.2 ? Math.sin(t * 9) * 5 : 0, su = { ...SUE, x: 1500, dir: -1 };
+    person(ctx, { ...JUNE, x: 400, dir: 1 }, t, { face: t > tWho ? 'wow' : 'focus', look: [5 + shake, 1], armF: REST_F });
+    person(ctx, su, t, { face: t > tW - 0.2 ? 'wink' : 'neutral', look: [-5, 0], armB: SUE_B, handB: 'grip', prop: PENG, armF: t > tWho - 0.2 ? ik(su, 'F', 1330, 520, 1) : REST_F, handF: 'open' });
+    say(ctx, 740, 190, pop(t, tWe) * (1 - eio(seg(t, tW - 0.3, tW))), ["We can't", 'buy a car.'], [500, 400], 5490);
+    say(ctx, 1150, 200, pop(t, tWho), ['Who said buy?'], [1390, 390], 5494, { w: 500 });
+    ctx.restore();
+  } else {   // June wonders: rented, but is it ours?
+    ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.05, seg(t, cut4, tEnd)) });
+    room(ctx, t, { stool: false }); table(ctx, 500, 880, 700);
+    const j = { ...JUNE, x: 320, dir: 1 };
+    person(ctx, j, t, { face: t > tRent ? 'focus' : 'neutral', look: t > tRent - 0.3 ? [5, -4] : [3, 5], armF: REST_F });
+    brochure(ctx, 680, 610, 0.5, 0.05);
+    const kt = pop(t, tRent - 0.5); thought(ctx, 1290, 380, kt, 860, 560, [480, 350], 5500);
+    if (kt > 0.5) {
+      carPic(ctx, 1290, 520, 1.5 * kt);
+      tag(ctx, 1100, 620, pop(t, tRent), 'RENTED', null, { w: 260, size: 50, seed: 5504, rot: -0.06, fill: PAL.mustardL });
+      tag(ctx, 1480, 620, pop(t, tOurs - 0.2), 'OURS?', null, { w: 240, size: 50, seed: 5505, rot: 0.05, fill: '#CDEBD1' });
+    }
+    questionMark(ctx, t, 1600, 260, back(seg(t, tOurs, tOurs + 0.6), 2.2), 0.1, 170);
+    tag(ctx, 1290, 850, pop(t, TL.lines.find(l => l.id === 'e1').t1 + 0.3), 'Next: November', null, { w: 460, size: 52, seed: 5506, rot: -0.02, fill: PAL.mustardL });
+    ctx.restore(); cover(ctx, t, tEnd - 1.6);
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3); blockCut(ctx, t, cut4);
+}
+const SCENES = { o10a: sceneO10a, o11a: sceneO11a, o06a: sceneO06a, o06c: sceneO06c, o07a: sceneO07a, o08a: sceneO08a, o05a: sceneO05a, o01: sceneO01, o02a: sceneO02a, o03a: sceneO03a, s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a, a09a: sceneA09a, a09c: sceneA09c , p01: sceneP01, p02a: sceneP02a, p03a: sceneP03a, p04a: sceneP04a, p05a: sceneP05a, p05c: sceneP05c, p06a: sceneP06a, p06c: sceneP06c, p07a: sceneP07a, p08a: sceneP08a, p09a: sceneP09a, p10a: sceneP10a, p11a: sceneP11a, p12a: sceneP12a, p12c: sceneP12c};
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);
