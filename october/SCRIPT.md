@@ -1,0 +1,68 @@
+# Episode 5, October: scene list and hook sheet (PLAN, APPROVED by Andreas 2026-12-25)
+
+Theme: **GST is money passing through. The BAS is where it gets settled.** Numbers: `october/NUMBERS.md` (lock them first). Nothing is voiced or rendered.
+The BAS gets about half the running time; everything else is a recap or a quick run (Andreas, 2026-12-25). Build rules are in `CLAUDE.md`.
+
+## Hook sheet
+
+- **Who we root for:** June, facing her first tax form.
+- **What she could lose:** $876. A missing invoice or a wrong box and the claim is wrong.
+- **The clock:** the BAS is due on **28 October**.
+- **Big question:** *The tax office collects money. So why is it paying us?*
+- **True reveals:** (1) the machine is $1,000 of the $1,236 claimed; without it we would pay $124; (2) the refund is not income: profit and cash do not move; (3) the next BAS already flips to $255.10 owed; (4) forty stools take the year from a loss to +$1,083.
+
+### Question chain
+
+| # | Scene | Answers | Opens |
+|---|---|---|---|
+| 1 | A letter from the tax office | The form is due on 28 October | What is a BAS? |
+| 2 | Money passing through | GST in, GST out, settle the difference | Which GST counts as ours to claim? |
+| 3 | Three months of invoices | $1,236.40 of credits, $1,000 of it one machine | What goes on the form? |
+| 4 | Filling in the form | 360 in, 1,236 out: a refund of $876 | Is that $876 profit? |
+| 5 | Lodge it | No: two accounts close, one asset opens. Expected in November | Clean slate. Now, October's bills? |
+| 6 | Quick-fire bills | Eight payments; last month's debts cleared | Who will pay for all this? |
+| 7 | The school calls | A one-off order, 40 stools | Do we have enough stools? |
+| 8 | Speed round: make, sell, post | Yes: 200 in stock, 100 sold | What did October earn? |
+| 9 | Worksheet, quick run | The month-end entries | Has the year turned? |
+| 10 | The accounts | Profit $1,462; year to date +$1,083; next BAS flips | What will success cost? |
+| 11 | Sue wants a car | (seed) | If we rent a car, is it ours? (November) |
+
+Only the refund landing and Sue's car are carried past the episode.
+
+## Scenes and runtime
+
+| # | Scene | A: story (toon) | B: books (sketchnote) | Est. |
+|---|---|---|---|---|
+| 1 | **A letter from the tax office** | Title "OCTOBER". June opens an envelope: "BUSINESS ACTIVITY STATEMENT, due 28 October". Calendar circled. "They collect money. Why would they pay *me*?" | none | 0:45 |
+| 2 | **What is a BAS?** | A store hands June $33; $3 drops into a jar marked "not ours". June pays Tom $110; $10 goes into a second jar marked "claim back". | The two jars become the two accounts: GST payable (collected) and GST receivable (paid). BAS = the form that nets them, once a quarter. Collected more: pay. Paid more: get it back. | 1:50 |
+| 3 | **Three months of invoices** | June empties the SUPPORTING DOCUMENTS folder and sorts: GST / no GST (wages, super, loan interest). George carries in the machine's invoice, bigger than the rest. | Credits by month, 1,050 + 143.50 + 42.90 = 1,236.40, then sorted by size: the machine dwarfs everything. Rule card: over $82.50, keep the tax invoice. | 2:00 |
+| 4 | **Filling in the form** | none | A simplified form fills in: G1 4,562 (with the small note on bank interest), 1A 360 (check: 3,960 / 11), 1B 1,236 (cents dropped, "the form truncates"). Card "Pay or refund?" 3 s. **Refund 876.** Then lift the machine out: 1B becomes 236 and the answer flips to **pay 124**. | 2:15 |
+| 5 | **Lodge it** | June presses LODGE. Nothing happens. She checks the bank: no change. "So where is it?" | "Where do you think this will go?" 3 s. Dr GST payable 360, Dr BAS refund due 876, Cr GST receivable 1,236. Both GST accounts empty out (40 cents stays). Profit: no change. Cash: no change. "We expect it in November." Whole-flow zoom-out. | 2:15 |
+| 6 | **Quick-fire bills** | "Are you ready?" 3, 2, 1. Ends with "Did you get it all correct?" and a short celebration. | Eight journals, 2 s hold between each: wood, electricity, rent, loan interest, George + super, Sue + super, then last month's debts: Sue's bonus 90, super 107. | 3:00 |
+| 7 | **The school calls** | Phone rings (one of the two phones). NTE Primary School needs 40 stools, just this once. Children on the floor. Sue counts the shelf: 110. | none | 0:45 |
+| 8 | **Speed round: make, sell, post** | George's machine, four deliveries, the van; children sit down. | Four journals: finished goods 100; stores 1,980; school 1,320; shipping 55. Stool count 110 + 90 - 100 = 100. | 1:45 |
+| 9 | **Worksheet, quick run** | none (June's worksheet header only) | Interest 202; depreciation 189; cost of goods sold 110 with the finished goods account 121 + 100 - 110 = 111 (kept here, as in September); Sue's bonus 150 + super 18. | 1:40 |
+| 10 | **The accounts** | Scoreboard: October $1,462; year to date turns from red to green, +$1,083. | Income statement and balance sheet, columns Jul-Sep / October / Total. Pointers: BAS refund due 876; GST payable 300 against 44.90 paid: "next time, we pay". Wide shot and zoom-out. | 2:15 |
+| 11 | **Sue wants a car** | Sue, penguin doll under her arm: "Forty stools, on the bus?" She slides over a brochure. June: "We can't buy a car." Sue: "Who said buy?" June: "If we only rent it... is it ours?" | none | 0:45 |
+| | **Body, with two zoom-outs** | | | **19:15** |
+| | Opening, neon card, closing, credits | | | 0:41 |
+| | **Total** | | | **about 20 minutes** |
+
+## Building notes
+
+- Reuse: June, George, Sue, the machine, the documents folder, the van, the stores, countdown and celebration, `page/quiz.js`, `page/flow.js`, PPE table, "Where do you think this will go?" card. Copy `september/` tools, page, toon and assembly.
+- New: two GST jars, the BAS form (invented layout, no tax office logo or crest), credits-by-size bars, the school and children, car brochure.
+- Say "tax office", not a real agency's name, on screen. No quizzes; prompts stay (August practice).
+- "NTE = Not Too Early" is a private joke: the sign says only "NTE Primary School".
+- `tools/listen.py` on every new voice before rendering.
+- Build in four parts for review: 1 = scenes 1-3, 2 = scenes 4-5, 3 = scenes 6-8, 4 = scenes 9-11.
+- November will need: the refund landing (Dr Transaction 876 / Cr BAS refund due 876) and AASB 16 paragraphs, checked from the standard before they are used.
+
+## Decisions from Andreas (2026-12-25): plan approved
+
+1. The refund gets its own account, **1310 BAS refund due**.
+2. Sue's 5% bonus includes the school order: $150, paid in November.
+3. The accounts show **Jul-Sep / October / Total**.
+4. Super keeps the one-month delay in October, with an on-screen note: "simplified: real super is due within days of payday". The timing is adjusted in **January**.
+
+For later months: annual leave and long service leave are not accounted for yet; they come in **December**, when June hires an accountant.
