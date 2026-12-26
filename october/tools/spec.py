@@ -1,4 +1,4 @@
-# October (Episode 5) narration, part 1 (scenes 1 to 3). Each line: (id, lead_seconds_before, [(spoken, pause_after, display_or_None), ...]).
+# October (Episode 5) narration, parts 1 and 2 (scenes 1 to 5). Each line: (id, lead_seconds_before, [(spoken, pause_after, display_or_None), ...]).
 # Every scene ends with a 2 second hold. Numbers are spelled the way they are heard. "BAS" is said "bazz" (rhymes with jazz), so it is spelled that way for the voice only.
 GAP = 2.0
 GAPS = {}
@@ -73,5 +73,56 @@ SCENES = {
                ("But the machine is ours, and so is the loan. So the claim is ours too.", 0, None)]),
   ("e1", 1.6, [("Three hundred and sixty collected. One thousand two hundred and thirty six paid.", .5, "$360 collected. $1,236 paid."),
                ("Now, June has to put it on the form.", 0, None)]),
+ ],
+ # ---- part 2: scenes 4 and 5 ----
+ 'o04b': [
+  ("f1", 1.4, [("This is the form. We only need three boxes.", .5, None),
+               ("And it only takes whole dollars.", 0, None)]),
+  ("g1", 1.4, [("Box G one: total sales.", .4, "Box G1: total sales."),
+               ("The stores paid us three thousand nine hundred and sixty dollars, with GST.", .3, "The stores paid us $3,960, with GST."),
+               ("Add six hundred and two dollars of bank interest. It has no GST, but the form still counts it.", .5, "Add $602 of bank interest. It has no GST, but the form still counts it."),
+               ("Four thousand five hundred and sixty two.", 0, "$4,562.")]),
+  ("a1", 1.4, [("Box one A: the GST we collected. Three hundred and sixty dollars.", .5, "Box 1A: the GST we collected. $360."),
+               ("Here is a quick check. A stool is thirty dollars, plus three of GST.", .3, "Here is a quick check. A stool is $30, plus $3 of GST."),
+               ("So GST is one eleventh of what the stores paid. It matches.", 0, None)]),
+  ("b1", 1.4, [("Box one B: the GST we paid.", .4, "Box 1B: the GST we paid."),
+               ("Our books say one thousand two hundred and thirty six dollars forty.", .4, "Our books say $1,236.40."),
+               ("The form drops the cents. It doesn't round. It cuts.", 0, None)]),
+  ("q1", 1.4, [("So, do we pay the tax office, or does it pay us?", 0, None)]),
+  ("r1", 3.45, [("We paid more than we collected. So we get the difference back.", .5, None),
+                ("Eight hundred and seventy six dollars.", 0, "$876.")]),
+  ("m1", 2.2, [("Now, take the machine away.", .6, None),
+               ("We still collected three hundred and sixty.", .4, "We still collected $360."),
+               ("But the GST we paid drops to two hundred and thirty six.", .5, "But the GST we paid drops to $236."),
+               ("The answer flips. We would pay one hundred and twenty four dollars.", .7, "The answer flips. We would pay $124."),
+               ("One machine turned a bill into a refund.", 0, None)]),
+  ("e1", 1.4, [("So, is that eight hundred and seventy six dollars profit?", 0, "So, is that $876 profit?")]),
+ ],
+ 'o05a': [
+  ("l1", 2.4, [("June checks the form one last time.", .5, None),
+               ("Then she presses lodge.", .9, None),
+               ("Done. Weeks before the deadline.", 0, None)]),
+  ("b1", 1.6, [("She checks the bank.", .5, None),
+               ("Thirty eight thousand nine hundred and eighteen dollars, sixty.", .6, "$38,918.60."),
+               ("She checks again. Exactly the same.", 0, None)]),
+  ("w1", 1.4, [("The tax office owes her eight hundred and seventy six dollars.", .4, "The tax office owes her $876."),
+               ("So where is it?", 0, None)]),
+ ],
+ 'o05b': [
+  ("q1", 1.4, [("No cash has moved. But the books still change today.", .5, None),
+               ("Where do you think this will go?", 0, None)]),
+  ("a1", 3.45, [("Debit GST payable, three hundred and sixty. That debt is settled.", .4, "Debit GST payable, $360. That debt is settled."),
+                ("Debit bazz refund due, eight hundred and seventy six. A new asset: the tax office owes us.", .4, "Debit BAS refund due, $876. A new asset: the tax office owes us."),
+                ("Credit GST receivable, one thousand two hundred and thirty six. We have claimed it.", .4, "Credit GST receivable, $1,236. We have claimed it."),
+                ("Debits equal credits.", 0, None)]),
+  ("k1", 2.2, [("Look at what moved.", .5, None),
+               ("GST payable is empty.", .4, None),
+               ("GST receivable has forty cents left. It waits for the next form.", .4, "GST receivable has 40 cents left. It waits for the next form."),
+               ("And the refund has its own line.", 0, None)]),
+  ("n1", 1.4, [("Cash: no change.", .4, None),
+               ("Profit: no change.", .6, None),
+               ("So the refund is not income. It is GST we already paid, on its way back.", 0, None)]),
+  ("e1", 1.6, [("We expect it in November.", .7, None),
+               ("The old GST is settled. Now, October's bills.", 0, None)]),
  ],
 }

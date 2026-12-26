@@ -2424,6 +2424,7 @@ function basForm(ctx, x, y, k, o = {}) {   // the BAS, our own simple layout (no
   [['GST collected', -80], ['GST paid', 40], ['The difference', 160]].forEach(([l, yy], i) => {
     text(ctx, l, -220, yy + 48, { font: '600 32px Jost', fill: PAL.ink });
     shape(ctx, rrect(40, yy, 180, 76, 10), { fill: '#F6F0DF', line: 4, seed: 5003 + i, grain: 0.15 });
+    if (o.vals) text(ctx, o.vals[i], 206, yy + 54, { font: '44px Slab', fill: i === 2 ? GREEND : PAL.ink, align: 'right', maxW: 160 });
     if (o.q > 0) { ctx.save(); ctx.globalAlpha *= clamp(o.q * 3 - i * 0.7); text(ctx, '?', 130, yy + 58, { font: '700 60px Oleo', fill: PAL.coral, align: 'center' }); ctx.restore(); }
   });
   if (o.due > 0) { ctx.save(); ctx.globalAlpha *= clamp(o.due); text(ctx, 'Due: 28 October', 0, 290, { font: '40px Slab', fill: PAL.coralD, align: 'center' }); ctx.restore(); }
@@ -2578,7 +2579,48 @@ function sceneO03a(ctx, t) {
   }
   blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
 }
-const SCENES = { o01: sceneO01, o02a: sceneO02a, o03a: sceneO03a, s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a, a09a: sceneA09a, a09c: sceneA09c , p01: sceneP01, p02a: sceneP02a, p03a: sceneP03a, p04a: sceneP04a, p05a: sceneP05a, p05c: sceneP05c, p06a: sceneP06a, p06c: sceneP06c, p07a: sceneP07a, p08a: sceneP08a, p09a: sceneP09a, p10a: sceneP10a, p11a: sceneP11a, p12a: sceneP12a, p12c: sceneP12c};
+// ---------------- o05a: June lodges the form, and nothing happens
+function lodgeButton(ctx, x, y, press) {   // a big push button on the table; (x, y) = table top
+  const d = press * 26;
+  shape(ctx, rrect(-86 + x, y - 64 + d, 172, 70, 26), { fill: PAL.coral, line: 5, seed: 5200, grain: 0.3 });
+  shape(ctx, rrect(x - 120, y - 30, 240, 34, 8), { fill: PAL.inkSoft, line: 4.5, seed: 5201, grain: 0.3 });
+}
+function sceneO05a(ctx, t) {
+  const tL = ls('l1'), tB = ls('b1'), tEnd = TL.end, cut1 = tL - 0.9, cut2 = tB - 0.9;
+  if (t < cut1 + 0.45) titleCard(ctx, t, 'Lodge it', 'WHERE IS THE MONEY?', 'OCT');
+  else if (t < cut2 + 0.45) {
+    const tP = wt('l1', 'lodge') + 0.1, tD = wt('l1', 'Done'), tW = wt('l1', 'Weeks');
+    ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.04, seg(t, cut1, cut2)) });
+    room(ctx, t, { stool: false });
+    taxOffice(ctx, 1690, FY - 60, 0.9);
+    table(ctx, 1090, 1430, 720);
+    const j = { ...JUNE, x: 960, dir: 1 }, near = eio(seg(t, tP - 1.0, tP)), press = seg(t, tP, tP + 0.12) * (1 - seg(t, tP + 0.4, tP + 0.7)), back2 = 1 - eio(seg(t, tP + 0.6, tP + 1.2));
+    lodgeButton(ctx, 1220, 720, press);
+    tag(ctx, 1240, 860, pop(t, cut1 + 1.0), 'LODGE', null, { w: 230, size: 46, seed: 5202, rot: 0, fill: PAL.mustardL });
+    person(ctx, j, t, { face: t > tD ? 'happy' : 'focus', look: t < tP - 1 ? [-5, 1] : [5, 1], armF: near > 0 && back2 > 0 ? ik(j, 'F', lerp(1060, 1160, near * back2), lerp(690, 648 + press * 20, near * back2), 1) : REST_F, handF: 'flat' });
+    const u = eio(seg(t, tP + 0.25, tP + 1.4)), kF = back(seg(t, cut1 + 0.3, cut1 + 0.9), 1.3) * (1 - seg(t, tP + 0.1, tP + 0.4));
+    basForm(ctx, 470, 480, kF * 1.12, { vals: ['$360', '$1,236', '$876'], due: 1 });
+    if (t > tP + 0.25 && u < 1) envelope(ctx, lerp(470, 1690, u), lerp(480, 660, u) - Math.sin(u * Math.PI) * 330, lerp(1, 0.5, u), lerp(-0.1, 0.2, u), { fill: PAL.mustardL });
+    tag(ctx, 470, 440, pop(t, tD), 'LODGED', 'early October', { w: 420, size: 54, seed: 5203, rot: -0.04, fill: '#CDEBD1' });
+    if (t > tD + 0.4) tick(ctx, 660, 420, 1.5, seg(t, tD + 0.4, tD + 0.8));
+    tag(ctx, 470, 610, pop(t, tW), 'Due: 28 October', null, { w: 400, size: 42, seed: 5204, rot: 0.03 });
+    ctx.restore();
+  } else {
+    const tN = wt('b1', 'Thirty'), tA = wt('b1', 'again'), tX = wt('b1', 'Exactly'), tE = wt('w1', 'eight'), tWh = wt('w1', 'where');
+    ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.05, seg(t, cut2, tEnd)) });
+    room(ctx, t, { stool: false });
+    const j = { ...JUNE, x: 340, dir: 1 }, bump = 1 + 0.05 * Math.sin(Math.PI * seg(t, tA - 0.1, tA + 0.4));
+    person(ctx, j, t, { face: t > tX ? 'wow' : 'focus', look: [5, -1], armF: t < tE - 0.3 ? ik(j, 'F', 540, 540, 1) : REST_F, handF: 'point' });
+    bankBal(ctx, 960, 480, back(seg(t, tN - 1.0, tN - 0.4), 1.3) * 1.15 * bump, 38918.60, 0);
+    tag(ctx, 960, 750, pop(t, tX), 'Exactly the same', null, { w: 460, size: 48, seed: 5210, rot: -0.02, fill: '#F6CFC4' });
+    badge(ctx, 1620, 440, pop(t, tE, 1.8), '$876', { r: 150, size: 80, dy: 14, sub: 'owed to us', seed: 5211 });
+    questionMark(ctx, t, 1620, 730, back(seg(t, tWh - 0.1, tWh + 0.5), 2.2), 0.1, 190);
+    ctx.restore();
+    cover(ctx, t, tEnd - 1.6);
+  }
+  blockCut(ctx, t, cut1); blockCut(ctx, t, cut2);
+}
+const SCENES = { o05a: sceneO05a, o01: sceneO01, o02a: sceneO02a, o03a: sceneO03a, s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a, a09a: sceneA09a, a09c: sceneA09c , p01: sceneP01, p02a: sceneP02a, p03a: sceneP03a, p04a: sceneP04a, p05a: sceneP05a, p05c: sceneP05c, p06a: sceneP06a, p06c: sceneP06c, p07a: sceneP07a, p08a: sceneP08a, p09a: sceneP09a, p10a: sceneP10a, p11a: sceneP11a, p12a: sceneP12a, p12c: sceneP12c};
 export function renderFilm(ctx, t) {
   setClock(t);
   ctx.fillStyle = PAL.paper; ctx.fillRect(0, 0, W, H);

@@ -1,0 +1,762 @@
+{
+ "lines": [
+  {
+   "id": "q1",
+   "t0": 1.4,
+   "t1": 6.647,
+   "pieces": [
+    {
+     "text": "No cash has moved. But the books still change today.",
+     "disp": "No cash has moved. But the books still change today.",
+     "t0": 1.4,
+     "t1": 4.619
+    },
+    {
+     "text": "Where do you think this will go?",
+     "disp": "Where do you think this will go?",
+     "t0": 5.119,
+     "t1": 6.647
+    }
+   ],
+   "words": [
+    [
+     "No",
+     1.4,
+     1.589
+    ],
+    [
+     "cash",
+     1.589,
+     1.873
+    ],
+    [
+     "has",
+     1.873,
+     2.11
+    ],
+    [
+     "moved.",
+     2.11,
+     2.517
+    ],
+    [
+     "But",
+     2.607,
+     2.844
+    ],
+    [
+     "the",
+     2.844,
+     3.08
+    ],
+    [
+     "books",
+     3.08,
+     3.412
+    ],
+    [
+     "still",
+     3.412,
+     3.743
+    ],
+    [
+     "change",
+     3.743,
+     4.122
+    ],
+    [
+     "today.",
+     4.122,
+     4.529
+    ],
+    [
+     "Where",
+     5.119,
+     5.37
+    ],
+    [
+     "do",
+     5.37,
+     5.514
+    ],
+    [
+     "you",
+     5.514,
+     5.694
+    ],
+    [
+     "think",
+     5.694,
+     5.946
+    ],
+    [
+     "this",
+     5.946,
+     6.162
+    ],
+    [
+     "will",
+     6.162,
+     6.377
+    ],
+    [
+     "go?",
+     6.377,
+     6.599
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "t0": 10.097,
+   "t1": 29.268,
+   "pieces": [
+    {
+     "text": "Debit GST payable, three hundred and sixty. That debt is settled.",
+     "disp": "Debit GST payable, $360. That debt is settled.",
+     "t0": 10.097,
+     "t1": 14.788
+    },
+    {
+     "text": "Debit bazz refund due, eight hundred and seventy six. A new asset: the tax office owes us.",
+     "disp": "Debit BAS refund due, $876. A new asset: the tax office owes us.",
+     "t0": 15.188,
+     "t1": 21.471
+    },
+    {
+     "text": "Credit GST receivable, one thousand two hundred and thirty six. We have claimed it.",
+     "disp": "Credit GST receivable, $1,236. We have claimed it.",
+     "t0": 21.871,
+     "t1": 27.292
+    },
+    {
+     "text": "Debits equal credits.",
+     "disp": "Debits equal credits.",
+     "t0": 27.692,
+     "t1": 29.268
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     10.097,
+     10.493
+    ],
+    [
+     "GST",
+     10.493,
+     10.775
+    ],
+    [
+     "payable,",
+     10.775,
+     11.285
+    ],
+    [
+     "three",
+     11.397,
+     11.793
+    ],
+    [
+     "hundred",
+     11.793,
+     12.301
+    ],
+    [
+     "and",
+     12.301,
+     12.584
+    ],
+    [
+     "sixty.",
+     12.584,
+     13.071
+    ],
+    [
+     "That",
+     13.178,
+     13.517
+    ],
+    [
+     "debt",
+     13.517,
+     13.856
+    ],
+    [
+     "is",
+     13.856,
+     14.082
+    ],
+    [
+     "settled.",
+     14.082,
+     14.661
+    ],
+    [
+     "Debit",
+     15.188,
+     15.566
+    ],
+    [
+     "bazz",
+     15.566,
+     15.889
+    ],
+    [
+     "refund",
+     15.889,
+     16.321
+    ],
+    [
+     "due,",
+     16.321,
+     16.63
+    ],
+    [
+     "eight",
+     16.698,
+     17.076
+    ],
+    [
+     "hundred",
+     17.076,
+     17.561
+    ],
+    [
+     "and",
+     17.561,
+     17.831
+    ],
+    [
+     "seventy",
+     17.831,
+     18.316
+    ],
+    [
+     "six.",
+     18.316,
+     18.692
+    ],
+    [
+     "A",
+     18.774,
+     18.936
+    ],
+    [
+     "new",
+     18.936,
+     19.206
+    ],
+    [
+     "asset:",
+     19.206,
+     19.67
+    ],
+    [
+     "the",
+     19.772,
+     20.042
+    ],
+    [
+     "tax",
+     20.042,
+     20.311
+    ],
+    [
+     "office",
+     20.311,
+     20.743
+    ],
+    [
+     "owes",
+     20.743,
+     21.066
+    ],
+    [
+     "us.",
+     21.066,
+     21.398
+    ],
+    [
+     "Credit",
+     21.871,
+     22.288
+    ],
+    [
+     "GST",
+     22.288,
+     22.548
+    ],
+    [
+     "receivable,",
+     22.548,
+     23.147
+    ],
+    [
+     "one",
+     23.278,
+     23.539
+    ],
+    [
+     "thousand",
+     23.539,
+     24.06
+    ],
+    [
+     "two",
+     24.06,
+     24.321
+    ],
+    [
+     "hundred",
+     24.321,
+     24.79
+    ],
+    [
+     "and",
+     24.79,
+     25.05
+    ],
+    [
+     "thirty",
+     25.05,
+     25.467
+    ],
+    [
+     "six.",
+     25.467,
+     25.831
+    ],
+    [
+     "We",
+     25.91,
+     26.119
+    ],
+    [
+     "have",
+     26.119,
+     26.432
+    ],
+    [
+     "claimed",
+     26.432,
+     26.901
+    ],
+    [
+     "it.",
+     26.901,
+     27.221
+    ],
+    [
+     "Debits",
+     27.692,
+     28.15
+    ],
+    [
+     "equal",
+     28.15,
+     28.551
+    ],
+    [
+     "credits.",
+     28.551,
+     29.139
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "t0": 31.468,
+   "t1": 42.421,
+   "pieces": [
+    {
+     "text": "Look at what moved.",
+     "disp": "Look at what moved.",
+     "t0": 31.468,
+     "t1": 32.632
+    },
+    {
+     "text": "GST payable is empty.",
+     "disp": "GST payable is empty.",
+     "t0": 33.132,
+     "t1": 35.002
+    },
+    {
+     "text": "GST receivable has forty cents left. It waits for the next form.",
+     "disp": "GST receivable has 40 cents left. It waits for the next form.",
+     "t0": 35.402,
+     "t1": 39.962
+    },
+    {
+     "text": "And the refund has its own line.",
+     "disp": "And the refund has its own line.",
+     "t0": 40.362,
+     "t1": 42.421
+    }
+   ],
+   "words": [
+    [
+     "Look",
+     31.468,
+     31.731
+    ],
+    [
+     "at",
+     31.731,
+     31.907
+    ],
+    [
+     "what",
+     31.907,
+     32.171
+    ],
+    [
+     "moved.",
+     32.171,
+     32.549
+    ],
+    [
+     "GST",
+     33.132,
+     33.46
+    ],
+    [
+     "payable",
+     33.46,
+     34.051
+    ],
+    [
+     "is",
+     34.051,
+     34.313
+    ],
+    [
+     "empty.",
+     34.313,
+     34.878
+    ],
+    [
+     "GST",
+     35.402,
+     35.68
+    ],
+    [
+     "receivable",
+     35.68,
+     36.348
+    ],
+    [
+     "has",
+     36.348,
+     36.626
+    ],
+    [
+     "forty",
+     36.626,
+     37.015
+    ],
+    [
+     "cents",
+     37.015,
+     37.404
+    ],
+    [
+     "left.",
+     37.404,
+     37.838
+    ],
+    [
+     "It",
+     37.933,
+     38.155
+    ],
+    [
+     "waits",
+     38.155,
+     38.544
+    ],
+    [
+     "for",
+     38.544,
+     38.822
+    ],
+    [
+     "the",
+     38.822,
+     39.1
+    ],
+    [
+     "next",
+     39.1,
+     39.434
+    ],
+    [
+     "form.",
+     39.434,
+     39.867
+    ],
+    [
+     "And",
+     40.362,
+     40.605
+    ],
+    [
+     "the",
+     40.605,
+     40.847
+    ],
+    [
+     "refund",
+     40.847,
+     41.234
+    ],
+    [
+     "has",
+     41.234,
+     41.476
+    ],
+    [
+     "its",
+     41.476,
+     41.718
+    ],
+    [
+     "own",
+     41.718,
+     41.961
+    ],
+    [
+     "line.",
+     41.961,
+     42.338
+    ]
+   ]
+  },
+  {
+   "id": "n1",
+   "t0": 43.821,
+   "t1": 52.769,
+   "pieces": [
+    {
+     "text": "Cash: no change.",
+     "disp": "Cash: no change.",
+     "t0": 43.821,
+     "t1": 45.036
+    },
+    {
+     "text": "Profit: no change.",
+     "disp": "Profit: no change.",
+     "t0": 45.436,
+     "t1": 46.833
+    },
+    {
+     "text": "So the refund is not income. It is GST we already paid, on its way back.",
+     "disp": "So the refund is not income. It is GST we already paid, on its way back.",
+     "t0": 47.433,
+     "t1": 52.769
+    }
+   ],
+   "words": [
+    [
+     "Cash:",
+     43.821,
+     44.199
+    ],
+    [
+     "no",
+     44.283,
+     44.477
+    ],
+    [
+     "change.",
+     44.477,
+     44.935
+    ],
+    [
+     "Profit:",
+     45.436,
+     45.924
+    ],
+    [
+     "no",
+     46.031,
+     46.238
+    ],
+    [
+     "change.",
+     46.238,
+     46.726
+    ],
+    [
+     "So",
+     47.433,
+     47.657
+    ],
+    [
+     "the",
+     47.657,
+     47.938
+    ],
+    [
+     "refund",
+     47.938,
+     48.388
+    ],
+    [
+     "is",
+     48.388,
+     48.612
+    ],
+    [
+     "not",
+     48.612,
+     48.893
+    ],
+    [
+     "income.",
+     48.893,
+     49.423
+    ],
+    [
+     "It",
+     49.539,
+     49.764
+    ],
+    [
+     "is",
+     49.764,
+     49.988
+    ],
+    [
+     "GST",
+     49.988,
+     50.269
+    ],
+    [
+     "we",
+     50.269,
+     50.494
+    ],
+    [
+     "already",
+     50.494,
+     50.999
+    ],
+    [
+     "paid,",
+     50.999,
+     51.368
+    ],
+    [
+     "on",
+     51.449,
+     51.673
+    ],
+    [
+     "its",
+     51.673,
+     51.954
+    ],
+    [
+     "way",
+     51.954,
+     52.235
+    ],
+    [
+     "back.",
+     52.235,
+     52.672
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "t0": 54.369,
+   "t1": 60.306,
+   "pieces": [
+    {
+     "text": "We expect it in November.",
+     "disp": "We expect it in November.",
+     "t0": 54.369,
+     "t1": 55.922
+    },
+    {
+     "text": "The old GST is settled. Now, October's bills.",
+     "disp": "The old GST is settled. Now, October's bills.",
+     "t0": 56.622,
+     "t1": 60.306
+    }
+   ],
+   "words": [
+    [
+     "We",
+     54.369,
+     54.554
+    ],
+    [
+     "expect",
+     54.554,
+     54.925
+    ],
+    [
+     "it",
+     54.925,
+     55.111
+    ],
+    [
+     "in",
+     55.111,
+     55.296
+    ],
+    [
+     "November.",
+     55.296,
+     55.809
+    ],
+    [
+     "The",
+     56.622,
+     56.934
+    ],
+    [
+     "old",
+     56.934,
+     57.247
+    ],
+    [
+     "GST",
+     57.247,
+     57.559
+    ],
+    [
+     "is",
+     57.559,
+     57.808
+    ],
+    [
+     "settled.",
+     57.808,
+     58.449
+    ],
+    [
+     "Now,",
+     58.589,
+     58.947
+    ],
+    [
+     "October's",
+     59.026,
+     59.65
+    ],
+    [
+     "bills.",
+     59.65,
+     60.188
+    ]
+   ]
+  }
+ ],
+ "end": 62.906,
+ "speed": 0.88,
+ "scene": "o05b"
+}

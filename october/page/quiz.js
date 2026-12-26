@@ -131,7 +131,7 @@ function tableCard(X, Y, B) {   // a note table (e.g. property, plant and equipm
     if (st === 'hl') MRK([[[X(190), Y(y - FS)], [X(1630), Y(y - FS)], [X(1630), Y(y + 10)], [X(190), Y(y + 10)]]], { col: YEL, w: 16 }, tt - 0.1, 0.5);
     if (st === 'b' || st === 'hl') INK_(line(X(820), Y(y - FS - 4), X(1640), Y(y - FS - 4)), { w: 2.2, amp: 0.8, passes: 1 }, tt - 0.2, 0.3);
     TXT(lab, X(210), Y(y), FS, { f: st === 'b' ? 'KB' : 'PH' }, tt, 0.4);
-    r.slice(1, 1 + B.cols.length).forEach((v, j) => numRight(v, X(cx[j]), Y(y), FS + (st === 'b' ? 4 : 2), tt + 0.2 + j * 0.15, { d: 0.35 }));
+    r.slice(1, 1 + B.cols.length).forEach((v, j) => { const own = Array.isArray(v); numRight(own ? v[0] : v, X(cx[j]), Y(y), FS + (st === 'b' ? 4 : 2), own ? at(v[1]) : tt + 0.2 + j * 0.15, { d: 0.35, ...(own && v[2] ? { col: v[2] } : {}) }); });   // a value can be [text, anchor, colour]
   });
   if (B.last) { const tt = at(B.last[1]), y = 296 + B.rows.length * RH + 70; TXT(B.last[0], X(910), Y(y), 36, { f: 'KB', align: 'center' }, tt, 0.8); }
 }
@@ -175,11 +175,32 @@ function barsCard(X, Y, B) {   // October: bills sorted by size; bar length is t
   (B.notes || []).forEach(([s, an], i) => TXT(s, X(910), Y(236 + B.bars.length * 74 + 14 + i * 0), 40, { f: 'KB', align: 'center' }, at(an), 0.8));
   if (B.last) TXT(B.last[0], X(910), Y(236 + B.bars.length * 74 + 110), 38, { f: 'PH', align: 'center' }, at(B.last[1]), 0.9);
 }
+function basCard(X, Y, B) {   // October: our own simple BAS form on the left, how each box was worked out on the right
+  const t0 = at(B.title_at), GR = '#1f7a35', cy = i => 300 + i * 150;
+  ribbon(X(900), Y(100), 980, 70, B.title, 44, t0, { d: 0.4, td: 0.7 });
+  box(X(140), Y(140), 1540, 740, t0 + 0.1, 0.4);
+  B.boxes.forEach(([code, lab, val, tb, tv, notes], i) => {
+    const y = cy(i), t1 = at(tb), r = rrect(X(700), Y(y - 62), 270, 92, 12);
+    TXT(code, X(180), Y(y), 54, { f: 'KB' }, t0 + 0.7 + i * 0.25, 0.4); TXT(lab, X(290), Y(y), 42, { f: 'PH' }, t0 + 0.8 + i * 0.25, 0.5);
+    INK_(r, { closed: true, w: 3.2, amp: 1.2 }, t0 + 0.9 + i * 0.25, 0.4);
+    MST(ell(X(208), Y(y - 18), 56, 42, 0, TAU * 1.04, 40), { w: 5, col: YELD, amp: 1.4 }, t1, 0.5);
+    numRight(val, X(945), Y(y + 2), 54, at(tv), { d: 0.5 });
+    notes.forEach(([s, an, o], j) => { const ty = y - 34 + j * 52, tt = at(an); TXT(s, X(1020), Y(ty), 42, { f: o ? 'KB' : 'PH', col: o ? INK : INK2 }, tt, 0.7); });
+  });
+  const y = cy(B.boxes.length) + 20, ta = at(B.res_at), tv = at(B.resv_at);
+  INK_(line(X(180), Y(y - 90), X(1640), Y(y - 90)), { w: 2.6, amp: 0.9, passes: 1 }, t0 + 1.8, 0.4);
+  TXT(B.res[0], X(180), Y(y), 50, { f: 'KB' }, ta, 0.6);
+  MRK([[[X(704), Y(y - 56)], [X(966), Y(y - 56)], [X(966), Y(y + 26)], [X(704), Y(y + 26)]]], { col: YEL, w: 20 }, tv - 0.1, 0.5);
+  INK_(rrect(X(700), Y(y - 62), 270, 92, 12), { closed: true, w: 3.6, amp: 1.2 }, ta + 0.3, 0.4);
+  numRight(B.res[1], X(945), Y(y + 4), 60, tv, { d: 0.6 });
+  TXT(B.res[2], X(1030), Y(y), 40, { f: 'KB', col: GR }, tv + 0.5, 0.8);
+  TXT(B.foot, X(910), Y(850), 30, { f: 'PH', align: 'center', col: INK2 }, t0 + 2.2, 0.9);
+}
 function buildPage() {
   if (!PLAIN) introCard();
   Q.blocks.forEach((B, i) => {
     const X = x => BX(i) + x, Y = y => y;
-    if (B.jars || B.bars) { const e0 = EL.length; (B.jars ? jarsCard : barsCard)(X, Y, B); B._els = [e0, EL.length]; return; }
+    if (B.jars || B.bars || B.boxes) { const e0 = EL.length; (B.jars ? jarsCard : B.bars ? barsCard : basCard)(X, Y, B); B._els = [e0, EL.length]; return; }
     if (B.tiles) { const e0 = EL.length; tilesCard(X, Y, B); B._els = [e0, EL.length]; return; }
     if (B.table) { const e0 = EL.length; tableCard(X, Y, B); B._els = [e0, EL.length]; return; }
     const e0 = EL.length;

@@ -46,5 +46,6 @@ for kind, lid, key, off in SFX.get(SID, []):
 sf.write(ROOT + f'voice/{SID}.wav', buf[:int(END * SR)], SR)
 json.dump({'lines': lines, 'end': END, 'speed': SP, 'scene': SID}, open(ROOT + 'toon/timeline.json', 'w'), indent=1)
 import shutil
+shutil.copy(ROOT + 'toon/timeline.json', ROOT + f'voice/timeline_{SID}.json')   # render.sh, contact.sh and listen.py read this one
 if os.path.isdir(ROOT + 'page'): shutil.copy(ROOT + 'toon/timeline.json', ROOT + 'page/timeline.json')
 print(SID, 'end', END, 'last word', lines[-1]['t1'])
