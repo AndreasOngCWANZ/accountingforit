@@ -73,8 +73,15 @@ Clip ids `o01` (toon: the letter, the form, due 28 October, "why would it pay us
 - The form on screen is our own layout, not the tax office's. The "without the machine we would pay $124" reveal is kept for scene 4.
 - New blocks in `page/quiz.js`: `jars` and `bars` (bar lengths are to scale). `tools/render.sh` renders each scene from its own copy, so two can run at once.
 
-## Part 2 build (2026-12-26): scenes 4 and 5, awaiting Andreas's review
+## Part 2 build (2026-12-26): scenes 4 and 5, LOCKED by Andreas 2026-12-26
 Clip ids `o04b` (books: the form fills in, G1 4,562, 1A 360, 1B 1,236, "Pay or refund?", refund 876; then without the machine: pay 124), `o05a` (toon: June presses LODGE, the bank balance stays at 38,918.60, "so where is it?"), `o05b` (books: "Where do you think this will go?", Dr GST payable 360, Dr BAS refund due 876, Cr GST receivable 1,236; before and after; cash and profit do not move; refund expected in November). Delivered as `scene04b`, `scene05a`, `scene05b` and `october-part2-720p.mp4` in `/mnt/project-files/episode-5/`.
 - New block in `page/quiz.js`: `boxes` (the BAS form, our own layout, with a note that a real BAS has more boxes). A table value can now be `[text, anchor, colour]`, so columns can fill in separately.
 - `build_scene.py` now also writes `voice/timeline_<scene>.json`, which the render, contact sheet and listening check read.
 - The zoom-out after scene 5 is added at final assembly.
+
+## Part 3 build (2026-12-26): scenes 6 to 8, awaiting Andreas's review
+Clip ids `o06a` (toon: "Are you ready?" 3, 2, 1), `o06b` (books: eight payments, one journal each, 1,463.90 out), `o06c` (toon: congratulations; the bank falls to 37,454.70 and nothing has come in), `o07a` (toon: NTE Primary School phones; 110 stools, less 60 and 40, leaves 10), `o08a` (toon: 90 stools made, four deliveries, the children sit down), `o08b` (books: four journals for making, selling to the stores, selling to the school, posting; 100 stools left, transaction account 40,699.70). Delivered as `scene06a/b/c`, `scene07a`, `scene08a/b` and `october-part3-720p.mp4` in `/mnt/project-files/episode-5/`.
+- About 2 seconds of hold after each finished journal. To keep the pace, "Debits equal credits" is shown (the circled totals) but not spoken.
+- The super payment carries the on-screen note "Simplified: real super is due days after payday" (decision 4).
+- The cost of the 100 stools sold is not booked here: it comes in the scene 9 worksheet, as in September.
+- New toon blocks: `classroom`, `kid`, `TEACHER`, `ringing`. A time in a page config can be `{end: 'a1'}`, meaning when that line has been spoken.

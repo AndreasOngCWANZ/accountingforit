@@ -12,7 +12,7 @@ function wt(id, key, n = 0) {
 const ls = id => TL.lines.find(l => l.id === id).t0;
 const le = id => TL.lines.find(l => l.id === id).t1;
 const pc = (id, i) => TL.lines.find(l => l.id === id).pieces[i].t0;
-const at = a => typeof a === 'number' ? a : Array.isArray(a) ? (a.length === 2 && typeof a[1] === 'number' ? pc(a[0], a[1]) : wt(a[0], a[1], a[2] || 0)) : ls(a);
+const at = a => typeof a === 'number' ? a : a && a.end ? le(a.end) + 0.15 : Array.isArray(a) ? (a.length === 2 && typeof a[1] === 'number' ? pc(a[0], a[1]) : wt(a[0], a[1], a[2] || 0)) : ls(a);
 let FROM = 0, TO = 0;
 const Q = window.QUIZ, BW = 2000, PLAIN = !!Q.plain;   // plain: no quiz (no intro card, no pause card, no 'what changed' step), just the paper and its journal entry
 const BX = i => i * BW;
@@ -334,7 +334,9 @@ function renderFilm(t) {
   const f = Math.round(t * FPS); BOIL = Math.floor(f / 2) % 3;
   const c = cam(t);
   paper(c);
-  for (const e of EL) { if (t < e.t0) continue; SEED = e.seed; e.draw(clamp((t - e.t0) / e.d)); }
+  const off = new Uint8Array(EL.length), hw = W / 2 / c.z + 1250;   // blocks the camera cannot see are not drawn (long quick-fire pages render several times faster)
+  [...Q.blocks, ...(Q.recap ? [Q.recap] : [])].forEach((B, i) => { if (B._els && Math.abs(BX(i) + 900 - c.x) > hw) off.fill(1, B._els[0], B._els[1]); });
+  for (let i = 0; i < EL.length; i++) { const e = EL[i]; if (off[i] || t < e.t0) continue; SEED = e.seed; e.draw(clamp((t - e.t0) / e.d)); }
   const ok = overviewK(t); if (ok > 0) overview(t, ok);
   subtitles(t);
   pauseCard(t);
