@@ -94,5 +94,5 @@ Clip ids `o09b` (books: interest 202, depreciation 189, cost of goods sold 110, 
 - New toon blocks: `octBoard`, `carPic`, `busPic`, `brochure`, `say` (speech bubble), `thought` (thought bubble).
 - Changed on Andreas's note (2026-12-27): the finished goods account now shows a Stools column beside the dollars (110 + 90 - 100 = 100 stools; 121 + 100 - 110 = 111 at cost), and the narration says what the stools cost, so "sold $110" no longer sounds like sales. No totals moved.
 
-## Full episode (2026-12-27)
+## Full episode (2026-12-27), approved by Andreas 2026-12-27
 `sh october/assembly/flow_shots.sh`, then `sh october/assembly/assemble.sh` (CLIPS, PY, LIB; ffmpeg 7+ on PATH): `october-final.mp4`, 18:46, -14.0 LUFS, true peak -1.9 dBFS. Zoom-outs (7 s, music only) after scenes 5 and 10; the one after scene 5 covers every card of scenes 2 to 5 (`tools/flow_part1.js`). Delivered in `/mnt/project-files/episode-5/final/` as two parts (split at scene 7, 10:34), a 720p copy, SRT, chapters and CREDITS.
