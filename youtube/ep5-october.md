@@ -1,6 +1,6 @@
 # Episode 5: October (YouTube package)
 
-Video: https://youtu.be/IhaY-zNvaSE (uploaded by Andreas, 18:46). Status: **awaiting Andreas's approval**, not applied.
+Video: https://youtu.be/IhaY-zNvaSE (uploaded by Andreas, 18:46). Status: **applied 2026-12-27** after Andreas approved it (title, description, tags, category, cover, English captions; already in the playlist). Visibility unchanged: private.
 Cover: `ep5-october-cover.jpg` (1280x720, cover text **WHO PAYS WHO?**, frame from 1:02: June, the tax office and "They pay us $876?").
 Captions: `episode-5/final/october-final.srt` (already includes the 26.5 s opening; do not shift).
 
