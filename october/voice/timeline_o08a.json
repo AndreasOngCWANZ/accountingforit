@@ -1,0 +1,270 @@
+{
+ "lines": [
+  {
+   "id": "m1",
+   "t0": 2.4,
+   "t1": 6.907,
+   "pieces": [
+    {
+     "text": "George starts the machine.",
+     "disp": "George starts the machine.",
+     "t0": 2.4,
+     "t1": 3.831
+    },
+    {
+     "text": "Ninety new stools. That makes two hundred.",
+     "disp": "90 new stools. That makes 200.",
+     "t0": 4.331,
+     "t1": 6.907
+    }
+   ],
+   "words": [
+    [
+     "George",
+     2.4,
+     2.742
+    ],
+    [
+     "starts",
+     2.742,
+     3.084
+    ],
+    [
+     "the",
+     3.084,
+     3.297
+    ],
+    [
+     "machine.",
+     3.297,
+     3.735
+    ],
+    [
+     "Ninety",
+     4.331,
+     4.706
+    ],
+    [
+     "new",
+     4.706,
+     4.94
+    ],
+    [
+     "stools.",
+     4.94,
+     5.382
+    ],
+    [
+     "That",
+     5.479,
+     5.76
+    ],
+    [
+     "makes",
+     5.76,
+     6.087
+    ],
+    [
+     "two",
+     6.087,
+     6.321
+    ],
+    [
+     "hundred.",
+     6.321,
+     6.801
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "t0": 8.507,
+   "t1": 16.066,
+   "pieces": [
+    {
+     "text": "Four deliveries go out.",
+     "disp": "Four deliveries go out.",
+     "t0": 8.507,
+     "t1": 10.052
+    },
+    {
+     "text": "Twenty stools to each of the three stores. Forty to the school.",
+     "disp": "20 stools to each of the three stores. 40 to the school.",
+     "t0": 10.452,
+     "t1": 14.086
+    },
+    {
+     "text": "They all pay on delivery.",
+     "disp": "They all pay on delivery.",
+     "t0": 14.586,
+     "t1": 16.066
+    }
+   ],
+   "words": [
+    [
+     "Four",
+     8.507,
+     8.811
+    ],
+    [
+     "deliveries",
+     8.811,
+     9.419
+    ],
+    [
+     "go",
+     9.419,
+     9.622
+    ],
+    [
+     "out.",
+     9.622,
+     9.975
+    ],
+    [
+     "Twenty",
+     10.452,
+     10.811
+    ],
+    [
+     "stools",
+     10.811,
+     11.17
+    ],
+    [
+     "to",
+     11.17,
+     11.349
+    ],
+    [
+     "each",
+     11.349,
+     11.619
+    ],
+    [
+     "of",
+     11.619,
+     11.798
+    ],
+    [
+     "the",
+     11.798,
+     12.022
+    ],
+    [
+     "three",
+     12.022,
+     12.336
+    ],
+    [
+     "stores.",
+     12.336,
+     12.759
+    ],
+    [
+     "Forty",
+     12.852,
+     13.166
+    ],
+    [
+     "to",
+     13.166,
+     13.346
+    ],
+    [
+     "the",
+     13.346,
+     13.57
+    ],
+    [
+     "school.",
+     13.57,
+     13.993
+    ],
+    [
+     "They",
+     14.586,
+     14.851
+    ],
+    [
+     "all",
+     14.851,
+     15.072
+    ],
+    [
+     "pay",
+     15.072,
+     15.293
+    ],
+    [
+     "on",
+     15.293,
+     15.469
+    ],
+    [
+     "delivery.",
+     15.469,
+     15.958
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "t0": 17.666,
+   "t1": 19.994,
+   "pieces": [
+    {
+     "text": "And at the school, the children sit down.",
+     "disp": "And at the school, the children sit down.",
+     "t0": 17.666,
+     "t1": 19.994
+    }
+   ],
+   "words": [
+    [
+     "And",
+     17.666,
+     17.883
+    ],
+    [
+     "at",
+     17.883,
+     18.057
+    ],
+    [
+     "the",
+     18.057,
+     18.275
+    ],
+    [
+     "school,",
+     18.275,
+     18.632
+    ],
+    [
+     "the",
+     18.71,
+     18.928
+    ],
+    [
+     "children",
+     18.928,
+     19.363
+    ],
+    [
+     "sit",
+     19.363,
+     19.58
+    ],
+    [
+     "down.",
+     19.58,
+     19.919
+    ]
+   ]
+  }
+ ],
+ "end": 22.594,
+ "speed": 0.88,
+ "scene": "o08a"
+}

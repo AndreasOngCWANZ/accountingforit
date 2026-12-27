@@ -1,0 +1,153 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.6,
+   "t1": 7.756,
+   "pieces": [
+    {
+     "text": "Time for October's bills. Eight payments.",
+     "disp": "Time for October's bills. Eight payments.",
+     "t0": 1.6,
+     "t1": 4.305
+    },
+    {
+     "text": "Six you already know. Two are debts from September.",
+     "disp": "Six you already know. Two are debts from September.",
+     "t0": 4.705,
+     "t1": 7.756
+    }
+   ],
+   "words": [
+    [
+     "Time",
+     1.6,
+     1.912
+    ],
+    [
+     "for",
+     1.912,
+     2.172
+    ],
+    [
+     "October's",
+     2.172,
+     2.692
+    ],
+    [
+     "bills.",
+     2.692,
+     3.14
+    ],
+    [
+     "Eight",
+     3.239,
+     3.603
+    ],
+    [
+     "payments.",
+     3.603,
+     4.179
+    ],
+    [
+     "Six",
+     4.705,
+     4.936
+    ],
+    [
+     "you",
+     4.936,
+     5.167
+    ],
+    [
+     "already",
+     5.167,
+     5.583
+    ],
+    [
+     "know.",
+     5.583,
+     5.944
+    ],
+    [
+     "Two",
+     6.023,
+     6.254
+    ],
+    [
+     "are",
+     6.254,
+     6.485
+    ],
+    [
+     "debts",
+     6.485,
+     6.809
+    ],
+    [
+     "from",
+     6.809,
+     7.086
+    ],
+    [
+     "September.",
+     7.086,
+     7.636
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 9.556,
+   "t1": 10.456,
+   "pieces": [
+    {
+     "text": "Are you ready?",
+     "disp": "Are you ready?",
+     "t0": 9.556,
+     "t1": 10.456
+    }
+   ],
+   "words": [
+    [
+     "Are",
+     9.556,
+     9.776
+    ],
+    [
+     "you",
+     9.776,
+     9.995
+    ],
+    [
+     "ready?",
+     9.995,
+     10.373
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "t0": 14.056,
+   "t1": 14.658,
+   "pieces": [
+    {
+     "text": "Go!",
+     "disp": "Go!",
+     "t0": 14.056,
+     "t1": 14.658
+    }
+   ],
+   "words": [
+    [
+     "Go!",
+     14.056,
+     14.55
+    ]
+   ]
+  }
+ ],
+ "end": 17.258,
+ "speed": 0.88,
+ "scene": "o06a"
+}

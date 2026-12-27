@@ -1,0 +1,659 @@
+{
+ "lines": [
+  {
+   "id": "s1",
+   "t0": 2.4,
+   "t1": 14.084,
+   "pieces": [
+    {
+     "text": "In October, three thousand dollars of sales came in, and two hundred and two of interest.",
+     "disp": "In October, $3,000 of sales came in, and $202 of interest.",
+     "t0": 2.4,
+     "t1": 7.922
+    },
+    {
+     "text": "Out went one hundred and ten of wood, and one thousand six hundred and thirty of expenses.",
+     "disp": "Out went $110 of wood, and $1,630 of expenses.",
+     "t0": 8.422,
+     "t1": 14.084
+    }
+   ],
+   "words": [
+    [
+     "In",
+     2.4,
+     2.6
+    ],
+    [
+     "October,",
+     2.6,
+     3.051
+    ],
+    [
+     "three",
+     3.15,
+     3.499
+    ],
+    [
+     "thousand",
+     3.499,
+     3.999
+    ],
+    [
+     "dollars",
+     3.999,
+     4.449
+    ],
+    [
+     "of",
+     4.449,
+     4.649
+    ],
+    [
+     "sales",
+     4.649,
+     4.998
+    ],
+    [
+     "came",
+     4.998,
+     5.298
+    ],
+    [
+     "in,",
+     5.298,
+     5.544
+    ],
+    [
+     "and",
+     5.598,
+     5.848
+    ],
+    [
+     "two",
+     5.848,
+     6.098
+    ],
+    [
+     "hundred",
+     6.098,
+     6.547
+    ],
+    [
+     "and",
+     6.547,
+     6.797
+    ],
+    [
+     "two",
+     6.797,
+     7.047
+    ],
+    [
+     "of",
+     7.047,
+     7.247
+    ],
+    [
+     "interest.",
+     7.247,
+     7.8
+    ],
+    [
+     "Out",
+     8.422,
+     8.676
+    ],
+    [
+     "went",
+     8.676,
+     8.98
+    ],
+    [
+     "one",
+     8.98,
+     9.234
+    ],
+    [
+     "hundred",
+     9.234,
+     9.691
+    ],
+    [
+     "and",
+     9.691,
+     9.945
+    ],
+    [
+     "ten",
+     9.945,
+     10.199
+    ],
+    [
+     "of",
+     10.199,
+     10.402
+    ],
+    [
+     "wood,",
+     10.402,
+     10.735
+    ],
+    [
+     "and",
+     10.808,
+     11.062
+    ],
+    [
+     "one",
+     11.062,
+     11.316
+    ],
+    [
+     "thousand",
+     11.316,
+     11.824
+    ],
+    [
+     "six",
+     11.824,
+     12.078
+    ],
+    [
+     "hundred",
+     12.078,
+     12.535
+    ],
+    [
+     "and",
+     12.535,
+     12.789
+    ],
+    [
+     "thirty",
+     12.789,
+     13.195
+    ],
+    [
+     "of",
+     13.195,
+     13.398
+    ],
+    [
+     "expenses.",
+     13.398,
+     13.961
+    ]
+   ]
+  },
+  {
+   "id": "p1",
+   "t0": 15.384,
+   "t1": 21.827,
+   "pieces": [
+    {
+     "text": "October's profit: one thousand four hundred and sixty two dollars.",
+     "disp": "October's profit: $1,462.",
+     "t0": 15.384,
+     "t1": 19.663
+    },
+    {
+     "text": "More than three times September.",
+     "disp": "More than three times September.",
+     "t0": 20.063,
+     "t1": 21.827
+    }
+   ],
+   "words": [
+    [
+     "October's",
+     15.384,
+     15.912
+    ],
+    [
+     "profit:",
+     15.912,
+     16.41
+    ],
+    [
+     "one",
+     16.52,
+     16.784
+    ],
+    [
+     "thousand",
+     16.784,
+     17.312
+    ],
+    [
+     "four",
+     17.312,
+     17.629
+    ],
+    [
+     "hundred",
+     17.629,
+     18.104
+    ],
+    [
+     "and",
+     18.104,
+     18.369
+    ],
+    [
+     "sixty",
+     18.369,
+     18.738
+    ],
+    [
+     "two",
+     18.738,
+     19.002
+    ],
+    [
+     "dollars.",
+     19.002,
+     19.544
+    ],
+    [
+     "More",
+     20.063,
+     20.324
+    ],
+    [
+     "than",
+     20.324,
+     20.585
+    ],
+    [
+     "three",
+     20.585,
+     20.89
+    ],
+    [
+     "times",
+     20.89,
+     21.195
+    ],
+    [
+     "September.",
+     21.195,
+     21.713
+    ]
+   ]
+  },
+  {
+   "id": "y1",
+   "t0": 23.327,
+   "t1": 36.092,
+   "pieces": [
+    {
+     "text": "Now, the year so far.",
+     "disp": "Now, the year so far.",
+     "t0": 23.327,
+     "t1": 24.847
+    },
+    {
+     "text": "After September, we were three hundred and seventy nine dollars in the red.",
+     "disp": "After September, we were $379 in the red.",
+     "t0": 25.247,
+     "t1": 29.426
+    },
+    {
+     "text": "Add October.",
+     "disp": "Add October.",
+     "t0": 29.926,
+     "t1": 30.933
+    },
+    {
+     "text": "One thousand and eighty three dollars. In the black, for the first time.",
+     "disp": "$1,083. In the black, for the first time.",
+     "t0": 31.933,
+     "t1": 36.092
+    }
+   ],
+   "words": [
+    [
+     "Now,",
+     23.327,
+     23.613
+    ],
+    [
+     "the",
+     23.676,
+     23.925
+    ],
+    [
+     "year",
+     23.925,
+     24.224
+    ],
+    [
+     "so",
+     24.224,
+     24.423
+    ],
+    [
+     "far.",
+     24.423,
+     24.771
+    ],
+    [
+     "After",
+     25.247,
+     25.563
+    ],
+    [
+     "September,",
+     25.563,
+     26.045
+    ],
+    [
+     "we",
+     26.151,
+     26.331
+    ],
+    [
+     "were",
+     26.331,
+     26.602
+    ],
+    [
+     "three",
+     26.602,
+     26.919
+    ],
+    [
+     "hundred",
+     26.919,
+     27.325
+    ],
+    [
+     "and",
+     27.325,
+     27.551
+    ],
+    [
+     "seventy",
+     27.551,
+     27.958
+    ],
+    [
+     "nine",
+     27.958,
+     28.229
+    ],
+    [
+     "dollars",
+     28.229,
+     28.636
+    ],
+    [
+     "in",
+     28.636,
+     28.817
+    ],
+    [
+     "the",
+     28.817,
+     29.042
+    ],
+    [
+     "red.",
+     29.042,
+     29.357
+    ],
+    [
+     "Add",
+     29.926,
+     30.214
+    ],
+    [
+     "October.",
+     30.214,
+     30.804
+    ],
+    [
+     "One",
+     31.933,
+     32.159
+    ],
+    [
+     "thousand",
+     32.159,
+     32.611
+    ],
+    [
+     "and",
+     32.611,
+     32.837
+    ],
+    [
+     "eighty",
+     32.837,
+     33.199
+    ],
+    [
+     "three",
+     33.199,
+     33.515
+    ],
+    [
+     "dollars.",
+     33.515,
+     33.979
+    ],
+    [
+     "In",
+     34.08,
+     34.261
+    ],
+    [
+     "the",
+     34.261,
+     34.487
+    ],
+    [
+     "black,",
+     34.487,
+     34.821
+    ],
+    [
+     "for",
+     34.894,
+     35.12
+    ],
+    [
+     "the",
+     35.12,
+     35.346
+    ],
+    [
+     "first",
+     35.346,
+     35.663
+    ],
+    [
+     "time.",
+     35.663,
+     36.015
+    ]
+   ]
+  },
+  {
+   "id": "n1",
+   "t0": 38.292,
+   "t1": 49.476,
+   "pieces": [
+    {
+     "text": "But look at the school.",
+     "disp": "But look at the school.",
+     "t0": 38.292,
+     "t1": 39.431
+    },
+    {
+     "text": "Without those forty stools, October makes three hundred and ninety three dollars. The same as September, almost.",
+     "disp": "Without those 40 stools, October makes $393. The same as September, almost.",
+     "t0": 39.831,
+     "t1": 46.924
+    },
+    {
+     "text": "And the school said, just this once.",
+     "disp": "And the school said, just this once.",
+     "t0": 47.424,
+     "t1": 49.476
+    }
+   ],
+   "words": [
+    [
+     "But",
+     38.292,
+     38.473
+    ],
+    [
+     "look",
+     38.473,
+     38.69
+    ],
+    [
+     "at",
+     38.69,
+     38.835
+    ],
+    [
+     "the",
+     38.835,
+     39.015
+    ],
+    [
+     "school.",
+     39.015,
+     39.356
+    ],
+    [
+     "Without",
+     39.831,
+     40.297
+    ],
+    [
+     "those",
+     40.297,
+     40.66
+    ],
+    [
+     "forty",
+     40.66,
+     41.022
+    ],
+    [
+     "stools,",
+     41.022,
+     41.447
+    ],
+    [
+     "October",
+     41.54,
+     42.006
+    ],
+    [
+     "makes",
+     42.006,
+     42.368
+    ],
+    [
+     "three",
+     42.368,
+     42.731
+    ],
+    [
+     "hundred",
+     42.731,
+     43.197
+    ],
+    [
+     "and",
+     43.197,
+     43.456
+    ],
+    [
+     "ninety",
+     43.456,
+     43.87
+    ],
+    [
+     "three",
+     43.87,
+     44.232
+    ],
+    [
+     "dollars.",
+     44.232,
+     44.763
+    ],
+    [
+     "The",
+     44.879,
+     45.138
+    ],
+    [
+     "same",
+     45.138,
+     45.449
+    ],
+    [
+     "as",
+     45.449,
+     45.656
+    ],
+    [
+     "September,",
+     45.656,
+     46.208
+    ],
+    [
+     "almost.",
+     46.329,
+     46.817
+    ],
+    [
+     "And",
+     47.424,
+     47.64
+    ],
+    [
+     "the",
+     47.64,
+     47.856
+    ],
+    [
+     "school",
+     47.856,
+     48.202
+    ],
+    [
+     "said,",
+     48.202,
+     48.485
+    ],
+    [
+     "just",
+     48.548,
+     48.807
+    ],
+    [
+     "this",
+     48.807,
+     49.066
+    ],
+    [
+     "once.",
+     49.066,
+     49.403
+    ]
+   ]
+  }
+ ],
+ "end": 52.076,
+ "speed": 0.88,
+ "scene": "o10a"
+}
