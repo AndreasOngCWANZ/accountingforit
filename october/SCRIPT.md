@@ -86,9 +86,13 @@ Clip ids `o06a` (toon: "Are you ready?" 3, 2, 1), `o06b` (books: eight payments,
 - The cost of the 100 stools sold is not booked here: it comes in the scene 9 worksheet, as in September.
 - New toon blocks: `classroom`, `kid`, `TEACHER`, `ringing`. A time in a page config can be `{end: 'a1'}`, meaning when that line has been spoken.
 
-## Part 4 build (2026-12-26): scenes 9 to 11, awaiting Andreas's review
+## Part 4 build (2026-12-26): scenes 9 to 11, LOCKED by Andreas 2026-12-27
 Clip ids `o09b` (books: interest 202, depreciation 189, cost of goods sold 110, the finished goods account 121 + 100 - 110 = 111, Sue's bonus 150 + super 18, trial balance 119,702), `o10a` (toon: scoreboard 1,462; the year-so-far bar climbs from (379) to 1,083; without the school October makes 393, about the same as September's 395), `o10b` (books: income statement and balance sheet in Jul to Sep, October, Total; wide shot; October's GST so far, 300 collected less 44.90 paid, so 255.10 owed on the next BAS), `o11a` (toon: Sue's bus, the car brochure, "Who said buy?", "If we only rent it, is it ours?", next: November). Delivered as `scene09b`, `scene10a/b`, `scene11a` and `october-part4-720p.mp4` in `/mnt/project-files/episode-5/`.
 - No "Where will it go?" stops in the worksheet: it is a quick run, as Andreas asked. The finished goods account check stays.
 - The year-so-far and monthly profit bars are drawn to scale.
 - The zoom-out after scene 10 is added at final assembly.
 - New toon blocks: `octBoard`, `carPic`, `busPic`, `brochure`, `say` (speech bubble), `thought` (thought bubble).
+- Changed on Andreas's note (2026-12-27): the finished goods account now shows a Stools column beside the dollars (110 + 90 - 100 = 100 stools; 121 + 100 - 110 = 111 at cost), and the narration says what the stools cost, so "sold $110" no longer sounds like sales. No totals moved.
+
+## Full episode (2026-12-27)
+`sh october/assembly/flow_shots.sh`, then `sh october/assembly/assemble.sh` (CLIPS, PY, LIB; ffmpeg 7+ on PATH): `october-final.mp4`, 18:46, -14.0 LUFS, true peak -1.9 dBFS. Zoom-outs (7 s, music only) after scenes 5 and 10; the one after scene 5 covers every card of scenes 2 to 5 (`tools/flow_part1.js`). Delivered in `/mnt/project-files/episode-5/final/` as two parts (split at scene 7, 10:34), a 720p copy, SRT, chapters and CREDITS.

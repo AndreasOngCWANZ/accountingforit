@@ -13,4 +13,4 @@ Voice
 Music and sound
 - Synthesised in tools/score.py and the scene tools (vibraphone, walking bass, brushes, marimba, pizzicato, kalimba, glockenspiel, foley). No samples or third-party recordings.
 
-Characters (June, the carpenter George, the sales lady Sue Perdeal), Tom's Timber, the bank "Bank of Promises", the shops Allen Key Office Stuff, DIY King, O Mart, Kay Mart and Man Shop, and all documents are fictional. Amazing Stools Limited is a fictional company.
+Characters (June, the carpenter George, the sales lady Sue Perdeal), Tom's Timber, the bank "Bank of Promises", the shops O Mart, Kay Mart and Man Shop, NTE Primary School, and all documents are fictional. Amazing Stools Limited is a fictional company. The BAS form shown is our own simplified layout, not the tax office's form.
