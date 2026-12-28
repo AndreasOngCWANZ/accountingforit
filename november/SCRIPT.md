@@ -1,11 +1,11 @@
-# Episode 6, November: scene list and hook sheet (PLAN, awaiting Andreas's sign-off)
+# Episode 6, November: scene list and hook sheet (PLAN, APPROVED by Andreas 2026-12-28)
 
 Theme: **You can use something you do not own. The books show both the right to use it and the promise to pay for it.** Numbers: `november/NUMBERS.md` (lock them first).
 The car gets more than half the running time; the refund comes first, then a quick recap (Andreas, 2026-12-28). Build rules are in `CLAUDE.md`.
 
 ## Hook sheet
 
-- **Who we root for:** June, about to sign for a car she cannot call hers.
+- **Who we root for:** June, who has just signed for a car she may not be able to call hers.
 - **What she could lose:** cash. Three years of payments, and still $4,500 to pay at the end.
 - **The clock:** the first payment leaves the bank on **30 November**.
 - **Big question:** *If we only rent it, is it ours?* (asked by June at the end of October)
@@ -18,7 +18,7 @@ The car gets more than half the running time; the refund comes first, then a qui
 | 1 | Sue has a contract | (picks up October's last question) | If we rent it, is it ours? And can we afford it? |
 | 2 | The refund lands | $876 is in the bank, and it is not income | What is left after the bills? |
 | 3 | Quick-fire bills | Eight payments, $1,530.90 out | Did we sell enough? |
-| 4 | Speed quiz: make, sell, post | 60 sold, 130 left; June will sign | So, is the car ours? |
+| 4 | Speed quiz: make, sell, post | 60 sold, 130 left; we can afford the car | The car is not in the books. So, is it ours? |
 | 5 | Is it ours? | The car is not. The right to use it is | Where does a right go in the books? |
 | 6 | Day one | An asset and a debt, $10,000 each; no cash | What does each payment do? |
 | 7 | The first payment | A little interest, mostly debt | Is that not just the machine loan again? |
@@ -34,11 +34,11 @@ Only the last question is carried past the episode.
 
 | # | Scene | A: story (toon) | B: books (sketchnote) | Est. |
 |---|---|---|---|---|
-| 1 | **Sue has a contract** | Title "NOVEMBER". Sue, penguin doll under her arm, puts a contract and one car key on June's desk. June: "If we only rent it, is it ours?" She holds the pen, then looks at the bank first. | none | 0:30 |
+| 1 | **Sue has a contract** | Title "NOVEMBER". Sue, penguin doll under her arm, puts a contract and one car key on June's desk. She signs. The first payment leaves on 30 November: can we afford it? And "if we only rent it, is it ours?" | none | 0:30 |
 | 2 | **The refund lands** | The phone pings: "TAX OFFICE +876.00". June: "It came!" | Bank statement on the left, books on the right. The bank line 876 meets the waiting **BAS refund due** 876: a tick on each. Dr Transaction 876, Cr BAS refund due 876. Account goes to zero. Profit: no change. | 1:15 |
 | 3 | **Quick-fire bills** | "Same bills as last month. Ready?" 3, 2, 1. | Eight journals, about 1.5 s hold each: wood, electricity, rent, machine loan interest, George + super, Sue + super, then last month's debts: Sue's bonus **150** ("the school order is in here") and super 114. Loan interest gets a small pin: "remember this one". | 2:15 |
-| 4 | **Speed quiz: make, sell, post** | George's machine, three deliveries, the van. | Three journals, with a 3 s countdown before each: **finished goods 100**, stores 1,980, shipping 33. Finished goods in stools: 100 + 90 - 60 = 130. June picks up the pen. | 1:15 |
-| 5 | **Is it ours?** | June signs. The leasing company keeps the ownership paper in its safe; Sue gets the key. A split picture: PAPER (theirs) and KEY (ours, for 36 months). | none | 1:15 |
+| 4 | **Speed quiz: make, sell, post** | George's machine, three deliveries, the van. | Three journals, with a 3 s countdown before each: **finished goods 100**, stores 1,980, shipping 33. Finished goods in stools: 100 + 90 - 60 = 130. Then: we can afford the car, but it is not in the books yet. | 1:15 |
+| 5 | **Is it ours?** | Back to the signed contract. The leasing company keeps the ownership paper in its safe; Sue gets the key. A split picture: PAPER (theirs) and KEY (ours, for 36 months). | none | 1:15 |
 | 6 | **Day one** | none | "Where do you think this will go?" 3 s. Dr **Right-of-use asset** 10,000, Cr **Lease liability** 10,000. What the 10,000 is: 36 payments of 174.29 plus 4,500 at the end, in today's money. Cash: no change. Profit: no change. Both sides of the balance sheet grow. Rule card: AASB 16. | 1:40 |
 | 7 | **The first payment** | Calendar flips to 30 November; $191.72 leaves the bank. | The payment is cut in three: GST 17.43 (claim back), interest 29.17 (expense), principal 145.12 (debt goes down). Journal. Debt 10,000 to 9,854.88. Then a fast loop over 36 months: interest shrinks, principal grows, **4,500 is left**: the balloon. | 2:00 |
 | 8 | **The car and the machine** | June, puzzled: "Isn't this the same as the machine?" | Explainer 1, below. Zoom-out. | 2:00 |
@@ -113,11 +113,18 @@ Do not claim that leasing is cheaper, or that June could not afford to buy: her 
 - `tools/listen.py` on every new voice before rendering.
 - Build in four parts for review: 1 = scenes 1-4, 2 = scenes 5-7, 3 = scenes 8-9, 4 = scenes 10-12. Zoom-outs after scenes 8 and 11.
 
-## Questions for Andreas
+## Decisions from Andreas (2026-12-28): plan approved ("yes to all")
 
-1. **GST on the car:** 10% on each lease payment (174.29 + 17.43 = **191.72** leaves the bank), claimed back month by month? *Recommended: yes.*
-2. **Start date:** the lease starts 1 November and the first payment is at month end, 30 November? *Recommended: yes; it gives one full month of interest and depreciation.*
-3. **Balloon:** keep $4,500? June plans to pay it and keep the car, which is what allows the 8-year life. The tax office's minimum for a lease like this works out at $4,688, so $4,500 is slightly low. *Recommended: keep $4,500; it is a round number and the lesson is the same.*
+1. **GST:** 10% on each lease payment (174.29 + 17.43 = 191.72 leaves the bank), claimed back month by month.
+2. **Timing:** the lease starts 1 November; the first payment is on 30 November.
+3. **Balloon:** $4,500, although the tax office's minimum for a lease like this works out at $4,688. June plans to pay it and keep the car, which is what allows the 8-year life.
+
+## Part 1 build (2026-12-28): scenes 1 to 4, awaiting Andreas's review
+Clip ids `n01` (toon: the contract, June signs, first payment 30 November, "is it ours?"), `n02a` (toon: the phone, +$876), `n02b` (books: bank statement against the books, the journal, what moved), `n03a` (toon: "two have changed", 3, 2, 1), `n03b` (books: eight payments, 1,530.90 out, the two that changed), `n04a` (toon: 90 made, three deliveries, "your turn"), `n04b` (books: three journals, each after a 3 s countdown), `n04c` (toon: we can afford it, but the car is not in the books).
+- **Changed from the plan:** June signs in scene 1, not at the end of scene 4. The lease starts on 1 November, so signing after the month's bills would not match the interest for a full month.
+- Part 1 runs about 1.5 minutes longer than its estimate (quick-fire bills and the countdowns), so the episode is heading for 20 to 21 minutes.
+- New page block `match` (bank reconciliation) in `page/quiz.js`; new toon blocks `contract`, `carKey`, `pen`, `bigPhone`.
+- The machine loan's interest account is labelled "Loan interest" (6070) from November, to tell it from the new "Lease interest" (6120).
 
 ## Not in November (Andreas, 2026-12-28)
 

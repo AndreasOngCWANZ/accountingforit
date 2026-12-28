@@ -1,0 +1,183 @@
+{
+ "lines": [
+  {
+   "id": "t1",
+   "t0": 1.6,
+   "t1": 8.604,
+   "pieces": [
+    {
+     "text": "November's bills. The same eight as last month.",
+     "disp": "November's bills. The same eight as last month.",
+     "t0": 1.6,
+     "t1": 4.72
+    },
+    {
+     "text": "But two of the amounts have changed. See if you can spot them.",
+     "disp": "But two of the amounts have changed. See if you can spot them.",
+     "t0": 5.12,
+     "t1": 8.604
+    }
+   ],
+   "words": [
+    [
+     "November's",
+     1.6,
+     2.172
+    ],
+    [
+     "bills.",
+     2.172,
+     2.62
+    ],
+    [
+     "The",
+     2.718,
+     2.978
+    ],
+    [
+     "same",
+     2.978,
+     3.29
+    ],
+    [
+     "eight",
+     3.29,
+     3.654
+    ],
+    [
+     "as",
+     3.654,
+     3.862
+    ],
+    [
+     "last",
+     3.862,
+     4.174
+    ],
+    [
+     "month.",
+     4.174,
+     4.622
+    ],
+    [
+     "But",
+     5.12,
+     5.335
+    ],
+    [
+     "two",
+     5.335,
+     5.55
+    ],
+    [
+     "of",
+     5.55,
+     5.722
+    ],
+    [
+     "the",
+     5.722,
+     5.937
+    ],
+    [
+     "amounts",
+     5.937,
+     6.324
+    ],
+    [
+     "have",
+     6.324,
+     6.582
+    ],
+    [
+     "changed.",
+     6.582,
+     7.023
+    ],
+    [
+     "See",
+     7.12,
+     7.335
+    ],
+    [
+     "if",
+     7.335,
+     7.507
+    ],
+    [
+     "you",
+     7.507,
+     7.722
+    ],
+    [
+     "can",
+     7.722,
+     7.938
+    ],
+    [
+     "spot",
+     7.938,
+     8.196
+    ],
+    [
+     "them.",
+     8.196,
+     8.531
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 10.204,
+   "t1": 11.104,
+   "pieces": [
+    {
+     "text": "Are you ready?",
+     "disp": "Are you ready?",
+     "t0": 10.204,
+     "t1": 11.104
+    }
+   ],
+   "words": [
+    [
+     "Are",
+     10.204,
+     10.424
+    ],
+    [
+     "you",
+     10.424,
+     10.643
+    ],
+    [
+     "ready?",
+     10.643,
+     11.021
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "t0": 14.704,
+   "t1": 15.306,
+   "pieces": [
+    {
+     "text": "Go!",
+     "disp": "Go!",
+     "t0": 14.704,
+     "t1": 15.306
+    }
+   ],
+   "words": [
+    [
+     "Go!",
+     14.704,
+     15.198
+    ]
+   ]
+  }
+ ],
+ "end": 17.906,
+ "speed": 0.88,
+ "scene": "n03a"
+}

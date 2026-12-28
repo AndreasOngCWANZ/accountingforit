@@ -76,10 +76,10 @@ Audit planning (materiality, risk, sampling) is parked for a later arc. Goal for
 - One-off order from NTE Primary School (40 stools). Results: October profit 1,462, year to date +1,083, cash 101,503.70, balance sheet 112,647.
 - Ends with Sue asking for a company car (seed for leases and right-of-use assets in November).
 
-## Episode 6: November (PLANNED 2026-12-28, awaiting Andreas's sign-off)
+## Episode 6: November (PLAN APPROVED by Andreas 2026-12-28)
 - Plan in `november/NUMBERS.md` (23 entries, 33 accounts, checked by `november/tools/nov_numbers.py`) and `november/SCRIPT.md` (12 scenes, about 19 minutes in total).
 - Focus: **Sue's car lease** (right-of-use asset 10,000, lease liability 10,000, 36 payments of 174.29 plus GST, balloon 4,500), how it differs from the machine, and when leasing beats buying. The $876 refund is matched first, then a quick recap.
-- Proposed results: November profit 259.66, year to date 1,342.66, cash 102,807.08, balance sheet 122,874.54.
+- Results: November profit 259.66, year to date 1,342.66, cash 102,807.08, balance sheet 122,874.54.
 
 ## Coming months (Andreas, 2026-12-25 and 28)
 - **December:** June hires an accountant, who brings in annual, sick and long service leave (not accounted for until then). The machine loan paydown starts, to compare with the car lease.

@@ -1,0 +1,835 @@
+{
+ "lines": [
+  {
+   "id": "q1",
+   "t0": 1.4,
+   "t1": 4.962,
+   "pieces": [
+    {
+     "text": "One. One hundred dollars of wood becomes ninety stools.",
+     "disp": "1. $100 of wood becomes 90 stools.",
+     "t0": 1.4,
+     "t1": 4.962
+    }
+   ],
+   "words": [
+    [
+     "One.",
+     1.4,
+     1.755
+    ],
+    [
+     "One",
+     1.833,
+     2.087
+    ],
+    [
+     "hundred",
+     2.087,
+     2.545
+    ],
+    [
+     "dollars",
+     2.545,
+     3.003
+    ],
+    [
+     "of",
+     3.003,
+     3.207
+    ],
+    [
+     "wood",
+     3.207,
+     3.512
+    ],
+    [
+     "becomes",
+     3.512,
+     3.97
+    ],
+    [
+     "ninety",
+     3.97,
+     4.377
+    ],
+    [
+     "stools.",
+     4.377,
+     4.857
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "t0": 8.412,
+   "t1": 12.795,
+   "pieces": [
+    {
+     "text": "Debit finished goods, one hundred.",
+     "disp": "Debit finished goods, $100.",
+     "t0": 8.412,
+     "t1": 10.389
+    },
+    {
+     "text": "Credit raw materials, one hundred.",
+     "disp": "Credit raw materials, $100.",
+     "t0": 10.589,
+     "t1": 12.795
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     8.412,
+     8.73
+    ],
+    [
+     "finished",
+     8.73,
+     9.185
+    ],
+    [
+     "goods,",
+     9.185,
+     9.52
+    ],
+    [
+     "one",
+     9.594,
+     9.821
+    ],
+    [
+     "hundred.",
+     9.821,
+     10.286
+    ],
+    [
+     "Credit",
+     10.589,
+     10.994
+    ],
+    [
+     "raw",
+     10.994,
+     11.248
+    ],
+    [
+     "materials,",
+     11.248,
+     11.789
+    ],
+    [
+     "one",
+     11.908,
+     12.161
+    ],
+    [
+     "hundred.",
+     12.161,
+     12.681
+    ]
+   ]
+  },
+  {
+   "id": "q2",
+   "t0": 16.495,
+   "t1": 21.868,
+   "pieces": [
+    {
+     "text": "Two. The stores buy sixty stools. One thousand eight hundred dollars, plus GST.",
+     "disp": "2. The stores buy 60 stools. $1,800, plus GST.",
+     "t0": 16.495,
+     "t1": 21.868
+    }
+   ],
+   "words": [
+    [
+     "Two.",
+     16.495,
+     16.864
+    ],
+    [
+     "The",
+     16.945,
+     17.21
+    ],
+    [
+     "stores",
+     17.21,
+     17.633
+    ],
+    [
+     "buy",
+     17.633,
+     17.898
+    ],
+    [
+     "sixty",
+     17.898,
+     18.268
+    ],
+    [
+     "stools.",
+     18.268,
+     18.768
+    ],
+    [
+     "One",
+     18.877,
+     19.142
+    ],
+    [
+     "thousand",
+     19.142,
+     19.671
+    ],
+    [
+     "eight",
+     19.671,
+     20.042
+    ],
+    [
+     "hundred",
+     20.042,
+     20.518
+    ],
+    [
+     "dollars,",
+     20.518,
+     20.995
+    ],
+    [
+     "plus",
+     21.1,
+     21.418
+    ],
+    [
+     "GST.",
+     21.418,
+     21.787
+    ]
+   ]
+  },
+  {
+   "id": "a2",
+   "t0": 25.318,
+   "t1": 35.211,
+   "pieces": [
+    {
+     "text": "Debit the transaction account, one thousand nine hundred and eighty.",
+     "disp": "Debit the transaction account, $1,980.",
+     "t0": 25.318,
+     "t1": 29.31
+    },
+    {
+     "text": "Credit sales, one thousand eight hundred.",
+     "disp": "Credit sales, $1,800.",
+     "t0": 29.51,
+     "t1": 31.921
+    },
+    {
+     "text": "Credit GST payable, one hundred and eighty.",
+     "disp": "Credit GST payable, $180.",
+     "t0": 32.121,
+     "t1": 35.211
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     25.318,
+     25.656
+    ],
+    [
+     "the",
+     25.656,
+     25.898
+    ],
+    [
+     "transaction",
+     25.898,
+     26.527
+    ],
+    [
+     "account,",
+     26.527,
+     26.964
+    ],
+    [
+     "one",
+     27.06,
+     27.302
+    ],
+    [
+     "thousand",
+     27.302,
+     27.786
+    ],
+    [
+     "nine",
+     27.786,
+     28.076
+    ],
+    [
+     "hundred",
+     28.076,
+     28.512
+    ],
+    [
+     "and",
+     28.512,
+     28.753
+    ],
+    [
+     "eighty.",
+     28.753,
+     29.21
+    ],
+    [
+     "Credit",
+     29.51,
+     29.884
+    ],
+    [
+     "sales,",
+     29.884,
+     30.23
+    ],
+    [
+     "one",
+     30.306,
+     30.54
+    ],
+    [
+     "thousand",
+     30.54,
+     31.008
+    ],
+    [
+     "eight",
+     31.008,
+     31.336
+    ],
+    [
+     "hundred.",
+     31.336,
+     31.815
+    ],
+    [
+     "Credit",
+     32.121,
+     32.574
+    ],
+    [
+     "GST",
+     32.574,
+     32.858
+    ],
+    [
+     "payable,",
+     32.858,
+     33.369
+    ],
+    [
+     "one",
+     33.482,
+     33.765
+    ],
+    [
+     "hundred",
+     33.765,
+     34.275
+    ],
+    [
+     "and",
+     34.275,
+     34.559
+    ],
+    [
+     "eighty.",
+     34.559,
+     35.094
+    ]
+   ]
+  },
+  {
+   "id": "q3",
+   "t0": 38.911,
+   "t1": 43.914,
+   "pieces": [
+    {
+     "text": "Three. The Postal Service. Sixty boxes at fifty cents, plus GST.",
+     "disp": "3. The Postal Service. 60 boxes at 50 cents, plus GST.",
+     "t0": 38.911,
+     "t1": 43.914
+    }
+   ],
+   "words": [
+    [
+     "Three.",
+     38.911,
+     39.421
+    ],
+    [
+     "The",
+     39.533,
+     39.829
+    ],
+    [
+     "Postal",
+     39.829,
+     40.302
+    ],
+    [
+     "Service.",
+     40.302,
+     40.909
+    ],
+    [
+     "Sixty",
+     41.043,
+     41.457
+    ],
+    [
+     "boxes",
+     41.457,
+     41.872
+    ],
+    [
+     "at",
+     41.872,
+     42.108
+    ],
+    [
+     "fifty",
+     42.108,
+     42.523
+    ],
+    [
+     "cents,",
+     42.523,
+     42.96
+    ],
+    [
+     "plus",
+     43.056,
+     43.411
+    ],
+    [
+     "GST.",
+     43.411,
+     43.824
+    ]
+   ]
+  },
+  {
+   "id": "a3",
+   "t0": 47.364,
+   "t1": 54.058,
+   "pieces": [
+    {
+     "text": "Debit shipping, thirty.",
+     "disp": "Debit shipping, $30.",
+     "t0": 47.364,
+     "t1": 48.895
+    },
+    {
+     "text": "Debit GST receivable, three.",
+     "disp": "Debit GST receivable, $3.",
+     "t0": 49.095,
+     "t1": 51.365
+    },
+    {
+     "text": "Credit the transaction account, thirty three.",
+     "disp": "Credit the transaction account, $33.",
+     "t0": 51.565,
+     "t1": 54.058
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     47.364,
+     47.716
+    ],
+    [
+     "shipping,",
+     47.716,
+     48.209
+    ],
+    [
+     "thirty.",
+     48.318,
+     48.791
+    ],
+    [
+     "Debit",
+     49.095,
+     49.53
+    ],
+    [
+     "GST",
+     49.53,
+     49.841
+    ],
+    [
+     "receivable,",
+     49.841,
+     50.555
+    ],
+    [
+     "three.",
+     50.712,
+     51.247
+    ],
+    [
+     "Credit",
+     51.565,
+     51.924
+    ],
+    [
+     "the",
+     51.924,
+     52.149
+    ],
+    [
+     "transaction",
+     52.149,
+     52.733
+    ],
+    [
+     "account,",
+     52.733,
+     53.138
+    ],
+    [
+     "thirty",
+     53.227,
+     53.586
+    ],
+    [
+     "three.",
+     53.586,
+     53.973
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "t0": 57.758,
+   "t1": 77.645,
+   "pieces": [
+    {
+     "text": "Three out of three? Well done.",
+     "disp": "Three out of three? Well done.",
+     "t0": 57.758,
+     "t1": 59.722
+    },
+    {
+     "text": "One hundred and thirty stools left on the shelf. Their cost waits for month end.",
+     "disp": "130 stools left on the shelf. Their cost waits for month end.",
+     "t0": 60.222,
+     "t1": 65.097
+    },
+    {
+     "text": "And the bank holds forty one thousand, nine hundred and ninety one dollars eighty.",
+     "disp": "And the bank holds $41,991.80.",
+     "t0": 65.597,
+     "t1": 70.514
+    },
+    {
+     "text": "That is one thousand two hundred and ninety two dollars more than we started with. Most of it is the refund.",
+     "disp": "That is $1,292.10 more than we started with. Most of it is the refund.",
+     "t0": 71.014,
+     "t1": 77.645
+    }
+   ],
+   "words": [
+    [
+     "Three",
+     57.758,
+     58.085
+    ],
+    [
+     "out",
+     58.085,
+     58.319
+    ],
+    [
+     "of",
+     58.319,
+     58.506
+    ],
+    [
+     "three?",
+     58.506,
+     58.909
+    ],
+    [
+     "Well",
+     58.997,
+     59.278
+    ],
+    [
+     "done.",
+     59.278,
+     59.642
+    ],
+    [
+     "One",
+     60.222,
+     60.463
+    ],
+    [
+     "hundred",
+     60.463,
+     60.897
+    ],
+    [
+     "and",
+     60.897,
+     61.139
+    ],
+    [
+     "thirty",
+     61.139,
+     61.525
+    ],
+    [
+     "stools",
+     61.525,
+     61.911
+    ],
+    [
+     "left",
+     61.911,
+     62.201
+    ],
+    [
+     "on",
+     62.201,
+     62.394
+    ],
+    [
+     "the",
+     62.394,
+     62.635
+    ],
+    [
+     "shelf.",
+     62.635,
+     63.051
+    ],
+    [
+     "Their",
+     63.142,
+     63.48
+    ],
+    [
+     "cost",
+     63.48,
+     63.769
+    ],
+    [
+     "waits",
+     63.769,
+     64.107
+    ],
+    [
+     "for",
+     64.107,
+     64.348
+    ],
+    [
+     "month",
+     64.348,
+     64.686
+    ],
+    [
+     "end.",
+     64.686,
+     65.023
+    ],
+    [
+     "And",
+     65.597,
+     65.841
+    ],
+    [
+     "the",
+     65.841,
+     66.086
+    ],
+    [
+     "bank",
+     66.086,
+     66.38
+    ],
+    [
+     "holds",
+     66.38,
+     66.722
+    ],
+    [
+     "forty",
+     66.722,
+     67.065
+    ],
+    [
+     "one",
+     67.065,
+     67.309
+    ],
+    [
+     "thousand,",
+     67.309,
+     67.791
+    ],
+    [
+     "nine",
+     67.896,
+     68.19
+    ],
+    [
+     "hundred",
+     68.19,
+     68.63
+    ],
+    [
+     "and",
+     68.63,
+     68.875
+    ],
+    [
+     "ninety",
+     68.875,
+     69.267
+    ],
+    [
+     "one",
+     69.267,
+     69.511
+    ],
+    [
+     "dollars",
+     69.511,
+     69.952
+    ],
+    [
+     "eighty.",
+     69.952,
+     70.413
+    ],
+    [
+     "That",
+     71.014,
+     71.309
+    ],
+    [
+     "is",
+     71.309,
+     71.505
+    ],
+    [
+     "one",
+     71.505,
+     71.751
+    ],
+    [
+     "thousand",
+     71.751,
+     72.242
+    ],
+    [
+     "two",
+     72.242,
+     72.488
+    ],
+    [
+     "hundred",
+     72.488,
+     72.93
+    ],
+    [
+     "and",
+     72.93,
+     73.175
+    ],
+    [
+     "ninety",
+     73.175,
+     73.568
+    ],
+    [
+     "two",
+     73.568,
+     73.814
+    ],
+    [
+     "dollars",
+     73.814,
+     74.256
+    ],
+    [
+     "more",
+     74.256,
+     74.55
+    ],
+    [
+     "than",
+     74.55,
+     74.845
+    ],
+    [
+     "we",
+     74.845,
+     75.042
+    ],
+    [
+     "started",
+     75.042,
+     75.484
+    ],
+    [
+     "with.",
+     75.484,
+     75.866
+    ],
+    [
+     "Most",
+     75.95,
+     76.245
+    ],
+    [
+     "of",
+     76.245,
+     76.441
+    ],
+    [
+     "it",
+     76.441,
+     76.638
+    ],
+    [
+     "is",
+     76.638,
+     76.834
+    ],
+    [
+     "the",
+     76.834,
+     77.08
+    ],
+    [
+     "refund.",
+     77.08,
+     77.543
+    ]
+   ]
+  }
+ ],
+ "end": 80.245,
+ "speed": 0.88,
+ "scene": "n04b"
+}

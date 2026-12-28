@@ -1,4 +1,4 @@
-# Episode 6, November: numbers (PLAN, awaiting Andreas's sign-off)
+# Episode 6, November: numbers (APPROVED by Andreas 2026-12-28)
 
 Every figure is computed and checked by `november/tools/nov_numbers.py` (`python3 november/tools/nov_numbers.py`; it asserts each entry balances, the lease payments are worth the car's price, the trial balance and balance sheet balance, and the cash bridge holds).
 Opening balances are the **October closing** in `october/NUMBERS.md`.
@@ -10,9 +10,9 @@ Opening balances are the **October closing** in `october/NUMBERS.md`.
 | BAS refund | **$876** lands early in November, matched on the bank statement **before** the recap | Andreas, 2026-12-28 |
 | The car | $10,000 if bought outright | Andreas, 2026-12-28 |
 | Lease | 3 years (36 payments), interest **3.5%** a year (machine loan 3% + 0.5%) | Andreas, 2026-12-28 |
-| Balloon | **$4,500** at the end | In the numbers Andreas OK'd; **to confirm** |
-| Lease start | 1 November, payments at month end, first on 30 November | **To confirm** |
-| GST on the lease | 10% on each payment: 174.29 + 17.43 = **191.72**, claimed as we pay | **To confirm** |
+| Balloon | **$4,500** at the end | Andreas, 2026-12-28 |
+| Lease start | 1 November, payments at month end, first on 30 November | Andreas, 2026-12-28 |
+| GST on the lease | 10% on each payment: 174.29 + 17.43 = **191.72**, claimed as we pay | Andreas, 2026-12-28 |
 | Car life | 8 years (96 months), because June plans to keep it | Andreas, 2026-12-28 |
 | Cents | Lease entries keep their cents (the split is the lesson). Everything else follows the series rounding | Assumed |
 | Machine loan | Interest only, $27.50 shown as $28. **Paydown starts in December** | Andreas, 2026-12-28 |
