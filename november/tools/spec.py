@@ -1,7 +1,7 @@
-# November (Episode 6) narration, parts 1 and 2 (scenes 1 to 7). Each line: (id, lead_seconds_before, [(spoken, pause_after, display_or_None), ...]).
+# November (Episode 6) narration, parts 1 to 3 (scenes 1 to 9). Each line: (id, lead_seconds_before, [(spoken, pause_after, display_or_None), ...]).
 # Every scene ends with a 2 second hold. Numbers are spelled the way they are heard. "BAS" is said "bazz" (rhymes with jazz), so it is spelled that way for the voice only.
 GAP = 2.0
-GAPS = {'n01': 3.0, 'n02a': 3.0, 'n03a': 2.6, 'n04a': 3.0, 'n04c': 3.0, 'n05a': 3.0, 'n06a': 3.0, 'n07a': 3.0}   # story clips: the slower end wipe takes 2.2 s, after a pause on the last picture
+GAPS = {'n01': 3.0, 'n02a': 3.0, 'n03a': 2.6, 'n04a': 3.0, 'n04c': 3.0, 'n05a': 3.0, 'n06a': 3.0, 'n07a': 3.0, 'n08a': 3.0, 'n09a': 3.0}   # story clips: the slower end wipe takes 2.2 s, after a pause on the last picture
 SFX = {'n07a': [('kaching', 'p1', 'one', 0.1)], 'n02a': [('kaching', 'p1', 'eight', 0.1)], 'n04a': [('kaching', 'd1', 'pay', 0.2)]}
 SCENES = {
  'n01': [
@@ -195,5 +195,61 @@ SCENES = {
                ("After three years, four thousand five hundred dollars is still there.", .7, "After three years, $4,500 is still there."),
                ("That is the balloon. Pay it, and the car is ours.", 0, None)]),
   ("e1", 2.4, [("But wait. Something we use, and a debt to pay for it. Haven't we seen this before?", 0, None)]),
+ ],
+ 'n08a': [
+  ("l1", 4.6, [("June looks at the machine. Then she looks at the car.", .9, None),
+               ("Both help us work. And both came with a debt.", 0, None)]),
+  ("d1", 2.8, [("So is a lease just a loan with a different name?", 1.2, None),
+               ("On the page, almost. That is the point of the rule. If we owe it, we show it.", 1.0, None),
+               ("But look closer. Three things are different.", 0, None)]),
+ ],
+ 'n08b': [
+  ("c1", 2.2, [("One. What we own.", .8, "1. What we own."),
+               ("The machine is ours. We could sell it.", .8, None),
+               ("The car is not. We own only the right to use it.", 0, None)]),
+  ("c2", 5.0, [("Two. How we got the number.", .8, "2. How we got the number."),
+               ("The machine went in at the price on the invoice. Ten thousand dollars.", .8, "The machine went in at the price on the invoice. $10,000."),
+               ("The car went in at what we promised to pay, in today's money. Also ten thousand.", .8, "The car went in at what we promised to pay, in today's money. Also $10,000."),
+               ("The same number, from two different places.", 0, None)]),
+  ("c3", 5.0, [("Three. How it ends.", .8, "3. How it ends."),
+               ("The machine stays, whatever happens.", .8, None),
+               ("The car goes back, unless we pay the last four thousand five hundred.", .8, "The car goes back, unless we pay the last $4,500."),
+               ("June plans to keep it. So we spread its cost over eight years, not three.", 0, None)]),
+  ("p1", 5.0, [("Now look at the payments.", .8, None),
+               ("For the machine, twenty eight dollars. All of it is interest, so we still owe eleven thousand.", .9, "For the machine, $28. All of it is interest, so we still owe $11,000."),
+               ("For the car, one hundred and seventy four dollars, before GST. Most of it pays back the debt.", .9, "For the car, $174, before GST. Most of it pays back the debt."),
+               ("That is not a lease rule. It is just the deal June made.", 0, None)]),
+  ("e1", 2.2, [("But both of them charge interest. So why borrow at all?", 0, None)]),
+ ],
+ 'n09a': [
+  ("g1", 4.6, [("George has a fair question.", .8, None),
+               ("We have more than forty thousand dollars in the bank. Why not just buy the car?", 0, "We have more than $40,000 in the bank. Why not just buy the car?")]),
+  ("d1", 2.8, [("June sees two doors.", .8, None),
+               ("Behind the first, we pay ten thousand dollars today.", .8, "Behind the first, we pay $10,000 today."),
+               ("Behind the second, we pay a little every month.", 1.0, None),
+               ("Which one costs less?", 0, None)]),
+ ],
+ 'n09b': [
+  ("s1", 2.2, [("So June does the sum.", .7, None),
+               ("Pay cash. Ten thousand dollars.", .9, "Pay cash. $10,000."),
+               ("Lease it, then keep it. Ten thousand, seven hundred and seventy four dollars.", .9, "Lease it, then keep it. $10,774.44."),
+               ("Leasing costs more. Seven hundred and seventy four dollars more.", 0, "Leasing costs more. $774.44 more.")]),
+  ("t1", 5.0, [("So what does she get for it?", 1.0, None),
+               ("Look at the bank at the end of November.", .8, None),
+               ("Buy the car, and thirty thousand, nine hundred and nine dollars is left.", .8, "Buy the car, and $30,908.75 is left."),
+               ("Lease it, and we keep forty one thousand, seven hundred and seventeen.", 1.0, "Lease it, and we keep $41,717.03."),
+               ("If the machine breaks, or a big order comes, June still has the cash.", 0, None)]),
+  ("r1", 5.0, [("So when do you lease?", .7, None),
+               ("When you need the cash for something else.", .6, None),
+               ("When you need the thing for a short time.", .6, None),
+               ("Or when you like to swap it for a newer one.", 1.0, None),
+               ("And when do you buy?", .7, None),
+               ("When you have spare cash.", .6, None),
+               ("When you will keep it for years.", .6, None),
+               ("And when you want the lowest total cost.", 0, None)]),
+  ("e1", 5.0, [("By that list, June should buy. And she knows it.", 1.0, None),
+               ("But this is a young company. She would rather keep ten thousand dollars close, for a bad month.", .9, "But this is a young company. She would rather keep $10,000 close, for a bad month."),
+               ("Seven hundred and seventy four dollars is what it costs to sleep well.", 1.0, "$774.44 is what it costs to sleep well."),
+               ("Fair enough. But what did the car do to November?", 0, None)]),
  ],
 }

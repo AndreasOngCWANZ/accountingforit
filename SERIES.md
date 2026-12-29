@@ -82,5 +82,5 @@ Audit planning (materiality, risk, sampling) is parked for a later arc. Goal for
 - Results: November profit 184.16, year to date 1,267.16, cash 102,724.03, balance sheet 122,799.04.
 
 ## Coming months (Andreas, 2026-12-25 and 28)
-- **December:** June hires an accountant, who brings in annual, sick and long service leave (not accounted for until then). The machine loan paydown starts, to compare with the car lease.
+- **December:** June hires an accountant, who brings in annual, sick and long service leave (not accounted for until then). The machine loan paydown starts, to compare with the car lease. **Car running costs** (fuel, insurance, registration) go in too (Andreas, 2026-12-29; amounts to be agreed); November left them out.
 - **January:** super timing is adjusted (real rule since 1 July 2026: the fund must receive it within 7 business days of payday).

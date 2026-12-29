@@ -152,4 +152,7 @@ print(f"Bridge: profit {res['Nov']} + depreciation {189+dep_car} - stock {A1['In
 print(f"Cash {A0['Cash']} -> {A1['Cash']} ({dcash:+}); transaction {bal['1010']}, deposit {bal['1020']}; without the refund {dcash-876:+}")
 assert bal["1300"]==D("45.30")+newpaid
 print(f"October + November GST so far: collected {-bal['2100']}, paid {bal['1300']-D('0.40')}: we would owe {-bal['2100']-bal['1300']+D('0.40')} (before the 0.40 left over)")
+before=D("40699.70")+876-D("1613.95")+1980-33                  # scene 9: the bank just before paying for the car
+assert before==D("41908.75") and before-(pay+gst_pay)==D("41717.03") and before-11000==D("30908.75")
+print(f"If bought for cash (10,000 + 1,000 GST): transaction account {before-11000} instead of {before-pay-gst_pay}")
 print("All checks pass.")

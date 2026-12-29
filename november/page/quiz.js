@@ -255,11 +255,21 @@ function monthsCard(X, Y, B) {   // November: what is still owed after each of t
   TXT('the balloon', X(1560), Y(base - 4500 * k - 84), 48, { f: 'KB', align: 'center' }, tb, 0.6);
   MST(ell(X(1580), Y(base - 4500 * k - 68), 150, 78, 0, TAU * 1.04, 60), { w: 6, col: YELD, amp: 1.5 }, tb + 0.6, 0.5);
 }
+function listsCard(X, Y, B) {   // November: two short lists side by side
+  ribbon(X(900), Y(104), 760, 70, B.title, 44, at(B.title_at), { d: 0.4, td: 0.7 });
+  B.lists.forEach(([name, x0, an, rows], j) => {
+    const ts = at(an) + (j ? 0 : 0.5), p = rrect(X(x0), Y(200), 800, 540, 18), h = rrect(X(x0), Y(200), 800, 100, 18);
+    dropShadow(p, 9, 10, ts + 0.3); INK_(p, { closed: true, w: 3.2, amp: 1.6 }, ts, 0.4); MRK([h], { col: j ? 'rgba(110,165,230,0.5)' : YEL, w: 18 }, ts + 0.2, 0.35);
+    TXT(name, X(x0 + 400), Y(268), 52, { f: 'KB', align: 'center' }, ts + 0.3, 0.5);
+    rows.forEach(([s, a], i) => { const y = 410 + i * 120, t = at(a); MST([[X(x0 + 46), Y(y - 18)], [X(x0 + 62), Y(y + 4)], [X(x0 + 94), Y(y - 44)]], { w: 10, col: 'rgba(46,160,70,0.9)', amp: 0.6 }, t, 0.3); TXT(s, X(x0 + 124), Y(y), 48, { f: 'PH' }, t + 0.1, 0.9); });
+  });
+}
 function buildPage() {
   if (!PLAIN) introCard();
   Q.blocks.forEach((B, i) => {
     const X = x => BX(i) + x, Y = y => y;
     if (B.jars || B.bars || B.boxes) { const e0 = EL.length; (B.jars ? jarsCard : B.bars ? barsCard : basCard)(X, Y, B); B._els = [e0, EL.length]; return; }
+    if (B.lists) { const e0 = EL.length; listsCard(X, Y, B); B._els = [e0, EL.length]; return; }
     if (B.cut || B.months) { const e0 = EL.length; (B.cut ? cutCard : monthsCard)(X, Y, B); B._els = [e0, EL.length]; return; }
     if (B.match) { const e0 = EL.length; matchCard(X, Y, B); B._els = [e0, EL.length]; return; }
     if (B.tiles) { const e0 = EL.length; tilesCard(X, Y, B); B._els = [e0, EL.length]; return; }

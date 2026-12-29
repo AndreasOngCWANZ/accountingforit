@@ -125,11 +125,17 @@ Clip ids `n01` (toon: the contract, June signs, first payment 30 November, "is i
 - New page block `match` (bank reconciliation) in `page/quiz.js`; new toon blocks `contract`, `carKey`, `pen`, `bigPhone`.
 - The machine loan's interest account is labelled "Loan interest" (6070) from November, to tell it from the new "Lease interest" (6120).
 
-## Part 2 build (2026-12-29): scenes 5 to 7, awaiting Andreas's review
+## Part 2 build (2026-12-29): scenes 5 to 7, LOCKED by Andreas 2026-12-29
 Clip ids `n05a` (toon: the owner line in the contract, their safe and our key, can't sell it, can't paint it pink, can drive it, "one right, one promise"), `n06a` (toon: 1 November, the bank has not moved, two things to write down), `n06b` (books: 6,274.44 + 4,500 - 774.44 interest = 10,000; the journal; what moved: assets 112,647 to 122,647, debts 11,564 to 21,564, net assets 101,083 both times; AASB 16), `n07a` (toon: 191.72 leaves the bank, George: "we owe $191.72 less?", June's scissors), `n07b` (books: the payment cut in three, drawn to scale; the journal; what moved; 36 months down to the 4,500 balloon).
 - **Changed from the plan:** scene 6 has a short story clip (`n06a`) so that it gets a title page. George's wrong sum is new, to set up why the debt falls by only 145.12.
 - New page blocks `cut` and `months` in `page/quiz.js`; `months` stops the build if its schedule differs from `NUMBERS.md`. New toon blocks `ownerPaper`, `safe`, `scissors`.
 - Scene 7 ends by opening scene 8: "Something we use, and a debt to pay for it. Haven't we seen this before?"
+
+## Part 3 build (2026-12-29): scenes 8 and 9, awaiting Andreas's review
+Clip ids `n08a` (toon: June between the machine and the car, "is a lease just a loan with a different name?"), `n08b` (books: three differences, then what each payment did in November), `n09a` (toon: George: "why not just buy it?", two doors), `n09b` (books: 10,000 against 10,774.44, drawn to scale; the bank on 30 November, 30,908.75 if bought or 41,717.03 leased; when to lease and when to buy; June's choice).
+- **Kept honest:** by her own list June should buy, and the script says so. She pays 774.44 for a safety cushion.
+- "If bought" is a what-if: 41,908.75 less 10,000 and 1,000 GST (checked in `tools/nov_numbers.py`). The GST would come back on the next BAS.
+- New page block `lists` in `page/quiz.js`; new toon block `door`.
 
 ## Decisions from Andreas (2026-12-29), on the first cut of part 1
 
@@ -140,5 +146,5 @@ Clip ids `n05a` (toon: the owner line in the contract, their safe and our key, c
 
 ## Not in November (Andreas, 2026-12-28)
 
-- **December:** start paying down the machine loan; the accountant; annual, sick and long service leave.
+- **December:** start paying down the machine loan; the accountant; annual, sick and long service leave; the car's running costs (fuel, insurance, registration; Andreas, 2026-12-29).
 - **January:** super timing.
