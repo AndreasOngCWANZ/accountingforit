@@ -1,0 +1,11 @@
+// November part 1, scene n02b: books (Sketchnote): the bank statement meets the books, then the journal and what moved. Layout and timing code in quiz.js.
+window.QUIZ = {
+  plain: true, enter_at: 'm1',
+  accts: [["ASSETS"], ["1010", "Transaction account"], ["1300", "GST receivable"], ["1310", "BAS refund due"], ["LIABILITIES"], ["2100", "GST payable"], ["INCOME"], ["4000", "Sales"], ["4100", "Interest income"]],
+  blocks: [
+    {"q": "m1", "match": true, "title": "DO THEY MATCH?", "title_at": ["m1", 0], "left": {"name": "BANK STATEMENT", "sub": "Transaction account, November", "at": ["m1", 0], "rows": [["Opening balance", "40,699.70", ["m1", 0]], ["Tax office, refund", "+876.00", ["m1", "Eight"], 1]]}, "right": {"name": "OUR BOOKS", "sub": "1310 BAS refund due", "at": ["m1", 1], "rows": [["October: BAS lodged", "876.00", ["m1", "eight", 1], 1], ["Still waiting for", "876.00", ["m1", "eight", 1]]]}, "ticks": ["m1", "They"], "last": ["This check is a bank reconciliation", ["m1", 4]]},
+    {"q": "q1", "a": "a1", "title": "THE REFUND LANDS", "title_at": ["q1", 0], "acc_at": ["q1", 0], "from_at": ["q1", 0], "date": "November", "lines_at": ["q1", 0], "lines": [["BAS, July to September", "876.00"], ["GST", "0.00"]], "total": "$876.00", "stamp": ["Money in", ["q1", 0]], "entries": [{"code": "1010", "name": "Transaction account", "side": "D", "amt": "876", "up": 1, "at": ["a1", 0]}, {"code": "1310", "name": "BAS refund due", "side": "C", "amt": "876", "up": 0, "at": ["a1", 1]}], "tot": "876", "bal_at": ["a1", 2], "from": "Tax office", "ask": true, "cash": ["40,699.70", "41,575.70"], "kind": "BANK TRANSFER", "totalLabel": "Received"},
+    {"q": "k1", "a": "e1", "table": true, "title": "WHAT MOVED?", "title_at": ["k1", 0], "cols": ["Before", "After"], "cx": [1200, 1580], "rh": 100, "fs": 42, "dy": 20, "rows": [["BAS refund due (we are owed)", "876.00", ["0.00", ["k1", "empty"]], "", ["k1", 1]], ["Transaction account", "40,699.70", ["41,575.70", ["k1", "up"], "#1f7a35"], "", ["k1", 2]], ["Profit, year to date", "1,083", ["1,083", ["k1", "didn't"]], "", ["k1", 3], "b"]], "last": ["Our own GST, coming home", ["k1", "coming"]]},
+  ],
+};
+document.write('<script src="quiz.js"><\/script>');

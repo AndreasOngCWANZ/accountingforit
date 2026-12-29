@@ -1,0 +1,295 @@
+{
+ "lines": [
+  {
+   "id": "m1",
+   "t0": 4.6,
+   "t1": 10.389,
+   "pieces": [
+    {
+     "text": "George makes ninety more stools.",
+     "disp": "George makes 90 more stools.",
+     "t0": 4.6,
+     "t1": 6.556
+    },
+    {
+     "text": "With the hundred on the shelf, that is one hundred and ninety.",
+     "disp": "With the 100 on the shelf, that is 190.",
+     "t0": 6.956,
+     "t1": 10.389
+    }
+   ],
+   "words": [
+    [
+     "George",
+     4.6,
+     4.986
+    ],
+    [
+     "makes",
+     4.986,
+     5.325
+    ],
+    [
+     "ninety",
+     5.325,
+     5.711
+    ],
+    [
+     "more",
+     5.711,
+     6.001
+    ],
+    [
+     "stools.",
+     6.001,
+     6.456
+    ],
+    [
+     "With",
+     6.956,
+     7.219
+    ],
+    [
+     "the",
+     7.219,
+     7.437
+    ],
+    [
+     "hundred",
+     7.437,
+     7.831
+    ],
+    [
+     "on",
+     7.831,
+     8.006
+    ],
+    [
+     "the",
+     8.006,
+     8.225
+    ],
+    [
+     "shelf,",
+     8.225,
+     8.547
+    ],
+    [
+     "that",
+     8.618,
+     8.881
+    ],
+    [
+     "is",
+     8.881,
+     9.055
+    ],
+    [
+     "one",
+     9.055,
+     9.274
+    ],
+    [
+     "hundred",
+     9.274,
+     9.668
+    ],
+    [
+     "and",
+     9.668,
+     9.886
+    ],
+    [
+     "ninety.",
+     9.886,
+     10.299
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "t0": 13.189,
+   "t1": 19.748,
+   "pieces": [
+    {
+     "text": "Three deliveries go out. Twenty stools each.",
+     "disp": "Three deliveries go out. 20 stools each.",
+     "t0": 13.189,
+     "t1": 15.884
+    },
+    {
+     "text": "They pay on delivery. And this time, the school doesn't call.",
+     "disp": "They pay on delivery. And this time, the school doesn't call.",
+     "t0": 16.284,
+     "t1": 19.748
+    }
+   ],
+   "words": [
+    [
+     "Three",
+     13.189,
+     13.52
+    ],
+    [
+     "deliveries",
+     13.52,
+     14.087
+    ],
+    [
+     "go",
+     14.087,
+     14.277
+    ],
+    [
+     "out.",
+     14.277,
+     14.606
+    ],
+    [
+     "Twenty",
+     14.678,
+     15.057
+    ],
+    [
+     "stools",
+     15.057,
+     15.435
+    ],
+    [
+     "each.",
+     15.435,
+     15.803
+    ],
+    [
+     "They",
+     16.284,
+     16.55
+    ],
+    [
+     "pay",
+     16.55,
+     16.772
+    ],
+    [
+     "on",
+     16.772,
+     16.95
+    ],
+    [
+     "delivery.",
+     16.95,
+     17.442
+    ],
+    [
+     "And",
+     17.55,
+     17.772
+    ],
+    [
+     "this",
+     17.772,
+     18.038
+    ],
+    [
+     "time,",
+     18.038,
+     18.329
+    ],
+    [
+     "the",
+     18.393,
+     18.615
+    ],
+    [
+     "school",
+     18.615,
+     18.971
+    ],
+    [
+     "doesn't",
+     18.971,
+     19.326
+    ],
+    [
+     "call.",
+     19.326,
+     19.672
+    ]
+   ]
+  },
+  {
+   "id": "y1",
+   "t0": 22.548,
+   "t1": 26.406,
+   "pieces": [
+    {
+     "text": "Now it is your turn.",
+     "disp": "Now it is your turn.",
+     "t0": 22.548,
+     "t1": 23.866
+    },
+    {
+     "text": "Three journals. Three seconds each.",
+     "disp": "Three journals. Three seconds each.",
+     "t0": 24.266,
+     "t1": 26.406
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     22.548,
+     22.779
+    ],
+    [
+     "it",
+     22.779,
+     22.964
+    ],
+    [
+     "is",
+     22.964,
+     23.149
+    ],
+    [
+     "your",
+     23.149,
+     23.426
+    ],
+    [
+     "turn.",
+     23.426,
+     23.786
+    ],
+    [
+     "Three",
+     24.266,
+     24.591
+    ],
+    [
+     "journals.",
+     24.591,
+     25.107
+    ],
+    [
+     "Three",
+     25.22,
+     25.545
+    ],
+    [
+     "seconds",
+     25.545,
+     25.964
+    ],
+    [
+     "each.",
+     25.964,
+     26.327
+    ]
+   ]
+  }
+ ],
+ "end": 30.006,
+ "speed": 0.88,
+ "scene": "n04a"
+}

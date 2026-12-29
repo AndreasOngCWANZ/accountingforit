@@ -1,0 +1,851 @@
+{
+ "lines": [
+  {
+   "id": "m1",
+   "t0": 2.2,
+   "t1": 31.137,
+   "pieces": [
+    {
+     "text": "On the left, the bank statement. Eight hundred and seventy six dollars in, from the tax office.",
+     "disp": "On the left, the bank statement. $876 in, from the tax office.",
+     "t0": 2.2,
+     "t1": 8.118
+    },
+    {
+     "text": "On the right, our books. Bazz refund due: eight hundred and seventy six dollars.",
+     "disp": "On the right, our books. BAS refund due: $876.",
+     "t0": 9.118,
+     "t1": 14.119
+    },
+    {
+     "text": "Back in October, we told the tax office that we paid more GST than we collected. This is the difference.",
+     "disp": "Back in October, we told the tax office that we paid more GST than we collected. This is the difference.",
+     "t0": 14.919,
+     "t1": 21.842
+    },
+    {
+     "text": "Same amount. Same tax office. They match.",
+     "disp": "Same amount. Same tax office. They match.",
+     "t0": 22.842,
+     "t1": 25.797
+    },
+    {
+     "text": "Checking the bank against the books has a name: a bank reconciliation.",
+     "disp": "Checking the bank against the books has a name: a bank reconciliation.",
+     "t0": 26.797,
+     "t1": 31.137
+    }
+   ],
+   "words": [
+    [
+     "On",
+     2.2,
+     2.397
+    ],
+    [
+     "the",
+     2.397,
+     2.644
+    ],
+    [
+     "left,",
+     2.644,
+     2.967
+    ],
+    [
+     "the",
+     3.038,
+     3.285
+    ],
+    [
+     "bank",
+     3.285,
+     3.581
+    ],
+    [
+     "statement.",
+     3.581,
+     4.167
+    ],
+    [
+     "Eight",
+     4.296,
+     4.641
+    ],
+    [
+     "hundred",
+     4.641,
+     5.085
+    ],
+    [
+     "and",
+     5.085,
+     5.332
+    ],
+    [
+     "seventy",
+     5.332,
+     5.776
+    ],
+    [
+     "six",
+     5.776,
+     6.022
+    ],
+    [
+     "dollars",
+     6.022,
+     6.466
+    ],
+    [
+     "in,",
+     6.466,
+     6.709
+    ],
+    [
+     "from",
+     6.762,
+     7.058
+    ],
+    [
+     "the",
+     7.058,
+     7.305
+    ],
+    [
+     "tax",
+     7.305,
+     7.551
+    ],
+    [
+     "office.",
+     7.551,
+     8.016
+    ],
+    [
+     "On",
+     9.118,
+     9.312
+    ],
+    [
+     "the",
+     9.312,
+     9.553
+    ],
+    [
+     "right,",
+     9.553,
+     9.91
+    ],
+    [
+     "our",
+     9.988,
+     10.23
+    ],
+    [
+     "books.",
+     10.23,
+     10.646
+    ],
+    [
+     "Bazz",
+     10.737,
+     11.027
+    ],
+    [
+     "refund",
+     11.027,
+     11.414
+    ],
+    [
+     "due:",
+     11.414,
+     11.75
+    ],
+    [
+     "eight",
+     11.824,
+     12.162
+    ],
+    [
+     "hundred",
+     12.162,
+     12.597
+    ],
+    [
+     "and",
+     12.597,
+     12.839
+    ],
+    [
+     "seventy",
+     12.839,
+     13.274
+    ],
+    [
+     "six",
+     13.274,
+     13.515
+    ],
+    [
+     "dollars.",
+     13.515,
+     14.011
+    ],
+    [
+     "Back",
+     14.919,
+     15.237
+    ],
+    [
+     "in",
+     15.237,
+     15.448
+    ],
+    [
+     "October,",
+     15.448,
+     15.925
+    ],
+    [
+     "we",
+     16.029,
+     16.24
+    ],
+    [
+     "told",
+     16.24,
+     16.558
+    ],
+    [
+     "the",
+     16.558,
+     16.822
+    ],
+    [
+     "tax",
+     16.822,
+     17.086
+    ],
+    [
+     "office",
+     17.086,
+     17.509
+    ],
+    [
+     "that",
+     17.509,
+     17.826
+    ],
+    [
+     "we",
+     17.826,
+     18.037
+    ],
+    [
+     "paid",
+     18.037,
+     18.354
+    ],
+    [
+     "more",
+     18.354,
+     18.671
+    ],
+    [
+     "GST",
+     18.671,
+     18.935
+    ],
+    [
+     "than",
+     18.935,
+     19.252
+    ],
+    [
+     "we",
+     19.252,
+     19.464
+    ],
+    [
+     "collected.",
+     19.464,
+     20.092
+    ],
+    [
+     "This",
+     20.23,
+     20.547
+    ],
+    [
+     "is",
+     20.547,
+     20.758
+    ],
+    [
+     "the",
+     20.758,
+     21.023
+    ],
+    [
+     "difference.",
+     21.023,
+     21.694
+    ],
+    [
+     "Same",
+     22.842,
+     23.156
+    ],
+    [
+     "amount.",
+     23.156,
+     23.649
+    ],
+    [
+     "Same",
+     23.757,
+     24.071
+    ],
+    [
+     "tax",
+     24.071,
+     24.333
+    ],
+    [
+     "office.",
+     24.333,
+     24.826
+    ],
+    [
+     "They",
+     24.934,
+     25.248
+    ],
+    [
+     "match.",
+     25.248,
+     25.698
+    ],
+    [
+     "Checking",
+     26.797,
+     27.29
+    ],
+    [
+     "the",
+     27.29,
+     27.537
+    ],
+    [
+     "bank",
+     27.537,
+     27.833
+    ],
+    [
+     "against",
+     27.833,
+     28.277
+    ],
+    [
+     "the",
+     28.277,
+     28.523
+    ],
+    [
+     "books",
+     28.523,
+     28.868
+    ],
+    [
+     "has",
+     28.868,
+     29.115
+    ],
+    [
+     "a",
+     29.115,
+     29.263
+    ],
+    [
+     "name:",
+     29.263,
+     29.647
+    ],
+    [
+     "a",
+     29.731,
+     29.879
+    ],
+    [
+     "bank",
+     29.879,
+     30.175
+    ],
+    [
+     "reconciliation.",
+     30.175,
+     30.964
+    ]
+   ]
+  },
+  {
+   "id": "q1",
+   "t0": 34.737,
+   "t1": 37.354,
+   "pieces": [
+    {
+     "text": "Now the entry. Where do you think this will go?",
+     "disp": "Now the entry. Where do you think this will go?",
+     "t0": 34.737,
+     "t1": 37.354
+    }
+   ],
+   "words": [
+    [
+     "Now",
+     34.737,
+     34.944
+    ],
+    [
+     "the",
+     34.944,
+     35.152
+    ],
+    [
+     "entry.",
+     35.152,
+     35.51
+    ],
+    [
+     "Where",
+     35.588,
+     35.879
+    ],
+    [
+     "do",
+     35.879,
+     36.045
+    ],
+    [
+     "you",
+     36.045,
+     36.253
+    ],
+    [
+     "think",
+     36.253,
+     36.544
+    ],
+    [
+     "this",
+     36.544,
+     36.793
+    ],
+    [
+     "will",
+     36.793,
+     37.043
+    ],
+    [
+     "go?",
+     37.043,
+     37.298
+    ]
+   ]
+  },
+  {
+   "id": "a1",
+   "t0": 40.804,
+   "t1": 53.6,
+   "pieces": [
+    {
+     "text": "Debit the transaction account, eight hundred and seventy six. The cash is here.",
+     "disp": "Debit the transaction account, $876. The cash is here.",
+     "t0": 40.804,
+     "t1": 45.702
+    },
+    {
+     "text": "Credit bazz refund due, eight hundred and seventy six. That promise is kept.",
+     "disp": "Credit BAS refund due, $876. That promise is kept.",
+     "t0": 46.402,
+     "t1": 51.424
+    },
+    {
+     "text": "Debits equal credits.",
+     "disp": "Debits equal credits.",
+     "t0": 52.024,
+     "t1": 53.6
+    }
+   ],
+   "words": [
+    [
+     "Debit",
+     40.804,
+     41.15
+    ],
+    [
+     "the",
+     41.15,
+     41.398
+    ],
+    [
+     "transaction",
+     41.398,
+     42.041
+    ],
+    [
+     "account,",
+     42.041,
+     42.487
+    ],
+    [
+     "eight",
+     42.585,
+     42.931
+    ],
+    [
+     "hundred",
+     42.931,
+     43.377
+    ],
+    [
+     "and",
+     43.377,
+     43.624
+    ],
+    [
+     "seventy",
+     43.624,
+     44.069
+    ],
+    [
+     "six.",
+     44.069,
+     44.414
+    ],
+    [
+     "The",
+     44.49,
+     44.737
+    ],
+    [
+     "cash",
+     44.737,
+     45.034
+    ],
+    [
+     "is",
+     45.034,
+     45.232
+    ],
+    [
+     "here.",
+     45.232,
+     45.617
+    ],
+    [
+     "Credit",
+     46.402,
+     46.82
+    ],
+    [
+     "bazz",
+     46.82,
+     47.134
+    ],
+    [
+     "refund",
+     47.134,
+     47.553
+    ],
+    [
+     "due,",
+     47.553,
+     47.853
+    ],
+    [
+     "eight",
+     47.919,
+     48.285
+    ],
+    [
+     "hundred",
+     48.285,
+     48.756
+    ],
+    [
+     "and",
+     48.756,
+     49.017
+    ],
+    [
+     "seventy",
+     49.017,
+     49.488
+    ],
+    [
+     "six.",
+     49.488,
+     49.853
+    ],
+    [
+     "That",
+     49.933,
+     50.247
+    ],
+    [
+     "promise",
+     50.247,
+     50.717
+    ],
+    [
+     "is",
+     50.717,
+     50.927
+    ],
+    [
+     "kept.",
+     50.927,
+     51.334
+    ],
+    [
+     "Debits",
+     52.024,
+     52.482
+    ],
+    [
+     "equal",
+     52.482,
+     52.883
+    ],
+    [
+     "credits.",
+     52.883,
+     53.471
+    ]
+   ]
+  },
+  {
+   "id": "k1",
+   "t0": 57.8,
+   "t1": 67.807,
+   "pieces": [
+    {
+     "text": "So what moved?",
+     "disp": "So what moved?",
+     "t0": 57.8,
+     "t1": 58.802
+    },
+    {
+     "text": "Bazz refund due is empty.",
+     "disp": "BAS refund due is empty.",
+     "t0": 59.502,
+     "t1": 61.2
+    },
+    {
+     "text": "The bank is up.",
+     "disp": "The bank is up.",
+     "t0": 62.0,
+     "t1": 63.061
+    },
+    {
+     "text": "And profit didn't move. This is our own GST, coming home.",
+     "disp": "And profit didn't move. This is our own GST, coming home.",
+     "t0": 63.861,
+     "t1": 67.807
+    }
+   ],
+   "words": [
+    [
+     "So",
+     57.8,
+     57.995
+    ],
+    [
+     "what",
+     57.995,
+     58.289
+    ],
+    [
+     "moved?",
+     58.289,
+     58.71
+    ],
+    [
+     "Bazz",
+     59.502,
+     59.806
+    ],
+    [
+     "refund",
+     59.806,
+     60.212
+    ],
+    [
+     "due",
+     60.212,
+     60.465
+    ],
+    [
+     "is",
+     60.465,
+     60.668
+    ],
+    [
+     "empty.",
+     60.668,
+     61.104
+    ],
+    [
+     "The",
+     62.0,
+     62.236
+    ],
+    [
+     "bank",
+     62.236,
+     62.519
+    ],
+    [
+     "is",
+     62.519,
+     62.707
+    ],
+    [
+     "up.",
+     62.707,
+     62.997
+    ],
+    [
+     "And",
+     63.861,
+     64.128
+    ],
+    [
+     "profit",
+     64.128,
+     64.554
+    ],
+    [
+     "didn't",
+     64.554,
+     64.928
+    ],
+    [
+     "move.",
+     64.928,
+     65.343
+    ],
+    [
+     "This",
+     65.434,
+     65.754
+    ],
+    [
+     "is",
+     65.754,
+     65.967
+    ],
+    [
+     "our",
+     65.967,
+     66.234
+    ],
+    [
+     "own",
+     66.234,
+     66.501
+    ],
+    [
+     "GST,",
+     66.501,
+     66.807
+    ],
+    [
+     "coming",
+     66.874,
+     67.301
+    ],
+    [
+     "home.",
+     67.301,
+     67.716
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "t0": 69.807,
+   "t1": 73.067,
+   "pieces": [
+    {
+     "text": "But it won't sit still for long. Nine bills are waiting.",
+     "disp": "But it won't sit still for long. Nine bills are waiting.",
+     "t0": 69.807,
+     "t1": 73.067
+    }
+   ],
+   "words": [
+    [
+     "But",
+     69.807,
+     70.034
+    ],
+    [
+     "it",
+     70.034,
+     70.215
+    ],
+    [
+     "won't",
+     70.215,
+     70.486
+    ],
+    [
+     "sit",
+     70.486,
+     70.713
+    ],
+    [
+     "still",
+     70.713,
+     71.03
+    ],
+    [
+     "for",
+     71.03,
+     71.256
+    ],
+    [
+     "long.",
+     71.256,
+     71.609
+    ],
+    [
+     "Nine",
+     71.686,
+     71.958
+    ],
+    [
+     "bills",
+     71.958,
+     72.275
+    ],
+    [
+     "are",
+     72.275,
+     72.501
+    ],
+    [
+     "waiting.",
+     72.501,
+     72.965
+    ]
+   ]
+  }
+ ],
+ "end": 75.667,
+ "speed": 0.88,
+ "scene": "n02b"
+}

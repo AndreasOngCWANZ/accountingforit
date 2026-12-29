@@ -1,0 +1,296 @@
+{
+ "lines": [
+  {
+   "id": "g1",
+   "t0": 4.6,
+   "t1": 11.579,
+   "pieces": [
+    {
+     "text": "George has a fair question.",
+     "disp": "George has a fair question.",
+     "t0": 4.6,
+     "t1": 6.216
+    },
+    {
+     "text": "We have more than forty thousand dollars in the bank. Why not just buy the car?",
+     "disp": "We have more than $40,000 in the bank. Why not just buy the car?",
+     "t0": 7.016,
+     "t1": 11.579
+    }
+   ],
+   "words": [
+    [
+     "George",
+     4.6,
+     4.964
+    ],
+    [
+     "has",
+     4.964,
+     5.192
+    ],
+    [
+     "a",
+     5.192,
+     5.328
+    ],
+    [
+     "fair",
+     5.328,
+     5.601
+    ],
+    [
+     "question.",
+     5.601,
+     6.105
+    ],
+    [
+     "We",
+     7.016,
+     7.196
+    ],
+    [
+     "have",
+     7.196,
+     7.467
+    ],
+    [
+     "more",
+     7.467,
+     7.739
+    ],
+    [
+     "than",
+     7.739,
+     8.01
+    ],
+    [
+     "forty",
+     8.01,
+     8.326
+    ],
+    [
+     "thousand",
+     8.326,
+     8.778
+    ],
+    [
+     "dollars",
+     8.778,
+     9.184
+    ],
+    [
+     "in",
+     9.184,
+     9.365
+    ],
+    [
+     "the",
+     9.365,
+     9.591
+    ],
+    [
+     "bank.",
+     9.591,
+     9.943
+    ],
+    [
+     "Why",
+     10.02,
+     10.246
+    ],
+    [
+     "not",
+     10.246,
+     10.472
+    ],
+    [
+     "just",
+     10.472,
+     10.743
+    ],
+    [
+     "buy",
+     10.743,
+     10.969
+    ],
+    [
+     "the",
+     10.969,
+     11.195
+    ],
+    [
+     "car?",
+     11.195,
+     11.51
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "t0": 14.379,
+   "t1": 25.697,
+   "pieces": [
+    {
+     "text": "June sees two doors.",
+     "disp": "June sees two doors.",
+     "t0": 14.379,
+     "t1": 15.857
+    },
+    {
+     "text": "Behind the first, we pay ten thousand dollars today.",
+     "disp": "Behind the first, we pay $10,000 today.",
+     "t0": 16.657,
+     "t1": 19.798
+    },
+    {
+     "text": "Behind the second, we pay a little every month.",
+     "disp": "Behind the second, we pay a little every month.",
+     "t0": 20.598,
+     "t1": 23.329
+    },
+    {
+     "text": "Which one costs less?",
+     "disp": "Which one costs less?",
+     "t0": 24.329,
+     "t1": 25.697
+    }
+   ],
+   "words": [
+    [
+     "June",
+     14.379,
+     14.702
+    ],
+    [
+     "sees",
+     14.702,
+     15.024
+    ],
+    [
+     "two",
+     15.024,
+     15.293
+    ],
+    [
+     "doors.",
+     15.293,
+     15.755
+    ],
+    [
+     "Behind",
+     16.657,
+     17.04
+    ],
+    [
+     "the",
+     17.04,
+     17.28
+    ],
+    [
+     "first,",
+     17.28,
+     17.634
+    ],
+    [
+     "we",
+     17.712,
+     17.904
+    ],
+    [
+     "pay",
+     17.904,
+     18.144
+    ],
+    [
+     "ten",
+     18.144,
+     18.383
+    ],
+    [
+     "thousand",
+     18.383,
+     18.863
+    ],
+    [
+     "dollars",
+     18.863,
+     19.295
+    ],
+    [
+     "today.",
+     19.295,
+     19.708
+    ],
+    [
+     "Behind",
+     20.598,
+     20.959
+    ],
+    [
+     "the",
+     20.959,
+     21.185
+    ],
+    [
+     "second,",
+     21.185,
+     21.555
+    ],
+    [
+     "we",
+     21.637,
+     21.817
+    ],
+    [
+     "pay",
+     21.817,
+     22.043
+    ],
+    [
+     "a",
+     22.043,
+     22.178
+    ],
+    [
+     "little",
+     22.178,
+     22.539
+    ],
+    [
+     "every",
+     22.539,
+     22.855
+    ],
+    [
+     "month.",
+     22.855,
+     23.244
+    ],
+    [
+     "Which",
+     24.329,
+     24.665
+    ],
+    [
+     "one",
+     24.665,
+     24.905
+    ],
+    [
+     "costs",
+     24.905,
+     25.241
+    ],
+    [
+     "less?",
+     25.241,
+     25.615
+    ]
+   ]
+  }
+ ],
+ "end": 29.297,
+ "speed": 0.88,
+ "scene": "n09a"
+}
