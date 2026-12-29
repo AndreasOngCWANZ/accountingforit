@@ -74,18 +74,19 @@ J = [
  (9,"3","Sue's super (owed)",[("6010",36),("2200",-36)]),
  (10,"3","Pay Sue's October bonus (school order included)",[("2400",150),("1010",-150)]),
  (11,"3","Pay October's super",[("2200",114),("1010",-114)]),
- (12,"4","Production: 100 kg into 90 stools",[("1410",100),("1400",-100)]),
- (13,"4","Three stores, 60 stools",[("1010",1980),("4000",-1800),("2100",-180)]),
- (14,"4","Shipping, 60 x 0.50",[("6100",30),("1300",3),("1010",-33)]),
- (15,"6","Sign the lease, 1 November (no cash)",[("1640",CAR),("2500",-CAR)]),
- (16,"7","First lease payment, 30 November",[("6120",i1),("2500",p1),("1300",gst_pay),("1010",-(pay+gst_pay))]),
- (17,"10","Deposit interest 202.68, shown 203",[("1020",203),("4100",-203)]),
- (18,"10","Depreciation, machine",[("6080",167),("1610",-167)]),
- (19,"10","Depreciation, phones",[("6080",22),("1630",-22)]),
- (20,"10","Depreciation, car, 10,000 / 96",[("6080",dep_car),("1650",-dep_car)]),
- (21,"10","Cost of the 60 stools sold, count 111 + 100 - 144",[("5000",67),("1410",-67)]),
- (22,"10","Sue's bonus accrued, 5% x 1,800",[("6110",90),("2400",-90)]),
- (23,"10","Super on the bonus, 12%",[("6010",11),("2200",-11)]),
+ (12,"3","Workshop supplies, DIY King (expensed, under the $300 rule)",[("6050",D("75.50")),("1300",D("7.55")),("1010",D("-83.05"))]),
+ (13,"4","Production: 100 kg into 90 stools",[("1410",100),("1400",-100)]),
+ (14,"4","Three stores, 60 stools",[("1010",1980),("4000",-1800),("2100",-180)]),
+ (15,"4","Shipping, 60 x 0.50",[("6100",30),("1300",3),("1010",-33)]),
+ (16,"6","Sign the lease, 1 November (no cash)",[("1640",CAR),("2500",-CAR)]),
+ (17,"7","First lease payment, 30 November",[("6120",i1),("2500",p1),("1300",gst_pay),("1010",-(pay+gst_pay))]),
+ (18,"10","Deposit interest 202.68, shown 203",[("1020",203),("4100",-203)]),
+ (19,"10","Depreciation, machine",[("6080",167),("1610",-167)]),
+ (20,"10","Depreciation, phones",[("6080",22),("1630",-22)]),
+ (21,"10","Depreciation, car, 10,000 / 96",[("6080",dep_car),("1650",-dep_car)]),
+ (22,"10","Cost of the 60 stools sold, count 111 + 100 - 144",[("5000",67),("1410",-67)]),
+ (23,"10","Sue's bonus accrued, 5% x 1,800",[("6110",90),("2400",-90)]),
+ (24,"10","Super on the bonus, 12%",[("6010",11),("2200",-11)]),
 ]
 bal=defaultdict(D); mv=defaultdict(D); out=D(0); inn=D(0)
 for k,v in OPEN.items(): bal[k]+=D(v)
@@ -112,7 +113,7 @@ for k in sorted(tot): print(f"  {NAMES[k]:24}"+"".join(f"{D(c.get(k,0)):>10}" fo
 print("  operating expenses",opex,"\n  result",res)
 car_cost=i1+dep_car
 assert res["Jul-Sep"]==-379 and res["Oct"]==1462 and res["Total"]==1083+res["Nov"]
-assert res["Nov"]+car_cost==393                               # same as October without the school order
+assert res["Nov"]+car_cost+D("75.50")==393                 # without the car and the supplies: same as October without the school order
 print(f"  the car cost profit {car_cost} (interest {i1} + depreciation {dep_car}) and the bank {pay+gst_pay}; without the car {res['Nov']+car_cost}")
 
 # ---------- trial balance ----------
@@ -139,11 +140,11 @@ print("  net assets = equity",TA-TL)
 
 # ---------- cash ----------
 dcash=A1["Cash"]-A0["Cash"]
-sup=D(110)+D("108.90")+220+33
+sup=D(110)+D("108.90")+220+33+D("83.05")
 flow=dict(refund=876,customers=1980,suppliers=-sup,staff=-800,bonus=-150,super_=-114,loan_interest=-28,lease_interest=-i1,lease_gst=-gst_pay,lease_principal=-p1,interest_received=203)
 assert sum(map(D,flow.values()))==dcash
 print("\nCash flow",{k:str(v) for k,v in flow.items()},"=",dcash)
-newpaid=D(10)+D("9.90")+20+3+gst_pay
+newpaid=D(10)+D("9.90")+20+3+D("7.55")+gst_pay
 sd=L1["Super payable"]-L0["Super payable"]; ad=L1["Accrued expenses"]-L0["Accrued expenses"]
 bridge=res["Nov"]+189+dep_car-(A1["Inventories"]-A0["Inventories"])+876-newpaid+180+ad+sd-p1
 assert bridge==dcash

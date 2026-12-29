@@ -44,8 +44,8 @@ for kind, lid, key, off in SFX.get(SID, []):
     w = [w for w in L['words'] if re.sub(r'[^a-z0-9]', '', w[0].lower()).startswith(key)][0]
     y = sfx_kaching(int(1.3 * SR)); i = int((w[1] + off) * SR); buf[i:i + len(y)] += y
 sf.write(ROOT + f'voice/{SID}.wav', buf[:int(END * SR)], SR)
-json.dump({'lines': lines, 'end': END, 'speed': SP, 'scene': SID}, open(ROOT + 'toon/timeline.json', 'w'), indent=1)
+json.dump({'lines': lines, 'end': END, 'speed': SP, 'scene': SID}, open(ROOT + f'voice/timeline_{SID}.json', 'w'), indent=1)   # render.sh, contact.sh and listen.py read this one
 import shutil
-shutil.copy(ROOT + 'toon/timeline.json', ROOT + f'voice/timeline_{SID}.json')   # render.sh, contact.sh and listen.py read this one
-if os.path.isdir(ROOT + 'page'): shutil.copy(ROOT + 'toon/timeline.json', ROOT + 'page/timeline.json')
+shutil.copy(ROOT + f'voice/timeline_{SID}.json', ROOT + 'toon/timeline.json')
+if os.path.isdir(ROOT + 'page'): shutil.copy(ROOT + f'voice/timeline_{SID}.json', ROOT + 'page/timeline.json')
 print(SID, 'end', END, 'last word', lines[-1]['t1'])

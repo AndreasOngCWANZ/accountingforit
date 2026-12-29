@@ -252,19 +252,31 @@ function pauseCard(t) {
   }
 }
 // ---------- camera ----------
+// The camera leaves a page LEAVE s before the next line and takes MOVE s to get there. checkHolds() stops the build unless every page
+// is completely written HOLD s before the camera leaves it (Andreas, 2026-12-29).
+const LEAVE = 1.7, MOVE = 1.6, HOLD = 1.0;
+function checkHolds() {
+  const pages = [...Q.blocks, ...(Q.recap ? [Q.recap] : [])];
+  window.HOLDS = pages.map((B, i) => {
+    const done = Math.max(...EL.slice(B._els[0], B._els[1]).map(e => e.t0 + e.d)), nx = pages[i + 1], leave = nx ? ls(nx.q || nx.id) - LEAVE : TL.end;
+    if (leave - done < HOLD) throw new Error(`page ${i + 1}: written at ${done.toFixed(2)}, camera leaves at ${leave.toFixed(2)}`);
+    return +(leave - done).toFixed(2);
+  });
+  console.log('holds ' + window.HOLDS.join(' '));
+}
 function camKeys() {
   const K = [[0, (PLAIN ? 0 : -BW) + 900, 515, PLAIN ? 1.02 : 1.0]];
   Q.blocks.forEach((B, i) => {
-    const cx = BX(i) + 900, tq = i === 0 ? at(Q.enter_at) : ls(B.q) - 1.2;
+    const cx = BX(i) + 900, tq = i === 0 ? at(Q.enter_at) : ls(B.q);
     if (PLAIN && i === 0) { K.push([le(B.a || B.q) + 0.5, cx, 515, 1.03]); return; }
-    K.push([tq - 0.6, (i === 0 ? -BW : BX(i - 1)) + 900, 515, i === 0 ? 1.02 : 1.0]);
-    K.push([tq + 0.4, cx, 515, 1.0, 'whip']);
+    K.push([tq - LEAVE, (i === 0 ? -BW : BX(i - 1)) + 900, 515, i === 0 ? 1.02 : 1.0]);
+    K.push([tq - LEAVE + MOVE, cx, 515, 1.0, 'whip']);
     K.push([le(B.a || B.q) + 0.5, cx, 515, 1.03]);
   });
   if (Q.recap) {
     const n = Q.blocks.length, tr = ls(Q.recap.id);
-    K.push([tr - 0.7, BX(n - 1) + 900, 515, 1.03]);
-    K.push([tr + 0.3, BX(n) + 900, 470, 1.0, 'whip']);
+    K.push([tr - LEAVE, BX(n - 1) + 900, 515, 1.03]);
+    K.push([tr - LEAVE + MOVE, BX(n) + 900, 470, 1.0, 'whip']);
     K.push([TO + 5, BX(n) + 900, 470, 1.03]);
   } else K.push([TO + 5, BX(Q.blocks.length - 1) + 900, 515, 1.04]);
   K.sort((a, b) => a[0] - b[0]);
@@ -278,7 +290,7 @@ function cam(t) {
   const a = K[i], b = K[i + 1];
   if (t <= a[0]) return { x: a[1], y: a[2], z: a[3] };
   let u = clamp((t - a[0]) / (b[0] - a[0]));
-  u = b[4] === 'whip' ? (u < 0.5 ? 16 * u ** 5 : 1 - Math.pow(-2 * u + 2, 5) / 2) : eio(u);
+  u = b[4] === 'whip' ? (u < 0.5 ? 4 * u ** 3 : 1 - Math.pow(-2 * u + 2, 3) / 2) : eio(u);
   const z = Math.exp(lerp(Math.log(a[3]), Math.log(b[3]), u));
   const wa = 1 / a[3], wb = 1 / b[3], k = Math.abs(wa - wb) < 1e-6 ? u : (1 / z - wa) / (wb - wa);
   const kk = Math.abs(Math.log(a[3] / b[3])) > 0.5 ? k : u;
@@ -369,7 +381,7 @@ async function boot() {
   FROM = +(QS.get('from') || 0); TO = +(QS.get('to') || TL.end);
   window.DUR = TO - FROM;
   GWX = (Q.blocks.length + (Q.recap ? 1 : 0)) * BW + 2800; CAM2 = camKeys();
-  makeGrain(); mkCues(); buildPage();
+  makeGrain(); mkCues(); buildPage(); checkHolds();
   window.EV = EL.filter(e => e.kind !== 'fill').map(e => { const c = cam(e.t0 + e.d / 2), x = toScreen(c, e.wx, 0)[0]; return { t: +e.t0.toFixed(4), type: e.kind, d: +e.d.toFixed(4), pan: +clamp((x / W) * 2 - 1, -1, 1).toFixed(3) }; });
   window.render = t => renderFilm(t + FROM);
   window.CAMAT = cam;

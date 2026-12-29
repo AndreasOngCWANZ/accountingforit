@@ -1,4 +1,4 @@
-# Episode 6, November: numbers (APPROVED by Andreas 2026-12-28)
+# Episode 6, November: numbers (APPROVED by Andreas 2026-12-28; workshop supplies added 2026-12-29)
 
 Every figure is computed and checked by `november/tools/nov_numbers.py` (`python3 november/tools/nov_numbers.py`; it asserts each entry balances, the lease payments are worth the car's price, the trial balance and balance sheet balance, and the cash bridge holds).
 Opening balances are the **October closing** in `october/NUMBERS.md`.
@@ -21,6 +21,7 @@ Opening balances are the **October closing** in `october/NUMBERS.md`.
 | Stools | 100 + 90 - 60 = **130 left** | Derived |
 | Cost of goods sold | 60 stools at $1.11 = 66.67, shown **$67**. Count: 111 + 100 - 144 | Series method |
 | Bills | Wood 110, electricity 108.90, rent 220, loan interest 28, George 500, Sue 300 | As October |
+| Workshop supplies | **$75.50** plus 7.55 GST = 83.05, DIY King, straight to expenses | Andreas, 2026-12-29 (taken as the price before GST) |
 | Last month's debts | Sue's October bonus **$150** (school order included), October's super **$114** | `october/NUMBERS.md` |
 | Shipping | 60 x $0.50 = $30 + $3 GST | Series |
 | Sue's bonus | 5% x 1,800 = **$90**, super $11, accrued and paid in December | Series |
@@ -47,7 +48,7 @@ The 12 cents missing at the end is rounding in the payment; show 4,500.
 - After three years the car's book value is 6,250 and the balloon is 4,500.
 - If June planned to **hand the car back**, the balloon would leave the debt and the asset would be used up over 3 years, not 8. That is a different set of numbers (asset 5,947.92, $165.22 a month).
 
-## Journal, November (23 entries)
+## Journal, November (24 entries)
 
 | # | Scene | Event | Debit | Credit |
 |---|---|---|---|---|
@@ -62,26 +63,27 @@ The 12 cents missing at the end is rounding in the payment; show 4,500.
 | 9 | 3 | Sue's super | Super expense 36 | Super payable 36 |
 | 10 | 3 | Pay Sue's October bonus | Accrued expenses 150 | Transaction 150 |
 | 11 | 3 | Pay October's super | Super payable 114 | Transaction 114 |
-| 12 | 4 | Production, 90 stools | Finished goods 100 | Raw materials 100 |
-| 13 | 4 | Three stores, 60 stools | Transaction 1,980 | Sales 1,800; GST payable 180 |
-| 14 | 4 | Shipping | Shipping 30; GST receivable 3 | Transaction 33 |
-| 15 | 6 | **Sign the lease, 1 November** (no cash) | **Right-of-use asset 10,000** | **Lease liability 10,000** |
-| 16 | 7 | **First lease payment, 30 November** | Lease interest 29.17; Lease liability 145.12; GST receivable 17.43 | Transaction 191.72 |
-| 17 | 10 | Deposit interest | Deposit 203 | Interest income 203 |
-| 18 | 10 | Depreciation, machine | Depreciation 167 | Accum. depr. machinery 167 |
-| 19 | 10 | Depreciation, phones | Depreciation 22 | Accum. depr. telephones 22 |
-| 20 | 10 | **Depreciation, car** | Depreciation 104.17 | Accum. depr. car 104.17 |
-| 21 | 10 | Cost of goods sold | Cost of goods sold 67 | Finished goods 67 |
-| 22 | 10 | Sue's bonus accrued | Sales bonus 90 | Accrued expenses 90 |
-| 23 | 10 | Super on the bonus | Super expense 11 | Super payable 11 |
+| 12 | 3 | **Workshop supplies, DIY King** (new this month) | Workshop supplies 75.50; GST receivable 7.55 | Transaction 83.05 |
+| 13 | 4 | Production, 90 stools | Finished goods 100 | Raw materials 100 |
+| 14 | 4 | Three stores, 60 stools | Transaction 1,980 | Sales 1,800; GST payable 180 |
+| 15 | 4 | Shipping | Shipping 30; GST receivable 3 | Transaction 33 |
+| 16 | 6 | **Sign the lease, 1 November** (no cash) | **Right-of-use asset 10,000** | **Lease liability 10,000** |
+| 17 | 7 | **First lease payment, 30 November** | Lease interest 29.17; Lease liability 145.12; GST receivable 17.43 | Transaction 191.72 |
+| 18 | 10 | Deposit interest | Deposit 203 | Interest income 203 |
+| 19 | 10 | Depreciation, machine | Depreciation 167 | Accum. depr. machinery 167 |
+| 20 | 10 | Depreciation, phones | Depreciation 22 | Accum. depr. telephones 22 |
+| 21 | 10 | **Depreciation, car** | Depreciation 104.17 | Accum. depr. car 104.17 |
+| 22 | 10 | Cost of goods sold | Cost of goods sold 67 | Finished goods 67 |
+| 23 | 10 | Sue's bonus accrued | Sales bonus 90 | Accrued expenses 90 |
+| 24 | 10 | Super on the bonus | Super expense 11 | Super payable 11 |
 
 New accounts: **1640** Right-of-use asset - car, **1650** Accum. depreciation - car, **2500** Lease liability, **6120** Lease interest.
 Finished goods: 111 + 100 made - 67 sold = **144** (130 stools). Raw materials: 45. Wood still to come under the contract: 500 kg.
 
 ## November bank statement
 
-Transaction account: opening 40,699.70. In: refund 876; stores 1,980. Out: eight bills 1,530.90 (110 + 108.90 + 220 + 28 + 500 + 300 + 150 + 114); shipping 33; car 191.72 (total 1,755.62). Closing **41,800.08** (+1,100.38).
-Deposit: 60,804 + 203 = **61,007**. Total cash **102,807.08** (+1,303.38; without the refund, +427.38).
+Transaction account: opening 40,699.70. In: refund 876; stores 1,980. Out: nine bills 1,613.95 (110 + 108.90 + 220 + 28 + 500 + 300 + 150 + 114 + 83.05); shipping 33; car 191.72 (total 1,838.67). Closing **41,717.03** (+1,017.33).
+Deposit: 60,804 + 203 = **61,007**. Total cash **102,724.03** (+1,220.33; without the refund, +344.33).
 
 ## Income statement
 
@@ -96,7 +98,7 @@ Deposit: 60,804 + 203 = **61,007**. Total cash **102,807.08** (+1,303.38; withou
 | Training | (150) | | | (150) |
 | Rent | (600) | (200) | (200) | (1,000) |
 | Electricity | (194) | (99) | (99) | (392) |
-| Workshop supplies | (10) | | | (10) |
+| Workshop supplies | (10) | | (75.50) | (85.50) |
 | R&D expenses | (10) | | | (10) |
 | Office furniture | (250) | | | (250) |
 | Shipping | (60) | (50) | (30) | (140) |
@@ -104,43 +106,43 @@ Deposit: 60,804 + 203 = **61,007**. Total cash **102,807.08** (+1,303.38; withou
 | Depreciation | (545) | (189) | (293.17) | (1,027.17) |
 | Loan interest | (84) | (28) | (28) | (140) |
 | **Lease interest** | | | **(29.17)** | **(29.17)** |
-| Total expenses | (4,457) | (1,630) | (1,676.34) | (7,763.34) |
-| **Profit (loss)** | **(379)** | **1,462** | **259.66** | **1,342.66** |
+| Total expenses | (4,457) | (1,630) | (1,751.84) | (7,838.84) |
+| **Profit (loss)** | **(379)** | **1,462** | **184.16** | **1,267.16** |
 
-Without the car November would have made $393, the same as October without the school order. The car cost profit **133.34** (interest 29.17 + depreciation 104.17).
+Without the car November would have made $317.50: the $393 of an ordinary month, less the $75.50 of workshop supplies. The car cost profit **133.34** (interest 29.17 + depreciation 104.17).
 
 ## Balance sheet
 
 | | 31 October | November | 30 November |
 |---|---|---|---|
-| Cash (transaction + deposit) | 101,503.70 | 1,303.38 | 102,807.08 |
-| GST receivable | 45.30 | 60.33 | 105.63 |
+| Cash (transaction + deposit) | 101,503.70 | 1,220.33 | 102,724.03 |
+| GST receivable | 45.30 | 67.88 | 113.18 |
 | BAS refund due | 876 | (876) | 0 |
 | Inventories | 156 | 33 | 189 |
 | Machine, net | 9,332 | (167) | 9,165 |
 | Telephones, net | 734 | (22) | 712 |
 | **Right-of-use car, net** | | **9,895.83** | **9,895.83** |
-| **Total assets** | **112,647** | **10,227.54** | **122,874.54** |
+| **Total assets** | **112,647** | **10,152.04** | **122,799.04** |
 | GST payable | 300 | 180 | 480 |
 | Accrued expenses (Sue's bonus) | 150 | (60) | 90 |
 | Super payable | 114 | (7) | 107 |
 | Bank loan | 11,000 | 0 | 11,000 |
 | **Lease liability** | | **9,854.88** | **9,854.88** |
 | **Total liabilities** | **11,564** | **9,967.88** | **21,531.88** |
-| **Net assets** | **101,083** | **259.66** | **101,342.66** |
+| **Net assets** | **101,083** | **184.16** | **101,267.16** |
 | Share capital | 100,000 | | 100,000 |
-| Profit, accumulated | 1,083 | 259.66 | 1,342.66 |
-| **Total equity** | **101,083** | **259.66** | **101,342.66** |
+| Profit, accumulated | 1,083 | 184.16 | 1,267.16 |
+| **Total equity** | **101,083** | **184.16** | **101,267.16** |
 
 ## Trial balance at 30 November (33 accounts, each side 131,966.05)
 
-Debits: Transaction 41,800.08; Deposit 61,007; GST receivable 105.63; Raw materials 45; Finished goods 144; Machinery 10,000; Telephones 800; Right-of-use asset 10,000; Cost of goods sold 301; Wages 3,700; Super 495; Training 150; Rent 1,000; Electricity 392; Workshop supplies 10; R&D 10; Loan interest 140; Depreciation 1,027.17; Office furniture 250; Shipping 140; Sales bonus 420; Lease interest 29.17.
+Debits: Transaction 41,717.03; Deposit 61,007; GST receivable 113.18; Raw materials 45; Finished goods 144; Machinery 10,000; Telephones 800; Right-of-use asset 10,000; Cost of goods sold 301; Wages 3,700; Super 495; Training 150; Rent 1,000; Electricity 392; Workshop supplies 85.50; R&D 10; Loan interest 140; Depreciation 1,027.17; Office furniture 250; Shipping 140; Sales bonus 420; Lease interest 29.17.
 Credits: Accum. depreciation machinery 835, telephones 88, car 104.17; GST payable 480; Super payable 107; Bank loan 11,000; Accrued expenses 90; Lease liability 9,854.88; Share capital 100,000; Sales 8,400; Interest income 1,007.
 
 ## Cash check (reference; no cash flow statement scene this month)
 
-Refund 876 + customers 1,980 - suppliers 471.90 - staff 800 - bonus 150 - super 114 - loan interest 28 - car 191.72 + interest received 203 = **1,303.38**.
-Profit 259.66 + depreciation 293.17 - more stock 33 + refund 876 + GST collected 180 - GST paid 60.33 - bonus owed 60 less - super owed 7 less - lease principal 145.12 = **1,303.38**.
+Refund 876 + customers 1,980 - suppliers 554.95 - staff 800 - bonus 150 - super 114 - loan interest 28 - car 191.72 + interest received 203 = **1,220.33**.
+Profit 184.16 + depreciation 293.17 - more stock 33 + refund 876 + GST collected 180 - GST paid 67.88 - bonus owed 60 less - super owed 7 less - lease principal 145.12 = **1,220.33**.
 
 ## The true reveals
 

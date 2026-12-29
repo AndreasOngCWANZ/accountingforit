@@ -47,15 +47,19 @@ function caption(ctx, str, a, y0 = 944) {
 }
 // colour-block wipes: blocks rise from the bottom (cover) or slide up and out (uncover)
 function cover(ctx, t, a) {
-  for (const [c, a0] of [[PAL.mustard, 0], [PAL.coral, 0.25], [PAPER, 0.5]]) { const k = eio(seg(t, a + a0, a + a0 + 1.1)); if (k > 0) { ctx.fillStyle = c; ctx.fillRect(0, H * (1 - k), W, H * k + 2); } }
+  for (const [c, a0] of [[PAL.mustard, 0], [PAL.coral, 0.25], [PAPER, 0.5]]) { const k = eio(seg(t, a + a0 * 1.2, a + a0 * 1.2 + 1.6)); if (k > 0) { ctx.fillStyle = c; ctx.fillRect(0, H * (1 - k), W, H * k + 2); } }
 }
 function uncover(ctx, t, a) {
   for (const [c, a0] of [[PAL.mustard, 0.5], [PAL.coral, 0.25], [PAPER, 0]]) { const k = eio(seg(t, a + a0, a + a0 + 1.1)); if (k < 1) { ctx.fillStyle = c; ctx.fillRect(0, -H * k - 2, W, H + 4); } }
 }
 // a side wipe that hides a cut at time tc: three bands sweep left to right
+// November: slower than before (2 s, was 1 s): the bands sweep in, hold the screen closed from tc + 0.25 to tc + 0.65 (scenes switch at tc + 0.45), then sweep out
 function blockCut(ctx, t, tc) {
-  const u = (t - (tc - 0.5)) / 1.0; if (u <= 0 || u >= 1) return;
-  [PAL.mustard, PAL.coral, PAL.teal].forEach((c, i) => { const p = clamp(u * 1.3 - i * 0.14); const x = lerp(-W - 60, W + 60, eio(p)); ctx.fillStyle = c; ctx.fillRect(x - 40, 0, W + 80, H); });
+  if (t <= tc - 0.55 || t >= tc + 1.45) return;
+  [PAL.mustard, PAL.coral, PAL.teal].forEach((c, i) => {
+    const a = eio(seg(t, tc - 0.55 + i * 0.12, tc + 0.01 + i * 0.12)), b = eio(seg(t, tc + 0.89 - i * 0.12, tc + 1.45 - i * 0.12)), x = lerp(-W - 60, 0, a) + b * (W + 60);
+    ctx.fillStyle = c; ctx.fillRect(x - 40, 0, W + 80, H);
+  });
 }
 function iris(ctx, cx, cy, r, color, drawInside) {
   ctx.save(); ctx.fillStyle = color; ctx.fillRect(0, 0, W, H);
@@ -237,6 +241,7 @@ function scene01(ctx, t) {
 
 // ================================================================ SCENE 2A: hiring a carpenter (story)
 const CARP = { x: 1500, y: FY + 4, s: 0.86, dir: -1, view: 'q', outfit: OUTFITS.carpenter };
+function titleCardN(ctx, t, line1, line2, tag) { titleCard(ctx, (t - 0.55) * 0.85, line1, line2, tag); uncover(ctx, t, 0); }   // November: rises from the page, pops in slower, stays longer
 function titleCard(ctx, t, line1, line2, tag) {
   plane(ctx, rect(-80, -80, W + 160, H + 160), PAL.mustardL, { grain: 0.25 });
   rays(ctx, W / 2, H / 2, 28, 1300, PAL.mustard, { rot: twos(t) * 0.03, alpha: 0.35 });
@@ -2959,10 +2964,10 @@ function bigPhone(ctx, x, y, k, rot, on, l1, l2) {   // June's phone, close up, 
   ctx.restore();
 }
 function sceneN01(ctx, t) {
-  const tL = ls('l1'), tS = wt('l1', 'Sue'), tK = wt('l1', 'key'), tD = ls('d1'), tAb = wt('d1', 'About'), tAn = wt('d1', 'And'), tPk = wt('d1', 'picks'), tSi = wt('d1', 'signs'), tQ = ls('q1'), tTh = wt('q1', 'thirtieth'), tCan = wt('q1', 'Can'), tR = wt('q1', 'rent'), tO = wt('q1', 'ours'), tEnd = TL.end, cut1 = tL - 0.9, cut2 = tD - 0.7, cut3 = tQ - 0.8, cut4 = wt('q1', 'And') - 0.45;
-  if (t < cut1 + 0.45) titleCard(ctx, t, 'Sue has a contract', '1 NOVEMBER', 'NOV');
+  const tL = ls('l1'), tS = wt('l1', 'Sue'), tK = wt('l1', 'key'), tD = ls('d1'), tAb = wt('d1', 'About'), tAn = wt('d1', 'And'), tPk = wt('d1', 'picks'), tSi = wt('d1', 'signs'), tQ = ls('q1'), tTh = wt('q1', 'thirtieth'), tCan = wt('q1', 'Can'), tR = wt('q1', 'rent'), tO = wt('q1', 'ours'), tEnd = TL.end, cut1 = tL - 1.2, cut2 = tD - 1.2, cut3 = tQ - 1.2, cut4 = wt('q1', 'And') - 1.2;
+  if (t < cut1 + 0.45) titleCardN(ctx, t, 'Sue has a contract', '1 NOVEMBER', 'NOV');
   else if (t < cut2 + 0.45) {
-    const u = eio(seg(t, cut1 + 0.2, tS + 0.4)), walk = u > 0 && u < 1, su = { ...SUE, x: lerp(2080, 1400, u), y: SUE.y - (walk ? Math.abs(Math.sin(t * 9)) * 12 : 0) }, put = eio(seg(t, tS + 0.3, tS + 1.1));
+    const u = eio(seg(t, cut1 + 0.7, tS + 0.4)), walk = u > 0 && u < 1, su = { ...SUE, x: lerp(2080, 1400, u), y: SUE.y - (walk ? Math.abs(Math.sin(t * 9)) * 12 : 0) }, put = eio(seg(t, tS + 0.3, tS + 1.1));
     ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.04, seg(t, cut1, cut2)) });
     room(ctx, t, { stool: false }); table(ctx, 560, 1100, 700);
     person(ctx, { ...JUNE, x: 340 }, t, { face: t > tK ? 'wow' : 'neutral', look: [5, put > 0.5 ? 3 : -1], armF: REST_F });
@@ -2986,7 +2991,7 @@ function sceneN01(ctx, t) {
     ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.04, seg(t, cut3, cut4)) });
     room(ctx, t, { stool: false });
     person(ctx, { ...JUNE, x: 400 }, t, { face: t > tCan ? 'focus' : 'neutral', look: [5, -2], armF: REST_F });
-    calendarS(ctx, 1020, 440, back(seg(t, cut3 + 0.1, cut3 + 0.6), 1.4) * 1.5, 'NOVEMBER', 30, seg(t, tTh - 0.1, tTh + 0.5));
+    calendarS(ctx, 1020, 440, back(seg(t, cut3 + 0.8, cut3 + 1.4), 1.4) * 1.5, 'NOVEMBER', 30, seg(t, tTh - 0.1, tTh + 0.5));
     tag(ctx, 1020, 760, pop(t, tTh), 'First payment', '30 November', { w: 420, size: 50, seed: 5645, rot: -0.03, fill: PAL.mustardL });
     questionMark(ctx, t, 1580, 480, back(seg(t, tCan - 0.1, tCan + 0.5), 2.2), 0.1, 260);
     ctx.restore();
@@ -2994,15 +2999,15 @@ function sceneN01(ctx, t) {
     ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.05, seg(t, cut4, tEnd)) });
     room(ctx, t, { stool: false }); table(ctx, 500, 880, 700); contract(ctx, 690, 560, 0.5, 1, 0.04);
     person(ctx, { ...JUNE, x: 320 }, t, { face: 'focus', look: [5, -4], armF: REST_F });
-    const kt = pop(t, cut4 + 0.7); thought(ctx, 1290, 380, kt, 860, 560, [480, 350], 5500);
+    const kt = pop(t, cut4 + 1.1); thought(ctx, 1290, 380, kt, 860, 560, [480, 350], 5500);
     if (kt > 0.5) { carPic(ctx, 1290, 520, 1.5 * kt); tag(ctx, 1100, 620, pop(t, tR), 'RENTED', null, { w: 260, size: 50, seed: 5504, rot: -0.06, fill: PAL.mustardL }); tag(ctx, 1480, 620, pop(t, tO - 0.2), 'OURS?', null, { w: 240, size: 50, seed: 5505, rot: 0.05, fill: '#CDEBD1' }); }
-    ctx.restore(); cover(ctx, t, tEnd - 1.6);
+    ctx.restore(); cover(ctx, t, tEnd - 2.2);
   }
   blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3); blockCut(ctx, t, cut4);
 }
 function sceneN02a(ctx, t) {
-  const tP = ls('p1'), tL = wt('p1', 'lights'), tM = wt('p1', 'Money'), tE = wt('p1', 'eight'), tJ = ls('j1'), tB = wt('j1', 'But'), tI = wt('j1', 'Is'), tO = wt('j1', 'opens'), tEnd = TL.end, cut1 = tP - 0.9, cut2 = tM - 0.5, cut3 = tJ - 0.75;
-  if (t < cut1 + 0.45) titleCard(ctx, t, 'The refund lands', 'EARLY NOVEMBER', 'NOV');
+  const tP = ls('p1'), tL = wt('p1', 'lights'), tM = wt('p1', 'Money'), tE = wt('p1', 'eight'), tJ = ls('j1'), tB = wt('j1', 'But'), tI = wt('j1', 'Is'), tO = wt('j1', 'opens'), tEnd = TL.end, cut1 = tP - 1.2, cut2 = tM - 1.2, cut3 = tJ - 1.2;
+  if (t < cut1 + 0.45) titleCardN(ctx, t, 'The refund lands', 'EARLY NOVEMBER', 'NOV');
   else if (t < cut2 + 0.45) {
     room(ctx, t, { stool: false }); table(ctx, 800, 1400, 700);
     const on = t > tL - 0.2, sh = on ? Math.sin(t * 50) * 0.1 : 0;
@@ -3010,7 +3015,7 @@ function sceneN02a(ctx, t) {
     deskPhone(ctx, 1080, 636, 1.2, sh); if (on) ringing(ctx, 1080, 636, t);
   } else if (t < cut3 + 0.45) {
     plane(ctx, rect(-80, -80, W + 160, H + 160), PAL.mustardL, { grain: 0.25 }); rays(ctx, 960, 470, 28, 1300, PAL.mustard, { rot: twos(t) * 0.04, alpha: 0.35 });
-    const u = eo(seg(t, cut2, cut2 + 0.8)); bigPhone(ctx, 960, lerp(900, 485, u), 1.12, -0.03, seg(t, tM - 0.1, tM + 0.4), 'Tax office', t > tE - 0.15 ? '+$876.00' : null);
+    const u = eo(seg(t, cut2 + 0.5, cut2 + 1.5)); bigPhone(ctx, 960, lerp(900, 485, u), 1.12, -0.03, seg(t, tM - 0.1, tM + 0.4), 'Tax office', t > tE - 0.15 ? '+$876.00' : null);
     if (t > tE) sparkles(ctx, t, 960, 470, tE, 10, 420);
   } else {
     ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.05, seg(t, cut3, tEnd)) });
@@ -3025,23 +3030,24 @@ function sceneN02a(ctx, t) {
       for (let i = 0; i < 4; i++) { ink(ctx, [[-220, -246 + i * 46], [-30, -226 + i * 46]], 3, { seed: 5653 + i, taper: false, color: PAL.blueL }); ink(ctx, [[30, -226 + i * 46], [220, -246 + i * 46]], 3, { seed: 5657 + i, taper: false, color: PAL.blueL }); } }
     ctx.restore();
     questionMark(ctx, t, 1720, 300, back(seg(t, tI, tI + 0.6), 2.2), 0.1, 220);
-    ctx.restore(); cover(ctx, t, tEnd - 1.6);
+    ctx.restore(); cover(ctx, t, tEnd - 2.2);
   }
   blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
 }
 function sceneN03a(ctx, t) {
-  const tR = ls('r1'), tRe = TL.lines.find(l => l.id === 'r1').t1, tG = ls('g1'), tTwo = wt('t1', 'two'), tEnd = TL.end, cut0 = ls('t1') + 1.2, cut1 = tR - 0.75;
-  if (t < cut0 + 0.45) { titleCard(ctx, t, 'Quick-fire!', "NOVEMBER'S BILLS", 'NOV'); blockCut(ctx, t, cut0); return; }
+  const tR = ls('r1'), tRe = TL.lines.find(l => l.id === 'r1').t1, tG = ls('g1'), tTwo = wt('t1', 'two'), tEnd = TL.end, cut0 = wt('t1', 'The') - 1.2, cut1 = tR - 1.2, tNew = wt('t1', 'new');
+  if (t < cut0 + 0.45) { titleCardN(ctx, t, 'Quick-fire!', "NOVEMBER'S BILLS", 'NOV'); blockCut(ctx, t, cut0); return; }
   ctx.save(); camT(ctx, { x: 960, y: 540, z: lerp(1.0, 1.05, seg(t, cut0, tEnd)) });
   room(ctx, t, { stool: false });
   const go = t > tG - 0.1;
   person(ctx, { ...JUNE, x: 420 }, t, { face: go ? 'happy' : 'focus', look: [4, -2], armF: REST_F });
   if (t < cut1 + 0.45) {
-    for (let i = 0; i < 8; i++) { const c = i % 4, r = Math.floor(i / 4), odd = i > 5 && t > tTwo ? Math.sin(t * 14 + i) * 5 : 0; docCard(ctx, 860 + c * 240, 330 + r * 290 + odd, pop(t, cut0 + 0.6 + i * 0.09) * 1.45, ['WOOD', 'POWER', 'RENT', 'LOAN', 'GEORGE', 'SUE', 'BONUS', 'SUPER'][i], 5660 + i * 6, 0); }
+    for (let i = 0; i < 9; i++) { const c = i % 5, r = Math.floor(i / 5), odd = i > 5 && i < 8 && t > tTwo ? Math.sin(t * 14 + i) * 5 : 0; docCard(ctx, 800 + c * 210 + r * 105, 320 + r * 280 + odd, pop(t, i === 8 ? tNew - 0.1 : cut0 + 1.0 + i * 0.12) * 1.3, ['WOOD', 'POWER', 'RENT', 'LOAN', 'GEORGE', 'SUE', 'BONUS', 'SUPER', 'DIY KING'][i], 5660 + i * 6, 0); }
+    tag(ctx, 1640, 740, pop(t, tNew + 0.15), 'NEW', null, { w: 150, size: 42, seed: 5715, rot: 0.06, fill: '#CDEBD1' });
     tag(ctx, 1220, 830, pop(t, tTwo), 'Two have changed', 'which two?', { w: 540, size: 48, seed: 5710, rot: -0.02, fill: PAL.mustardL });
     ctx.restore(); blockCut(ctx, t, cut0); blockCut(ctx, t, cut1); return;
   }
-  tag(ctx, 1100, 330, back(seg(t, tR + 0.2, tR + 0.8), 1.6), 'ARE YOU READY?', 'eight payments, no pausing', { w: 640, size: 54, seed: 4700, rot: -0.03, fill: PAL.mustardL });
+  tag(ctx, 1100, 330, back(seg(t, tR + 0.2, tR + 0.8), 1.6), 'ARE YOU READY?', 'nine payments, no pausing', { w: 640, size: 54, seed: 4700, rot: -0.03, fill: PAL.mustardL });
   const a = tRe + 0.2, b = tG - 0.15;
   if (t > a && t < b) {
     const u = (t - a) / (b - a), n = 3 - Math.min(2, Math.floor(u * 3)), f = (u * 3) % 1, k = 0.85 + 0.25 * Math.sin(Math.min(1, f * 2) * Math.PI / 2);
@@ -3051,11 +3057,11 @@ function sceneN03a(ctx, t) {
   }
   if (go) { const k = back(seg(t, tG - 0.1, tG + 0.4), 2.2); ctx.save(); ctx.translate(1300, 640); ctx.rotate(-0.08); ctx.scale(k, k); text(ctx, 'GO!', 0, 60, { font: '700 200px Oleo', fill: PAL.coral, plate: PAL.ink, off: [6, 6], align: 'center' }); ctx.restore(); }
   ctx.restore(); blockCut(ctx, t, cut1);
-  cover(ctx, t, tEnd - 1.6);
+  cover(ctx, t, tEnd - 2.2);
 }
 function sceneN04a(ctx, t) {
-  const tM = ls('m1'), tD = ls('d1'), tY = ls('y1'), tEnd = TL.end, cut1 = tM - 0.9, cut2 = tD - 0.8, cut3 = tY - 0.8;
-  if (t < cut1 + 0.45) titleCard(ctx, t, 'Make, sell, post', 'THE SPEED QUIZ', 'NOV');
+  const tM = ls('m1'), tD = ls('d1'), tY = ls('y1'), tEnd = TL.end, cut1 = tM - 1.2, cut2 = tD - 1.2, cut3 = tY - 1.2;
+  if (t < cut1 + 0.45) titleCardN(ctx, t, 'Make, sell, post', 'THE SPEED QUIZ', 'NOV');
   else if (t < cut2 + 0.45) {
     const tN = wt('m1', 'ninety'), tT = wt('m1', 'hundred', 1), run = t > tM + 0.1;
     room(ctx, t, { stool: false }); belt(ctx, t, 100, 760, 826, run, 710); belt(ctx, t, 1160, 1840, 826, run, 730);
@@ -3068,7 +3074,7 @@ function sceneN04a(ctx, t) {
     const g = { ...GEORGE, x: 520, dir: 1 }, k = Math.sin(t * 5);
     person(ctx, g, t, { face: 'happy', look: [4, 0], armF: run ? ik(g, 'F', 600 + 30 * (k > 0), 790) : REST_F, armB: { a1: 2.25, a2: -1.45 }, handB: 'grip', prop: { kind: 'hammer', hand: 'B', rot: -0.4 } });
   } else if (t < cut3 + 0.45) {
-    const tTh = wt('d1', 'Three'), tTw = wt('d1', 'Twenty'), tP = wt('d1', 'pay'), tSc = wt('d1', 'school'), arr = eio(seg(t, cut2 + 0.2, tD + 1.0)), leave = eio(seg(t, tP + 0.6, tP + 2.4)), vx = lerp(2000, 760, arr) - leave * 1700;
+    const tTh = wt('d1', 'Three'), tTw = wt('d1', 'Twenty'), tP = wt('d1', 'pay'), tSc = wt('d1', 'school'), arr = eio(seg(t, cut2 + 0.7, tD + 1.4)), leave = eio(seg(t, tP + 0.6, tP + 2.4)), vx = lerp(2000, 760, arr) - leave * 1700;
     ctx.save(); camT(ctx, { x: 980, y: 470, z: 1.06 });
     building(ctx, t, { sign: 1 });
     const nb = arr < 1 ? 9 : Math.max(0, 9 - Math.floor(9 * seg(t, tTw - 0.4, tP + 0.3)));
@@ -3087,17 +3093,17 @@ function sceneN04a(ctx, t) {
     tag(ctx, 1180, 280, pop(t, tY), 'YOUR TURN', null, { w: 560, size: 62, seed: 5720, rot: -0.03, fill: PAL.mustardL });
     ['MAKE', 'SELL', 'POST'].forEach((l, i) => docCard(ctx, 940 + i * 250, 520, pop(t, tT + i * 0.15) * 1.6, l, 5722 + i * 6, 0));
     tag(ctx, 1190, 790, pop(t, tS), '3 seconds each', null, { w: 480, size: 54, seed: 5745, rot: 0.02 });
-    ctx.restore(); cover(ctx, t, tEnd - 1.6);
+    ctx.restore(); cover(ctx, t, tEnd - 2.2);
   }
   blockCut(ctx, t, cut1); blockCut(ctx, t, cut2); blockCut(ctx, t, cut3);
 }
 function sceneN04c(ctx, t) {
-  const tS = ls('s1'), tO = wt('s1', 'One'), tY = wt('s1', 'Yes'), tB = ls('b1'), tW = wt('b1', 'wood'), tM = wt('b1', 'machine'), tP = wt('b1', 'phones'), tC = wt('b1', 'car'), tQ = wt('b1', 'ours'), tEnd = TL.end, cut = tB - 0.8;
+  const tS = ls('s1'), tO = wt('s1', 'One'), tY = wt('s1', 'Yes'), tB = ls('b1'), tW = wt('b1', 'wood'), tM = wt('b1', 'machine'), tP = wt('b1', 'phones'), tC = wt('b1', 'car'), tQ = wt('b1', 'ours'), tEnd = TL.end, cut = tB - 1.2;
   if (t < cut + 0.45) {   // Sue's car at the workshop, and the first payment
     ctx.save(); camT(ctx, { x: 980, y: 470, z: lerp(1.04, 1.08, seg(t, 0, cut)) });
     building(ctx, t, { sign: 1 });
     const su = { ...SUE, x: 1660 }; person(ctx, su, t, { face: 'happy', look: [-5, 0], armB: SUE_B, handB: 'grip', prop: PENG });
-    const u = eo(seg(t, 0.1, 1.6)); carPic(ctx, lerp(2300, 1250, u), FY + 34, 1.7);
+    const u = eo(seg(t, 0.5, 2.3)); carPic(ctx, lerp(2300, 1250, u), FY + 34, 1.7);
     person(ctx, { ...JUNE, x: 620 }, t, { face: t > tY ? 'happy' : 'focus', look: [5, 0], armF: REST_F });
     tag(ctx, 1180, 250, pop(t, tO), '$191.72', 'a month, with GST', { w: 420, size: 54, seed: 5750, rot: -0.03, fill: PAL.mustardL });
     if (t > tY) tick(ctx, 1440, 250, 1.6, seg(t, tY, tY + 0.4));
@@ -3117,9 +3123,9 @@ function sceneN04c(ctx, t) {
     ctx.restore();
     if (t > tC) { const y = 470 + 226 - 4; ink(ctx, subpath(rrect(1140 + 190, y - 44, 190, 84, 12), seg(t, tC + 0.1, tC + 0.8)), 6, { seed: 5770, color: PAL.coral, taper: false }); }
     questionMark(ctx, t, 1425, 690, back(seg(t, tQ - 0.2, tQ + 0.4), 2.2) * (t > tQ - 0.2 ? 1 : 0), 0.1, 90);
-    ctx.restore(); cover(ctx, t, tEnd - 1.6);
+    ctx.restore(); cover(ctx, t, tEnd - 2.2);
   }
-  blockCut(ctx, t, cut);
+  blockCut(ctx, t, cut); uncover(ctx, t, 0);
 }
 const SCENES = { n01: sceneN01, n02a: sceneN02a, n03a: sceneN03a, n04a: sceneN04a, n04c: sceneN04c, o10a: sceneO10a, o11a: sceneO11a, o06a: sceneO06a, o06c: sceneO06c, o07a: sceneO07a, o08a: sceneO08a, o05a: sceneO05a, o01: sceneO01, o02a: sceneO02a, o03a: sceneO03a, s01: scene01, s02a: scene02a, s03a: scene03a, s04a: scene04a, s05a: scene05a, s06a: scene06a, s07a: scene07a, s08a: scene08a, s09a: scene09a, s10a: scene10a, s11a: scene11a, s12a: scene12a, s13a: scene13a, s14a: scene14a, a00: sceneA00, a01: sceneA01, a02a: sceneA02a, a03a: sceneA03a, a03c: sceneA03c, a04a: sceneA04a, a04c: sceneA04c, a05a: sceneA05a, a06a: sceneA06a, a07a: sceneA07a, a08a: sceneA08a, a09a: sceneA09a, a09c: sceneA09c , p01: sceneP01, p02a: sceneP02a, p03a: sceneP03a, p04a: sceneP04a, p05a: sceneP05a, p05c: sceneP05c, p06a: sceneP06a, p06c: sceneP06c, p07a: sceneP07a, p08a: sceneP08a, p09a: sceneP09a, p10a: sceneP10a, p11a: sceneP11a, p12a: sceneP12a, p12c: sceneP12c};
 export function renderFilm(ctx, t) {

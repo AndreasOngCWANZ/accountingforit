@@ -17,7 +17,7 @@ The car gets more than half the running time; the refund comes first, then a qui
 |---|---|---|---|
 | 1 | Sue has a contract | (picks up October's last question) | If we rent it, is it ours? And can we afford it? |
 | 2 | The refund lands | $876 is in the bank, and it is not income | What is left after the bills? |
-| 3 | Quick-fire bills | Eight payments, $1,530.90 out | Did we sell enough? |
+| 3 | Quick-fire bills | Nine payments, $1,613.95 out | Did we sell enough? |
 | 4 | Speed quiz: make, sell, post | 60 sold, 130 left; we can afford the car | The car is not in the books. So, is it ours? |
 | 5 | Is it ours? | The car is not. The right to use it is | Where does a right go in the books? |
 | 6 | Day one | An asset and a debt, $10,000 each; no cash | What does each payment do? |
@@ -25,7 +25,7 @@ The car gets more than half the running time; the refund comes first, then a qui
 | 8 | The car and the machine | Nearly the same page; three real differences | Then why not just buy it? |
 | 9 | Lease or buy? | Leasing costs $774.44 more and keeps $10,000 in the bank | What did the car do to November? |
 | 10 | Worksheet, quick run | Car depreciation, and the usual entries | Still a profit? |
-| 11 | The accounts | Profit $259.66; the page is $10,000 bigger on both sides | Two debts: why did only one shrink? |
+| 11 | The accounts | Profit $184.16; the page is $10,000 bigger on both sides | Two debts: why did only one shrink? |
 | 12 | The debt that did not move | (seed) | December: pay down the machine loan |
 
 Only the last question is carried past the episode.
@@ -36,7 +36,7 @@ Only the last question is carried past the episode.
 |---|---|---|---|---|
 | 1 | **Sue has a contract** | Title "NOVEMBER". Sue, penguin doll under her arm, puts a contract and one car key on June's desk. She signs. The first payment leaves on 30 November: can we afford it? And "if we only rent it, is it ours?" | none | 0:30 |
 | 2 | **The refund lands** | The phone pings: "TAX OFFICE +876.00". June: "It came!" | Bank statement on the left, books on the right. The bank line 876 meets the waiting **BAS refund due** 876: a tick on each. Dr Transaction 876, Cr BAS refund due 876. Account goes to zero. Profit: no change. | 1:15 |
-| 3 | **Quick-fire bills** | "Same bills as last month. Ready?" 3, 2, 1. | Eight journals, about 1.5 s hold each: wood, electricity, rent, machine loan interest, George + super, Sue + super, then last month's debts: Sue's bonus **150** ("the school order is in here") and super 114. Loan interest gets a small pin: "remember this one". | 2:15 |
+| 3 | **Quick-fire bills** | "Same bills as last month, and a new one. Ready?" 3, 2, 1. | Nine journals, each held until it is fully written plus at least 1 s: wood, electricity, rent, machine loan interest, George + super, Sue + super, then last month's debts: Sue's bonus **150** ("the school order is in here") and super 114. Then the new one: **workshop supplies 75.50** plus GST from DIY King, straight to expenses. Loan interest gets a small pin: "remember this one". | 2:15 |
 | 4 | **Speed quiz: make, sell, post** | George's machine, three deliveries, the van. | Three journals, with a 3 s countdown before each: **finished goods 100**, stores 1,980, shipping 33. Finished goods in stools: 100 + 90 - 60 = 130. Then: we can afford the car, but it is not in the books yet. | 1:15 |
 | 5 | **Is it ours?** | Back to the signed contract. The leasing company keeps the ownership paper in its safe; Sue gets the key. A split picture: PAPER (theirs) and KEY (ours, for 36 months). | none | 1:15 |
 | 6 | **Day one** | none | "Where do you think this will go?" 3 s. Dr **Right-of-use asset** 10,000, Cr **Lease liability** 10,000. What the 10,000 is: 36 payments of 174.29 plus 4,500 at the end, in today's money. Cash: no change. Profit: no change. Both sides of the balance sheet grow. Rule card: AASB 16. | 1:40 |
@@ -48,7 +48,7 @@ Only the last question is carried past the episode.
 | 12 | **The debt that did not move** | June pins two debts to the wall. Car: 10,000, now 9,854.88. Machine: 11,000, still 11,000. "We've paid $140 on this one. Where did it go?" | none | 0:35 |
 | | **Body, with two zoom-outs** | | | **18:15** |
 | | Opening, neon card, closing, credits | | | 0:41 |
-| | **Total** | | | **about 19 minutes** |
+| | **Total** | | | **about 19 minutes** (plan; no longer a target, see the 2026-12-29 decisions) |
 
 ## Explainer 1 (scene 8): why the car is not treated like the machine
 
@@ -120,11 +120,17 @@ Do not claim that leasing is cheaper, or that June could not afford to buy: her 
 3. **Balloon:** $4,500, although the tax office's minimum for a lease like this works out at $4,688. June plans to pay it and keep the car, which is what allows the 8-year life.
 
 ## Part 1 build (2026-12-28): scenes 1 to 4, awaiting Andreas's review
-Clip ids `n01` (toon: the contract, June signs, first payment 30 November, "is it ours?"), `n02a` (toon: the phone, +$876), `n02b` (books: bank statement against the books, the journal, what moved), `n03a` (toon: "two have changed", 3, 2, 1), `n03b` (books: eight payments, 1,530.90 out, the two that changed), `n04a` (toon: 90 made, three deliveries, "your turn"), `n04b` (books: three journals, each after a 3 s countdown), `n04c` (toon: we can afford it, but the car is not in the books).
+Clip ids `n01` (toon: the contract, June signs, first payment 30 November, "is it ours?"), `n02a` (toon: the phone, +$876), `n02b` (books: bank statement against the books, the journal, what moved), `n03a` (toon: "two have changed", 3, 2, 1), `n03b` (books: nine payments, 1,613.95 out, the two that changed), `n04a` (toon: 90 made, three deliveries, "your turn"), `n04b` (books: three journals, each after a 3 s countdown), `n04c` (toon: we can afford it, but the car is not in the books).
 - **Changed from the plan:** June signs in scene 1, not at the end of scene 4. The lease starts on 1 November, so signing after the month's bills would not match the interest for a full month.
-- Part 1 runs about 1.5 minutes longer than its estimate (quick-fire bills and the countdowns), so the episode is heading for 20 to 21 minutes.
 - New page block `match` (bank reconciliation) in `page/quiz.js`; new toon blocks `contract`, `carKey`, `pen`, `bigPhone`.
 - The machine loan's interest account is labelled "Loan interest" (6070) from November, to tell it from the new "Lease interest" (6120).
+
+## Decisions from Andreas (2026-12-29), on the first cut of part 1
+
+1. **Slower title pages and transitions.** Title cards rise from the page and hold about 2 s before the wipe. The colour wipe takes 2 s (was 1 s) and switches the picture only while the screen is fully covered. The end wipe takes 2.2 s.
+2. **Do not squeeze the episode into 20 minutes,** least of all the lease and the BAS at the start. Scene 1 now says what a lease is, and scene 2 says where the refund came from.
+3. **Journals stay longer.** Every page must be completely written at least 1 s before the camera leaves it. `checkHolds()` in `page/quiz.js` stops the build if one is not, so parts 2 to 4 get this too.
+4. **Workshop supplies of $75.50 this month.** Taken as the price before GST, like every other bill (7.55 GST, 83.05 paid), bought at DIY King and expensed. It is the ninth bill in scene 3.
 
 ## Not in November (Andreas, 2026-12-28)
 
