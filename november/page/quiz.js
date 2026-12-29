@@ -214,11 +214,53 @@ function matchCard(X, Y, B) {   // November: a bank reconciliation in one look: 
   const tl = at(B.last[1]); TXT(B.last[0], X(900), Y(790), 50, { f: 'KB', align: 'center' }, tl, 1.2);
   MST(bez([X(480), Y(806)], [X(740), Y(814)], [X(1060), Y(800)], [X(1320), Y(808)]), { w: 22, col: YEL, amp: 1.2 }, tl + 1.1, 0.4);
 }
+function cutCard(X, Y, B) {   // November: the lease payment as one bar, then cut in three; bar lengths are true to the amounts
+  const t0 = at(B.title_at), sum = B.pieces.reduce((a, p) => a + p[1], 0), k = 1420 / sum, tc = at(B.cut_at), cols = ['rgba(46,160,70,0.45)', 'rgba(214,52,40,0.45)', 'rgba(110,165,230,0.6)'], tw = at(B.whole_at);
+  const bar = (x, y, w, h) => [[X(x), Y(y)], [X(x + w), Y(y)], [X(x + w), Y(y + h)], [X(x), Y(y + h)]];
+  ribbon(X(900), Y(110), 900, 70, B.title, 44, t0, { d: 0.4, td: 0.8 });
+  TXT('Leaves the bank', X(190), Y(216), 40, { f: 'PH' }, t0 + 0.9, 0.6);
+  const whole = bar(190, 246, 1420, 100); INK_(whole, { closed: true, w: 3.4, amp: 1 }, t0 + 1.1, 0.6); MRK([whole], { col: YEL, w: 22 }, t0 + 1.5, 0.8);
+  TXT(B.total, X(900), Y(316), 60, { f: 'KB', align: 'center' }, tw, 0.6);
+  let x = 160, u = 190;
+  B.pieces.forEach(([name, v, what, an], i) => {
+    const w = v * k, t = at(an), r = bar(x, 440, w, 100), cx = x + w / 2;
+    if (i) INK_(line(X(u), Y(236), X(u), Y(362)), { w: 5, amp: 0.6, col: '#b3281e' }, tc + 0.1 + i * 0.35, 0.3);
+    INK_(r, { closed: true, w: 3.2, amp: 0.9 }, tc + 1.0 + i * 0.2, 0.4);
+    MRK([r], { col: cols[i], w: 20 }, t, 0.5);
+    TXT(name, X(cx), Y(596), 42, { f: 'KB', align: 'center' }, t + 0.1, 0.4); TXT('$' + v.toFixed(2), X(cx), Y(650), 44, { f: 'KB', align: 'center' }, t + 0.3, 0.4);
+    TXT(what, X(cx), Y(698), 34, { f: 'PH', align: 'center', col: INK2 }, t + 0.7, 0.6);
+    x += w + 30; u += w;
+  });
+  TXT(B.why[0], X(900), Y(780), 42, { f: 'KB', align: 'center' }, at(B.why[1]), 1.2);
+  TXT(B.foot[0], X(900), Y(850), 32, { f: 'PH', align: 'center', col: INK2 }, at(B.foot[1]), 1.0);
+}
+function monthsCard(X, Y, B) {   // November: what is still owed after each of the 36 payments; bar heights are true to the debt
+  const t0 = at(B.title_at), tg = at(B.go_at), ti = at(B.int_at), tl = at(B.left_at), tb = at(B.bal_at2), base = 700, k = 470 / 10000, x0 = 230, st = 38;
+  ribbon(X(900), Y(110), 900, 70, B.title, 44, t0, { d: 0.4, td: 0.8 });
+  TXT('What we still owe, month by month', X(640), Y(216), 42, { f: 'KB' }, t0 + 0.8, 0.6);
+  INK_(line(X(200), Y(base), X(1640), Y(base)), { w: 3.2, amp: 0.8 }, t0 + 1.0, 0.5);
+  let b = 10000; const ints = [];
+  for (let i = 0; i < 36; i++) {
+    const it = Math.round(b * 3.5 / 12) / 100; b = Math.round((b + it - 174.29) * 100) / 100; ints.push(it);
+    const h = (i === 35 ? 4500 : b) * k, x = x0 + i * st, r = [[X(x), Y(base - h)], [X(x + 28), Y(base - h)], [X(x + 28), Y(base)], [X(x), Y(base)]], t = tg + i * 0.1;
+    INK_(r, { closed: true, w: 2.2, amp: 0.5, passes: 1 }, t, 0.15); if (i < 35) MRK([r], { col: 'rgba(110,165,230,0.6)', w: 14 }, t + 0.05, 0.15);
+    if (i === 35) MRK([r], { col: YEL, w: 14 }, tl + 0.3, 0.5);
+  }
+  if (ints[0] !== 29.17 || ints[35] !== 13.59 || b !== 4499.88) throw new Error('lease schedule does not match NUMBERS.md');
+  TXT('$9,854.88', X(x0 - 6), Y(base - 9854.88 * k - 14), 36, { f: 'KB' }, tg + 0.3, 0.5);
+  [1, 12, 24, 36].forEach((m, j) => { const cx = x0 + (m - 1) * st + 14; TXT('month ' + m, X(cx), Y(742), 34, { f: 'PH', align: 'center', col: INK2 }, tg + (m - 1) * 0.1, 0.3); TXT('$' + ints[m - 1].toFixed(2), X(cx), Y(800), 42, { f: 'KB', align: 'center', col: '#b3281e' }, ti + 1.4 + j * 0.5, 0.4); });
+  TXT('Interest inside each payment', X(900), Y(860), 34, { f: 'PH', align: 'center', col: INK2 }, ti + 0.6, 0.8);
+  INK_(line(X(210), Y(base - 4500 * k), X(1640), Y(base - 4500 * k)), { w: 4, amp: 0.8, col: '#b3281e' }, tl + 0.8, 0.8);
+  TXT('$4,500', X(1590), Y(base - 4500 * k - 22), 50, { f: 'KB', align: 'center' }, tl + 1.4, 0.5);
+  TXT('the balloon', X(1560), Y(base - 4500 * k - 84), 48, { f: 'KB', align: 'center' }, tb, 0.6);
+  MST(ell(X(1580), Y(base - 4500 * k - 68), 150, 78, 0, TAU * 1.04, 60), { w: 6, col: YELD, amp: 1.5 }, tb + 0.6, 0.5);
+}
 function buildPage() {
   if (!PLAIN) introCard();
   Q.blocks.forEach((B, i) => {
     const X = x => BX(i) + x, Y = y => y;
     if (B.jars || B.bars || B.boxes) { const e0 = EL.length; (B.jars ? jarsCard : B.bars ? barsCard : basCard)(X, Y, B); B._els = [e0, EL.length]; return; }
+    if (B.cut || B.months) { const e0 = EL.length; (B.cut ? cutCard : monthsCard)(X, Y, B); B._els = [e0, EL.length]; return; }
     if (B.match) { const e0 = EL.length; matchCard(X, Y, B); B._els = [e0, EL.length]; return; }
     if (B.tiles) { const e0 = EL.length; tilesCard(X, Y, B); B._els = [e0, EL.length]; return; }
     if (B.table) { const e0 = EL.length; tableCard(X, Y, B); B._els = [e0, EL.length]; return; }

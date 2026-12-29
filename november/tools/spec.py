@@ -1,8 +1,8 @@
-# November (Episode 6) narration, part 1 (scenes 1 to 4). Each line: (id, lead_seconds_before, [(spoken, pause_after, display_or_None), ...]).
+# November (Episode 6) narration, parts 1 and 2 (scenes 1 to 7). Each line: (id, lead_seconds_before, [(spoken, pause_after, display_or_None), ...]).
 # Every scene ends with a 2 second hold. Numbers are spelled the way they are heard. "BAS" is said "bazz" (rhymes with jazz), so it is spelled that way for the voice only.
 GAP = 2.0
-GAPS = {'n01': 3.0, 'n02a': 3.0, 'n03a': 2.6, 'n04a': 3.0, 'n04c': 3.0}   # story clips: the slower end wipe takes 2.2 s, after a pause on the last picture
-SFX = {'n02a': [('kaching', 'p1', 'eight', 0.1)], 'n04a': [('kaching', 'd1', 'pay', 0.2)]}
+GAPS = {'n01': 3.0, 'n02a': 3.0, 'n03a': 2.6, 'n04a': 3.0, 'n04c': 3.0, 'n05a': 3.0, 'n06a': 3.0, 'n07a': 3.0}   # story clips: the slower end wipe takes 2.2 s, after a pause on the last picture
+SFX = {'n07a': [('kaching', 'p1', 'one', 0.1)], 'n02a': [('kaching', 'p1', 'eight', 0.1)], 'n04a': [('kaching', 'd1', 'pay', 0.2)]}
 SCENES = {
  'n01': [
   ("l1", 4.6, [("The first of November.", .5, "1 November."),
@@ -123,5 +123,77 @@ SCENES = {
                ("The wood is there. The machine is there. Even the phones are there.", .6, None),
                ("The car isn't.", .8, None),
                ("So, is it ours?", 0, None)]),
+ ],
+ 'n05a': [
+  ("l1", 4.6, [("June goes back to the contract.", .9, None),
+               ("And there it is, near the bottom. The owner is the leasing company.", 0, None)]),
+  ("s1", 2.8, [("The ownership paper goes into their safe.", 1.4, None),
+               ("The key goes to Sue.", 0, None)]),
+  ("k1", 2.8, [("So the car is not ours. We can't sell it.", .9, None),
+               ("We can't even paint it pink.", 1.3, None),
+               ("But for three years, we can drive it. That part is ours.", 0, None)]),
+  ("e1", 2.8, [("June writes it down. We don't own the car.", .6, None),
+               ("We own the right to use it.", .9, None),
+               ("And a right like that can be an asset.", 1.0, None),
+               ("But it comes with a promise. Pay every month, for three years.", .9, None),
+               ("One right. One promise. So where do they go in the books?", 0, None)]),
+ ],
+ 'n06a': [
+  ("p1", 4.6, [("Back to the first of November. June has just signed.", .9, "Back to 1 November. June has just signed."),
+               ("The company has a car to use, and three years of payments to make.", 1.0, None),
+               ("And the bank? It hasn't moved. Not one dollar.", 0, None)]),
+  ("w1", 2.8, [("So is there anything to write down?", 1.2, None),
+               ("There is. Two things.", 0, None)]),
+ ],
+ 'n06b': [
+  ("w1", 2.2, [("First, how big is the promise?", .7, None),
+               ("Thirty six payments of one hundred and seventy four dollars twenty nine.", .7, "36 payments of $174.29."),
+               ("Then four thousand five hundred at the end, because June plans to keep the car.", .7, "Then $4,500 at the end, because June plans to keep the car."),
+               ("Together, that is ten thousand, seven hundred and seventy four dollars.", .9, "Together, that is $10,774.44.")]),
+  ("w2", 1.0, [("But we pay it slowly, over three years. So some of it is interest.", .7, None),
+               ("Take the interest out, and the promise is worth ten thousand dollars today.", .7, "Take the interest out, and the promise is worth $10,000 today."),
+               ("The same as the price of the car.", 0, None)]),
+  ("q1", 5.0, [("Ten thousand dollars, twice. Where do you think it will go?", 0, "$10,000, twice. Where do you think it will go?")]),
+  ("a1", 3.45, [("Debit right of use asset, ten thousand. That is our right to use the car.", .7, "Debit right-of-use asset, $10,000. That is our right to use the car."),
+                ("Credit lease liability, ten thousand. That is our promise to pay.", .7, "Credit lease liability, $10,000. That is our promise to pay."),
+                ("Debits equal credits.", 0, None)]),
+  ("k1", 5.0, [("So what moved?", .7, None),
+               ("The cash? Not a cent.", .8, None),
+               ("What we have is up, by ten thousand.", .8, "What we have is up, by $10,000."),
+               ("What we owe is up, by ten thousand.", .8, "What we owe is up, by $10,000."),
+               ("And what is left for the owner? Exactly the same.", 0, None)]),
+  ("r1", 5.0, [("There is a rule behind this. A A S B sixteen, the standard for leases.", .8, "There is a rule behind this. AASB 16, the standard for leases."),
+               ("If we have the right to use it, show an asset.", .6, None),
+               ("If we promised to pay for it, show a debt.", .9, None),
+               ("Right now that debt is a round ten thousand. Then comes the thirtieth.", 0, "Right now that debt is a round $10,000. Then comes the 30th.")]),
+ ],
+ 'n07a': [
+  ("p1", 4.6, [("The thirtieth of November.", .7, "30 November."),
+               ("The first payment leaves the bank.", .5, None),
+               ("One hundred and ninety one dollars seventy two.", 0, "$191.72.")]),
+  ("g1", 2.8, [("George does the sum. So we owe one hundred and ninety one seventy two less?", 1.2, "George does the sum. So we owe $191.72 less?"),
+               ("Not quite.", 1.0, None),
+               ("June reaches for the scissors.", 0, None)]),
+ ],
+ 'n07b': [
+  ("c1", 2.2, [("Here is the whole payment. One hundred and ninety one dollars seventy two.", .7, "Here is the whole payment. $191.72."),
+               ("Cut it in three.", 1.0, None),
+               ("Seventeen forty three is GST. We claim that back.", .8, "$17.43 is GST. We claim that back."),
+               ("Twenty nine seventeen is interest. One month, at three and a half percent a year, on ten thousand.", .8, "$29.17 is interest. One month, at 3.5% a year, on $10,000."),
+               ("The rest, one hundred and forty five twelve, pays back the debt. That piece is called principal.", 0, "The rest, $145.12, pays back the debt. That piece is called principal.")]),
+  ("q1", 5.0, [("Three pieces, one payment. Where do you think they will go?", 0, None)]),
+  ("a1", 3.45, [("Debit lease liability, one hundred and forty five twelve. The debt goes down.", .5, "Debit lease liability, $145.12. The debt goes down."),
+                ("Debit lease interest, twenty nine seventeen. That is an expense.", .5, "Debit lease interest, $29.17. That is an expense."),
+                ("Debit GST receivable, seventeen forty three.", .5, "Debit GST receivable, $17.43."),
+                ("Credit the transaction account, one hundred and ninety one seventy two.", 0, "Credit the transaction account, $191.72.")]),
+  ("k1", 5.0, [("So what moved?", .7, None),
+               ("The bank is down by the whole payment.", .7, None),
+               ("But the debt is down by only one hundred and forty five dollars twelve. Sorry, George.", .8, "But the debt is down by only $145.12. Sorry, George."),
+               ("And only the interest touches profit.", 0, None)]),
+  ("m1", 5.0, [("Now press fast forward. Thirty six months.", 3.2, "Now press fast forward. 36 months."),
+               ("Every month the debt gets smaller. So the interest gets smaller too.", 1.0, None),
+               ("After three years, four thousand five hundred dollars is still there.", .7, "After three years, $4,500 is still there."),
+               ("That is the balloon. Pay it, and the car is ours.", 0, None)]),
+  ("e1", 2.4, [("But wait. Something we use, and a debt to pay for it. Haven't we seen this before?", 0, None)]),
  ],
 }

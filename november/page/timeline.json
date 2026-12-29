@@ -1,291 +1,261 @@
 {
  "lines": [
   {
-   "id": "s1",
-   "t0": 2.2,
-   "t1": 9.823,
+   "id": "p1",
+   "t0": 4.6,
+   "t1": 11.97,
    "pieces": [
     {
-     "text": "So, can we afford the car?",
-     "disp": "So, can we afford the car?",
-     "t0": 2.2,
-     "t1": 3.901
+     "text": "The thirtieth of November.",
+     "disp": "30 November.",
+     "t0": 4.6,
+     "t1": 6.069
     },
     {
-     "text": "One hundred and ninety one dollars seventy two, with GST. Yes, we can.",
-     "disp": "$191.72, with GST. Yes, we can.",
-     "t0": 4.7,
-     "t1": 9.823
+     "text": "The first payment leaves the bank.",
+     "disp": "The first payment leaves the bank.",
+     "t0": 6.769,
+     "t1": 8.551
+    },
+    {
+     "text": "One hundred and ninety one dollars seventy two.",
+     "disp": "$191.72.",
+     "t0": 9.051,
+     "t1": 11.97
     }
    ],
    "words": [
     [
-     "So,",
-     2.2,
-     2.429
+     "The",
+     4.6,
+     4.819
     ],
     [
-     "can",
-     2.48,
-     2.712
+     "thirtieth",
+     4.819,
+     5.302
     ],
     [
-     "we",
-     2.712,
-     2.899
+     "of",
+     5.302,
+     5.477
     ],
     [
-     "afford",
-     2.899,
-     3.272
+     "November.",
+     5.477,
+     5.962
+    ],
+    [
+     "The",
+     6.769,
+     6.974
+    ],
+    [
+     "first",
+     6.974,
+     7.261
+    ],
+    [
+     "payment",
+     7.261,
+     7.629
+    ],
+    [
+     "leaves",
+     7.629,
+     7.957
     ],
     [
      "the",
-     3.272,
-     3.504
+     7.957,
+     8.162
     ],
     [
-     "car?",
-     3.504,
-     3.829
+     "bank.",
+     8.162,
+     8.481
     ],
     [
      "One",
-     4.7,
-     4.982
+     9.051,
+     9.301
     ],
     [
      "hundred",
-     4.982,
-     5.489
+     9.301,
+     9.75
     ],
     [
      "and",
-     5.489,
-     5.77
+     9.75,
+     9.999
     ],
     [
      "ninety",
-     5.77,
-     6.22
+     9.999,
+     10.398
     ],
     [
      "one",
-     6.22,
-     6.502
+     10.398,
+     10.648
     ],
     [
      "dollars",
-     6.502,
-     7.008
+     10.648,
+     11.097
     ],
     [
      "seventy",
-     7.008,
-     7.515
+     11.097,
+     11.546
     ],
     [
-     "two,",
-     7.515,
-     7.838
-    ],
-    [
-     "with",
-     7.909,
-     8.247
-    ],
-    [
-     "GST.",
-     8.247,
-     8.639
-    ],
-    [
-     "Yes,",
-     8.725,
-     9.048
-    ],
-    [
-     "we",
-     9.119,
-     9.345
-    ],
-    [
-     "can.",
-     9.345,
-     9.737
+     "two.",
+     11.546,
+     11.894
     ]
    ]
   },
   {
-   "id": "b1",
-   "t0": 12.623,
-   "t1": 22.053,
+   "id": "g1",
+   "t0": 14.77,
+   "t1": 24.218,
    "pieces": [
     {
-     "text": "But June looks through the books again.",
-     "disp": "But June looks through the books again.",
-     "t0": 12.623,
-     "t1": 14.409
+     "text": "George does the sum. So we owe one hundred and ninety one seventy two less?",
+     "disp": "George does the sum. So we owe $191.72 less?",
+     "t0": 14.77,
+     "t1": 19.416
     },
     {
-     "text": "The wood is there. The machine is there. Even the phones are there.",
-     "disp": "The wood is there. The machine is there. Even the phones are there.",
-     "t0": 14.809,
-     "t1": 18.484
+     "text": "Not quite.",
+     "disp": "Not quite.",
+     "t0": 20.616,
+     "t1": 21.509
     },
     {
-     "text": "The car isn't.",
-     "disp": "The car isn't.",
-     "t0": 19.084,
-     "t1": 20.096
-    },
-    {
-     "text": "So, is it ours?",
-     "disp": "So, is it ours?",
-     "t0": 20.896,
-     "t1": 22.053
+     "text": "June reaches for the scissors.",
+     "disp": "June reaches for the scissors.",
+     "t0": 22.509,
+     "t1": 24.218
     }
    ],
    "words": [
     [
-     "But",
-     12.623,
-     12.803
+     "George",
+     14.77,
+     15.157
+    ],
+    [
+     "does",
+     15.157,
+     15.448
+    ],
+    [
+     "the",
+     15.448,
+     15.69
+    ],
+    [
+     "sum.",
+     15.69,
+     16.027
+    ],
+    [
+     "So",
+     16.101,
+     16.294
+    ],
+    [
+     "we",
+     16.294,
+     16.488
+    ],
+    [
+     "owe",
+     16.488,
+     16.73
+    ],
+    [
+     "one",
+     16.73,
+     16.972
+    ],
+    [
+     "hundred",
+     16.972,
+     17.407
+    ],
+    [
+     "and",
+     17.407,
+     17.649
+    ],
+    [
+     "ninety",
+     17.649,
+     18.036
+    ],
+    [
+     "one",
+     18.036,
+     18.278
+    ],
+    [
+     "seventy",
+     18.278,
+     18.714
+    ],
+    [
+     "two",
+     18.714,
+     18.956
+    ],
+    [
+     "less?",
+     18.956,
+     19.333
+    ],
+    [
+     "Not",
+     20.616,
+     20.904
+    ],
+    [
+     "quite.",
+     20.904,
+     21.4
     ],
     [
      "June",
-     12.803,
-     13.02
+     22.509,
+     22.776
     ],
     [
-     "looks",
-     13.02,
-     13.272
+     "reaches",
+     22.776,
+     23.175
     ],
     [
-     "through",
-     13.272,
-     13.597
-    ],
-    [
-     "the",
-     13.597,
-     13.778
-    ],
-    [
-     "books",
-     13.778,
-     14.03
-    ],
-    [
-     "again.",
-     14.03,
-     14.341
-    ],
-    [
-     "The",
-     14.809,
-     15.017
-    ],
-    [
-     "wood",
-     15.017,
-     15.266
-    ],
-    [
-     "is",
-     15.266,
-     15.432
-    ],
-    [
-     "there.",
-     15.432,
-     15.789
-    ],
-    [
-     "The",
-     15.868,
-     16.076
-    ],
-    [
-     "machine",
-     16.076,
-     16.449
-    ],
-    [
-     "is",
-     16.449,
-     16.615
-    ],
-    [
-     "there.",
-     16.615,
-     16.973
-    ],
-    [
-     "Even",
-     17.051,
-     17.301
+     "for",
+     23.175,
+     23.397
     ],
     [
      "the",
-     17.301,
-     17.508
+     23.397,
+     23.619
     ],
     [
-     "phones",
-     17.508,
-     17.84
-    ],
-    [
-     "are",
-     17.84,
-     18.048
-    ],
-    [
-     "there.",
-     18.048,
-     18.406
-    ],
-    [
-     "The",
-     19.084,
-     19.344
-    ],
-    [
-     "car",
-     19.344,
-     19.603
-    ],
-    [
-     "isn't.",
-     19.603,
-     20.007
-    ],
-    [
-     "So,",
-     20.896,
-     21.138
-    ],
-    [
-     "is",
-     21.191,
-     21.388
-    ],
-    [
-     "it",
-     21.388,
-     21.585
-    ],
-    [
-     "ours?",
-     21.585,
-     21.969
+     "scissors.",
+     23.619,
+     24.111
     ]
    ]
   }
  ],
- "end": 25.653,
+ "end": 27.818,
  "speed": 0.88,
- "scene": "n04c"
+ "scene": "n07a"
 }

@@ -119,11 +119,17 @@ Do not claim that leasing is cheaper, or that June could not afford to buy: her 
 2. **Timing:** the lease starts 1 November; the first payment is on 30 November.
 3. **Balloon:** $4,500, although the tax office's minimum for a lease like this works out at $4,688. June plans to pay it and keep the car, which is what allows the 8-year life.
 
-## Part 1 build (2026-12-28): scenes 1 to 4, awaiting Andreas's review
+## Part 1 build (2026-12-28): scenes 1 to 4, LOCKED by Andreas 2026-12-29 (second cut, 8:39)
 Clip ids `n01` (toon: the contract, June signs, first payment 30 November, "is it ours?"), `n02a` (toon: the phone, +$876), `n02b` (books: bank statement against the books, the journal, what moved), `n03a` (toon: "two have changed", 3, 2, 1), `n03b` (books: nine payments, 1,613.95 out, the two that changed), `n04a` (toon: 90 made, three deliveries, "your turn"), `n04b` (books: three journals, each after a 3 s countdown), `n04c` (toon: we can afford it, but the car is not in the books).
 - **Changed from the plan:** June signs in scene 1, not at the end of scene 4. The lease starts on 1 November, so signing after the month's bills would not match the interest for a full month.
 - New page block `match` (bank reconciliation) in `page/quiz.js`; new toon blocks `contract`, `carKey`, `pen`, `bigPhone`.
 - The machine loan's interest account is labelled "Loan interest" (6070) from November, to tell it from the new "Lease interest" (6120).
+
+## Part 2 build (2026-12-29): scenes 5 to 7, awaiting Andreas's review
+Clip ids `n05a` (toon: the owner line in the contract, their safe and our key, can't sell it, can't paint it pink, can drive it, "one right, one promise"), `n06a` (toon: 1 November, the bank has not moved, two things to write down), `n06b` (books: 6,274.44 + 4,500 - 774.44 interest = 10,000; the journal; what moved: assets 112,647 to 122,647, debts 11,564 to 21,564, net assets 101,083 both times; AASB 16), `n07a` (toon: 191.72 leaves the bank, George: "we owe $191.72 less?", June's scissors), `n07b` (books: the payment cut in three, drawn to scale; the journal; what moved; 36 months down to the 4,500 balloon).
+- **Changed from the plan:** scene 6 has a short story clip (`n06a`) so that it gets a title page. George's wrong sum is new, to set up why the debt falls by only 145.12.
+- New page blocks `cut` and `months` in `page/quiz.js`; `months` stops the build if its schedule differs from `NUMBERS.md`. New toon blocks `ownerPaper`, `safe`, `scissors`.
+- Scene 7 ends by opening scene 8: "Something we use, and a debt to pay for it. Haven't we seen this before?"
 
 ## Decisions from Andreas (2026-12-29), on the first cut of part 1
 
