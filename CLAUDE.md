@@ -16,7 +16,7 @@ Keep user and project details out of any outside request. Confirm before anythin
 | `october/` | Episode 5, **October** (all 11 scenes built and assembled; `assembly/assemble.sh`): `NUMBERS.md` (checked by `tools/oct_numbers.py`), `SCRIPT.md` (scenes, hook sheet, decisions). |
 | `november/` | Episode 6, **November** (plan approved, part 1 built): `NUMBERS.md` (checked by `tools/nov_numbers.py`), `SCRIPT.md` (scenes, hook sheet, lease explainers, decisions). |
 | `bright-rovers-opening-v2/` | **Channel opening** (17 s): `audio-opening.mp4` (used) and `silent-opening.mp4`, kept in git. |
-| `neon-opening/` | **"Made with Claude" neon credit card** (9.5 s), `neon-opening-audio.mp4`, kept in git. Approved sound is v3 (`HUM=blink`). |
+| `neon-opening/` | **"Made with Claude" neon credit card** (9.5 s), `neon-opening-audio.mp4`, kept in git. **Not used from Episode 6 on** (Andreas, 2026-12-30); it is only in Episodes 0 to 5. |
 | `closing-toon/` | **Channel closing** (toon June clicking subscribe, bell, like, share; af_heart voice): `closing-audio.mp4`, kept in git. |
 | `episode-1-assembly/` | `assemble.sh` for Day One and `credits_card.py` (the credits card for every episode). |
 | `tools/listen.py` | Listens to a clip with Whisper and compares it with the script (`tools/LISTEN.md`). |
@@ -128,7 +128,7 @@ How to use both when scripting a month: after the numbers are locked, write a on
 
 ## Final assembly
 
-Order: **opening (17 s) -> neon "made with Claude" card (9.5 s) -> the episode (1 s fade in and out, video and audio) -> closing -> credits card (3 s)**. The opening and neon card together are 26.5 s, so YouTube chapter times are episode times + 26.5 s.
+Order: **opening (17 s) -> the episode (1 s fade in and out, video and audio) -> closing -> credits card (3 s)**. No neon "made with Claude" card after the opening from Episode 6 on (Andreas, 2026-12-30). YouTube chapter and caption times are episode times **+ 17 s** (Episodes 0 to 5 have the card, so theirs are + 26.5 s). When copying the October assembly scripts, take the neon input out of `assemble.sh` and `join_cmd.py`, and set `LEAD = 17` in `make_srt.py`.
 
 - July: `sh day-two/assembly/assemble.sh` (runs the music mix, the credits card from `CREDITS.txt`, the join and loudness). Episode 1: `sh episode-1-assembly/assemble.sh`. Episode 0: `debit-credit/build.sh`. Copy the July scripts for each new month.
 - Every part to 1920x1080, 24 fps, yuv420p, 48 kHz stereo AAC; one join with the `concat` filter; whole film to **-14 LUFS, true peak -1.5 dB** (two-pass `loudnorm`, linear).
@@ -143,7 +143,7 @@ Order: **opening (17 s) -> neon "made with Claude" card (9.5 s) -> the episode (
 ## YouTube
 
 - Package per episode in `youtube/epN-<name>.md` (title, description, tags, chapters, settings) and a cover from `youtube/make_cover.py`, following `youtube/README.md`. Use the `yt-package`, `yt-seo` and `yt-chapters` skills, polished with the story skill. Credits go in the description.
-- Upload **private only**, through Composio YouTube (channel Bright Rovers): `YOUTUBE_UPLOAD_VIDEO` (the multipart tool fails over about 150 MB), then the caption track (SRT shifted +26.5 s), the cover, and the playlist "Accounting for IT People".
+- Upload **private only**, through Composio YouTube (channel Bright Rovers): `YOUTUBE_UPLOAD_VIDEO` (the multipart tool fails over about 150 MB), then the caption track (SRT shifted +17 s; +26.5 s for Episodes 0 to 5), the cover, and the playlist "Accounting for IT People".
 - Left to Andreas in YouTube Studio: playlist order, publish time and a final watch. Nothing goes public without him.
 
 ## Checklist for each episode
@@ -163,7 +163,7 @@ Order: **opening (17 s) -> neon "made with Claude" card (9.5 s) -> the episode (
 - [ ] Every 3-4 scenes: a 720p combined cut Andreas can watch on his phone.
 
 **Assemble**
-- [ ] Flow shots, music, opening, neon card, closing, credits card; -14 LUFS, true peak under -1 dBFS.
+- [ ] Flow shots, music, opening, closing, credits card; -14 LUFS, true peak under -1 dBFS.
 - [ ] Joined SRT and chapters from the same timeline; stills at every join.
 - [ ] Full quality split into parts under 500 MB.
 - [ ] Commit the build scripts and merge to `main`.

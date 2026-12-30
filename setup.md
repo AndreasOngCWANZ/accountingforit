@@ -100,7 +100,7 @@ What it does per scene: `build_scene.py <scene> 0.88` voices the lines in `tools
 
 ## 8. Final assembly
 
-Order: opening (17 s, `bright-rovers-opening-v2/audio-opening.mp4`) → neon card (9.5 s, `neon-opening/neon-opening-audio.mp4`) → the episode (1 s fades) → closing (`closing-toon/closing-audio.mp4`) → credits card (3 s). Those channel clips are the only `.mp4` files kept in git.
+Order: opening (17 s, `bright-rovers-opening-v2/audio-opening.mp4`) → the episode (1 s fades) → closing (`closing-toon/closing-audio.mp4`) → credits card (3 s). Those channel clips are the only `.mp4` files kept in git.
 
 ```sh
 CLIPS=/mnt/project-files/day-two-july sh day-two/assembly/assemble.sh     # July

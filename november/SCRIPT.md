@@ -47,7 +47,7 @@ Only the last question is carried past the episode.
 | 11 | **The accounts** | none | Income statement and balance sheet, columns Jul-Sep / October / November / Total. Pointers: the car cost profit 133.34 but the bank 191.72; assets and debts both up by about 10,000. Wide shot and zoom-out. | 2:00 |
 | 12 | **The debt that did not move** | June pins two debts to the wall. Car: 10,000, now 9,854.88. Machine: 11,000, still 11,000. "We've paid $140 on this one. Where did it go?" | none | 0:35 |
 | | **Body, with two zoom-outs** | | | **18:15** |
-| | Opening, neon card, closing, credits | | | 0:41 |
+| | Opening, closing, credits (no neon card; Andreas, 2026-12-30) | | | 0:32 |
 | | **Total** | | | **about 19 minutes** (plan; no longer a target, see the 2026-12-29 decisions) |
 
 ## Explainer 1 (scene 8): why the car is not treated like the machine
